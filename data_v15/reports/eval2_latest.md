@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 513 |
-| sightings | 31050 |
-| liquid sightings | 12292 |
-| first liquid sightings = unique tokens with an outcome row | 2516 |
-|   young | 1706 |
-|   mature | 724 |
+| eval-2 scans | 514 |
+| sightings | 31107 |
+| liquid sightings | 12317 |
+| first liquid sightings = unique tokens with an outcome row | 2523 |
+|   young | 1711 |
+|   mature | 726 |
 |   other | 86 |
 | young with a comparator (cap 2) | 266 |
-| young without a comparator | 1440 |
+| young without a comparator | 1445 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 97 |
 | complete pairs (both 60m outcomes labelled) | 161 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1322/1706, no_valid_entry 51/1706, pending 3/1706, unknown 246/1706, unreliable 84/1706
-- mature: labelled 658/724, pending 14/724, unknown 52/724
-- no valid entry: young 51/1706, mature 0/724
+- young: labelled 1322/1711, no_valid_entry 51/1711, pending 8/1711, unknown 246/1711, unreliable 84/1711
+- mature: labelled 669/726, pending 5/726, unknown 52/726
+- no valid entry: young 51/1711, mature 0/726
 
 ## Effect (after costs; unit = scan)
 
@@ -1848,3 +1848,8 @@
 | 20261204T132708 | NEUTRAL | Suzy | 40597.54 | pending | None | Speter | 20641.51 | pending | None |  |
 | 20261204T132708 | NEUTRAL | 旺柴 | 32718.16 | pending | None | Speter | 20641.51 | pending | None |  |
 | 20261204T132708 | NEUTRAL |  Musk | 29152.10 | pending | None |  |  |  | None | comparators used twice |
+| 20261204T142707 | NEUTRAL | TRUMP | 55050.64 | pending | None |  |  |  | None | no eligible comparator |
+| 20261204T142707 | NEUTRAL | Cutebob | 27218.76 | pending | None |  |  |  | None | no eligible comparator |
+| 20261204T142707 | NEUTRAL | Suzy | 22487.69 | pending | None |  |  |  | None | no eligible comparator |
+| 20261204T142707 | NEUTRAL | SATOSHI | 15700.41 | pending | None |  |  |  | None | no eligible comparator |
+| 20261204T142707 | NEUTRAL | SATOSHI | 15346.58 | pending | None |  |  |  | None | no eligible comparator |
