@@ -1,2 +1,24 @@
-new aged (>=3h) liquid mints: 440 in 514 scans = 0.86 per scan
-ceiling: even if EVERY aged liquid mint were Tier A/B, yield = 0.86/scan < 3.0 -> no selection change can meet the threshold; only wider sourcing can
+# Supply ceiling, eval-2 records (counts; new mints counted once, at first qualifying scan)
+
+| regime | scans | sightings | /scan | liquid rows | /scan | NEW aged-liquid mints | /scan | Tier A mints | /scan | Tier B mints | /scan |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| GREEN | 64 | 3955 | 61.8 | 1502 | 23.5 | 63 | 0.984 | 2 | 0.031 | 6 | 0.094 |
+| NEUTRAL | 267 | 16039 | 60.1 | 6402 | 24.0 | 241 | 0.903 | 16 | 0.060 | 37 | 0.139 |
+| RED | 136 | 8197 | 60.3 | 3270 | 24.0 | 101 | 0.743 | 0 | 0.000 | 0 | 0.000 |
+| DEEP_RED | 47 | 2916 | 62.0 | 1143 | 24.3 | 35 | 0.745 | 0 | 0.000 | 0 | 0.000 |
+| ALL | 514 | 31107 | 60.5 | 12317 | 24.0 | 440 | 0.856 | 18 | 0.035 | 43 | 0.084 |
+
+Arithmetic: ceiling = new aged-liquid mints / scans = 440 / 514 = 0.856 per scan.
+Tier A+B = (18 + 43) / 514 = 0.119 per scan = 13.9% of the ceiling.
+3.0 per scan would need 1542 qualifying mints in 514 scans: 3.5x every aged-liquid mint that existed.
+=> 0.86 confirmed. The 3.0-per-scan milestone is WITHDRAWN (set before supply was measured).
+
+Collection days: 21.3 (6 Nov 16:00 -> 27 Nov 22:00 plus 4 Dec). Per day: aged-liquid 20.7, Tier A 0.85, Tier B 2.02.
+Reachable milestones (300 sets, Tier A >= 100 kept fixed; days at current per-day supply):
+  - current: Tier A+B: 2.86/day -> 300 in 105 days; Tier A floor 100 in 118 days
+  - all aged-liquid mints (no selection, arm 3 population): 20.66/day -> 300 in 15 days
+  - wider sourcing (new feeds/chains, lower liquidity floor): NOT ESTIMATED until each feed's yield is measured (eval-5 probes)
+Note: cadence does not change these: yield is set by how many tokens reach 3h and $15k, not by how often we look.
+
+Labelling constraint: aged-liquid mints that get an outcome row today (aged AT their first liquid sighting): 243 = 0.473/scan = 11.4/day; the other 197 were first seen young and get no aged outcome.
+  -> arm-3 population at today's labelling: 300 in 26 days; labelling a mint's first AGED sighting too would restore 440/514.
