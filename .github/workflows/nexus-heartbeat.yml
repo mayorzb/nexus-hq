@@ -1,8 +1,8 @@
 # Heartbeat (eval-4 Phase 0): runs on its own schedule so a stopped scanner cannot hide its own silence.
 name: Nexus heartbeat
 on:
-  schedule:
-    - cron: "2,32 * * * *"          # independent of the scan schedule (":17,:47"), so one outage cannot silence both
+  # schedule: HELD until deploy step 6 (it would alert while scans are deliberately off). Restored as:
+  #   - cron: "2,32 * * * *"        # independent of the scan schedule (":17,:47"), so one outage cannot silence both
   workflow_dispatch:
 permissions:
   contents: read

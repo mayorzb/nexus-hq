@@ -6,8 +6,8 @@ name: Nexus v1.5 paper test
 # no duplicate or repeated sessions, no chaining on a private repo (cost), at most 6 sessions per UTC day,
 # no chaining after failed tests. The hourly schedule restarts a broken chain. Every failure sends a Telegram alert.
 on:
-  schedule:
-    - cron: "17,47 * * * *"          # eval-4: 30-minute cadence; also restarts a broken chain within 30 min
+  # schedule: HELD until deploy step 6 (backfill24 + one manual session first). Restored as:
+  #   - cron: "17,47 * * * *"        # eval-5: 30-minute cadence; also restarts a broken chain within 30 min
   workflow_dispatch:
     inputs:
       mode:
