@@ -1,0 +1,6 @@
+eval-2 complete-pair sightings to backfill: 274 (161 pairs; mature tokens reused)
+oldest sighting: 28 days (free history ~180 days, queue cutoff 175): untestable by age now: 0
+pools confirmed dead by the scanner (dead_checks.json): 30; of which died inside the 24h window: 30
+  -> dead pools are still requested: expected to come back "partial" (candles up to death) - an assumption until the first run shows it
+API calls needed: about 548 (2 pages per 24h window) = ~55 min at 10 calls/min
+ACTUAL backfill counts (ok / partial / empty / untestable): NOT AVAILABLE - this workspace's proxy refuses api.geckoterminal.com (HTTP 403); produced by the first 'backfill' run in GitHub Actions

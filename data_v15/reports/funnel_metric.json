@@ -1,0 +1,16 @@
+{
+ "baseline": {
+  "complete": 161,
+  "match_rate_pct": 15.5,
+  "matched": 266,
+  "young": 1711
+ },
+ "current": {
+  "complete": 161,
+  "match_rate_pct": 15.5,
+  "matched": 266,
+  "young": 1711
+ },
+ "goal": "raise match_rate_pct above 15.5",
+ "metric": "young->matched->complete funnel"
+}

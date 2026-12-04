@@ -6,15 +6,15 @@ name: Nexus v1.5 paper test
 # no duplicate or repeated sessions, no chaining on a private repo (cost), at most 6 sessions per UTC day,
 # no chaining after failed tests. The hourly schedule restarts a broken chain. Every failure sends a Telegram alert.
 on:
-  schedule:
-    - cron: "17 * * * *"
+  # schedule: HELD until deploy step 6 (backfill24 + one manual session first). Restored as:
+  #   - cron: "17,47 * * * *"        # eval-5: 30-minute cadence; also restarts a broken chain within 30 min
   workflow_dispatch:
     inputs:
       mode:
         description: "scan (normal), relabel (corrected copy next to the originals) or test (tests only, nothing saved)"
         type: choice
         default: scan
-        options: [scan, relabel, test]
+        options: [scan, relabel, test, backfill24]
       chain:
         description: "Started by the previous session (skips the Telegram test)"
         type: boolean
@@ -31,7 +31,7 @@ concurrency:
 jobs:
   paper:
     runs-on: ubuntu-latest
-    timeout-minutes: 345                      # hard stop: up to 60 min pacing wait + 5 hourly scans
+    timeout-minutes: 345                      # hard stop: up to 30 min pacing wait + 6 scans 30 min apart + fill quotes + 24h queue (<= 13 min)
     env:
       MODE: ${{ github.event.inputs.mode || 'scan' }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -40,7 +40,9 @@ jobs:
       RUGCHECK_API_KEY: ${{ secrets.RUGCHECK_API_KEY }}
       GH_TOKEN: ${{ github.token }}
       REPO_PRIVATE: ${{ github.event.repository.private }}
-      SESSION_SCANS: "5"
+      SESSION_SCANS: "6"                     # eval-5: 6 scans x 30 min per session (~3h; ~8 sessions/day via the :17/:47 cron)
+      NEXUS_INTERVAL_S: "1800"
+      NEXUS_FILL_CMD: "python fill_log.py --data data_v15"   # eval-5 per-signal fill log (quotes only)
       NEXUS_CODE_COMMIT: ${{ github.sha }}
     steps:
       - uses: actions/checkout@v5
@@ -86,6 +88,14 @@ jobs:
           [ -n "$SOLANA_RPC_URL" ] || unset SOLANA_RPC_URL
           [ -n "$RUGCHECK_API_KEY" ] || unset RUGCHECK_API_KEY
           NEXUS_TESTS_LOG="$RUNNER_TEMP/tests.log" bash scripts/run_session.sh "$SESSION_SCANS"
+
+      - name: 3b. 24h candle queue + archive (eval-4; never touches eval-2 labels)
+        if: always() && steps.guard.outputs.skip != 'true' && (env.MODE == 'scan' || env.MODE == 'backfill24')
+        run: |
+          if [ "$MODE" = "backfill24" ]; then python candles24.py --data data_v15 --backfill-pairs --max 400
+          else python candles24.py --data data_v15 --max 60; fi
+          bash scripts/archive_candles24.sh
+          bash scripts/save_logs.sh "24h candle archive $(date -u +'%Y-%m-%d %H:%M') UTC" candles24/manifest.csv candles24/assets.csv
 
       - name: 4. Chain - request the next session (main only; never after failed tests)
         id: chain

@@ -1,0 +1,16 @@
+
+per token (175 mints), cost x1: mean -2.29 CI (-8.79, 6.68), n 169, scans 136; LOSO [-5.75, -1.57] all>0: False
+   GREEN    n= 23 mean   17.37 CI (-19.53, 85.17)
+   NEUTRAL  n= 86 mean   -3.06 CI (-9.56, 3.05)
+   RED      n= 43 mean   -4.88 CI (-9.82, 0.6)
+   DEEP_RED n= 17 mean  -12.65 CI (-22.24, -2.46)
+
+per token (175 mints), cost x2: mean -5.02 CI (-11.48, 3.99), n 169, scans 136; LOSO [-8.48, -4.32] all>0: False
+
+pair arm, global cap (139 pairs), cost x1: mean 0.43 CI (-9.41, 14.22), n 134, scans 87; LOSO [-4.97, 1.60] all>0: False
+   GREEN    n= 12 mean   41.36 CI (-26.32, 165.11)
+   NEUTRAL  n= 73 mean   -2.15 CI (-10.62, 6.73)
+   RED      n= 38 mean   -3.14 CI (-10.33, 5.73)
+   DEEP_RED n= 11 mean  -16.58 CI (-31.05, 2.37)
+
+pair arm, global cap (139 pairs), cost x2: mean -2.43 CI (-12.22, 11.29), n 134, scans 87; LOSO [-7.83, -1.30] all>0: False

@@ -1,0 +1,19 @@
+distinct mature mints, first labelled sighting: 175
+cost x1 | current TP40/SL25 60m      | n 175 | mean   -6.70 (-10.14, -3.2) | hit 23.4 | big-loss 26.3
+cost x1 | trail 15% 60m              | n 175 | mean   -3.54 (-8.94, 4.0) | hit 20.6 | big-loss 17.7
+cost x1 | trail 25% 60m              | n 175 | mean   -2.83 (-9.09, 5.42) | hit 20.6 | big-loss 28.6
+cost x1 | trail 15% 4h               | n 169 | mean   -2.29 (-8.79, 6.68) | hit 24.9 | big-loss 19.5
+cost x1 | trail 25% 4h               | n 166 | mean   -3.02 (-10.24, 5.68) | hit 25.3 | big-loss 38.6
+cost x1 | time exit 4h, no stop      | n 157 | mean   -2.99 (-13.14, 10.13) | hit 29.3 | big-loss 31.8
+cost x1 | TP40/SL25 4h               | n 165 | mean   -5.91 (-10.59, -1.16) | hit 30.9 | big-loss 41.8
+cost x1 | ATR 2.0x stop, TP40 60m    | n 175 | mean   -7.43 (-10.48, -4.33) | hit 16.0 | big-loss 17.7
+cost x1 | ATR 3.0x stop, TP40 60m    | n 175 | mean   -7.54 (-10.86, -4.16) | hit 18.9 | big-loss 18.9
+cost x2 | current TP40/SL25 60m      | n 175 | mean   -9.45 (-12.85, -5.95) | hit 17.7 | big-loss 29.1
+cost x2 | trail 15% 60m              | n 175 | mean   -6.29 (-11.68, 1.25) | hit 14.9 | big-loss 27.4
+cost x2 | trail 25% 60m              | n 175 | mean   -5.57 (-11.84, 2.68) | hit 16.0 | big-loss 32.0
+cost x2 | trail 15% 4h               | n 169 | mean   -5.02 (-11.48, 3.99) | hit 18.9 | big-loss 32.0
+cost x2 | trail 25% 4h               | n 166 | mean   -5.75 (-12.95, 2.91) | hit 22.9 | big-loss 45.2
+cost x2 | time exit 4h, no stop      | n 157 | mean   -5.69 (-15.84, 7.41) | hit 25.5 | big-loss 37.6
+cost x2 | TP40/SL25 4h               | n 165 | mean   -8.65 (-13.31, -3.95) | hit 29.1 | big-loss 44.8
+cost x2 | ATR 2.0x stop, TP40 60m    | n 175 | mean  -10.17 (-13.18, -7.09) | hit 13.1 | big-loss 20.0
+cost x2 | ATR 3.0x stop, TP40 60m    | n 175 | mean  -10.28 (-13.57, -6.91) | hit 14.9 | big-loss 21.7

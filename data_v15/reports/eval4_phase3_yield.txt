@@ -1,0 +1,10 @@
+eval-2 scans: 514  (regimes: {'NEUTRAL': 267, 'RED': 136, 'DEEP_RED': 47, 'GREEN': 64})
+Tier A (strict CANDIDATE): new mints 18 = 0.035 per scan; CANDIDATE rows (repeats incl.) 526 = 1.02 per scan
+Tier B proxy (one deep reason short): new mints 43 = 0.084 per scan
+Tier A+B new mints per scan: 0.119  -> threshold 3.0 per scan: NOT MET (arm too thin)
+   GREEN    scans  64: Tier A new mints   2, Tier B   6
+   NEUTRAL  scans 267: Tier A new mints  16, Tier B  37
+   RED      scans 136: Tier A new mints   0, Tier B   0
+   DEEP_RED scans  47: Tier A new mints   0, Tier B   0
+at this rate (~0.85 Tier A mints/day over ~21 collection days): Tier A floor of 100 takes ~118 days; 300 A+B takes ~105 days
+deep-check budget: 8 per scan; deep-checked rows per scan: 5.14

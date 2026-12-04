@@ -1,0 +1,21 @@
+# Proxy 403 scope (this cloud workspace, 4 Dec 2026 ~20:56 UTC)
+Hosts the scanner uses, tested with curl:
+  api.geckoterminal.com (trending_pools, new_pools)  -> CONNECT tunnel failed, response 403
+  api.dexscreener.com                                 -> 403
+  lite-api.jup.ag                                     -> 403
+  api.rugcheck.xyz                                    -> 403
+  api.binance.com                                     -> 403
+  api.coingecko.com                                   -> 403
+  api.mainnet-beta.solana.com                         -> 403
+  api.telegram.org                                    -> 403
+Scanner run directly (NEXUS_V15_DATA=/tmp copy, repo data untouched):
+  DEX Screener profiles feed failed: ... 403 Forbidden (agent proxy: no rule or network setting allows this host)
+  GeckoTerminal feed failed: ... 403
+  GeckoTerminal trending feed failed: ... 403
+  -> scan row: weather UNKNOWN, n_tokens 0, errors "" ; process exit 1 (an earlier note said exit 0: that was the
+     exit code of a `| tail` pipe, not the scanner's)
+Conclusion: every external API is blocked here, not only backfill. Local dev in this workspace can run offline
+code and tests only. GitHub Actions runners (and Colab) have open egress.
+Bug found (narrower than first reported): the run does fail (exit 1 -> red run -> Telegram alert), but the stored scan
+row said errors="", so the record never said why. Fixed in 1a39d07; after the fix the same run records:
+  "errors": "market weather UNKNOWN: every regime source failed | no tokens from any feed (all feeds failed or returned nothing)"

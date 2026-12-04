@@ -1,0 +1,5 @@
+all aged liquid (random-mature population)     n=201 mean=  -7.79 scan-mean=  -6.86 CI=(-10.32, -3.44)
+selected: mature group                         n=174 mean=  -7.77 scan-mean=  -6.80 CI=(-10.56, -3.3)
+  of which CANDIDATE                           n= 13 mean=  -0.12 scan-mean=  -0.12 CI=(-5.24, 6.64)
+  of which not deep-checked / regime abstain   n=161 mean=  -8.39 scan-mean=  -7.63 CI=(-11.34, -3.76)
+removed by rules: 'other' aged                 n= 27 mean=  -7.88 scan-mean=  -7.48 CI=(-14.61, -0.19)

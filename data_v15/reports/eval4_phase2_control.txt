@@ -1,0 +1,8 @@
+young tokens: 1711; with >= 1 control drawn: 238; with 2: 24
+P1 young - controls (paired): -27.7 points, 95% CI (-38.08, -16.95), 151 pairs / 97 scans, scans negative 69/97
+P2 selected mature - controls (paired): -1.22 points, 95% CI (-17.07, 13.24), 9 pairs / 7 scans, scans negative 3/7  <-- UNDERPOWERED (< 30 pairs)
+U1 unpaired, one row per mint (60m recorded net):
+   pool      {"big_loss_pct": 26.9, "hit_pct": 22.4, "mean": -7.79, "median": -5.65, "n": 201, "scan_ci95": [-10.32, -3.44]}
+   selected  {"big_loss_pct": 26.4, "hit_pct": 23.0, "mean": -7.77, "median": -6.17, "n": 174, "scan_ci95": [-10.56, -3.3]}
+   removed   {"big_loss_pct": 29.6, "hit_pct": 18.5, "mean": -7.88, "median": -4.53, "n": 27, "scan_ci95": [-14.61, -0.19]}
+   selected - removed: 0.11 points, 95% CI (-7.62, 7.83)

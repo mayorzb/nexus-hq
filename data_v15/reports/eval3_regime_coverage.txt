@@ -1,0 +1,5 @@
+regime   | scans with an outcome row | complete pairs | status
+GREEN    |                        63 |             12 | thin (<30 pairs)
+NEUTRAL  |                       266 |             75 | ok
+RED      |                       130 |             41 | ok
+DEEP_RED |                        45 |             11 | thin (<30 pairs)
