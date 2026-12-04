@@ -46,6 +46,16 @@ class TestAgainstRecords(unittest.TestCase):
         for argv in (["--data", DATA], ["--data", DATA, "--json"], ["--data", DATA, "--cap", "global"]):
             self.assertEqual(run(e3, argv), run(e3, argv))
 
+    def test_eval2_report_is_byte_identical_across_runs(self):
+        self.assertEqual(run(ev, ["--data", DATA]), run(ev, ["--data", DATA]))
+
+    def test_exit_lab_replay_reproduces_recorded_labels(self):
+        import exit_lab
+        r = exit_lab.run(DATA, policies=exit_lab.POLICIES[:1])
+        a, b = r["replay_agrees_with_recorded_60m"].split("/")
+        self.assertEqual(a, b)
+        self.assertEqual(run(exit_lab, ["--data", DATA]), run(exit_lab, ["--data", DATA]))
+
     def test_global_cap_is_keyed_by_mint(self):
         _, first, raw, _ = e3.build(DATA, cap_scope="global")
         uses = {}
@@ -81,6 +91,30 @@ class TestDuplicatesAndMilestone(unittest.TestCase):
         s7 = e3.section7(eff, 72.0, lo, reg_bad)
         self.assertFalse(all(s7.values()))
         self.assertFalse(s7["4 direction holds in every regime with >= 10 pairs"])
+
+
+class TestHeartbeat(unittest.TestCase):
+    def setUp(self):
+        self.d = tempfile.mkdtemp()
+        with open(os.path.join(self.d, "scans.csv"), "w") as f:
+            f.write("scan_id,started_at\na,2026-12-04T12:00:00+00:00\n")
+
+    def tearDown(self):
+        shutil.rmtree(self.d)
+
+    def beat(self, now):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("hb", os.path.join(HERE, "scripts", "heartbeat_check.py"))
+        hb = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(hb)
+        with contextlib.redirect_stdout(io.StringIO()):
+            return hb.main(["--data", self.d, "--now", now])
+
+    def test_fresh_missed_paused(self):
+        self.assertEqual(self.beat("2026-12-04T13:00:00+00:00"), 0)
+        self.assertEqual(self.beat("2026-12-04T14:00:00+00:00"), 2)
+        open(os.path.join(self.d, "PAUSED"), "w").close()
+        self.assertEqual(self.beat("2026-12-04T14:00:00+00:00"), 0)
 
 
 if __name__ == "__main__":
