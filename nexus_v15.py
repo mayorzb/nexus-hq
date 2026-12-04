@@ -1040,6 +1040,8 @@ def main():
         return
     scan = run()
     print(json.dumps(scan, indent=1))
+    print("API_STATS " + json.dumps({"calls": legacy.STATS.get("calls"), "rate_limited": legacy.STATS.get("rate_limited"),
+                                     "gecko_interval_s": legacy.LIMITS["api.geckoterminal.com"].interval}))
     if scan.get("errors") or not scan.get("n_tokens"):   # D6: a failed scan must fail the run, not stay green
         sys.exit(1)
 

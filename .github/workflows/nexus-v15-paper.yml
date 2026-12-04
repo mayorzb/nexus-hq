@@ -19,6 +19,10 @@ on:
         description: "Started by the previous session (skips the Telegram test)"
         type: boolean
         default: false
+      single:
+        description: "One session only: do not request the next session (deploy checks)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write       # save scan records
@@ -99,7 +103,7 @@ jobs:
 
       - name: 4. Chain - request the next session (main only; never after failed tests)
         id: chain
-        if: always() && steps.guard.outputs.skip != 'true' && steps.tests.outcome == 'success' && github.ref_name == 'main' && env.MODE == 'scan'
+        if: always() && steps.guard.outputs.skip != 'true' && steps.tests.outcome == 'success' && github.ref_name == 'main' && env.MODE == 'scan' && github.event.inputs.single != 'true'
         run: bash scripts/chain.sh next
 
       - name: 5. Alert on any failure (Telegram, independent of the Python code)
