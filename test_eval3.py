@@ -131,3 +131,22 @@ class TestHeartbeat(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestScoreInputsLog(unittest.TestCase):
+    """eval-4 Phase 1 CUT: score inputs go to their own append-only file; sightings.csv keeps its exact schema."""
+    def test_scan_logs_inputs_without_touching_sightings_schema(self):
+        from test_nexus_v15 import Base as NxBase, pair
+        import nexus_v15 as nx
+
+        class T(NxBase):
+            def runTest(inner):
+                inner.run_scan([pair("aaa")])
+                rows = nx.load_rows(nx.SCORE_INPUTS)
+                inner.assertEqual(len(rows), 1)
+                inner.assertEqual(set(rows[0]), set(nx.SCORE_INPUT_COLS))
+                inner.assertNotIn("narrative", rows[0])
+                with open(nx.path(nx.SIGHTINGS)) as f:
+                    inner.assertEqual(f.readline().strip().split(","), nx.SIGHT_COLS)
+        r = unittest.TextTestRunner(stream=io.StringIO()).run(T())
+        self.assertTrue(r.wasSuccessful(), r.failures + r.errors)

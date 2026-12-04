@@ -1,0 +1,10 @@
+mature tokens, one row per mint: n = 175
+quintile | score range | n | mean net | hit% | big-loss%
+   Q1    | 11-24 | 35 |   -4.23 | 14.3 |  5.7
+   Q2    | 24-36 | 35 |  -11.72 | 11.4 | 25.7
+   Q3    | 40-60 | 35 |   -8.49 | 25.7 | 31.4
+   Q4    | 60-75 | 35 |   -5.08 | 42.9 | 31.4
+   Q5    | 75-100 | 35 |   -8.91 | 22.9 | 37.1
+monotonic (strict): False  steps up: 2/4
+Q5 - Q1 = -4.68 points, 95% CI (-12.58, 3.73); separation (>= 5 and CI > 0): False
+DECISION: CUT (score removed from eval-4; length proxies deleted; components logged from eval-4 on)

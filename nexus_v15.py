@@ -109,6 +109,27 @@ def redact(text):
     return re.sub(r"(api[-_]?key=)[^&\s'\")]+", r"\1***", text, flags=re.I)
 
 
+def score_inputs(p, age_h):
+    """eval-4: the score's NON-length inputs and its community/timing/value parts, logged per sighting so a
+       feature-level test is possible later. narrative (description length) and meme (name/symbol length) are the
+       length proxies cut in eval-4 Phase 1 and are not computed here. Never raises: a bad field is left blank."""
+    info = p.get("info") or {}
+    tx = ((p.get("txns") or {}).get("h1") or {})
+    try:
+        socials, site = len(info.get("socials") or []), bool(info.get("websites"))
+        buys, sells = int(tx.get("buys") or 0), int(tx.get("sells") or 0)
+        ch = float((p.get("priceChange") or {}).get("h1") or 0)
+    except (TypeError, ValueError):
+        return {}
+    age = 9999 if age_h is None else age_h
+    community = min(socials, 2) + (buys + sells >= 100) + bool(buys + sells and buys / (buys + sells) >= 0.5) + (socials >= 2)
+    timing = (3 if 1 <= age <= 48 else (2 if age <= 336 else 0)) + (2 if 0 <= ch <= 100 else 0)
+    value = (3 if site else 0) + (2 if socials >= 2 else 0)
+    return {"n_socials": socials, "has_site": int(site), "buys_h1": buys, "sells_h1": sells, "ch_h1": ch,
+            "age_h": "" if age_h is None else age_h, "community": min(community, 5), "timing": min(timing, 5),
+            "value": min(value, 5)}
+
+
 def rules_version():
     blob = json.dumps({k: globals()[k] for k in RULE_KEYS}, sort_keys=True, default=str)
     return f"{VERSION}-{hashlib.sha1(blob.encode()).hexdigest()[:6]}"
@@ -121,6 +142,9 @@ LABELS = "labels.csv"
 POOLS = "pools.json"
 STATE_FILE = "state.json"
 DEAD_FILE = "dead_checks.json"
+SCORE_INPUTS = "score_inputs.csv"   # eval-4: append-only; the concept score itself was CUT (PREREG_EVAL4.md, Phase 1)
+SCORE_INPUT_COLS = ["sighting_id", "n_socials", "has_site", "buys_h1", "sells_h1", "ch_h1", "age_h",
+                    "community", "timing", "value"]
 
 SCAN_COLS = ["scan_id", "started_at", "finished_at", "version", "rules", "weather", "n_tokens", "n_liquid",
              "n_deep", "n_candidates", "n_unverified", "n_rejected", "errors", "gap_min_before",
@@ -141,7 +165,7 @@ def path(name):
 
 def ensure_files():
     os.makedirs(DATA_DIR, exist_ok=True)
-    for name, cols in ((SCANS, SCAN_COLS), (SIGHTINGS, SIGHT_COLS), (LABELS, LABEL_COLS)):
+    for name, cols in ((SCANS, SCAN_COLS), (SIGHTINGS, SIGHT_COLS), (LABELS, LABEL_COLS), (SCORE_INPUTS, SCORE_INPUT_COLS)):
         if not os.path.exists(path(name)):
             with open(path(name), "w", newline="") as f:
                 csv.writer(f).writerow(cols)
@@ -814,6 +838,7 @@ def run(now=None, deps=None, sender=None):
             _, lscore = legacy.score_concept(p, profiles.get(mint))
         except Exception:
             lgate, lscore = False, ""
+        sinp = score_inputs(p, age)
         pool = pin_pool(pools, mint, p.get("pairAddress"))
         s = {"sighting_id": f"{scan_id}-{mint[:8]}", "scan_id": scan_id, "seen_at": iso(now), "mint": mint,
              "symbol": (p["baseToken"].get("symbol") or "?")[:20], "pool": pool or "",
@@ -827,7 +852,7 @@ def run(now=None, deps=None, sender=None):
              "h1_mature": "1" if age is not None and age >= MIN_AGE_H else "0",
              "bucket": bucket_of(liq, age, weather), "label_this": "0", "rules": rules_version(),
              "quote_symbol": quote_of(p, pool)[0], "quote_address": quote_of(p, pool)[1], "protocol": EVAL_PROTOCOL,
-             "_p": p, "_fails": fails, "_unknown": unknown}
+             "_p": p, "_fails": fails, "_unknown": unknown, "_score_inputs": sinp}
         sightings.append(s)
         if not fails:
             order.append(s)
@@ -863,6 +888,8 @@ def run(now=None, deps=None, sender=None):
         (candidates if decision == "CANDIDATE" else rejected).append(s)
 
     append_rows(SIGHTINGS, SIGHT_COLS, sightings)
+    append_rows(SCORE_INPUTS, SCORE_INPUT_COLS, [dict(s["_score_inputs"], sighting_id=s["sighting_id"])
+                                                  for s in sightings if s.get("_score_inputs")])
     new_labels = []
     for s in sightings:
         if s["label_this"] != "1":
