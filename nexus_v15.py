@@ -83,6 +83,8 @@ RULE_KEYS = ["MIN_LIQ_USD", "MIN_AGE_H", "MAX_ONE_WAY_IMPACT_PCT", "MAX_SELL_LOS
 
 
 # ---------------------------------------------------------------- secrets hygiene
+GECKO_INTERVAL_S = 6.5          # eval-4 rate budget: ~9.2 GeckoTerminal calls/min per process (keyless guidance ~10/min);
+legacy.LIMITS["api.geckoterminal.com"] = legacy.Limiter(GECKO_INTERVAL_S)   # was 2.5 s (24/min) in the frozen v1.4 file
 HELIUS_RPC = "https://mainnet.helius-rpc.com/?api-key="
 
 
@@ -827,6 +829,10 @@ def run(now=None, deps=None, sender=None):
     except Exception as e:
         pairs, profiles = [], {}
         errors.append(f"feeds failed: {e}")
+    if weather == "UNKNOWN" and not any(x.startswith("market weather") for x in errors):
+        errors.append("market weather UNKNOWN: every regime source failed")    # was printed only, never recorded
+    if not pairs and not any(x.startswith("feeds failed") for x in errors):
+        errors.append("no tokens from any feed (all feeds failed or returned nothing)")
 
     firsts = {r["mint"] for r in load_rows(SIGHTINGS) if r["b0_liquid"] == "1"}
     sightings, order = [], []

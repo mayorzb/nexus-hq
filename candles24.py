@@ -31,11 +31,18 @@ PAGE = 1000
 MAX_PAGES = 4
 MAX_ATTEMPTS = 5
 HISTORY_DAYS = 175                                                  # stay inside the free ~6-month window
-PACE_S = 6.0
+PACE_S = 6.5                    # same budget as the scanner's GeckoTerminal limiter (nexus_v15.GECKO_INTERVAL_S)
 RETRIES = 3
 MANIFEST_COLS = ["attempted_at", "sighting_id", "pool", "t0", "status", "n_candles", "first_ts", "last_ts",
                  "pages", "sha256", "file", "asset", "detail"]
 GECKO = "https://api.geckoterminal.com/api/v2"
+
+
+HTTP_EVENTS = {}                                                    # status/error -> count, printed in the run log
+
+
+def _note(k):
+    HTTP_EVENTS[k] = HTTP_EVENTS.get(k, 0) + 1
 
 
 class FetchError(Exception):
@@ -66,14 +73,18 @@ def paced(getter, pace_s=PACE_S, sleep=time.sleep, retries=RETRIES):
                 sleep(wait)
             last[0] = time.monotonic()
             try:
-                return getter(url)
+                out = getter(url)
+                _note("200")
+                return out
             except urllib.error.HTTPError as e:
+                _note(str(e.code))
                 if e.code == 404:
                     return {"data": {"attributes": {"ohlcv_list": []}}}     # pool unknown to GeckoTerminal = empty
                 if e.code != 429 and e.code < 500:
                     raise FetchError(f"HTTP {e.code}") from e
                 err = f"HTTP {e.code}"
             except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
+                _note(type(e).__name__ + (": 403 proxy" if "403" in str(e) else ""))
                 err = f"{type(e).__name__}: {str(e)[:80]}"
             sleep(min(60, pace_s * 2 ** (k + 1)))
         raise FetchError(f"gave up after {retries} tries: {err}")
@@ -241,7 +252,13 @@ def main(argv=None):
     counts = {}
     for r in rows:
         counts[r["status"]] = counts.get(r["status"], 0) + 1
-    print(json.dumps({"summary": summary, "this_run": counts}, sort_keys=True))
+    try:
+        import concept_scorer_v1_4 as legacy
+        inner = dict(legacy.STATS)                  # get_json's own 429 retry happens inside one paced call
+    except Exception as e:                          # stats are diagnostics only; their absence is reported, not hidden
+        inner = {"unavailable": type(e).__name__}
+    print(json.dumps({"summary": summary, "this_run": counts, "http_events": HTTP_EVENTS, "get_json_stats": inner},
+                     sort_keys=True))
     return 1 if counts.get("failed") and not (counts.get("ok") or counts.get("partial")) else 0
 
 
