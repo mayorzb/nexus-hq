@@ -28,3 +28,19 @@
   rule) vs whole aged pool: n, mean, median, hit %, big-loss %; selected - removed with a token bootstrap CI (seed 7).
 - The removed-vs-selected decomposition (U1) becomes a standing section of the eval-3/eval-4 report.
 - Not computed now: anything about CANDIDATE vs control (reserved as eval-4 arm 1, prospective, 24h).
+
+## eval-5 (supersedes eval-4): supply first. Registered BEFORE any feed probe has run.
+- Population definition (unchanged): Solana mint, best pair >= $15k liquidity, pair age >= 3h at first sighting.
+- **Feed admission rule.** A feed enters the eval-5 protocol only if ALL hold on a measured 10-minute probe
+  (feed_probe.py, all feeds polled together once a minute):
+  1. HTTP 200 on at least 9 of 10 polls, with no paid key (or a key the project already holds);
+  2. flow_per_hour >= 1.0 (eligible mints first seen AFTER the first poll, scaled to an hour);
+  3. eligible_new_vs_current >= 1 (adds mints the three current feeds did not return).
+  A feed that fails any one stays out. No feed enters on documentation, expectation or stock (first-poll backlog).
+- **Milestone from supply, not wish.** Reachable days = 300 / (measured flow per day of the admitted union,
+  de-duplicated across feeds). The eval-5 milestone is fixed from that number before eval-5 collection starts, and a
+  10-minute probe is treated as a rough rate: the protocol re-probes at 3 different UTC times in its first week and
+  reports the drift; the milestone is not lowered if the drift is unfavourable.
+- **Fill test** (fill_test.py, prospective, quotes only): reported as measured; it decides which fill convention eval-5
+  uses only if the median |entry divergence| exceeds 2 points, in which case the Jupiter-quote fill becomes the
+  primary convention and the candle-high fill the sensitivity line.
