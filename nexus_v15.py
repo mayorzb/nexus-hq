@@ -143,6 +143,8 @@ POOLS = "pools.json"
 STATE_FILE = "state.json"
 DEAD_FILE = "dead_checks.json"
 SCORE_INPUTS = "score_inputs.csv"   # eval-4: append-only; the concept score itself was CUT (PREREG_EVAL4.md, Phase 1)
+DEEP_RESULTS = "deep_results.csv"   # eval-4: append-only; every deep check's full outcome (Tier A/B need it even when
+DEEP_RESULT_COLS = ["sighting_id", "verdict", "n_fails", "n_unknown", "fails", "unknowns"]  # a regime abstain hides it)
 SCORE_INPUT_COLS = ["sighting_id", "n_socials", "has_site", "buys_h1", "sells_h1", "ch_h1", "age_h",
                     "community", "timing", "value"]
 
@@ -165,7 +167,7 @@ def path(name):
 
 def ensure_files():
     os.makedirs(DATA_DIR, exist_ok=True)
-    for name, cols in ((SCANS, SCAN_COLS), (SIGHTINGS, SIGHT_COLS), (LABELS, LABEL_COLS), (SCORE_INPUTS, SCORE_INPUT_COLS)):
+    for name, cols in ((SCANS, SCAN_COLS), (SIGHTINGS, SIGHT_COLS), (LABELS, LABEL_COLS), (SCORE_INPUTS, SCORE_INPUT_COLS), (DEEP_RESULTS, DEEP_RESULT_COLS)):
         if not os.path.exists(path(name)):
             with open(path(name), "w", newline="") as f:
                 csv.writer(f).writerow(cols)
@@ -888,6 +890,9 @@ def run(now=None, deps=None, sender=None):
         (candidates if decision == "CANDIDATE" else rejected).append(s)
 
     append_rows(SIGHTINGS, SIGHT_COLS, sightings)
+    append_rows(DEEP_RESULTS, DEEP_RESULT_COLS, [
+        {"sighting_id": sid, "verdict": d[0], "n_fails": len(d[1]), "n_unknown": len(d[2]),
+         "fails": "; ".join(d[1])[:300], "unknowns": "; ".join(d[2])[:300]} for sid, d in sorted(deep_results.items())])
     append_rows(SCORE_INPUTS, SCORE_INPUT_COLS, [dict(s["_score_inputs"], sighting_id=s["sighting_id"])
                                                   for s in sightings if s.get("_score_inputs")])
     new_labels = []

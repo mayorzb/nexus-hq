@@ -23,6 +23,11 @@ class TestProtocolPins(unittest.TestCase):
         with open(os.path.join(HERE, e3.PROTOCOL3_FILE), "rb") as f:
             self.assertEqual(hashlib.sha256(f.read()).hexdigest(), e3.PROTOCOL3_SHA256)
 
+    def test_eval4_protocol_matches_pin(self):
+        import hashlib
+        with open(os.path.join(HERE, e3.PROTOCOL4_FILE), "rb") as f:
+            self.assertEqual(hashlib.sha256(f.read()).hexdigest(), e3.PROTOCOL4_SHA256)
+
     def test_eval2_files_untouched(self):
         import hashlib, nexus_v15 as nx
         with open(os.path.join(HERE, "PROTOCOL_EVAL2.md"), "rb") as f:
@@ -146,6 +151,9 @@ class TestScoreInputsLog(unittest.TestCase):
                 inner.assertEqual(len(rows), 1)
                 inner.assertEqual(set(rows[0]), set(nx.SCORE_INPUT_COLS))
                 inner.assertNotIn("narrative", rows[0])
+                inner.assertTrue(os.path.exists(nx.path(nx.DEEP_RESULTS)))
+                with open(nx.path(nx.DEEP_RESULTS)) as f:
+                    inner.assertEqual(f.readline().strip().split(","), nx.DEEP_RESULT_COLS)
                 with open(nx.path(nx.SIGHTINGS)) as f:
                     inner.assertEqual(f.readline().strip().split(","), nx.SIGHT_COLS)
         r = unittest.TextTestRunner(stream=io.StringIO()).run(T())

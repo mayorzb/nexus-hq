@@ -28,6 +28,8 @@ BIG_LOSS = E2.BIG_LOSS
 CONTROL_SEED = 11
 PROTOCOL3_FILE = "PROTOCOL_EVAL3.md"
 PROTOCOL3_SHA256 = "96219197b671b92105f5a2b8f1bc8dda42d85bf3cb883d3429c3333058623f7b"   # test_eval3 fails if one byte of the protocol changes
+PROTOCOL4_FILE = "PROTOCOL_EVAL4.md"
+PROTOCOL4_SHA256 = "4153a5f52dfe4d21de57eaec682a47b694487b3fa48ccb69d1926059db8488db"   # test_eval3 fails if one byte of the eval-4 protocol changes
 
 
 class DuplicateLabelError(ValueError):
