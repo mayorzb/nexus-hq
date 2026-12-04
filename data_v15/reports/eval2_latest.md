@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 515 |
-| sightings | 31173 |
-| liquid sightings | 12339 |
-| first liquid sightings = unique tokens with an outcome row | 2527 |
-|   young | 1714 |
+| eval-2 scans | 516 |
+| sightings | 31241 |
+| liquid sightings | 12361 |
+| first liquid sightings = unique tokens with an outcome row | 2528 |
+|   young | 1715 |
 |   mature | 727 |
 |   other | 86 |
 | young with a comparator (cap 2) | 266 |
-| young without a comparator | 1448 |
+| young without a comparator | 1449 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 97 |
 | complete pairs (both 60m outcomes labelled) | 161 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1329/1714, no_valid_entry 52/1714, pending 3/1714, unknown 246/1714, unreliable 84/1714
+- young: labelled 1329/1715, no_valid_entry 52/1715, pending 4/1715, unknown 246/1715, unreliable 84/1715
 - mature: labelled 673/727, pending 1/727, unknown 53/727
-- no valid entry: young 52/1714, mature 0/727
+- no valid entry: young 52/1715, mature 0/727
 
 ## Effect (after costs; unit = scan)
 
@@ -1856,3 +1856,4 @@
 | 20261204T230053 | DEEP_RED | STC | 58736.86 | pending | None |  |  |  | None | no eligible comparator |
 | 20261204T230053 | DEEP_RED | TFEX | 30952.83 | pending | None |  |  |  | None | no eligible comparator |
 | 20261204T230053 | DEEP_RED | Jeff | 16179.43 | pending | None |  |  |  | None | no eligible comparator |
+| 20261204T233052 | DEEP_RED | peg | 17152.19 | pending | None |  |  |  | None | no eligible comparator |
