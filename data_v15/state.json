@@ -5,7 +5,7 @@
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": "2026-11-27T10:54:44+00:00",
   "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": "2026-11-27T03:54:50+00:00",
   "5tCju6YNxHq5zrA6tGndr6F7TK42mpUFmeE31cSFpump": "2026-11-25T17:55:14+00:00",
-  "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": "2026-11-08T04:59:58+00:00",
+  "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": "2026-12-04T12:27:08+00:00",
   "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg": "2026-11-27T13:54:41+00:00",
   "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": "2026-11-27T00:54:52+00:00",
   "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr": "2026-11-08T02:00:01+00:00",
@@ -19,9 +19,10 @@
   "npz2FhoufQ7pKqhGpaipYWacrAkidyW2yDpVWSvpump": "2026-11-09T02:59:46+00:00"
  },
  "errors_sent": {
+  "9d07df5b89": "2026-12-04T12:27:08+00:00",
   "abd479f0b2": "2026-11-06T01:40:15+00:00",
   "c6fee836dd": "2026-11-05T17:39:05+00:00"
  },
- "last_report": "2026-11-27",
- "last_scan_finished": "2026-11-27T21:54:35+00:00"
+ "last_report": "2026-12-04",
+ "last_scan_finished": "2026-12-04T12:27:08+00:00"
 }
