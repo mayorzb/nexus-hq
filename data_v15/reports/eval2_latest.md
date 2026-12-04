@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 512 |
-| sightings | 30989 |
-| liquid sightings | 12269 |
-| first liquid sightings = unique tokens with an outcome row | 2510 |
-|   young | 1703 |
-|   mature | 721 |
+| eval-2 scans | 513 |
+| sightings | 31050 |
+| liquid sightings | 12292 |
+| first liquid sightings = unique tokens with an outcome row | 2516 |
+|   young | 1706 |
+|   mature | 724 |
 |   other | 86 |
-| young with a comparator (cap 2) | 264 |
-| young without a comparator | 1439 |
+| young with a comparator (cap 2) | 266 |
+| young without a comparator | 1440 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 95 |
+|   pairs: young or mature outcome not yet usable | 97 |
 | complete pairs (both 60m outcomes labelled) | 161 |
 | scans contributing a complete pair | 102 |
 
 ## 60m outcome status by group
 
-- young: labelled 1322/1703, no_valid_entry 51/1703, unknown 246/1703, unreliable 84/1703
-- mature: labelled 658/721, pending 11/721, unknown 52/721
-- no valid entry: young 51/1703, mature 0/721
+- young: labelled 1322/1706, no_valid_entry 51/1706, pending 3/1706, unknown 246/1706, unreliable 84/1706
+- mature: labelled 658/724, pending 14/724, unknown 52/724
+- no valid entry: young 51/1706, mature 0/724
 
 ## Effect (after costs; unit = scan)
 
@@ -136,6 +136,7 @@
 - 20261127T055449-7EWDjow5: VOLALITY (20261127T055449), THUMPER (20261127T055449)
 - 20261127T095445-DG2EJSEt: Jensen (20261127T095445), NVIDIA (20261127T095445)
 - 20261127T175438-39nuVgw8: Gǒu (20261127T175438), Gǒu (20261127T175438)
+- 20261204T132708-FirtzLWY: Suzy (20261204T132708), 旺柴 (20261204T132708)
 
 ## Every pair
 
@@ -1844,3 +1845,6 @@
 | 20261127T215435 | NEUTRAL | MoonBoy | 71182.31 | labelled | -39.81 |  |  |  | None | no eligible comparator |
 | 20261127T215435 | NEUTRAL | BLR | 59462.90 | labelled | -32.99 |  |  |  | None | no eligible comparator |
 | 20261127T215435 | NEUTRAL | CM | 30010.72 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261204T132708 | NEUTRAL | Suzy | 40597.54 | pending | None | Speter | 20641.51 | pending | None |  |
+| 20261204T132708 | NEUTRAL | 旺柴 | 32718.16 | pending | None | Speter | 20641.51 | pending | None |  |
+| 20261204T132708 | NEUTRAL |  Musk | 29152.10 | pending | None |  |  |  | None | comparators used twice |
