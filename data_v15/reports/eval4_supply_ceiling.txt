@@ -1,0 +1,2 @@
+new aged (>=3h) liquid mints: 440 in 514 scans = 0.86 per scan
+ceiling: even if EVERY aged liquid mint were Tier A/B, yield = 0.86/scan < 3.0 -> no selection change can meet the threshold; only wider sourcing can
