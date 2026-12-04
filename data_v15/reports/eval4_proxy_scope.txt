@@ -12,8 +12,10 @@ Scanner run directly (NEXUS_V15_DATA=/tmp copy, repo data untouched):
   DEX Screener profiles feed failed: ... 403 Forbidden (agent proxy: no rule or network setting allows this host)
   GeckoTerminal feed failed: ... 403
   GeckoTerminal trending feed failed: ... 403
-  -> scan row: weather UNKNOWN, n_tokens 0, errors "" , exit 0
+  -> scan row: weather UNKNOWN, n_tokens 0, errors "" ; process exit 1 (an earlier note said exit 0: that was the
+     exit code of a `| tail` pipe, not the scanner's)
 Conclusion: every external API is blocked here, not only backfill. Local dev in this workspace can run offline
 code and tests only. GitHub Actions runners (and Colab) have open egress.
-Bug found: when every feed fails, the scan exits 0 with errors="" and n_tokens=0. In production that scan row looks
-like a quiet market, and the heartbeat would not fire (a scan row exists).
+Bug found (narrower than first reported): the run does fail (exit 1 -> red run -> Telegram alert), but the stored scan
+row said errors="", so the record never said why. Fixed in 1a39d07; after the fix the same run records:
+  "errors": "market weather UNKNOWN: every regime source failed | no tokens from any feed (all feeds failed or returned nothing)"
