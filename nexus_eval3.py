@@ -26,6 +26,8 @@ REGIME_FLOOR = 10
 FUNNEL_BASELINE = {"young": 1711, "matched": 266, "match_rate_pct": 15.5, "complete": 161}
 BIG_LOSS = E2.BIG_LOSS
 CONTROL_SEED = 11
+PROTOCOL3_FILE = "PROTOCOL_EVAL3.md"
+PROTOCOL3_SHA256 = "96219197b671b92105f5a2b8f1bc8dda42d85bf3cb883d3429c3333058623f7b"   # test_eval3 fails if one byte of the protocol changes
 
 
 class DuplicateLabelError(ValueError):

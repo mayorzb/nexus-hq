@@ -17,6 +17,18 @@ def run(mod, argv):
     return buf.getvalue()
 
 
+class TestProtocolPins(unittest.TestCase):
+    def test_eval3_protocol_matches_pin(self):
+        import hashlib
+        with open(os.path.join(HERE, e3.PROTOCOL3_FILE), "rb") as f:
+            self.assertEqual(hashlib.sha256(f.read()).hexdigest(), e3.PROTOCOL3_SHA256)
+
+    def test_eval2_files_untouched(self):
+        import hashlib, nexus_v15 as nx
+        with open(os.path.join(HERE, "PROTOCOL_EVAL2.md"), "rb") as f:
+            self.assertEqual(hashlib.sha256(f.read()).hexdigest(), nx.PROTOCOL_SHA256)
+
+
 class TestGroupOf(unittest.TestCase):
     def row(self, age, reasons):
         return {"age_h": str(age), "decision": "REJECT", "reasons": reasons}

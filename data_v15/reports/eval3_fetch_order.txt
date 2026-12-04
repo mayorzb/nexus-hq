@@ -1,0 +1,7 @@
+later fetch wins (exit_lab)  | current TP40/SL25 60m  | n 175 | mean  -6.70 (-10.14, -3.2)
+later fetch wins (exit_lab)  | trail 15% 4h           | n 169 | mean  -2.29 (-8.79, 6.68)
+later fetch wins (exit_lab)  | trail 15% 60m          | n 175 | mean  -3.54 (-8.94, 4.0)
+first fetch wins             | current TP40/SL25 60m  | n 175 | mean  -6.71 (-10.14, -3.2)
+first fetch wins             | trail 15% 4h           | n 169 | mean  -2.29 (-8.79, 6.68)
+first fetch wins             | trail 15% 60m          | n 175 | mean  -3.55 (-8.94, 3.99)
+first-fetch-wins replay vs recorded 60m labels: 322/322
