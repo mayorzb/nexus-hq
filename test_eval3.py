@@ -28,6 +28,11 @@ class TestProtocolPins(unittest.TestCase):
         with open(os.path.join(HERE, e3.PROTOCOL4_FILE), "rb") as f:
             self.assertEqual(hashlib.sha256(f.read()).hexdigest(), e3.PROTOCOL4_SHA256)
 
+    def test_eval5_protocol_matches_pin(self):
+        import hashlib
+        with open(os.path.join(HERE, e3.PROTOCOL5_FILE), "rb") as f:
+            self.assertEqual(hashlib.sha256(f.read()).hexdigest(), e3.PROTOCOL5_SHA256)
+
     def test_eval2_files_untouched(self):
         import hashlib, nexus_v15 as nx
         with open(os.path.join(HERE, "PROTOCOL_EVAL2.md"), "rb") as f:

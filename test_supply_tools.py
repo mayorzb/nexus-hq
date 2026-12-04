@@ -80,3 +80,37 @@ class TestFillTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestFillLog(unittest.TestCase):
+    def test_logs_only_first_aged_signals_in_green_neutral(self):
+        import csv, os, shutil, tempfile
+        import fill_log as fl
+        d = tempfile.mkdtemp()
+        try:
+            t0 = __import__("datetime").datetime.fromtimestamp(NOW, __import__("datetime").timezone.utc).isoformat()
+            cols = ["sighting_id", "scan_id", "seen_at", "mint", "pool", "age_h", "b0_liquid", "weather", "liq_usd"]
+            rows = [dict(sighting_id="a", scan_id="S2", seen_at=t0, mint="TOKA", pool="pa", age_h="5", b0_liquid="1",
+                         weather="NEUTRAL", liq_usd="40000"),
+                    dict(sighting_id="b", scan_id="S2", seen_at=t0, mint="TOKB", pool="pb", age_h="1", b0_liquid="1",
+                         weather="NEUTRAL", liq_usd="40000"),                    # young: not in population
+                    dict(sighting_id="c", scan_id="S1", seen_at=t0, mint="TOKC", pool="pc", age_h="9", b0_liquid="1",
+                         weather="NEUTRAL", liq_usd="40000"),
+                    dict(sighting_id="c2", scan_id="S2", seen_at=t0, mint="TOKC", pool="pc", age_h="10", b0_liquid="1",
+                         weather="NEUTRAL", liq_usd="40000")]                    # repeat mint: not first aged
+            with open(os.path.join(d, "sightings.csv"), "w", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=cols); w.writeheader(); w.writerows(rows)
+            clock = Clock()
+
+            def get(url):
+                if "tokens/v2/search" in url:
+                    return [{"id": "TOKA", "decimals": 6}]
+                if f"inputMint={USDC}" in url:
+                    return {"outAmount": str(100 * 10 ** 6), "priceImpactPct": "0"}
+                return {"outAmount": str(49 * 10 ** 6), "priceImpactPct": "0"}
+            out = fl.run(d, get=get, sleep=clock.sleep, clock=clock)
+            self.assertEqual([r["sighting_id"] for r in out], ["a"])
+            self.assertEqual((out[0]["status"], out[0]["jup_buy_px"], out[0]["quoted_rt_loss_pct"]), ("ok", "0.5", 2.0))
+            self.assertGreaterEqual(out[0]["quote_lag_s"], 120)                 # never before the entry minute
+        finally:
+            shutil.rmtree(d)

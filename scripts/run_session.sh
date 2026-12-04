@@ -17,6 +17,7 @@ save_cmd="${NEXUS_SAVE_CMD:-bash scripts/save_logs.sh}"
 sync_cmd="${NEXUS_SYNC_CMD:-bash scripts/sync_data.sh}"
 sleep_cmd="${NEXUS_SLEEP_CMD:-sleep}"
 review_cmd="${NEXUS_REVIEW_CMD:-bash scripts/write_reports.sh}"
+fill_cmd="${NEXUS_FILL_CMD:-true}"   # eval-5: the workflow sets this to fill_log.py (Jupiter quotes per signal); never fails a scan
 interval="${NEXUS_INTERVAL_S:-3600}"
 
 code_commit() {
@@ -60,6 +61,7 @@ for i in $(seq 1 "$n"); do
   echo "=== scan $i of $n at $(date -u +%H:%M) UTC (code ${now_code:-unknown}) ==="
   export NEXUS_CODE_COMMIT="$now_code"
   $scan_cmd || { echo "::error::scan $i failed"; failed=$((failed+1)); }
+  $fill_cmd || echo "::warning::fill log failed after scan $i (scan data is unaffected)"
   mkdir -p data_v15/reports
   if [ -n "${NEXUS_TESTS_LOG:-}" ] && [ -f "$NEXUS_TESTS_LOG" ]; then cp "$NEXUS_TESTS_LOG" data_v15/reports/tests_latest.txt; fi
   $review_cmd || echo "::warning::review reports could not be written after scan $i (scan data is unaffected)"

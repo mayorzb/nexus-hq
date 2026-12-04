@@ -29,12 +29,14 @@ class Base(unittest.TestCase):
         self.data = os.path.join(self.root, "data_v15")
         os.makedirs(self.data)
         with open(os.path.join(self.data, "sightings.csv"), "w", newline="") as f:
-            w = csv.DictWriter(f, fieldnames=["sighting_id", "seen_at", "pool", "label_this", "protocol"])
+            w = csv.DictWriter(f, fieldnames=["sighting_id", "seen_at", "mint", "pool", "label_this", "protocol",
+                                              "age_h", "b0_liquid"])
             w.writeheader()
-            w.writerow({"sighting_id": "S1", "seen_at": T0.isoformat(), "pool": "P1", "label_this": "1", "protocol": "eval-2"})
-            w.writerow({"sighting_id": "S2", "seen_at": (NOW - timedelta(hours=1)).isoformat(), "pool": "P2",
-                        "label_this": "1", "protocol": "eval-2"})          # not due yet
-            w.writerow({"sighting_id": "S3", "seen_at": T0.isoformat(), "pool": "P3", "label_this": "0", "protocol": "eval-2"})
+            row = {"label_this": "0", "protocol": "eval-2", "b0_liquid": "1", "age_h": "5"}
+            w.writerow(dict(row, sighting_id="S1", seen_at=T0.isoformat(), mint="M1", pool="P1"))
+            w.writerow(dict(row, sighting_id="S2", seen_at=(NOW - timedelta(hours=1)).isoformat(), mint="M2", pool="P2"))  # not due
+            w.writerow(dict(row, sighting_id="S3", seen_at=T0.isoformat(), mint="M3", pool="P3", age_h="1"))   # young
+            w.writerow(dict(row, sighting_id="S4", seen_at=(T0 + timedelta(minutes=1)).isoformat(), mint="M1", pool="P1"))  # repeat mint
 
     def tearDown(self):
         shutil.rmtree(self.root)

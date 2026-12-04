@@ -3,7 +3,8 @@ and the eval-2 candle files in data_v15/candles stay exactly as they are (immuta
 
     python3 candles24.py --data data_v15 [--max 40] [--backfill-pairs] [--dry-run]
 
-For every labelled sighting (label_this = 1) whose 24h window has ended, fetch 1-minute candles from
+For every sighting in the eval-5 population (each mint's first liquid sighting aged >= 3h; see aged_first) whose
+24h window has ended, fetch 1-minute candles from
 t0 - 15 min to t0 + 2 + 1440 + 10 min from GeckoTerminal (pages of up to 1000, walking back with
 before_timestamp = oldest - 1), and write them ONCE to candles24/<YYYYMM>/<sighting_id>.json.gz.
   - Queue: oldest due first (GeckoTerminal keeps free minute history for about 6 months), at most --max per run.
@@ -164,14 +165,27 @@ def state(manifest_rows):
     return out
 
 
-def queue(data, now, only=None, protocols=("eval-2", "eval-4")):
+def aged_first(S):
+    """eval-5 population: each mint's FIRST sighting that is liquid (b0_liquid = 1) and aged >= 3h, with a pool,
+       whatever label_this says (mints first seen young are included at their first aged sighting)."""
+    out, seen = [], set()
+    for s in sorted(S, key=lambda s: (s["seen_at"], s["sighting_id"])):
+        try:
+            aged = float(s.get("age_h") or "nan") >= 3.0
+        except ValueError:
+            aged = False
+        if aged and s.get("b0_liquid") == "1" and s.get("pool") and s["mint"] not in seen:
+            seen.add(s["mint"])
+            out.append(s)
+    return out
+
+
+def queue(data, now, only=None):
+    """only=None -> eval-5 population (aged_first). only=set of sighting_ids -> exactly those rows (backfill)."""
     S = read_csv(os.path.join(data, "sightings.csv"))
+    rows = aged_first(S) if only is None else [s for s in S if s["sighting_id"] in only and s.get("pool")]
     seen, q = set(), []
-    for s in S:
-        if s.get("label_this") != "1" or not s.get("pool") or s.get("protocol") not in protocols:
-            continue
-        if only is not None and s["sighting_id"] not in only:
-            continue
+    for s in rows:
         if s["sighting_id"] in seen:
             continue
         seen.add(s["sighting_id"])
