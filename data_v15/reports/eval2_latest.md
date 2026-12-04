@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 514 |
-| sightings | 31107 |
-| liquid sightings | 12317 |
-| first liquid sightings = unique tokens with an outcome row | 2523 |
-|   young | 1711 |
-|   mature | 726 |
+| eval-2 scans | 515 |
+| sightings | 31173 |
+| liquid sightings | 12339 |
+| first liquid sightings = unique tokens with an outcome row | 2527 |
+|   young | 1714 |
+|   mature | 727 |
 |   other | 86 |
 | young with a comparator (cap 2) | 266 |
-| young without a comparator | 1445 |
+| young without a comparator | 1448 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 97 |
 | complete pairs (both 60m outcomes labelled) | 161 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1322/1711, no_valid_entry 51/1711, pending 8/1711, unknown 246/1711, unreliable 84/1711
-- mature: labelled 669/726, pending 5/726, unknown 52/726
-- no valid entry: young 51/1711, mature 0/726
+- young: labelled 1329/1714, no_valid_entry 52/1714, pending 3/1714, unknown 246/1714, unreliable 84/1714
+- mature: labelled 673/727, pending 1/727, unknown 53/727
+- no valid entry: young 52/1714, mature 0/727
 
 ## Effect (after costs; unit = scan)
 
@@ -1845,11 +1845,14 @@
 | 20261127T215435 | NEUTRAL | MoonBoy | 71182.31 | labelled | -39.81 |  |  |  | None | no eligible comparator |
 | 20261127T215435 | NEUTRAL | BLR | 59462.90 | labelled | -32.99 |  |  |  | None | no eligible comparator |
 | 20261127T215435 | NEUTRAL | CM | 30010.72 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261204T132708 | NEUTRAL | Suzy | 40597.54 | pending | None | Speter | 20641.51 | pending | None |  |
-| 20261204T132708 | NEUTRAL | 旺柴 | 32718.16 | pending | None | Speter | 20641.51 | pending | None |  |
-| 20261204T132708 | NEUTRAL |  Musk | 29152.10 | pending | None |  |  |  | None | comparators used twice |
-| 20261204T142707 | NEUTRAL | TRUMP | 55050.64 | pending | None |  |  |  | None | no eligible comparator |
-| 20261204T142707 | NEUTRAL | Cutebob | 27218.76 | pending | None |  |  |  | None | no eligible comparator |
-| 20261204T142707 | NEUTRAL | Suzy | 22487.69 | pending | None |  |  |  | None | no eligible comparator |
-| 20261204T142707 | NEUTRAL | SATOSHI | 15700.41 | pending | None |  |  |  | None | no eligible comparator |
-| 20261204T142707 | NEUTRAL | SATOSHI | 15346.58 | pending | None |  |  |  | None | no eligible comparator |
+| 20261204T132708 | NEUTRAL | Suzy | 40597.54 | labelled | -34.01 | Speter | 20641.51 | unknown | None |  |
+| 20261204T132708 | NEUTRAL | 旺柴 | 32718.16 | labelled | 37.19 | Speter | 20641.51 | unknown | None |  |
+| 20261204T132708 | NEUTRAL |  Musk | 29152.10 | labelled | -100.0 |  |  |  | None | comparators used twice |
+| 20261204T142707 | NEUTRAL | TRUMP | 55050.64 | no_valid_entry | None |  |  |  | None | no eligible comparator |
+| 20261204T142707 | NEUTRAL | Cutebob | 27218.76 | labelled | -31.13 |  |  |  | None | no eligible comparator |
+| 20261204T142707 | NEUTRAL | Suzy | 22487.69 | labelled | -29.36 |  |  |  | None | no eligible comparator |
+| 20261204T142707 | NEUTRAL | SATOSHI | 15700.41 | labelled | -42.53 |  |  |  | None | no eligible comparator |
+| 20261204T142707 | NEUTRAL | SATOSHI | 15346.58 | labelled | 36.51 |  |  |  | None | no eligible comparator |
+| 20261204T230053 | DEEP_RED | STC | 58736.86 | pending | None |  |  |  | None | no eligible comparator |
+| 20261204T230053 | DEEP_RED | TFEX | 30952.83 | pending | None |  |  |  | None | no eligible comparator |
+| 20261204T230053 | DEEP_RED | Jeff | 16179.43 | pending | None |  |  |  | None | no eligible comparator |
