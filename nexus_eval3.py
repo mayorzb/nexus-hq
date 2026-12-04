@@ -116,6 +116,63 @@ def control_arm(first, pairs, ratio=(0.5, 2.0), seed=CONTROL_SEED):
     return log
 
 
+CONTROL2_SEED = 13
+
+
+def control_arm2(first, raw, ratio=(0.5, 2.0), k=2, cap=2, seed=CONTROL2_SEED):
+    """eval-4 control (PREREG_EVAL4.md Phase 2): k random aged (>= 3h) labelled rows per young token from the same scan
+       and liquidity band, ANY decision, without replacement; each control mint used at most `cap` times overall."""
+    rnd = random.Random(seed)
+    pool = collections.defaultdict(list)
+    for s in first:
+        try:
+            if float(s["age_h"]) >= AGE_SPLIT_H:
+                pool[s["scan_id"]].append(s)
+        except ValueError:
+            pass
+    uses, log = collections.Counter(), []
+    for y, m, _ in sorted(raw, key=lambda p: (p[0]["scan_id"], p[0]["sighting_id"])):
+        c = sorted((x for x in pool[y["scan_id"]] if ratio[0] <= x["_liq"] / y["_liq"] <= ratio[1]
+                    and uses[x["mint"]] < cap), key=lambda x: x["sighting_id"])
+        pick = rnd.sample(c, min(k, len(c)))
+        for x in pick:
+            uses[x["mint"]] += 1
+        log.append((y, m, pick))
+    return log
+
+
+def selection_decomposition(first):
+    """Standing metric: selected (mature) vs removed (aged, failed an own rule) vs whole aged pool, one row per mint."""
+    seen, rows = set(), []
+    for s in sorted(first, key=lambda s: (s["seen_at"], s["sighting_id"])):
+        try:
+            aged = float(s["age_h"]) >= AGE_SPLIT_H
+        except ValueError:
+            aged = False
+        if aged and s["mint"] not in seen and s["_net"] is not None:
+            seen.add(s["mint"])
+            rows.append(s)
+
+    def summ(xs):
+        v = [s["_net"] for s in xs]
+        bs = collections.defaultdict(list)
+        for s in xs:
+            bs[s["scan_id"]].append(s["_net"])
+        sm = [st.mean(x) for _, x in sorted(bs.items())]
+        return {"n": len(v), "mean": round(st.mean(v), 2), "median": round(st.median(v), 2),
+                "hit_pct": round(100 * sum(x > 0 for x in v) / len(v), 1),
+                "big_loss_pct": round(100 * sum(x <= BIG_LOSS for x in v) / len(v), 1),
+                "scan_ci95": E2.boot_ci(sm)} if len(v) > 1 else {"n": len(v)}
+    sel = [s for s in rows if s["_group"] == "mature"]
+    rem = [s for s in rows if s["_group"] != "mature"]
+    rnd = random.Random(E2.BOOT_SEED)
+    a, b = [s["_net"] for s in sel], [s["_net"] for s in rem]
+    d = sorted(st.mean(rnd.choice(a) for _ in a) - st.mean(rnd.choice(b) for _ in b) for _ in range(E2.BOOT_N))
+    return {"pool": summ(rows), "selected": summ(sel), "removed": summ(rem),
+            "selected_minus_removed": round(st.mean(a) - st.mean(b), 2),
+            "ci95": (round(d[int(0.025 * E2.BOOT_N)], 2), round(d[int(0.975 * E2.BOOT_N) - 1], 2))}
+
+
 def scan_effect(diffs_by_scan):
     """diffs_by_scan: {scan_id: [pair differences]} -> scan-level mean, seeded CI, scan means."""
     sm = {k: st.mean(v) for k, v in sorted(diffs_by_scan.items()) if v}
@@ -222,7 +279,7 @@ def build(data, protocol="eval-2", cap_scope="scan", ratio=(0.5, 2.0), control=F
            "top_comparator_mints": [(m, k) for m, k in sorted(mints.items(), key=lambda x: (-x[1], x[0]))[:5]],
            "effect": {k: v for k, v in (eff or {}).items() if not k.startswith("_")},
            "pairs_young_worse_pct": share, "loso": lo, "regimes": reg, "section7": s7, "sample_milestone": sample_ok,
-           "drop_rates": drop, "drop_sensitivity": sens}
+           "drop_rates": drop, "drop_sensitivity": sens, "selection": selection_decomposition(first)}
     if sample_ok and all(s7.values()):
         res["status"] = "REVIEW MILESTONE REACHED: all four section-7 conditions pass"
     elif sample_ok:
@@ -276,6 +333,13 @@ def render(r):
         L.append(f"- {g}: {d['unknown']} unknown + {d['unreliable']} unreliable of {d['n']} = {d['rate_pct']}%")
     for k, v in r["drop_sensitivity"].items():
         L.append(f"- headline with {k}: {v['mean']} points, CI {v['ci95']}, {v['n_pairs']} pairs / {v['n_scans']} scans")
+    sd = r["selection"]
+    L += ["", "## Selection decomposition (standing metric; aged tokens, one row per mint, 60m net)", "",
+          "| set | n | mean | median | hit % | big-loss % | scan CI |", "|---|---|---|---|---|---|---|"]
+    for k in ("pool", "selected", "removed"):
+        x = sd[k]
+        L.append(f"| {k} | {x['n']} | {x.get('mean')} | {x.get('median')} | {x.get('hit_pct')} | {x.get('big_loss_pct')} | {x.get('scan_ci95')} |")
+    L.append(f"- selected - removed: {sd['selected_minus_removed']} points, 95% CI {sd['ci95']}")
     L += ["", "## Section 7 (all four required for the review string)", ""]
     L += [f"- [{'x' if v else ' '}] {k}" for k, v in r["section7"].items()]
     if "control" in r:
