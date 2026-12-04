@@ -1,0 +1,87 @@
+"""Offline tests for the eval-3 research instrument and exit lab. No network.
+Run: python -m unittest test_eval3 -v"""
+import contextlib, csv, io, os, shutil, tempfile, unittest
+
+import nexus_eval as ev
+import nexus_eval3 as e3
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(HERE, "data_v15")
+HAVE_DATA = os.path.exists(os.path.join(DATA, "sightings.csv"))
+
+
+def run(mod, argv):
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        mod.main(argv)
+    return buf.getvalue()
+
+
+class TestGroupOf(unittest.TestCase):
+    def row(self, age, reasons):
+        return {"age_h": str(age), "decision": "REJECT", "reasons": reasons}
+
+    def test_regex_matches_any_threshold(self):
+        self.assertEqual(e3.group_of(self.row(1, "younger than 3h (H1 maturity rule)")), "young")
+        self.assertEqual(e3.group_of(self.row(1, "younger than 2.5h (H1 maturity rule)")), "young")
+
+    def test_regex_rejects_lookalikes(self):
+        self.assertEqual(e3.group_of(self.row(1, "younger than average liquidity")), "other")
+        self.assertEqual(e3.group_of(self.row(1, "liquidity $3,577 under $15,000; younger than 3h")), "other")
+
+    def test_regime_abstain_is_not_own_fail(self):
+        self.assertEqual(e3.group_of(self.row(5, "market regime RED: abstain")), "mature")
+
+
+@unittest.skipUnless(HAVE_DATA, "needs data_v15")
+class TestAgainstRecords(unittest.TestCase):
+    def test_reproduces_eval2_headline_exactly(self):
+        r2 = ev.build(DATA)
+        r3 = e3.build(DATA)[0]
+        self.assertEqual(r3["effect"]["mean"], r2["effect"]["scan_level_mean_diff"])
+        self.assertEqual(tuple(r3["effect"]["ci95"]), tuple(r2["effect"]["scan_level_ci95"]))
+        self.assertEqual(r3["funnel"]["complete"], r2["funnel"]["complete pairs (both 60m outcomes labelled)"])
+
+    def test_report_is_byte_identical_across_runs(self):
+        for argv in (["--data", DATA], ["--data", DATA, "--json"], ["--data", DATA, "--cap", "global"]):
+            self.assertEqual(run(e3, argv), run(e3, argv))
+
+    def test_global_cap_is_keyed_by_mint(self):
+        _, first, raw, _ = e3.build(DATA, cap_scope="global")
+        uses = {}
+        for _, m, _ in raw:
+            if m:
+                uses[m["mint"]] = uses.get(m["mint"], 0) + 1
+        self.assertLessEqual(max(uses.values()), 2)
+
+
+class TestDuplicatesAndMilestone(unittest.TestCase):
+    def setUp(self):
+        self.d = tempfile.mkdtemp()
+
+    def tearDown(self):
+        shutil.rmtree(self.d)
+
+    def write(self, name, rows):
+        with open(os.path.join(self.d, name), "w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=list(rows[0]))
+            w.writeheader()
+            w.writerows(rows)
+
+    def test_duplicate_label_rows_fail_loudly(self):
+        row = {"sighting_id": "a", "horizon_min": "60", "status": "labelled", "net_pct": "1", "protocol": "eval-2"}
+        self.write("labels.csv", [row, dict(row, net_pct="2")])
+        with self.assertRaises(e3.DuplicateLabelError):
+            e3.load_labels(self.d, "eval-2")
+
+    def test_review_string_needs_all_four_conditions(self):
+        eff = {"mean": -27.0, "ci95": (-37.0, -17.0)}
+        lo = {"holds": True, "max": -26.0}
+        reg_bad = {"NEUTRAL": {"powered": True, "mean": -20.0}, "RED": {"powered": True, "mean": 4.0}}
+        s7 = e3.section7(eff, 72.0, lo, reg_bad)
+        self.assertFalse(all(s7.values()))
+        self.assertFalse(s7["4 direction holds in every regime with >= 10 pairs"])
+
+
+if __name__ == "__main__":
+    unittest.main()
