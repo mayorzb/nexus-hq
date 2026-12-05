@@ -2,8 +2,8 @@ RESULT BOUNDS (review-1.4) - net % after costs; pending labels excluded
 
 | Group | Horizon | Scored | Dead or unreliable | Other unknown | Mean as reported | Mean, dead as -100 | Mean, all unscored as -100 | Median as reported |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| B0 liquid baseline | 5 | 2103 | 180 | 354 | -11.5% | -18.5% | -29.4% | -3.8% |
-| B0 liquid baseline | 15 | 2058 | 265 | 314 | -11.1% | -21.2% | -30.6% | -4.4% |
+| B0 liquid baseline | 5 | 2105 | 180 | 354 | -11.5% | -18.5% | -29.4% | -3.8% |
+| B0 liquid baseline | 15 | 2060 | 265 | 314 | -11.1% | -21.2% | -30.6% | -4.4% |
 | B0 liquid baseline | 30 | 2024 | 321 | 292 | -11.1% | -23.3% | -31.8% | -4.6% |
 | B0 liquid baseline | 60 | 2198 | 150 | 289 | -21.2% | -26.3% | -34.3% | -9.9% |
 | B0 liquid baseline | 240 | 2156 | 170 | 306 | -26.1% | -31.5% | -39.5% | -43.2% |
