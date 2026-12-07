@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 526 |
-| sightings | 31863 |
-| liquid sightings | 12587 |
-| first liquid sightings = unique tokens with an outcome row | 2561 |
-|   young | 1726 |
-|   mature | 746 |
+| eval-2 scans | 527 |
+| sightings | 31917 |
+| liquid sightings | 12612 |
+| first liquid sightings = unique tokens with an outcome row | 2569 |
+|   young | 1729 |
+|   mature | 751 |
 |   other | 89 |
-| young with a comparator (cap 2) | 268 |
+| young with a comparator (cap 2) | 271 |
 | young without a comparator | 1458 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 98 |
+|   pairs: young or mature outcome not yet usable | 101 |
 | complete pairs (both 60m outcomes labelled) | 162 |
 | scans contributing a complete pair | 103 |
 
 ## 60m outcome status by group
 
-- young: labelled 1338/1726, no_valid_entry 52/1726, pending 3/1726, unknown 249/1726, unreliable 84/1726
-- mature: labelled 687/746, pending 6/746, unknown 53/746
-- no valid entry: young 52/1726, mature 0/746
+- young: labelled 1341/1729, no_valid_entry 52/1729, pending 3/1729, unknown 249/1729, unreliable 84/1729
+- mature: labelled 692/751, pending 5/751, unknown 54/751
+- no valid entry: young 52/1729, mature 0/751
 
 ## Effect (after costs; unit = scan)
 
@@ -137,6 +137,7 @@
 - 20261127T095445-DG2EJSEt: Jensen (20261127T095445), NVIDIA (20261127T095445)
 - 20261127T175438-39nuVgw8: Gǒu (20261127T175438), Gǒu (20261127T175438)
 - 20261204T132708-FirtzLWY: Suzy (20261204T132708), 旺柴 (20261204T132708)
+- 20261207T133502-71kobFx8: SCHRÖDERS (20261207T133502), Schröders (20261207T133502)
 
 ## Every pair
 
@@ -1865,6 +1866,9 @@
 | 20261207T094540 | GREEN | 羊羴羴 | 27124.41 | unknown | None | QBTC | 27029.03 | labelled | -2.88 |  |
 | 20261207T094540 | GREEN | ONE | 17015.35 | labelled | -100.0 | TERELAC | 19381.41 | labelled | -31.57 |  |
 | 20261207T104538 | GREEN | STC | 21919.42 | labelled | -34.12 |  |  |  | None | no eligible comparator |
-| 20261207T111537 | GREEN | ZEC | 19859.19 | pending | None |  |  |  | None | no eligible comparator |
-| 20261207T111537 | GREEN | OLLIE | 16295.22 | pending | None |  |  |  | None | no eligible comparator |
-| 20261207T121536 | GREEN | GYAT | 22425.78 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T111537 | GREEN | ZEC | 19859.19 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261207T111537 | GREEN | OLLIE | 16295.22 | labelled | 36.58 |  |  |  | None | no eligible comparator |
+| 20261207T121536 | GREEN | GYAT | 22425.78 | labelled | -30.87 |  |  |  | None | no eligible comparator |
+| 20261207T133502 | NEUTRAL | SCHRÖDERS | 17376.38 | pending | None | Smug | 15786.66 | pending | None |  |
+| 20261207T133502 | NEUTRAL | Schröders | 15718.08 | pending | None | Smug | 15786.66 | pending | None |  |
+| 20261207T133502 | NEUTRAL | SI-01 | 15123.14 | pending | None | MINT | 24661.87 | pending | None |  |
