@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 522 |
-| sightings | 31621 |
-| liquid sightings | 12494 |
-| first liquid sightings = unique tokens with an outcome row | 2549 |
-|   young | 1722 |
-|   mature | 738 |
+| eval-2 scans | 523 |
+| sightings | 31681 |
+| liquid sightings | 12516 |
+| first liquid sightings = unique tokens with an outcome row | 2552 |
+|   young | 1723 |
+|   mature | 740 |
 |   other | 89 |
 | young with a comparator (cap 2) | 268 |
-| young without a comparator | 1454 |
+| young without a comparator | 1455 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 99 |
 | complete pairs (both 60m outcomes labelled) | 161 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1336/1722, no_valid_entry 52/1722, pending 2/1722, unknown 248/1722, unreliable 84/1722
-- mature: labelled 674/738, pending 11/738, unknown 53/738
-- no valid entry: young 52/1722, mature 0/738
+- young: labelled 1336/1723, no_valid_entry 52/1723, pending 3/1723, unknown 248/1723, unreliable 84/1723
+- mature: labelled 674/740, pending 13/740, unknown 53/740
+- no valid entry: young 52/1723, mature 0/740
 
 ## Effect (after costs; unit = scan)
 
@@ -1864,3 +1864,4 @@
 | 20261205T013048 | DEEP_RED | P=NIS | 15841.07 | labelled | -38.25 |  |  |  | None | no eligible comparator |
 | 20261207T094540 | GREEN | 羊羴羴 | 27124.41 | pending | None | QBTC | 27029.03 | pending | None |  |
 | 20261207T094540 | GREEN | ONE | 17015.35 | pending | None | TERELAC | 19381.41 | pending | None |  |
+| 20261207T104538 | GREEN | STC | 21919.42 | pending | None |  |  |  | None | no eligible comparator |
