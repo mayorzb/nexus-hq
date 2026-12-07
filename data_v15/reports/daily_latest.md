@@ -1,19 +1,19 @@
-DAILY HEALTH 2026-12-07 09:52 UTC (review-1.4) - overall: ALERT
+DAILY HEALTH 2026-12-07 10:23 UTC (review-1.4) - overall: ALERT
 
 | Check | Value | Status |
 | --- | --- | --- |
-| Scan coverage (hours with a scan, last 24h) | 1/24 (4%) | ALERT |
+| Scan coverage (hours with a scan, last 24h) | 2/24 (8%) | ALERT |
 | Longest gap between scans | 3375 min | ALERT |
-| Shortest gap between scans (last 24h) | 3375 min (at 01:30 UTC) | OK |
-| Scans tagged with a data-only or missing code commit | 0 of 1 | OK |
-| Scans with errors | 0 of 1 | OK |
-| Tokens seen / liquid (median per scan) | 59 / 25 | OK |
-| Deep-checked coins left UNVERIFIED | 1 of 8 (12%) | OK |
+| Shortest gap between scans (last 24h) | 30 min (at 09:45 UTC) | ALERT |
+| Scans tagged with a data-only or missing code commit | 0 of 2 | OK |
+| Scans with errors | 0 of 2 | OK |
+| Tokens seen / liquid (median per scan) | 60 / 25 | OK |
+| Deep-checked coins left UNVERIFIED | 2 of 16 (12%) | OK |
 | Safety canary (deep checks run when no coin reached them) | 0 checked, 0 unverified, 0 on-chain errors | INFO |
-| Gate-passers skipped by check budget | 15 of 23 | WARN |
-| Paper candidates (last 24h) | 1 | INFO |
-| Labels finished / unknown or unreliable (last 24h) | 31 / 10 | ALERT |
+| Gate-passers skipped by check budget | 30 of 46 | WARN |
+| Paper candidates (last 24h) | 2 | INFO |
+| Labels finished / unknown or unreliable (last 24h) | 54 / 10 | ALERT |
 | Labels overdue (> 6h past due) | 0 | OK |
-| Rules versions in use | 1.5.3-e42f07 (1) | OK |
+| Rules versions in use | 1.5.3-e42f07 (2) | OK |
 
-Candidates: QST (09:45)
+Candidates: QST (09:45), QST (10:15)
