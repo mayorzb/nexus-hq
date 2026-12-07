@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 520 |
-| sightings | 31502 |
-| liquid sightings | 12446 |
-| first liquid sightings = unique tokens with an outcome row | 2534 |
-|   young | 1720 |
-|   mature | 727 |
-|   other | 87 |
-| young with a comparator (cap 2) | 266 |
+| eval-2 scans | 521 |
+| sightings | 31561 |
+| liquid sightings | 12471 |
+| first liquid sightings = unique tokens with an outcome row | 2547 |
+|   young | 1722 |
+|   mature | 736 |
+|   other | 89 |
+| young with a comparator (cap 2) | 268 |
 | young without a comparator | 1454 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 97 |
+|   pairs: young or mature outcome not yet usable | 99 |
 | complete pairs (both 60m outcomes labelled) | 161 |
 | scans contributing a complete pair | 102 |
 
 ## 60m outcome status by group
 
-- young: labelled 1333/1720, no_valid_entry 52/1720, pending 5/1720, unknown 246/1720, unreliable 84/1720
-- mature: labelled 674/727, unknown 53/727
-- no valid entry: young 52/1720, mature 0/727
+- young: labelled 1336/1722, no_valid_entry 52/1722, pending 2/1722, unknown 248/1722, unreliable 84/1722
+- mature: labelled 674/736, pending 9/736, unknown 53/736
+- no valid entry: young 52/1722, mature 0/736
 
 ## Effect (after costs; unit = scan)
 
@@ -1857,8 +1857,10 @@
 | 20261204T230053 | DEEP_RED | TFEX | 30952.83 | labelled | -28.94 |  |  |  | None | no eligible comparator |
 | 20261204T230053 | DEEP_RED | Jeff | 16179.43 | labelled | -52.0 |  |  |  | None | no eligible comparator |
 | 20261204T233052 | DEEP_RED | peg | 17152.19 | labelled | -40.73 |  |  |  | None | no eligible comparator |
-| 20261205T003050 | DEEP_RED | asdf | 79292.46 | pending | None |  |  |  | None | no eligible comparator |
-| 20261205T010049 | DEEP_RED | Tom | 16434.23 | pending | None |  |  |  | None | no eligible comparator |
-| 20261205T013048 | DEEP_RED | QPANIC | 32977.29 | pending | None |  |  |  | None | no eligible comparator |
-| 20261205T013048 | DEEP_RED | P=SSY | 23379.16 | pending | None |  |  |  | None | no eligible comparator |
-| 20261205T013048 | DEEP_RED | P=NIS | 15841.07 | pending | None |  |  |  | None | no eligible comparator |
+| 20261205T003050 | DEEP_RED | asdf | 79292.46 | unknown | None |  |  |  | None | no eligible comparator |
+| 20261205T010049 | DEEP_RED | Tom | 16434.23 | labelled | -31.83 |  |  |  | None | no eligible comparator |
+| 20261205T013048 | DEEP_RED | QPANIC | 32977.29 | labelled | -40.32 |  |  |  | None | no eligible comparator |
+| 20261205T013048 | DEEP_RED | P=SSY | 23379.16 | unknown | None |  |  |  | None | no eligible comparator |
+| 20261205T013048 | DEEP_RED | P=NIS | 15841.07 | labelled | -38.25 |  |  |  | None | no eligible comparator |
+| 20261207T094540 | GREEN | 羊羴羴 | 27124.41 | pending | None | QBTC | 27029.03 | pending | None |  |
+| 20261207T094540 | GREEN | ONE | 17015.35 | pending | None | TERELAC | 19381.41 | pending | None |  |
