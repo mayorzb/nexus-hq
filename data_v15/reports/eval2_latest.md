@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 534 |
-| sightings | 32330 |
-| liquid sightings | 12780 |
-| first liquid sightings = unique tokens with an outcome row | 2605 |
-|   young | 1748 |
-|   mature | 767 |
+| eval-2 scans | 535 |
+| sightings | 32389 |
+| liquid sightings | 12805 |
+| first liquid sightings = unique tokens with an outcome row | 2611 |
+|   young | 1752 |
+|   mature | 769 |
 |   other | 90 |
-| young with a comparator (cap 2) | 277 |
-| young without a comparator | 1471 |
+| young with a comparator (cap 2) | 278 |
+| young without a comparator | 1474 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 104 |
-| complete pairs (both 60m outcomes labelled) | 165 |
-| scans contributing a complete pair | 105 |
+| complete pairs (both 60m outcomes labelled) | 166 |
+| scans contributing a complete pair | 106 |
 
 ## 60m outcome status by group
 
-- young: labelled 1348/1748, no_valid_entry 54/1748, pending 10/1748, unknown 250/1748, unreliable 86/1748
-- mature: labelled 706/767, pending 7/767, unknown 54/767
-- no valid entry: young 54/1748, mature 0/767
+- young: labelled 1351/1752, no_valid_entry 54/1752, pending 10/1752, unknown 250/1752, unreliable 87/1752
+- mature: labelled 709/769, pending 6/769, unknown 54/769
+- no valid entry: young 54/1752, mature 0/769
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.0 points, 95% interval (-37.67, -18.07); scans with young worse 74/105
-- Pairs with young worse: 120/165 (72.7%); pair mean -25.22, median -27.66
-- Big loss (<= -20%): young 118/165, mature 45/165
+- Scan-level mean difference (young - mature): -28.12 points, 95% interval (-38.2, -18.36); scans with young worse 75/106
+- Pairs with young worse: 121/166 (72.9%); pair mean -25.31, median -28.47
+- Big loss (<= -20%): young 119/166, mature 45/166
 
 ## Comparator reuse (cap 2)
 
@@ -1882,13 +1882,17 @@
 | 20261207T153500 | NEUTRAL | CelebrityGPT | 18631.77 | labelled | -28.8 |  |  |  | None | no eligible comparator |
 | 20261207T153500 | NEUTRAL | POPPY | 16344.85 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261207T153500 | NEUTRAL | Poppy | 16273.42 | labelled | -29.11 |  |  |  | None | no eligible comparator |
-| 20261207T160500 | NEUTRAL | QBTC | 73224.65 | pending | None | Pois | 138766.75 | pending | None |  |
-| 20261207T160500 | NEUTRAL | POPPY | 21048.22 | pending | None | duh | 31006.89 | pending | None |  |
-| 20261207T160500 | NEUTRAL | Lone | 18539.95 | pending | None | duh | 31006.89 | pending | None |  |
-| 20261207T160500 | NEUTRAL | QUANTOSHI | 16382.76 | pending | None |  |  |  | None | comparators used twice |
-| 20261207T160500 | NEUTRAL | HASH | 16120.09 | pending | None |  |  |  | None | comparators used twice |
+| 20261207T160500 | NEUTRAL | QBTC | 73224.65 | unreliable | None | Pois | 138766.75 | labelled | -9.17 |  |
+| 20261207T160500 | NEUTRAL | POPPY | 21048.22 | labelled | -40.7 | duh | 31006.89 | labelled | -0.45 |  |
+| 20261207T160500 | NEUTRAL | Lone | 18539.95 | pending | None | duh | 31006.89 | labelled | -0.45 |  |
+| 20261207T160500 | NEUTRAL | QUANTOSHI | 16382.76 | labelled | -100.0 |  |  |  | None | comparators used twice |
+| 20261207T160500 | NEUTRAL | HASH | 16120.09 | labelled | -28.49 |  |  |  | None | comparators used twice |
 | 20261207T163718 | NEUTRAL | Raaaage | 80115.59 | pending | None | Pois | 131469.64 | pending | None |  |
 | 20261207T163718 | NEUTRAL | SAT | 17803.50 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T163718 | NEUTRAL | QI | 17648.73 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T163718 | NEUTRAL | INCARNA | 16163.49 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T170717 | NEUTRAL | hyo | 25260.62 | pending | None | LOR | 19794.66 | pending | None |  |
+| 20261207T173716 | NEUTRAL | Coljet | 86087.88 | pending | None | Pois | 135320.81 | pending | None |  |
+| 20261207T173716 | NEUTRAL | Musk | 25630.74 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T173716 | NEUTRAL | AMC | 20975.58 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T173716 | NEUTRAL | GFT | 19312.97 | pending | None |  |  |  | None | no eligible comparator |
