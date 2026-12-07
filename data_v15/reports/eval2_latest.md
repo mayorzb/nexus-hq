@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 528 |
-| sightings | 31973 |
-| liquid sightings | 12636 |
-| first liquid sightings = unique tokens with an outcome row | 2574 |
-|   young | 1732 |
-|   mature | 753 |
-|   other | 89 |
-| young with a comparator (cap 2) | 271 |
-| young without a comparator | 1461 |
+| eval-2 scans | 529 |
+| sightings | 32032 |
+| liquid sightings | 12660 |
+| first liquid sightings = unique tokens with an outcome row | 2579 |
+|   young | 1734 |
+|   mature | 755 |
+|   other | 90 |
+| young with a comparator (cap 2) | 272 |
+| young without a comparator | 1462 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 101 |
+|   pairs: young or mature outcome not yet usable | 102 |
 | complete pairs (both 60m outcomes labelled) | 162 |
 | scans contributing a complete pair | 103 |
 
 ## 60m outcome status by group
 
-- young: labelled 1341/1732, no_valid_entry 52/1732, pending 6/1732, unknown 249/1732, unreliable 84/1732
-- mature: labelled 692/753, pending 7/753, unknown 54/753
-- no valid entry: young 52/1732, mature 0/753
+- young: labelled 1341/1734, no_valid_entry 52/1734, pending 8/1734, unknown 249/1734, unreliable 84/1734
+- mature: labelled 692/755, pending 9/755, unknown 54/755
+- no valid entry: young 52/1734, mature 0/755
 
 ## Effect (after costs; unit = scan)
 
@@ -1875,3 +1875,5 @@
 | 20261207T140502 | NEUTRAL | Pseudonymous | 37321.33 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T140502 | NEUTRAL | PQSB | 20596.25 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T140502 | NEUTRAL | 4GACHA | 15423.74 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T143501 | NEUTRAL | Dotbot | 86102.15 | pending | None | QST | 158634.86 | pending | None |  |
+| 20261207T143501 | NEUTRAL | LOU | 49986.25 | pending | None |  |  |  | None | no eligible comparator |
