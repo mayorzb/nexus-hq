@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 531 |
-| sightings | 32149 |
-| liquid sightings | 12705 |
-| first liquid sightings = unique tokens with an outcome row | 2588 |
-|   young | 1738 |
-|   mature | 760 |
+| eval-2 scans | 532 |
+| sightings | 32210 |
+| liquid sightings | 12732 |
+| first liquid sightings = unique tokens with an outcome row | 2596 |
+|   young | 1743 |
+|   mature | 763 |
 |   other | 90 |
-| young with a comparator (cap 2) | 272 |
-| young without a comparator | 1466 |
+| young with a comparator (cap 2) | 275 |
+| young without a comparator | 1468 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 100 |
-| complete pairs (both 60m outcomes labelled) | 164 |
-| scans contributing a complete pair | 104 |
+|   pairs: young or mature outcome not yet usable | 102 |
+| complete pairs (both 60m outcomes labelled) | 165 |
+| scans contributing a complete pair | 105 |
 
 ## 60m outcome status by group
 
-- young: labelled 1344/1738, no_valid_entry 54/1738, pending 7/1738, unknown 249/1738, unreliable 84/1738
-- mature: labelled 699/760, pending 7/760, unknown 54/760
-- no valid entry: young 54/1738, mature 0/760
+- young: labelled 1346/1743, no_valid_entry 54/1743, pending 9/1743, unknown 250/1743, unreliable 84/1743
+- mature: labelled 701/763, pending 8/763, unknown 54/763
+- no valid entry: young 54/1743, mature 0/763
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -27.3 points, 95% interval (-37.33, -16.9); scans with young worse 73/104
-- Pairs with young worse: 119/164 (72.6%); pair mean -24.75, median -27.57
-- Big loss (<= -20%): young 117/164, mature 45/164
+- Scan-level mean difference (young - mature): -28.0 points, 95% interval (-37.67, -18.07); scans with young worse 74/105
+- Pairs with young worse: 120/165 (72.7%); pair mean -25.22, median -27.66
+- Big loss (<= -20%): young 118/165, mature 45/165
 
 ## Comparator reuse (cap 2)
 
@@ -138,6 +138,7 @@
 - 20261127T175438-39nuVgw8: Gǒu (20261127T175438), Gǒu (20261127T175438)
 - 20261204T132708-FirtzLWY: Suzy (20261204T132708), 旺柴 (20261204T132708)
 - 20261207T133502-71kobFx8: SCHRÖDERS (20261207T133502), Schröders (20261207T133502)
+- 20261207T160500-ngwxpGYd: POPPY (20261207T160500), Lone (20261207T160500)
 
 ## Every pair
 
@@ -1869,15 +1870,20 @@
 | 20261207T111537 | GREEN | ZEC | 19859.19 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261207T111537 | GREEN | OLLIE | 16295.22 | labelled | 36.58 |  |  |  | None | no eligible comparator |
 | 20261207T121536 | GREEN | GYAT | 22425.78 | labelled | -30.87 |  |  |  | None | no eligible comparator |
-| 20261207T133502 | NEUTRAL | SCHRÖDERS | 17376.38 | pending | None | Smug | 15786.66 | labelled | -34.3 |  |
+| 20261207T133502 | NEUTRAL | SCHRÖDERS | 17376.38 | unknown | None | Smug | 15786.66 | labelled | -34.3 |  |
 | 20261207T133502 | NEUTRAL | Schröders | 15718.08 | labelled | 36.54 | Smug | 15786.66 | labelled | -34.3 |  |
 | 20261207T133502 | NEUTRAL | SI-01 | 15123.14 | labelled | -30.49 | MINT | 24661.87 | labelled | -15.86 |  |
 | 20261207T140502 | NEUTRAL | Pseudonymous | 37321.33 | labelled | -32.84 |  |  |  | None | no eligible comparator |
 | 20261207T140502 | NEUTRAL | PQSB | 20596.25 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261207T140502 | NEUTRAL | 4GACHA | 15423.74 | no_valid_entry | None |  |  |  | None | no eligible comparator |
-| 20261207T143501 | NEUTRAL | Dotbot | 86102.15 | pending | None | QST | 158634.86 | pending | None |  |
-| 20261207T143501 | NEUTRAL | LOU | 49986.25 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T143501 | NEUTRAL | Dotbot | 86102.15 | labelled | -100.0 | QST | 158634.86 | labelled | 1.35 |  |
+| 20261207T143501 | NEUTRAL | LOU | 49986.25 | labelled | -39.29 |  |  |  | None | no eligible comparator |
 | 20261207T150501 | NEUTRAL | FMUSK | 22174.41 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T153500 | NEUTRAL | CelebrityGPT | 18631.77 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T153500 | NEUTRAL | POPPY | 16344.85 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T153500 | NEUTRAL | Poppy | 16273.42 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T160500 | NEUTRAL | QBTC | 73224.65 | pending | None | Pois | 138766.75 | pending | None |  |
+| 20261207T160500 | NEUTRAL | POPPY | 21048.22 | pending | None | duh | 31006.89 | pending | None |  |
+| 20261207T160500 | NEUTRAL | Lone | 18539.95 | pending | None | duh | 31006.89 | pending | None |  |
+| 20261207T160500 | NEUTRAL | QUANTOSHI | 16382.76 | pending | None |  |  |  | None | comparators used twice |
+| 20261207T160500 | NEUTRAL | HASH | 16120.09 | pending | None |  |  |  | None | comparators used twice |
