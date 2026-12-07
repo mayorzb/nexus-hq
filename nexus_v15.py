@@ -194,6 +194,12 @@ DEAD_FILE = "dead_checks.json"
 SCORE_INPUTS = "score_inputs.csv"   # eval-4: append-only; the concept score itself was CUT (PREREG_EVAL4.md, Phase 1)
 DEEP_RESULTS = "deep_results.csv"   # eval-4: append-only; every deep check's full outcome (Tier A/B need it even when
 DEEP_RESULT_COLS = ["sighting_id", "verdict", "n_fails", "n_unknown", "fails", "unknowns"]  # a regime abstain hides it)
+JUP_TOKENS = "https://lite-api.jup.ag/tokens/v2"
+JUP_FEEDS = {"jup_toptraded": f"{JUP_TOKENS}/toptraded/1h?limit=100",          # eval-5 feeds admitted 7 Dec 2026 on
+             "jup_toporganic": f"{JUP_TOKENS}/toporganicscore/1h?limit=100"}   # the measured probe (PREREG_EVAL4.md)
+FEED_STATUS = "feed_status.csv"     # one row per feed per scan: lets the "200 on >= 9 of 10 polls" rule be checked
+FEED_STATUS_COLS = ["scan_id", "feed", "status", "n_mints", "n_added", "detail"]
+LAST_FEED_STATUS = []               # filled by gather(), written by run() with the scan id
 POOL_STATE = "pool_state.csv"       # eval-5 report-only LP-flow measure: native reserves per sighting (append-only)
 POOL_STATE_COLS = ["sighting_id", "pair_address", "dex_id", "liq_base", "liq_quote", "price_native", "quote_symbol",
                    "source"]
@@ -219,7 +225,7 @@ def path(name):
 
 def ensure_files():
     os.makedirs(DATA_DIR, exist_ok=True)
-    for name, cols in ((SCANS, SCAN_COLS), (SIGHTINGS, SIGHT_COLS), (LABELS, LABEL_COLS), (SCORE_INPUTS, SCORE_INPUT_COLS), (DEEP_RESULTS, DEEP_RESULT_COLS), (POOL_STATE, POOL_STATE_COLS)):
+    for name, cols in ((SCANS, SCAN_COLS), (SIGHTINGS, SIGHT_COLS), (LABELS, LABEL_COLS), (SCORE_INPUTS, SCORE_INPUT_COLS), (DEEP_RESULTS, DEEP_RESULT_COLS), (POOL_STATE, POOL_STATE_COLS), (FEED_STATUS, FEED_STATUS_COLS)):
         if not os.path.exists(path(name)):
             with open(path(name), "w", newline="") as f:
                 csv.writer(f).writerow(cols)
@@ -735,12 +741,60 @@ def fetch_trending(getter=None):
     return out
 
 
-def gather(fetch_live=None, fetch_trend=None, enrich=None):
+def fetch_jupiter(seen, getter=None):
+    """eval-5 supply feeds (owner-approved 7 Dec 2026): Jupiter Top Traded 1h and Top Organic 1h (Solana only).
+       Mints already returned by the existing feeds keep their original source. New mints are resolved to their deepest
+       DexScreener pair where the mint is the BASE token (30 per call) and tagged _source = feed name. Every feed poll
+       is recorded in LAST_FEED_STATUS. Never raises."""
+    getter = getter or legacy.get_json
+    del LAST_FEED_STATUS[:]
+    tag = {}
+    for name, url in JUP_FEEDS.items():
+        try:
+            rows = getter(url)
+            mints = [r.get("id") for r in (rows if isinstance(rows, list) else []) if r.get("id")]
+            added = [m for m in mints if m not in seen and m not in tag]
+            for m in added:
+                tag[m] = name
+            LAST_FEED_STATUS.append({"feed": name, "status": "ok", "n_mints": len(mints), "n_added": len(added),
+                                     "detail": ""})
+        except (urllib.error.URLError, TimeoutError, OSError, ValueError, KeyError) as e:
+            LAST_FEED_STATUS.append({"feed": name, "status": "error", "n_mints": 0, "n_added": 0,
+                                     "detail": f"{type(e).__name__}: {str(e)[:80]}"})
+    out, mints = [], sorted(tag)
+    for k in range(0, len(mints), 30):
+        batch = set(mints[k:k + 30])
+        try:
+            got = (getter(f"{legacy.DEX}/latest/dex/tokens/{','.join(sorted(batch))}") or {}).get("pairs") or []
+        except (urllib.error.URLError, TimeoutError, OSError, ValueError, KeyError) as e:
+            LAST_FEED_STATUS.append({"feed": "jup_resolve", "status": "error", "n_mints": len(batch), "n_added": 0,
+                                     "detail": f"{type(e).__name__}: {str(e)[:80]}"})
+            continue
+        best = {}
+        for p in got:
+            m = (p.get("baseToken") or {}).get("address")
+            if m in batch and p.get("chainId", "solana") == "solana":
+                liq = float(((p.get("liquidity") or {}).get("usd")) or 0)
+                if m not in best or liq > best[m][0]:
+                    best[m] = (liq, p)
+        for m, (_, p) in sorted(best.items()):
+            p["_source"] = tag[m]
+            out.append(p)
+    return out
+
+
+def gather(fetch_live=None, fetch_trend=None, enrich=None, fetch_jup=None):
     fetch_live = fetch_live or (lambda: legacy.fetch_live())
     fetch_trend = fetch_trend or fetch_trending
+    fetch_jup = fetch_jup or fetch_jupiter
     pairs, profiles = fetch_live()
     seen = {p["baseToken"]["address"] for p in pairs}
     for mint, pair in fetch_trend().items():
+        if mint not in seen:
+            pairs.append(pair)
+            seen.add(mint)
+    for pair in fetch_jup(seen):
+        mint = pair["baseToken"]["address"]
         if mint not in seen:
             pairs.append(pair)
             seen.add(mint)
@@ -916,7 +970,8 @@ def run(now=None, deps=None, sender=None):
         if not fails:
             order.append(s)
 
-    order.sort(key=lambda s: (-(f2(s["age_h"]) or 0), -(f2(s["liq_usd"]) or 0)))   # most mature, most liquid first
+    order.sort(key=lambda s: (s["source"].startswith("jup_"),            # eval-5: existing feeds keep their deep slots
+                              -(f2(s["age_h"]) or 0), -(f2(s["liq_usd"]) or 0)))   # most mature, most liquid first
     deep_fn = deps.get("deep_checks")
     deep_results = {}
     for s in order[:DEEP_CHECKS_PER_RUN]:
@@ -943,13 +998,19 @@ def run(now=None, deps=None, sender=None):
         first_liquid = s["b0_liquid"] == "1" and s["mint"] not in firsts
         if first_liquid:
             firsts.add(s["mint"])
-        s["label_this"] = "1" if (first_liquid or decision == "CANDIDATE") and s["pool"] else "0"
+        jup = s["source"].startswith("jup_")     # eval-5 feeds: scored from the 24h archive; no short-horizon labels
+        s["label_this"] = "1" if ((first_liquid and not jup) or decision == "CANDIDATE") and s["pool"] else "0"
         (candidates if decision == "CANDIDATE" else rejected).append(s)
 
     append_rows(SIGHTINGS, SIGHT_COLS, sightings)
     append_rows(DEEP_RESULTS, DEEP_RESULT_COLS, [
         {"sighting_id": sid, "verdict": d[0], "n_fails": len(d[1]), "n_unknown": len(d[2]),
          "fails": "; ".join(d[1])[:300], "unknowns": "; ".join(d[2])[:300]} for sid, d in sorted(deep_results.items())])
+    append_rows(FEED_STATUS, FEED_STATUS_COLS, [dict(r, scan_id=scan_id) for r in LAST_FEED_STATUS])
+    bad = [r["feed"] for r in LAST_FEED_STATUS if r["status"] != "ok"]
+    if bad:
+        errors.append("feed errors: " + ", ".join(bad))
+    del LAST_FEED_STATUS[:]
     rerr = enrich_reserves(sightings, deps.get("reserves_getter", legacy.get_json))
     if rerr:
         errors.append(rerr)

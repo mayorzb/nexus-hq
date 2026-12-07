@@ -19,6 +19,7 @@ COLS = ["logged_at", "sighting_id", "scan_id", "mint", "pool", "t0", "weather", 
         "decimals", "usdc_in", "tokens_out", "usdc_back", "jup_buy_px", "quoted_rt_loss_pct", "model_rt_cost_pct",
         "impact_buy_pct", "impact_sell_pct", "status", "detail"]
 REGIMES = ("GREEN", "NEUTRAL")
+MAX_PER_SCAN = 20                 # cap (eval-5 feeds add many signals); a seeded random sample keeps it unbiased
 DECIMALS_URLS = ("https://lite-api.jup.ag/tokens/v2/search?query={q}", "https://api.jup.ag/tokens/v2/search?query={q}")
 
 
@@ -42,7 +43,12 @@ def latest_signals(data):
         return []
     last = max(s["scan_id"] for s in S)
     pop = {s["sighting_id"] for s in c24.aged_first(S)}
-    return [s for s in S if s["scan_id"] == last and s["sighting_id"] in pop and s.get("weather") in REGIMES]
+    sig = sorted((s for s in S if s["scan_id"] == last and s["sighting_id"] in pop and s.get("weather") in REGIMES),
+                 key=lambda s: s["sighting_id"])
+    if len(sig) > MAX_PER_SCAN:
+        import random
+        sig = sorted(random.Random(last).sample(sig, MAX_PER_SCAN), key=lambda s: s["sighting_id"])
+    return sig
 
 
 def run(data, get=ft.http_json, sleep=time.sleep, clock=time.time):

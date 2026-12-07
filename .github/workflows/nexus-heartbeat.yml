@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - id: hb
-        run: python scripts/heartbeat_check.py --data data_v15 --max-gap-min 75
+        run: python scripts/heartbeat_check.py --data data_v15 --max-gap-min 90
       - if: failure()
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -23,4 +23,4 @@ jobs:
         run: |
           curl -sS -m 20 "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
             --data-urlencode chat_id="${TELEGRAM_CHAT_ID}" \
-            --data-urlencode text="Nexus heartbeat: no scan for over 75 min (scans are 30 min apart; a session boundary can reach ~67 min) (create data_v15/PAUSED to silence a deliberate pause)"
+            --data-urlencode text="Nexus heartbeat: no scan for over 90 min (scans are 30 min apart; a session boundary can reach ~80 min) (create data_v15/PAUSED to silence a deliberate pause)"

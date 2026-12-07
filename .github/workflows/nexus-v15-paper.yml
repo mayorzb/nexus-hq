@@ -35,7 +35,7 @@ concurrency:
 jobs:
   paper:
     runs-on: ubuntu-latest
-    timeout-minutes: 345                      # hard stop: up to 30 min pacing wait + 6 scans 30 min apart + fill quotes + 24h queue (~25 min at 15 s per call)
+    timeout-minutes: 345                      # hard stop: up to 30 min pacing wait + 6 scans 30 min apart + fill quotes + 24h queue (up to ~36 min at 15 s per call, 90 sightings)
     env:
       MODE: ${{ github.event.inputs.mode || 'scan' }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -97,7 +97,7 @@ jobs:
         if: always() && steps.guard.outputs.skip != 'true' && (env.MODE == 'scan' || env.MODE == 'backfill24')
         run: |
           if [ "$MODE" = "backfill24" ]; then python candles24.py --data data_v15 --backfill-pairs --max 400
-          else python candles24.py --data data_v15 --max 60; fi
+          else python candles24.py --data data_v15 --max 90; fi   # eval-5 feeds: one-off stock intake
           bash scripts/archive_candles24.sh
           bash scripts/save_logs.sh "24h candle archive $(date -u +'%Y-%m-%d %H:%M') UTC" candles24/manifest.csv candles24/assets.csv
 
