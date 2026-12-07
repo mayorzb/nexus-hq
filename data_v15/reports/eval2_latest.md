@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 523 |
-| sightings | 31681 |
-| liquid sightings | 12516 |
-| first liquid sightings = unique tokens with an outcome row | 2552 |
-|   young | 1723 |
-|   mature | 740 |
+| eval-2 scans | 524 |
+| sightings | 31741 |
+| liquid sightings | 12541 |
+| first liquid sightings = unique tokens with an outcome row | 2557 |
+|   young | 1725 |
+|   mature | 743 |
 |   other | 89 |
 | young with a comparator (cap 2) | 268 |
-| young without a comparator | 1455 |
+| young without a comparator | 1457 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 99 |
-| complete pairs (both 60m outcomes labelled) | 161 |
-| scans contributing a complete pair | 102 |
+|   pairs: young or mature outcome not yet usable | 98 |
+| complete pairs (both 60m outcomes labelled) | 162 |
+| scans contributing a complete pair | 103 |
 
 ## 60m outcome status by group
 
-- young: labelled 1336/1723, no_valid_entry 52/1723, pending 3/1723, unknown 248/1723, unreliable 84/1723
-- mature: labelled 674/740, pending 13/740, unknown 53/740
-- no valid entry: young 52/1723, mature 0/740
+- young: labelled 1337/1725, no_valid_entry 52/1725, pending 4/1725, unknown 248/1725, unreliable 84/1725
+- mature: labelled 683/743, pending 7/743, unknown 53/743
+- no valid entry: young 52/1725, mature 0/743
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -27.44 points, 95% interval (-37.76, -17.13); scans with young worse 72/102
-- Pairs with young worse: 117/161 (72.7%); pair mean -25.14, median -27.66
-- Big loss (<= -20%): young 115/161, mature 43/161
+- Scan-level mean difference (young - mature): -27.84 points, 95% interval (-37.73, -17.92); scans with young worse 73/103
+- Pairs with young worse: 118/162 (72.8%); pair mean -25.41, median -28.47
+- Big loss (<= -20%): young 116/162, mature 44/162
 
 ## Comparator reuse (cap 2)
 
@@ -1862,6 +1862,8 @@
 | 20261205T013048 | DEEP_RED | QPANIC | 32977.29 | labelled | -40.32 |  |  |  | None | no eligible comparator |
 | 20261205T013048 | DEEP_RED | P=SSY | 23379.16 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261205T013048 | DEEP_RED | P=NIS | 15841.07 | labelled | -38.25 |  |  |  | None | no eligible comparator |
-| 20261207T094540 | GREEN | 羊羴羴 | 27124.41 | pending | None | QBTC | 27029.03 | pending | None |  |
-| 20261207T094540 | GREEN | ONE | 17015.35 | pending | None | TERELAC | 19381.41 | pending | None |  |
+| 20261207T094540 | GREEN | 羊羴羴 | 27124.41 | pending | None | QBTC | 27029.03 | labelled | -2.88 |  |
+| 20261207T094540 | GREEN | ONE | 17015.35 | labelled | -100.0 | TERELAC | 19381.41 | labelled | -31.57 |  |
 | 20261207T104538 | GREEN | STC | 21919.42 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T111537 | GREEN | ZEC | 19859.19 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T111537 | GREEN | OLLIE | 16295.22 | pending | None |  |  |  | None | no eligible comparator |
