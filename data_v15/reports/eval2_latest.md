@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 541 |
-| sightings | 32876 |
-| liquid sightings | 13100 |
-| first liquid sightings = unique tokens with an outcome row | 2640 |
-|   young | 1771 |
-|   mature | 778 |
+| eval-2 scans | 542 |
+| sightings | 33012 |
+| liquid sightings | 13198 |
+| first liquid sightings = unique tokens with an outcome row | 2644 |
+|   young | 1773 |
+|   mature | 780 |
 |   other | 91 |
-| young with a comparator (cap 2) | 282 |
+| young with a comparator (cap 2) | 284 |
 | young without a comparator | 1489 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 106 |
+|   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 168 |
 | scans contributing a complete pair | 108 |
 
 ## 60m outcome status by group
 
-- young: labelled 1369/1771, no_valid_entry 54/1771, pending 8/1771, unknown 252/1771, unreliable 88/1771
-- mature: labelled 717/778, pending 4/778, unknown 57/778
-- no valid entry: young 54/1771, mature 0/778
+- young: labelled 1369/1773, no_valid_entry 54/1773, pending 10/1773, unknown 252/1773, unreliable 88/1773
+- mature: labelled 717/780, pending 5/780, unknown 58/780
+- no valid entry: young 54/1773, mature 0/780
 
 ## Effect (after costs; unit = scan)
 
@@ -1916,3 +1916,5 @@
 | 20261207T210241 | NEUTRAL | MIAOMIAO | 64419.57 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T210241 | NEUTRAL | MINT | 22996.25 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T210241 | NEUTRAL | Pikku | 15773.46 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T213240 | NEUTRAL | NESOLT | 83568.26 | pending | None | Pois | 123323.39 | pending | None |  |
+| 20261207T213240 | NEUTRAL | doooooog | 30892.88 | pending | None | SHRINCS | 22882.08 | pending | None |  |
