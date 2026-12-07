@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 533 |
-| sightings | 32270 |
-| liquid sightings | 12757 |
-| first liquid sightings = unique tokens with an outcome row | 2602 |
-|   young | 1747 |
-|   mature | 765 |
+| eval-2 scans | 534 |
+| sightings | 32330 |
+| liquid sightings | 12780 |
+| first liquid sightings = unique tokens with an outcome row | 2605 |
+|   young | 1748 |
+|   mature | 767 |
 |   other | 90 |
-| young with a comparator (cap 2) | 276 |
+| young with a comparator (cap 2) | 277 |
 | young without a comparator | 1471 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 103 |
+|   pairs: young or mature outcome not yet usable | 104 |
 | complete pairs (both 60m outcomes labelled) | 165 |
 | scans contributing a complete pair | 105 |
 
 ## 60m outcome status by group
 
-- young: labelled 1346/1747, no_valid_entry 54/1747, pending 12/1747, unknown 250/1747, unreliable 85/1747
-- mature: labelled 703/765, pending 8/765, unknown 54/765
-- no valid entry: young 54/1747, mature 0/765
+- young: labelled 1348/1748, no_valid_entry 54/1748, pending 10/1748, unknown 250/1748, unreliable 86/1748
+- mature: labelled 706/767, pending 7/767, unknown 54/767
+- no valid entry: young 54/1748, mature 0/767
 
 ## Effect (after costs; unit = scan)
 
@@ -1879,9 +1879,9 @@
 | 20261207T143501 | NEUTRAL | Dotbot | 86102.15 | labelled | -100.0 | QST | 158634.86 | labelled | 1.35 |  |
 | 20261207T143501 | NEUTRAL | LOU | 49986.25 | labelled | -39.29 |  |  |  | None | no eligible comparator |
 | 20261207T150501 | NEUTRAL | FMUSK | 22174.41 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261207T153500 | NEUTRAL | CelebrityGPT | 18631.77 | pending | None |  |  |  | None | no eligible comparator |
-| 20261207T153500 | NEUTRAL | POPPY | 16344.85 | pending | None |  |  |  | None | no eligible comparator |
-| 20261207T153500 | NEUTRAL | Poppy | 16273.42 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T153500 | NEUTRAL | CelebrityGPT | 18631.77 | labelled | -28.8 |  |  |  | None | no eligible comparator |
+| 20261207T153500 | NEUTRAL | POPPY | 16344.85 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261207T153500 | NEUTRAL | Poppy | 16273.42 | labelled | -29.11 |  |  |  | None | no eligible comparator |
 | 20261207T160500 | NEUTRAL | QBTC | 73224.65 | pending | None | Pois | 138766.75 | pending | None |  |
 | 20261207T160500 | NEUTRAL | POPPY | 21048.22 | pending | None | duh | 31006.89 | pending | None |  |
 | 20261207T160500 | NEUTRAL | Lone | 18539.95 | pending | None | duh | 31006.89 | pending | None |  |
@@ -1891,3 +1891,4 @@
 | 20261207T163718 | NEUTRAL | SAT | 17803.50 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T163718 | NEUTRAL | QI | 17648.73 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T163718 | NEUTRAL | INCARNA | 16163.49 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T170717 | NEUTRAL | hyo | 25260.62 | pending | None | LOR | 19794.66 | pending | None |  |
