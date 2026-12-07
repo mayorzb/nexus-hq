@@ -35,7 +35,7 @@ concurrency:
 jobs:
   paper:
     runs-on: ubuntu-latest
-    timeout-minutes: 345                      # hard stop: up to 30 min pacing wait + 6 scans 30 min apart + fill quotes + 24h queue (<= 13 min)
+    timeout-minutes: 345                      # hard stop: up to 30 min pacing wait + 6 scans 30 min apart + fill quotes + 24h queue (~25 min at 15 s per call)
     env:
       MODE: ${{ github.event.inputs.mode || 'scan' }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

@@ -44,3 +44,15 @@
 - **Fill test** (fill_test.py, prospective, quotes only): reported as measured; it decides which fill convention eval-5
   uses only if the median |entry divergence| exceeds 2 points, in which case the Jupiter-quote fill becomes the
   primary convention and the candle-high fill the sensitivity line.
+
+## eval-5 addendum (7 Dec 2026), registered BEFORE pool_state.csv holds any data: LP-flow measure, REPORT-ONLY
+- Measure: for constant-product pools (dex_id in pumpswap, raydium (AMM v4), raydium-cpmm, meteora DAMM v1/v2; the list
+  is fixed from the first week's observed dex_ids before any outcome is joined), k = liq_base x liq_quote from
+  pool_state.csv, using only rows whose pair_address equals the sighting's pinned pool. LP pull = dlog k <= -0.10 between
+  a reading 20-90 min before the mint's first aged sighting and that sighting. Concentrated-liquidity pools are excluded
+  and counted, never modelled.
+- Rejected before use (Edge Hunter cycle 4b): USD-liquidity residuals with a fixed slope (0.795 flags 58.6% of >= +30%
+  pumps as pulls; 0.5 flags 34.7% of >= -30% dumps).
+- Outcome and comparison: big-loss rate (net <= -20, primary 24h trail-15% exit) for pull vs no-pull, ONLY among
+  primary-arm mints that have a qualifying earlier reading. Reported with its coverage share. Never a gate, never a
+  live rule in eval-5. Decision point: 600 primary-arm mints, not 300.

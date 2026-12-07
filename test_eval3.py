@@ -143,6 +143,18 @@ if __name__ == "__main__":
     unittest.main()
 
 
+class TestPoolState(unittest.TestCase):
+    def test_native_reserves_and_k_are_price_invariant(self):
+        import nexus_v15 as nx
+        p = {"pairAddress": "P1", "dexId": "pumpswap", "liquidity": {"usd": 40000, "base": 1_000_000, "quote": 100.0},
+             "priceNative": "0.0001", "quoteToken": {"symbol": "SOL"}, "_source": "dexscreener"}
+        a = nx.pool_state(p)
+        self.assertEqual((a["dex_id"], a["liq_base"], a["liq_quote"], a["quote_symbol"]), ("pumpswap", 1e6, 100.0, "SOL"))
+        b = nx.pool_state(dict(p, liquidity={"base": 500_000, "quote": 200.0}))      # a swap doubling price: k unchanged
+        self.assertAlmostEqual(a["liq_base"] * a["liq_quote"], b["liq_base"] * b["liq_quote"])
+        self.assertEqual(nx.pool_state({"liquidity": {"base": "x"}})["liq_base"], "")
+
+
 class TestScoreInputsLog(unittest.TestCase):
     """eval-4 Phase 1 CUT: score inputs go to their own append-only file; sightings.csv keeps its exact schema."""
     def test_scan_logs_inputs_without_touching_sightings_schema(self):
@@ -156,6 +168,10 @@ class TestScoreInputsLog(unittest.TestCase):
                 inner.assertEqual(len(rows), 1)
                 inner.assertEqual(set(rows[0]), set(nx.SCORE_INPUT_COLS))
                 inner.assertNotIn("narrative", rows[0])
+                ps = nx.load_rows(nx.POOL_STATE)
+                inner.assertEqual(len(ps), 1)
+                inner.assertEqual(set(ps[0]), set(nx.POOL_STATE_COLS))
+                inner.assertEqual(ps[0]["liq_base"], "")              # fixture has no reserves: blank, never guessed
                 inner.assertTrue(os.path.exists(nx.path(nx.DEEP_RESULTS)))
                 with open(nx.path(nx.DEEP_RESULTS)) as f:
                     inner.assertEqual(f.readline().strip().split(","), nx.DEEP_RESULT_COLS)
