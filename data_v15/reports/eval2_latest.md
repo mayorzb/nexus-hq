@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 537 |
-| sightings | 32503 |
-| liquid sightings | 12855 |
-| first liquid sightings = unique tokens with an outcome row | 2620 |
-|   young | 1758 |
-|   mature | 771 |
+| eval-2 scans | 538 |
+| sightings | 32559 |
+| liquid sightings | 12877 |
+| first liquid sightings = unique tokens with an outcome row | 2622 |
+|   young | 1759 |
+|   mature | 772 |
 |   other | 91 |
-| young with a comparator (cap 2) | 278 |
+| young with a comparator (cap 2) | 279 |
 | young without a comparator | 1480 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 104 |
-| complete pairs (both 60m outcomes labelled) | 166 |
-| scans contributing a complete pair | 106 |
+| complete pairs (both 60m outcomes labelled) | 167 |
+| scans contributing a complete pair | 107 |
 
 ## 60m outcome status by group
 
-- young: labelled 1354/1758, no_valid_entry 54/1758, pending 12/1758, unknown 251/1758, unreliable 87/1758
-- mature: labelled 712/771, pending 4/771, unknown 55/771
-- no valid entry: young 54/1758, mature 0/771
+- young: labelled 1357/1759, no_valid_entry 54/1759, pending 9/1759, unknown 251/1759, unreliable 88/1759
+- mature: labelled 714/772, pending 3/772, unknown 55/772
+- no valid entry: young 54/1759, mature 0/772
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.12 points, 95% interval (-38.2, -18.36); scans with young worse 75/106
-- Pairs with young worse: 121/166 (72.9%); pair mean -25.31, median -28.47
-- Big loss (<= -20%): young 119/166, mature 45/166
+- Scan-level mean difference (young - mature): -28.74 points, 95% interval (-38.54, -18.86); scans with young worse 76/107
+- Pairs with young worse: 122/167 (73.1%); pair mean -25.72, median -29.28
+- Big loss (<= -20%): young 120/167, mature 45/167
 
 ## Comparator reuse (cap 2)
 
@@ -1892,13 +1892,14 @@
 | 20261207T163718 | NEUTRAL | QI | 17648.73 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261207T163718 | NEUTRAL | INCARNA | 16163.49 | labelled | -29.86 |  |  |  | None | no eligible comparator |
 | 20261207T170717 | NEUTRAL | hyo | 25260.62 | pending | None | LOR | 19794.66 | labelled | -2.08 |  |
-| 20261207T173716 | NEUTRAL | Coljet | 86087.88 | pending | None | Pois | 135320.81 | pending | None |  |
-| 20261207T173716 | NEUTRAL | Musk | 25630.74 | pending | None |  |  |  | None | no eligible comparator |
-| 20261207T173716 | NEUTRAL | AMC | 20975.58 | pending | None |  |  |  | None | no eligible comparator |
-| 20261207T173716 | NEUTRAL | GFT | 19312.97 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T173716 | NEUTRAL | Coljet | 86087.88 | labelled | -100.0 | Pois | 135320.81 | labelled | -5.44 |  |
+| 20261207T173716 | NEUTRAL | Musk | 25630.74 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261207T173716 | NEUTRAL | AMC | 20975.58 | labelled | -73.5 |  |  |  | None | no eligible comparator |
+| 20261207T173716 | NEUTRAL | GFT | 19312.97 | labelled | 36.77 |  |  |  | None | no eligible comparator |
 | 20261207T180716 | NEUTRAL | PIKKU | 18739.23 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T180716 | NEUTRAL | SIRIUS | 18161.12 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T180716 | NEUTRAL | VCITY | 16608.02 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T183716 | NEUTRAL | SANTAHAT | 37350.97 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T183716 | NEUTRAL | SOLCAT | 20936.92 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T183716 | NEUTRAL | POCAT | 19214.42 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T190715 | NEUTRAL | QRL | 78506.02 | pending | None | QST | 154492.74 | pending | None |  |
