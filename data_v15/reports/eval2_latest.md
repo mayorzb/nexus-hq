@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 542 |
-| sightings | 33012 |
-| liquid sightings | 13198 |
-| first liquid sightings = unique tokens with an outcome row | 2644 |
-|   young | 1773 |
-|   mature | 780 |
+| eval-2 scans | 543 |
+| sightings | 33142 |
+| liquid sightings | 13288 |
+| first liquid sightings = unique tokens with an outcome row | 2647 |
+|   young | 1775 |
+|   mature | 781 |
 |   other | 91 |
 | young with a comparator (cap 2) | 284 |
-| young without a comparator | 1489 |
+| young without a comparator | 1491 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 108 |
-| complete pairs (both 60m outcomes labelled) | 168 |
-| scans contributing a complete pair | 108 |
+|   pairs: young or mature outcome not yet usable | 106 |
+| complete pairs (both 60m outcomes labelled) | 170 |
+| scans contributing a complete pair | 109 |
 
 ## 60m outcome status by group
 
-- young: labelled 1369/1773, no_valid_entry 54/1773, pending 10/1773, unknown 252/1773, unreliable 88/1773
-- mature: labelled 717/780, pending 5/780, unknown 58/780
-- no valid entry: young 54/1773, mature 0/780
+- young: labelled 1371/1775, no_valid_entry 54/1775, pending 9/1775, unknown 253/1775, unreliable 88/1775
+- mature: labelled 719/781, pending 4/781, unknown 58/781
+- no valid entry: young 54/1775, mature 0/781
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.67 points, 95% interval (-38.43, -18.85); scans with young worse 77/108
-- Pairs with young worse: 123/168 (73.2%); pair mean -25.7, median -28.47
-- Big loss (<= -20%): young 121/168, mature 45/168
+- Scan-level mean difference (young - mature): -28.34 points, 95% interval (-38.0, -18.54); scans with young worse 77/109
+- Pairs with young worse: 124/170 (72.9%); pair mean -25.31, median -27.57
+- Big loss (<= -20%): young 122/170, mature 45/170
 
 ## Comparator reuse (cap 2)
 
@@ -1888,7 +1888,7 @@
 | 20261207T160500 | NEUTRAL | Lone | 18539.95 | unknown | None | duh | 31006.89 | labelled | -0.45 |  |
 | 20261207T160500 | NEUTRAL | QUANTOSHI | 16382.76 | labelled | -100.0 |  |  |  | None | comparators used twice |
 | 20261207T160500 | NEUTRAL | HASH | 16120.09 | labelled | -28.49 |  |  |  | None | comparators used twice |
-| 20261207T163718 | NEUTRAL | Raaaage | 80115.59 | pending | None | Pois | 131469.64 | labelled | -6.96 |  |
+| 20261207T163718 | NEUTRAL | Raaaage | 80115.59 | unknown | None | Pois | 131469.64 | labelled | -6.96 |  |
 | 20261207T163718 | NEUTRAL | SAT | 17803.50 | labelled | -36.72 |  |  |  | None | no eligible comparator |
 | 20261207T163718 | NEUTRAL | QI | 17648.73 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261207T163718 | NEUTRAL | INCARNA | 16163.49 | labelled | -29.86 |  |  |  | None | no eligible comparator |
@@ -1910,11 +1910,13 @@
 | 20261207T193931 | NEUTRAL | TECH | 19986.95 | labelled | 36.8 |  |  |  | None | no eligible comparator |
 | 20261207T193931 | NEUTRAL | QKey | 18896.93 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T193931 | NEUTRAL | BTC | 17272.98 | labelled | -38.32 |  |  |  | None | no eligible comparator |
-| 20261207T203242 | NEUTRAL | MIAOMIAO | 20552.53 | pending | None | PQC | 34957.38 | pending | None |  |
-| 20261207T203242 | NEUTRAL | WORTH | 20232.42 | pending | None | PQC | 34957.38 | pending | None |  |
+| 20261207T203242 | NEUTRAL | MIAOMIAO | 20552.53 | labelled | -29.34 | PQC | 34957.38 | labelled | -3.5 |  |
+| 20261207T203242 | NEUTRAL | WORTH | 20232.42 | labelled | 36.82 | PQC | 34957.38 | labelled | -3.5 |  |
 | 20261207T203242 | NEUTRAL | Capi | 15524.98 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T210241 | NEUTRAL | MIAOMIAO | 64419.57 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T210241 | NEUTRAL | MINT | 22996.25 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T210241 | NEUTRAL | Pikku | 15773.46 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T213240 | NEUTRAL | NESOLT | 83568.26 | pending | None | Pois | 123323.39 | pending | None |  |
 | 20261207T213240 | NEUTRAL | doooooog | 30892.88 | pending | None | SHRINCS | 22882.08 | pending | None |  |
+| 20261207T220240 | NEUTRAL | AMC | 25468.61 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T220240 | NEUTRAL | MOTY | 18953.63 | pending | None |  |  |  | None | no eligible comparator |
