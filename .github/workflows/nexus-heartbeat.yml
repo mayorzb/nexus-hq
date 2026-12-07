@@ -1,8 +1,8 @@
 # Heartbeat (eval-4 Phase 0): runs on its own schedule so a stopped scanner cannot hide its own silence.
 name: Nexus heartbeat
 on:
-  # schedule: HELD until deploy step 6 (it would alert while scans are deliberately off). Restored as:
-  #   - cron: "2,32 * * * *"        # independent of the scan schedule (":17,:47"), so one outage cannot silence both
+  schedule:
+    - cron: "2,32 * * * *"          # independent of the scan schedule (":17,:47"), so one outage cannot silence both
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - id: hb
-        run: python scripts/heartbeat_check.py --data data_v15 --max-gap-min 45
+        run: python scripts/heartbeat_check.py --data data_v15 --max-gap-min 75
       - if: failure()
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -23,4 +23,4 @@ jobs:
         run: |
           curl -sS -m 20 "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
             --data-urlencode chat_id="${TELEGRAM_CHAT_ID}" \
-            --data-urlencode text="Nexus heartbeat: no scan for over 45 min (cadence is 30 min) (create data_v15/PAUSED to silence a deliberate pause)"
+            --data-urlencode text="Nexus heartbeat: no scan for over 75 min (scans are 30 min apart; a session boundary can reach ~67 min) (create data_v15/PAUSED to silence a deliberate pause)"
