@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 538 |
-| sightings | 32559 |
-| liquid sightings | 12877 |
-| first liquid sightings = unique tokens with an outcome row | 2622 |
-|   young | 1759 |
-|   mature | 772 |
+| eval-2 scans | 539 |
+| sightings | 32612 |
+| liquid sightings | 12904 |
+| first liquid sightings = unique tokens with an outcome row | 2631 |
+|   young | 1765 |
+|   mature | 775 |
 |   other | 91 |
-| young with a comparator (cap 2) | 279 |
-| young without a comparator | 1480 |
+| young with a comparator (cap 2) | 280 |
+| young without a comparator | 1485 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 104 |
+|   pairs: young or mature outcome not yet usable | 105 |
 | complete pairs (both 60m outcomes labelled) | 167 |
 | scans contributing a complete pair | 107 |
 
 ## 60m outcome status by group
 
-- young: labelled 1357/1759, no_valid_entry 54/1759, pending 9/1759, unknown 251/1759, unreliable 88/1759
-- mature: labelled 714/772, pending 3/772, unknown 55/772
-- no valid entry: young 54/1759, mature 0/772
+- young: labelled 1360/1765, no_valid_entry 54/1765, pending 11/1765, unknown 252/1765, unreliable 88/1765
+- mature: labelled 715/775, pending 5/775, unknown 55/775
+- no valid entry: young 54/1765, mature 0/775
 
 ## Effect (after costs; unit = scan)
 
@@ -1891,15 +1891,21 @@
 | 20261207T163718 | NEUTRAL | SAT | 17803.50 | labelled | -36.72 |  |  |  | None | no eligible comparator |
 | 20261207T163718 | NEUTRAL | QI | 17648.73 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261207T163718 | NEUTRAL | INCARNA | 16163.49 | labelled | -29.86 |  |  |  | None | no eligible comparator |
-| 20261207T170717 | NEUTRAL | hyo | 25260.62 | pending | None | LOR | 19794.66 | labelled | -2.08 |  |
+| 20261207T170717 | NEUTRAL | hyo | 25260.62 | unknown | None | LOR | 19794.66 | labelled | -2.08 |  |
 | 20261207T173716 | NEUTRAL | Coljet | 86087.88 | labelled | -100.0 | Pois | 135320.81 | labelled | -5.44 |  |
 | 20261207T173716 | NEUTRAL | Musk | 25630.74 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261207T173716 | NEUTRAL | AMC | 20975.58 | labelled | -73.5 |  |  |  | None | no eligible comparator |
 | 20261207T173716 | NEUTRAL | GFT | 19312.97 | labelled | 36.77 |  |  |  | None | no eligible comparator |
-| 20261207T180716 | NEUTRAL | PIKKU | 18739.23 | pending | None |  |  |  | None | no eligible comparator |
-| 20261207T180716 | NEUTRAL | SIRIUS | 18161.12 | pending | None |  |  |  | None | no eligible comparator |
-| 20261207T180716 | NEUTRAL | VCITY | 16608.02 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T180716 | NEUTRAL | PIKKU | 18739.23 | labelled | 36.74 |  |  |  | None | no eligible comparator |
+| 20261207T180716 | NEUTRAL | SIRIUS | 18161.12 | labelled | -42.43 |  |  |  | None | no eligible comparator |
+| 20261207T180716 | NEUTRAL | VCITY | 16608.02 | labelled | -29.94 |  |  |  | None | no eligible comparator |
 | 20261207T183716 | NEUTRAL | SANTAHAT | 37350.97 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T183716 | NEUTRAL | SOLCAT | 20936.92 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T183716 | NEUTRAL | POCAT | 19214.42 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T190715 | NEUTRAL | QRL | 78506.02 | pending | None | QST | 154492.74 | pending | None |  |
+| 20261207T193931 | NEUTRAL | MIM | 30078.58 | pending | None | Pistacio | 52424.46 | pending | None |  |
+| 20261207T193931 | NEUTRAL | QC | 26057.94 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T193931 | NEUTRAL | BTC | 20074.32 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T193931 | NEUTRAL | TECH | 19986.95 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T193931 | NEUTRAL | QKey | 18896.93 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T193931 | NEUTRAL | BTC | 17272.98 | pending | None |  |  |  | None | no eligible comparator |
