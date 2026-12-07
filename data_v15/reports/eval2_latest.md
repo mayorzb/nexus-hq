@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 529 |
-| sightings | 32032 |
-| liquid sightings | 12660 |
-| first liquid sightings = unique tokens with an outcome row | 2579 |
-|   young | 1734 |
-|   mature | 755 |
+| eval-2 scans | 530 |
+| sightings | 32090 |
+| liquid sightings | 12682 |
+| first liquid sightings = unique tokens with an outcome row | 2582 |
+|   young | 1735 |
+|   mature | 757 |
 |   other | 90 |
 | young with a comparator (cap 2) | 272 |
-| young without a comparator | 1462 |
+| young without a comparator | 1463 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 102 |
-| complete pairs (both 60m outcomes labelled) | 162 |
-| scans contributing a complete pair | 103 |
+|   pairs: young or mature outcome not yet usable | 100 |
+| complete pairs (both 60m outcomes labelled) | 164 |
+| scans contributing a complete pair | 104 |
 
 ## 60m outcome status by group
 
-- young: labelled 1341/1734, no_valid_entry 52/1734, pending 8/1734, unknown 249/1734, unreliable 84/1734
-- mature: labelled 692/755, pending 9/755, unknown 54/755
-- no valid entry: young 52/1734, mature 0/755
+- young: labelled 1343/1735, no_valid_entry 52/1735, pending 7/1735, unknown 249/1735, unreliable 84/1735
+- mature: labelled 697/757, pending 6/757, unknown 54/757
+- no valid entry: young 52/1735, mature 0/757
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -27.84 points, 95% interval (-37.73, -17.92); scans with young worse 73/103
-- Pairs with young worse: 118/162 (72.8%); pair mean -25.41, median -28.47
-- Big loss (<= -20%): young 116/162, mature 44/162
+- Scan-level mean difference (young - mature): -27.3 points, 95% interval (-37.33, -16.9); scans with young worse 73/104
+- Pairs with young worse: 119/164 (72.6%); pair mean -24.75, median -27.57
+- Big loss (<= -20%): young 117/164, mature 45/164
 
 ## Comparator reuse (cap 2)
 
@@ -1869,11 +1869,12 @@
 | 20261207T111537 | GREEN | ZEC | 19859.19 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261207T111537 | GREEN | OLLIE | 16295.22 | labelled | 36.58 |  |  |  | None | no eligible comparator |
 | 20261207T121536 | GREEN | GYAT | 22425.78 | labelled | -30.87 |  |  |  | None | no eligible comparator |
-| 20261207T133502 | NEUTRAL | SCHRÖDERS | 17376.38 | pending | None | Smug | 15786.66 | pending | None |  |
-| 20261207T133502 | NEUTRAL | Schröders | 15718.08 | pending | None | Smug | 15786.66 | pending | None |  |
-| 20261207T133502 | NEUTRAL | SI-01 | 15123.14 | pending | None | MINT | 24661.87 | pending | None |  |
+| 20261207T133502 | NEUTRAL | SCHRÖDERS | 17376.38 | pending | None | Smug | 15786.66 | labelled | -34.3 |  |
+| 20261207T133502 | NEUTRAL | Schröders | 15718.08 | labelled | 36.54 | Smug | 15786.66 | labelled | -34.3 |  |
+| 20261207T133502 | NEUTRAL | SI-01 | 15123.14 | labelled | -30.49 | MINT | 24661.87 | labelled | -15.86 |  |
 | 20261207T140502 | NEUTRAL | Pseudonymous | 37321.33 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T140502 | NEUTRAL | PQSB | 20596.25 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T140502 | NEUTRAL | 4GACHA | 15423.74 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T143501 | NEUTRAL | Dotbot | 86102.15 | pending | None | QST | 158634.86 | pending | None |  |
 | 20261207T143501 | NEUTRAL | LOU | 49986.25 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T150501 | NEUTRAL | FMUSK | 22174.41 | pending | None |  |  |  | None | no eligible comparator |
