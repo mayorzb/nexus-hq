@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 525 |
-| sightings | 31802 |
-| liquid sightings | 12564 |
-| first liquid sightings = unique tokens with an outcome row | 2559 |
-|   young | 1725 |
-|   mature | 745 |
+| eval-2 scans | 526 |
+| sightings | 31863 |
+| liquid sightings | 12587 |
+| first liquid sightings = unique tokens with an outcome row | 2561 |
+|   young | 1726 |
+|   mature | 746 |
 |   other | 89 |
 | young with a comparator (cap 2) | 268 |
-| young without a comparator | 1457 |
+| young without a comparator | 1458 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 98 |
 | complete pairs (both 60m outcomes labelled) | 162 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1337/1725, no_valid_entry 52/1725, pending 3/1725, unknown 249/1725, unreliable 84/1725
-- mature: labelled 685/745, pending 7/745, unknown 53/745
-- no valid entry: young 52/1725, mature 0/745
+- young: labelled 1338/1726, no_valid_entry 52/1726, pending 3/1726, unknown 249/1726, unreliable 84/1726
+- mature: labelled 687/746, pending 6/746, unknown 53/746
+- no valid entry: young 52/1726, mature 0/746
 
 ## Effect (after costs; unit = scan)
 
@@ -1864,6 +1864,7 @@
 | 20261205T013048 | DEEP_RED | P=NIS | 15841.07 | labelled | -38.25 |  |  |  | None | no eligible comparator |
 | 20261207T094540 | GREEN | 羊羴羴 | 27124.41 | unknown | None | QBTC | 27029.03 | labelled | -2.88 |  |
 | 20261207T094540 | GREEN | ONE | 17015.35 | labelled | -100.0 | TERELAC | 19381.41 | labelled | -31.57 |  |
-| 20261207T104538 | GREEN | STC | 21919.42 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T104538 | GREEN | STC | 21919.42 | labelled | -34.12 |  |  |  | None | no eligible comparator |
 | 20261207T111537 | GREEN | ZEC | 19859.19 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T111537 | GREEN | OLLIE | 16295.22 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T121536 | GREEN | GYAT | 22425.78 | pending | None |  |  |  | None | no eligible comparator |

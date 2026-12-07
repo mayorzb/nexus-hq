@@ -39,3 +39,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261207T114537-DKu9kykS,REJECT,2,1,RugCheck danger flags: Top 10 holders high ownership; bot-like round-tripping wallets drive 30% of volume,holder concentration unreadable
 20261207T114537-Dz9mQ9Nz,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
 20261207T114537-HsRpHQn6,REJECT,2,1,"mint authority NOT revoked (dev can print more supply); RugCheck danger flags: Mint Authority still enabled, Large Amount of LP Unlocked",holder concentration unreadable
+20261207T121536-6p6xgHyF,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; one wallet drives 76% of recent volume; bot-like round-tripping wallets drive 80% of volume",holder concentration unreadable
+20261207T121536-9BB6NFEc,REJECT,1,0,one wallet drives 49% of recent volume,
+20261207T121536-A7bdiYdS,REJECT,2,1,mint authority NOT revoked (dev can print more supply); RugCheck danger flags: Mint Authority still enabled,holder concentration unreadable
+20261207T121536-AUuCEHQ7,WATCH,0,0,,
+20261207T121536-CM65K38b,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261207T121536-DKu9kykS,REJECT,2,1,RugCheck danger flags: Top 10 holders high ownership; bot-like round-tripping wallets drive 33% of volume,holder concentration unreadable
+20261207T121536-Dz9mQ9Nz,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261207T121536-HsRpHQn6,REJECT,2,1,"mint authority NOT revoked (dev can print more supply); RugCheck danger flags: Mint Authority still enabled, Large Amount of LP Unlocked",holder concentration unreadable
