@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 530 |
-| sightings | 32090 |
-| liquid sightings | 12682 |
-| first liquid sightings = unique tokens with an outcome row | 2582 |
-|   young | 1735 |
-|   mature | 757 |
+| eval-2 scans | 531 |
+| sightings | 32149 |
+| liquid sightings | 12705 |
+| first liquid sightings = unique tokens with an outcome row | 2588 |
+|   young | 1738 |
+|   mature | 760 |
 |   other | 90 |
 | young with a comparator (cap 2) | 272 |
-| young without a comparator | 1463 |
+| young without a comparator | 1466 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 100 |
 | complete pairs (both 60m outcomes labelled) | 164 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1343/1735, no_valid_entry 52/1735, pending 7/1735, unknown 249/1735, unreliable 84/1735
-- mature: labelled 697/757, pending 6/757, unknown 54/757
-- no valid entry: young 52/1735, mature 0/757
+- young: labelled 1344/1738, no_valid_entry 54/1738, pending 7/1738, unknown 249/1738, unreliable 84/1738
+- mature: labelled 699/760, pending 7/760, unknown 54/760
+- no valid entry: young 54/1738, mature 0/760
 
 ## Effect (after costs; unit = scan)
 
@@ -1872,9 +1872,12 @@
 | 20261207T133502 | NEUTRAL | SCHRÖDERS | 17376.38 | pending | None | Smug | 15786.66 | labelled | -34.3 |  |
 | 20261207T133502 | NEUTRAL | Schröders | 15718.08 | labelled | 36.54 | Smug | 15786.66 | labelled | -34.3 |  |
 | 20261207T133502 | NEUTRAL | SI-01 | 15123.14 | labelled | -30.49 | MINT | 24661.87 | labelled | -15.86 |  |
-| 20261207T140502 | NEUTRAL | Pseudonymous | 37321.33 | pending | None |  |  |  | None | no eligible comparator |
-| 20261207T140502 | NEUTRAL | PQSB | 20596.25 | pending | None |  |  |  | None | no eligible comparator |
-| 20261207T140502 | NEUTRAL | 4GACHA | 15423.74 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T140502 | NEUTRAL | Pseudonymous | 37321.33 | labelled | -32.84 |  |  |  | None | no eligible comparator |
+| 20261207T140502 | NEUTRAL | PQSB | 20596.25 | no_valid_entry | None |  |  |  | None | no eligible comparator |
+| 20261207T140502 | NEUTRAL | 4GACHA | 15423.74 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261207T143501 | NEUTRAL | Dotbot | 86102.15 | pending | None | QST | 158634.86 | pending | None |  |
 | 20261207T143501 | NEUTRAL | LOU | 49986.25 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T150501 | NEUTRAL | FMUSK | 22174.41 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T153500 | NEUTRAL | CelebrityGPT | 18631.77 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T153500 | NEUTRAL | POPPY | 16344.85 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T153500 | NEUTRAL | Poppy | 16273.42 | pending | None |  |  |  | None | no eligible comparator |
