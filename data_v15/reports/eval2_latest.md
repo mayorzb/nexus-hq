@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 536 |
-| sightings | 32446 |
-| liquid sightings | 12831 |
-| first liquid sightings = unique tokens with an outcome row | 2616 |
-|   young | 1755 |
-|   mature | 770 |
+| eval-2 scans | 537 |
+| sightings | 32503 |
+| liquid sightings | 12855 |
+| first liquid sightings = unique tokens with an outcome row | 2620 |
+|   young | 1758 |
+|   mature | 771 |
 |   other | 91 |
 | young with a comparator (cap 2) | 278 |
-| young without a comparator | 1477 |
+| young without a comparator | 1480 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 104 |
 | complete pairs (both 60m outcomes labelled) | 166 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1354/1755, no_valid_entry 54/1755, pending 10/1755, unknown 250/1755, unreliable 87/1755
-- mature: labelled 710/770, pending 6/770, unknown 54/770
-- no valid entry: young 54/1755, mature 0/770
+- young: labelled 1354/1758, no_valid_entry 54/1758, pending 12/1758, unknown 251/1758, unreliable 87/1758
+- mature: labelled 712/771, pending 4/771, unknown 55/771
+- no valid entry: young 54/1758, mature 0/771
 
 ## Effect (after costs; unit = scan)
 
@@ -1884,14 +1884,14 @@
 | 20261207T153500 | NEUTRAL | Poppy | 16273.42 | labelled | -29.11 |  |  |  | None | no eligible comparator |
 | 20261207T160500 | NEUTRAL | QBTC | 73224.65 | unreliable | None | Pois | 138766.75 | labelled | -9.17 |  |
 | 20261207T160500 | NEUTRAL | POPPY | 21048.22 | labelled | -40.7 | duh | 31006.89 | labelled | -0.45 |  |
-| 20261207T160500 | NEUTRAL | Lone | 18539.95 | pending | None | duh | 31006.89 | labelled | -0.45 |  |
+| 20261207T160500 | NEUTRAL | Lone | 18539.95 | unknown | None | duh | 31006.89 | labelled | -0.45 |  |
 | 20261207T160500 | NEUTRAL | QUANTOSHI | 16382.76 | labelled | -100.0 |  |  |  | None | comparators used twice |
 | 20261207T160500 | NEUTRAL | HASH | 16120.09 | labelled | -28.49 |  |  |  | None | comparators used twice |
 | 20261207T163718 | NEUTRAL | Raaaage | 80115.59 | pending | None | Pois | 131469.64 | labelled | -6.96 |  |
 | 20261207T163718 | NEUTRAL | SAT | 17803.50 | labelled | -36.72 |  |  |  | None | no eligible comparator |
 | 20261207T163718 | NEUTRAL | QI | 17648.73 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261207T163718 | NEUTRAL | INCARNA | 16163.49 | labelled | -29.86 |  |  |  | None | no eligible comparator |
-| 20261207T170717 | NEUTRAL | hyo | 25260.62 | pending | None | LOR | 19794.66 | pending | None |  |
+| 20261207T170717 | NEUTRAL | hyo | 25260.62 | pending | None | LOR | 19794.66 | labelled | -2.08 |  |
 | 20261207T173716 | NEUTRAL | Coljet | 86087.88 | pending | None | Pois | 135320.81 | pending | None |  |
 | 20261207T173716 | NEUTRAL | Musk | 25630.74 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T173716 | NEUTRAL | AMC | 20975.58 | pending | None |  |  |  | None | no eligible comparator |
@@ -1899,3 +1899,6 @@
 | 20261207T180716 | NEUTRAL | PIKKU | 18739.23 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T180716 | NEUTRAL | SIRIUS | 18161.12 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T180716 | NEUTRAL | VCITY | 16608.02 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T183716 | NEUTRAL | SANTAHAT | 37350.97 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T183716 | NEUTRAL | SOLCAT | 20936.92 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T183716 | NEUTRAL | POCAT | 19214.42 | pending | None |  |  |  | None | no eligible comparator |
