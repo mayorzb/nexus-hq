@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 527 |
-| sightings | 31917 |
-| liquid sightings | 12612 |
-| first liquid sightings = unique tokens with an outcome row | 2569 |
-|   young | 1729 |
-|   mature | 751 |
+| eval-2 scans | 528 |
+| sightings | 31973 |
+| liquid sightings | 12636 |
+| first liquid sightings = unique tokens with an outcome row | 2574 |
+|   young | 1732 |
+|   mature | 753 |
 |   other | 89 |
 | young with a comparator (cap 2) | 271 |
-| young without a comparator | 1458 |
+| young without a comparator | 1461 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 101 |
 | complete pairs (both 60m outcomes labelled) | 162 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1341/1729, no_valid_entry 52/1729, pending 3/1729, unknown 249/1729, unreliable 84/1729
-- mature: labelled 692/751, pending 5/751, unknown 54/751
-- no valid entry: young 52/1729, mature 0/751
+- young: labelled 1341/1732, no_valid_entry 52/1732, pending 6/1732, unknown 249/1732, unreliable 84/1732
+- mature: labelled 692/753, pending 7/753, unknown 54/753
+- no valid entry: young 52/1732, mature 0/753
 
 ## Effect (after costs; unit = scan)
 
@@ -1872,3 +1872,6 @@
 | 20261207T133502 | NEUTRAL | SCHRÖDERS | 17376.38 | pending | None | Smug | 15786.66 | pending | None |  |
 | 20261207T133502 | NEUTRAL | Schröders | 15718.08 | pending | None | Smug | 15786.66 | pending | None |  |
 | 20261207T133502 | NEUTRAL | SI-01 | 15123.14 | pending | None | MINT | 24661.87 | pending | None |  |
+| 20261207T140502 | NEUTRAL | Pseudonymous | 37321.33 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T140502 | NEUTRAL | PQSB | 20596.25 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T140502 | NEUTRAL | 4GACHA | 15423.74 | pending | None |  |  |  | None | no eligible comparator |
