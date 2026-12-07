@@ -83,7 +83,8 @@ RULE_KEYS = ["MIN_LIQ_USD", "MIN_AGE_H", "MAX_ONE_WAY_IMPACT_PCT", "MAX_SELL_LOS
 
 
 # ---------------------------------------------------------------- secrets hygiene
-GECKO_INTERVAL_S = 6.5          # eval-4 rate budget: ~9.2 GeckoTerminal calls/min per process (keyless guidance ~10/min);
+GECKO_INTERVAL_S = 15.0         # eval-5: 4 calls/min per process. 6.5 s drew a 429 in every scan of the 4-5 Dec session
+                                #   (13 in one session) and the limiter backed off to 13-15 s anyway; start there.
 legacy.LIMITS["api.geckoterminal.com"] = legacy.Limiter(GECKO_INTERVAL_S)   # was 2.5 s (24/min) in the frozen v1.4 file
 HELIUS_RPC = "https://mainnet.helius-rpc.com/?api-key="
 
@@ -109,6 +110,24 @@ def redact(text):
         text = text.replace(legacy.RPC_URL, "***")
     import re
     return re.sub(r"(api[-_]?key=)[^&\s'\")]+", r"\1***", text, flags=re.I)
+
+
+def pool_state(p):
+    """eval-5 report-only LP-flow measure (PREREG_EVAL4.md, eval-5 addendum): the pair's native reserves as DexScreener
+       returns them in the call already made (liquidity.base / liquidity.quote, dexId, priceNative). For a
+       constant-product pool, k = base x quote changes only when LPs add or pull (plus slow fee drift), so dlog k is
+       immune to price action and SOL/USD. Blank fields are kept blank (never guessed). pair_address is recorded so the
+       analysis uses only rows whose pair is the pinned pool. Never raises."""
+    liq = p.get("liquidity") or {}
+
+    def num(v):
+        try:
+            return "" if v in (None, "") else float(v)
+        except (TypeError, ValueError):
+            return ""
+    return {"pair_address": p.get("pairAddress") or "", "dex_id": p.get("dexId") or "", "liq_base": num(liq.get("base")),
+            "liq_quote": num(liq.get("quote")), "price_native": num(p.get("priceNative")),
+            "quote_symbol": ((p.get("quoteToken") or {}).get("symbol")) or "", "source": p.get("_source") or ""}
 
 
 def score_inputs(p, age_h):
@@ -147,6 +166,9 @@ DEAD_FILE = "dead_checks.json"
 SCORE_INPUTS = "score_inputs.csv"   # eval-4: append-only; the concept score itself was CUT (PREREG_EVAL4.md, Phase 1)
 DEEP_RESULTS = "deep_results.csv"   # eval-4: append-only; every deep check's full outcome (Tier A/B need it even when
 DEEP_RESULT_COLS = ["sighting_id", "verdict", "n_fails", "n_unknown", "fails", "unknowns"]  # a regime abstain hides it)
+POOL_STATE = "pool_state.csv"       # eval-5 report-only LP-flow measure: native reserves per sighting (append-only)
+POOL_STATE_COLS = ["sighting_id", "pair_address", "dex_id", "liq_base", "liq_quote", "price_native", "quote_symbol",
+                   "source"]
 SCORE_INPUT_COLS = ["sighting_id", "n_socials", "has_site", "buys_h1", "sells_h1", "ch_h1", "age_h",
                     "community", "timing", "value"]
 
@@ -169,7 +191,7 @@ def path(name):
 
 def ensure_files():
     os.makedirs(DATA_DIR, exist_ok=True)
-    for name, cols in ((SCANS, SCAN_COLS), (SIGHTINGS, SIGHT_COLS), (LABELS, LABEL_COLS), (SCORE_INPUTS, SCORE_INPUT_COLS), (DEEP_RESULTS, DEEP_RESULT_COLS)):
+    for name, cols in ((SCANS, SCAN_COLS), (SIGHTINGS, SIGHT_COLS), (LABELS, LABEL_COLS), (SCORE_INPUTS, SCORE_INPUT_COLS), (DEEP_RESULTS, DEEP_RESULT_COLS), (POOL_STATE, POOL_STATE_COLS)):
         if not os.path.exists(path(name)):
             with open(path(name), "w", newline="") as f:
                 csv.writer(f).writerow(cols)
@@ -847,6 +869,7 @@ def run(now=None, deps=None, sender=None):
         except Exception:
             lgate, lscore = False, ""
         sinp = score_inputs(p, age)
+        pstate = pool_state(p)
         pool = pin_pool(pools, mint, p.get("pairAddress"))
         s = {"sighting_id": f"{scan_id}-{mint[:8]}", "scan_id": scan_id, "seen_at": iso(now), "mint": mint,
              "symbol": (p["baseToken"].get("symbol") or "?")[:20], "pool": pool or "",
@@ -860,7 +883,7 @@ def run(now=None, deps=None, sender=None):
              "h1_mature": "1" if age is not None and age >= MIN_AGE_H else "0",
              "bucket": bucket_of(liq, age, weather), "label_this": "0", "rules": rules_version(),
              "quote_symbol": quote_of(p, pool)[0], "quote_address": quote_of(p, pool)[1], "protocol": EVAL_PROTOCOL,
-             "_p": p, "_fails": fails, "_unknown": unknown, "_score_inputs": sinp}
+             "_p": p, "_fails": fails, "_unknown": unknown, "_score_inputs": sinp, "_pool_state": pstate}
         sightings.append(s)
         if not fails:
             order.append(s)
@@ -899,6 +922,8 @@ def run(now=None, deps=None, sender=None):
     append_rows(DEEP_RESULTS, DEEP_RESULT_COLS, [
         {"sighting_id": sid, "verdict": d[0], "n_fails": len(d[1]), "n_unknown": len(d[2]),
          "fails": "; ".join(d[1])[:300], "unknowns": "; ".join(d[2])[:300]} for sid, d in sorted(deep_results.items())])
+    append_rows(POOL_STATE, POOL_STATE_COLS, [dict(s["_pool_state"], sighting_id=s["sighting_id"])
+                                              for s in sightings if s.get("_pool_state")])
     append_rows(SCORE_INPUTS, SCORE_INPUT_COLS, [dict(s["_score_inputs"], sighting_id=s["sighting_id"])
                                                   for s in sightings if s.get("_score_inputs")])
     new_labels = []

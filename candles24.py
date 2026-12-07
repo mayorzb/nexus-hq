@@ -32,7 +32,7 @@ PAGE = 1000
 MAX_PAGES = 4
 MAX_ATTEMPTS = 5
 HISTORY_DAYS = 175                                                  # stay inside the free ~6-month window
-PACE_S = 6.5                    # same budget as the scanner's GeckoTerminal limiter (nexus_v15.GECKO_INTERVAL_S)
+PACE_S = 15.0                   # same budget as the scanner's GeckoTerminal limiter (nexus_v15.GECKO_INTERVAL_S)
 RETRIES = 3
 MANIFEST_COLS = ["attempted_at", "sighting_id", "pool", "t0", "status", "n_candles", "first_ts", "last_ts",
                  "pages", "sha256", "file", "asset", "detail"]
