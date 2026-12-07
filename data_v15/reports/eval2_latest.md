@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 540 |
-| sightings | 32746 |
-| liquid sightings | 13001 |
-| first liquid sightings = unique tokens with an outcome row | 2636 |
-|   young | 1768 |
-|   mature | 777 |
+| eval-2 scans | 541 |
+| sightings | 32876 |
+| liquid sightings | 13100 |
+| first liquid sightings = unique tokens with an outcome row | 2640 |
+|   young | 1771 |
+|   mature | 778 |
 |   other | 91 |
 | young with a comparator (cap 2) | 282 |
-| young without a comparator | 1486 |
+| young without a comparator | 1489 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 107 |
-| complete pairs (both 60m outcomes labelled) | 167 |
-| scans contributing a complete pair | 107 |
+|   pairs: young or mature outcome not yet usable | 106 |
+| complete pairs (both 60m outcomes labelled) | 168 |
+| scans contributing a complete pair | 108 |
 
 ## 60m outcome status by group
 
-- young: labelled 1364/1768, no_valid_entry 54/1768, pending 10/1768, unknown 252/1768, unreliable 88/1768
-- mature: labelled 715/777, pending 6/777, unknown 56/777
-- no valid entry: young 54/1768, mature 0/777
+- young: labelled 1369/1771, no_valid_entry 54/1771, pending 8/1771, unknown 252/1771, unreliable 88/1771
+- mature: labelled 717/778, pending 4/778, unknown 57/778
+- no valid entry: young 54/1771, mature 0/778
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.74 points, 95% interval (-38.54, -18.86); scans with young worse 76/107
-- Pairs with young worse: 122/167 (73.1%); pair mean -25.72, median -29.28
-- Big loss (<= -20%): young 120/167, mature 45/167
+- Scan-level mean difference (young - mature): -28.67 points, 95% interval (-38.43, -18.85); scans with young worse 77/108
+- Pairs with young worse: 123/168 (73.2%); pair mean -25.7, median -28.47
+- Big loss (<= -20%): young 121/168, mature 45/168
 
 ## Comparator reuse (cap 2)
 
@@ -1903,13 +1903,16 @@
 | 20261207T183716 | NEUTRAL | SANTAHAT | 37350.97 | labelled | -28.13 |  |  |  | None | no eligible comparator |
 | 20261207T183716 | NEUTRAL | SOLCAT | 20936.92 | labelled | -37.66 |  |  |  | None | no eligible comparator |
 | 20261207T183716 | NEUTRAL | POCAT | 19214.42 | labelled | -31.49 |  |  |  | None | no eligible comparator |
-| 20261207T190715 | NEUTRAL | QRL | 78506.02 | labelled | 27.12 | QST | 154492.74 | pending | None |  |
-| 20261207T193931 | NEUTRAL | MIM | 30078.58 | pending | None | Pistacio | 52424.46 | pending | None |  |
-| 20261207T193931 | NEUTRAL | QC | 26057.94 | pending | None |  |  |  | None | no eligible comparator |
-| 20261207T193931 | NEUTRAL | BTC | 20074.32 | pending | None |  |  |  | None | no eligible comparator |
-| 20261207T193931 | NEUTRAL | TECH | 19986.95 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T190715 | NEUTRAL | QRL | 78506.02 | labelled | 27.12 | QST | 154492.74 | unknown | None |  |
+| 20261207T193931 | NEUTRAL | MIM | 30078.58 | labelled | -29.93 | Pistacio | 52424.46 | labelled | -8.75 |  |
+| 20261207T193931 | NEUTRAL | QC | 26057.94 | labelled | 37.04 |  |  |  | None | no eligible comparator |
+| 20261207T193931 | NEUTRAL | BTC | 20074.32 | labelled | -35.77 |  |  |  | None | no eligible comparator |
+| 20261207T193931 | NEUTRAL | TECH | 19986.95 | labelled | 36.8 |  |  |  | None | no eligible comparator |
 | 20261207T193931 | NEUTRAL | QKey | 18896.93 | pending | None |  |  |  | None | no eligible comparator |
-| 20261207T193931 | NEUTRAL | BTC | 17272.98 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T193931 | NEUTRAL | BTC | 17272.98 | labelled | -38.32 |  |  |  | None | no eligible comparator |
 | 20261207T203242 | NEUTRAL | MIAOMIAO | 20552.53 | pending | None | PQC | 34957.38 | pending | None |  |
 | 20261207T203242 | NEUTRAL | WORTH | 20232.42 | pending | None | PQC | 34957.38 | pending | None |  |
 | 20261207T203242 | NEUTRAL | Capi | 15524.98 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T210241 | NEUTRAL | MIAOMIAO | 64419.57 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T210241 | NEUTRAL | MINT | 22996.25 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T210241 | NEUTRAL | Pikku | 15773.46 | pending | None |  |  |  | None | no eligible comparator |
