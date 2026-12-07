@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 543 |
-| sightings | 33142 |
-| liquid sightings | 13288 |
-| first liquid sightings = unique tokens with an outcome row | 2647 |
-|   young | 1775 |
+| eval-2 scans | 544 |
+| sightings | 33266 |
+| liquid sightings | 13374 |
+| first liquid sightings = unique tokens with an outcome row | 2649 |
+|   young | 1777 |
 |   mature | 781 |
 |   other | 91 |
 | young with a comparator (cap 2) | 284 |
-| young without a comparator | 1491 |
+| young without a comparator | 1493 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 106 |
 | complete pairs (both 60m outcomes labelled) | 170 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1371/1775, no_valid_entry 54/1775, pending 9/1775, unknown 253/1775, unreliable 88/1775
-- mature: labelled 719/781, pending 4/781, unknown 58/781
-- no valid entry: young 54/1775, mature 0/781
+- young: labelled 1374/1777, no_valid_entry 54/1777, pending 8/1777, unknown 253/1777, unreliable 88/1777
+- mature: labelled 720/781, pending 3/781, unknown 58/781
+- no valid entry: young 54/1777, mature 0/781
 
 ## Effect (after costs; unit = scan)
 
@@ -1913,10 +1913,12 @@
 | 20261207T203242 | NEUTRAL | MIAOMIAO | 20552.53 | labelled | -29.34 | PQC | 34957.38 | labelled | -3.5 |  |
 | 20261207T203242 | NEUTRAL | WORTH | 20232.42 | labelled | 36.82 | PQC | 34957.38 | labelled | -3.5 |  |
 | 20261207T203242 | NEUTRAL | Capi | 15524.98 | pending | None |  |  |  | None | no eligible comparator |
-| 20261207T210241 | NEUTRAL | MIAOMIAO | 64419.57 | pending | None |  |  |  | None | no eligible comparator |
-| 20261207T210241 | NEUTRAL | MINT | 22996.25 | pending | None |  |  |  | None | no eligible comparator |
-| 20261207T210241 | NEUTRAL | Pikku | 15773.46 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T210241 | NEUTRAL | MIAOMIAO | 64419.57 | labelled | 23.5 |  |  |  | None | no eligible comparator |
+| 20261207T210241 | NEUTRAL | MINT | 22996.25 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261207T210241 | NEUTRAL | Pikku | 15773.46 | labelled | -28.56 |  |  |  | None | no eligible comparator |
 | 20261207T213240 | NEUTRAL | NESOLT | 83568.26 | pending | None | Pois | 123323.39 | pending | None |  |
 | 20261207T213240 | NEUTRAL | doooooog | 30892.88 | pending | None | SHRINCS | 22882.08 | pending | None |  |
 | 20261207T220240 | NEUTRAL | AMC | 25468.61 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T220240 | NEUTRAL | MOTY | 18953.63 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T223239 | NEUTRAL | AXOLOTL | 17057.54 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T223239 | NEUTRAL | ZAP | 15420.84 | pending | None |  |  |  | None | no eligible comparator |
