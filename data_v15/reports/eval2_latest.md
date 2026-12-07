@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 544 |
-| sightings | 33266 |
-| liquid sightings | 13374 |
-| first liquid sightings = unique tokens with an outcome row | 2649 |
-|   young | 1777 |
-|   mature | 781 |
+| eval-2 scans | 545 |
+| sightings | 33397 |
+| liquid sightings | 13464 |
+| first liquid sightings = unique tokens with an outcome row | 2653 |
+|   young | 1779 |
+|   mature | 783 |
 |   other | 91 |
 | young with a comparator (cap 2) | 284 |
-| young without a comparator | 1493 |
+| young without a comparator | 1495 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 106 |
-| complete pairs (both 60m outcomes labelled) | 170 |
-| scans contributing a complete pair | 109 |
+|   pairs: young or mature outcome not yet usable | 105 |
+| complete pairs (both 60m outcomes labelled) | 171 |
+| scans contributing a complete pair | 110 |
 
 ## 60m outcome status by group
 
-- young: labelled 1374/1777, no_valid_entry 54/1777, pending 8/1777, unknown 253/1777, unreliable 88/1777
-- mature: labelled 720/781, pending 3/781, unknown 58/781
-- no valid entry: young 54/1777, mature 0/781
+- young: labelled 1375/1779, no_valid_entry 54/1779, pending 9/1779, unknown 253/1779, unreliable 88/1779
+- mature: labelled 722/783, pending 3/783, unknown 58/783
+- no valid entry: young 54/1779, mature 0/783
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.34 points, 95% interval (-38.0, -18.54); scans with young worse 77/109
-- Pairs with young worse: 124/170 (72.9%); pair mean -25.31, median -27.57
-- Big loss (<= -20%): young 122/170, mature 45/170
+- Scan-level mean difference (young - mature): -29.33 points, 95% interval (-39.27, -19.27); scans with young worse 78/110
+- Pairs with young worse: 125/171 (73.1%); pair mean -25.96, median -27.66
+- Big loss (<= -20%): young 123/171, mature 45/171
 
 ## Comparator reuse (cap 2)
 
@@ -1916,9 +1916,11 @@
 | 20261207T210241 | NEUTRAL | MIAOMIAO | 64419.57 | labelled | 23.5 |  |  |  | None | no eligible comparator |
 | 20261207T210241 | NEUTRAL | MINT | 22996.25 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261207T210241 | NEUTRAL | Pikku | 15773.46 | labelled | -28.56 |  |  |  | None | no eligible comparator |
-| 20261207T213240 | NEUTRAL | NESOLT | 83568.26 | pending | None | Pois | 123323.39 | pending | None |  |
-| 20261207T213240 | NEUTRAL | doooooog | 30892.88 | pending | None | SHRINCS | 22882.08 | pending | None |  |
+| 20261207T213240 | NEUTRAL | NESOLT | 83568.26 | pending | None | Pois | 123323.39 | labelled | -4.11 |  |
+| 20261207T213240 | NEUTRAL | doooooog | 30892.88 | labelled | -100.0 | SHRINCS | 22882.08 | labelled | 36.93 |  |
 | 20261207T220240 | NEUTRAL | AMC | 25468.61 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T220240 | NEUTRAL | MOTY | 18953.63 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T223239 | NEUTRAL | AXOLOTL | 17057.54 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T223239 | NEUTRAL | ZAP | 15420.84 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T230238 | NEUTRAL | SANTAHAT | 25278.58 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T230238 | NEUTRAL | WASHINGTON | 16445.87 | pending | None |  |  |  | None | no eligible comparator |
