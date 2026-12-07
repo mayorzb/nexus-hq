@@ -68,7 +68,7 @@ class Base(unittest.TestCase):
     def run_scan(self, pairs, now=T0, weather="NEUTRAL", getter=None, dead=None):
         deps = {"gather": lambda: (pairs, {}), "weather": lambda: weather, "deep_checks": passing_checks,
                 "candles_getter": getter or (lambda url: {"data": {"attributes": {"ohlcv_list": []}}}),
-                "dead_lookup": dead or (lambda r, d, t: False)}
+                "dead_lookup": dead or (lambda r, d, t: False), "reserves_getter": lambda url: []}
         return nx.run(now=now, deps=deps, sender=self.sender)
 
 

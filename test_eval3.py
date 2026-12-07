@@ -155,6 +155,34 @@ class TestPoolState(unittest.TestCase):
         self.assertEqual(nx.pool_state({"liquidity": {"base": "x"}})["liq_base"], "")
 
 
+class TestEnrichReserves(unittest.TestCase):
+    def test_fills_only_pinned_pool_and_reports_errors(self):
+        import urllib.error
+        import nexus_v15 as nx
+        blank = {"pair_address": "", "dex_id": "", "liq_base": "", "liq_quote": "", "price_native": "", "quote_symbol": "",
+                 "source": "gecko"}
+        a = {"mint": "MA", "pool": "PA", "_pool_state": dict(blank)}
+        b = {"mint": "MB", "pool": "PB", "_pool_state": dict(blank)}
+        urls = []
+
+        def get(url):
+            urls.append(url)
+            return [{"baseToken": {"address": "MA"}, "pairAddress": "PA", "dexId": "pumpswap",
+                     "liquidity": {"base": 1e6, "quote": 90.0}, "priceNative": "0.00009", "quoteToken": {"symbol": "SOL"}},
+                    {"baseToken": {"address": "MB"}, "pairAddress": "OTHER", "dexId": "raydium",
+                     "liquidity": {"base": 5e5, "quote": 40.0}}]                 # not the pinned pool: ignored
+        self.assertEqual(nx.enrich_reserves([a, b], get), "")
+        self.assertEqual(len(urls), 1)                                          # one batched call
+        self.assertEqual((a["_pool_state"]["liq_quote"], a["_pool_state"]["source"]), (90.0, "dexscreener-batch"))
+        self.assertEqual(b["_pool_state"]["liq_base"], "")
+
+        def boom(url):
+            raise urllib.error.URLError("down")
+        c = {"mint": "MC", "pool": "PC", "_pool_state": dict(blank)}
+        self.assertTrue(nx.enrich_reserves([c], boom).startswith("pool reserves lookup failed"))
+        self.assertEqual(c["_pool_state"]["liq_base"], "")
+
+
 class TestScoreInputsLog(unittest.TestCase):
     """eval-4 Phase 1 CUT: score inputs go to their own append-only file; sightings.csv keeps its exact schema."""
     def test_scan_logs_inputs_without_touching_sightings_schema(self):

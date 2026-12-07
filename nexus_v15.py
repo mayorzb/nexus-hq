@@ -26,6 +26,7 @@ import math
 import os
 import sys
 import time
+import urllib.error
 from datetime import datetime, timedelta, timezone
 
 import concept_scorer_v1_4 as legacy
@@ -128,6 +129,33 @@ def pool_state(p):
     return {"pair_address": p.get("pairAddress") or "", "dex_id": p.get("dexId") or "", "liq_base": num(liq.get("base")),
             "liq_quote": num(liq.get("quote")), "price_native": num(p.get("priceNative")),
             "quote_symbol": ((p.get("quoteToken") or {}).get("symbol")) or "", "source": p.get("_source") or ""}
+
+
+def enrich_reserves(sightings, getter):
+    """'yes reserves' (owner, 7 Dec 2026): one batched DexScreener lookup (30 mints per call) for sightings whose feed
+       pair carried no native reserves (mostly GeckoTerminal-sourced). A sighting's pool_state is filled ONLY when the
+       returned pair is its pinned pool and both reserves are present; otherwise it stays blank. No effect on any
+       decision. Returns '' or a short error for the scan's errors field; never raises."""
+    need = {}
+    for s in sightings:
+        ps = s.get("_pool_state")
+        if ps is not None and s.get("pool") and (ps.get("liq_base") == "" or ps.get("liq_quote") == ""):
+            need.setdefault(s["mint"], []).append(s)
+    errs, mints = [], sorted(need)
+    for k in range(0, len(mints), 30):
+        batch = mints[k:k + 30]
+        try:
+            pairs = getter(f"{legacy.DEX}/tokens/v1/solana/{','.join(batch)}")
+        except (urllib.error.URLError, TimeoutError, OSError, ValueError, KeyError) as e:
+            errs.append(f"{type(e).__name__}: {str(e)[:60]}")
+            continue
+        for p in pairs if isinstance(pairs, list) else []:
+            for s in need.get(((p.get("baseToken") or {}).get("address")), []):
+                if p.get("pairAddress") == s["pool"]:
+                    st = pool_state(p)
+                    if st["liq_base"] != "" and st["liq_quote"] != "":
+                        s["_pool_state"] = dict(st, source="dexscreener-batch")
+    return ("pool reserves lookup failed: " + "; ".join(errs))[:200] if errs else ""
 
 
 def score_inputs(p, age_h):
@@ -827,7 +855,7 @@ def performance_report(now):
 
 # ---------------------------------------------------------------- one scan
 def run(now=None, deps=None, sender=None):
-    """deps (for tests): {'gather', 'weather', 'deep_checks', 'candles_getter', 'dead_lookup'}"""
+    """deps (for tests): {'gather', 'weather', 'deep_checks', 'candles_getter', 'dead_lookup', 'reserves_getter'}"""
     deps = deps or {}
     now = now or datetime.now(timezone.utc)
     ensure_files()
@@ -922,6 +950,9 @@ def run(now=None, deps=None, sender=None):
     append_rows(DEEP_RESULTS, DEEP_RESULT_COLS, [
         {"sighting_id": sid, "verdict": d[0], "n_fails": len(d[1]), "n_unknown": len(d[2]),
          "fails": "; ".join(d[1])[:300], "unknowns": "; ".join(d[2])[:300]} for sid, d in sorted(deep_results.items())])
+    rerr = enrich_reserves(sightings, deps.get("reserves_getter", legacy.get_json))
+    if rerr:
+        errors.append(rerr)
     append_rows(POOL_STATE, POOL_STATE_COLS, [dict(s["_pool_state"], sighting_id=s["sighting_id"])
                                               for s in sightings if s.get("_pool_state")])
     append_rows(SCORE_INPUTS, SCORE_INPUT_COLS, [dict(s["_score_inputs"], sighting_id=s["sighting_id"])
