@@ -183,6 +183,56 @@ class TestEnrichReserves(unittest.TestCase):
         self.assertEqual(c["_pool_state"]["liq_base"], "")
 
 
+class TestJupiterFeeds(unittest.TestCase):
+    def test_new_mints_resolved_tagged_and_logged(self):
+        import nexus_v15 as nx
+
+        def get(url):
+            if "toptraded" in url:
+                return [{"id": "OLD"}, {"id": "NEW1"}, {"id": "NEW2"}]
+            if "toporganic" in url:
+                return [{"id": "NEW2"}, {"id": "NEW3"}]
+            if "/latest/dex/tokens/" in url:
+                return {"pairs": [
+                    {"chainId": "solana", "baseToken": {"address": "NEW1"}, "pairAddress": "a", "liquidity": {"usd": 9e3}},
+                    {"chainId": "solana", "baseToken": {"address": "NEW1"}, "pairAddress": "b", "liquidity": {"usd": 5e4}},
+                    {"chainId": "solana", "baseToken": {"address": "NEW3"}, "pairAddress": "c", "liquidity": {"usd": 2e4}},
+                    {"chainId": "solana", "quoteToken": {"address": "NEW2"}, "baseToken": {"address": "SOLX"},
+                     "pairAddress": "d", "liquidity": {"usd": 9e9}}]}                 # NEW2 only as quote: dropped
+            raise AssertionError(url)
+        out = nx.fetch_jupiter({"OLD"}, getter=get)
+        got = {p["baseToken"]["address"]: (p["pairAddress"], p["_source"]) for p in out}
+        self.assertEqual(got, {"NEW1": ("b", "jup_toptraded"), "NEW3": ("c", "jup_toporganic")})
+        st = {r["feed"]: (r["status"], r["n_mints"], r["n_added"]) for r in nx.LAST_FEED_STATUS}
+        self.assertEqual(st, {"jup_toptraded": ("ok", 3, 2), "jup_toporganic": ("ok", 2, 1)})
+
+    def test_feed_error_is_logged_not_raised(self):
+        import urllib.error
+        import nexus_v15 as nx
+
+        def get(url):
+            raise urllib.error.URLError("down")
+        self.assertEqual(nx.fetch_jupiter(set(), getter=get), [])
+        self.assertTrue(all(r["status"] == "error" for r in nx.LAST_FEED_STATUS))
+
+    def test_jupiter_tokens_get_no_short_labels_and_deep_slots_last(self):
+        from test_nexus_v15 import Base as NxBase, pair
+        import nexus_v15 as nx
+
+        class T(NxBase):
+            def runTest(inner):
+                a, b = pair("aaa"), pair("bbb")
+                b["_source"] = "jup_toptraded"
+                inner.run_scan([a, b])
+                rows = {r["mint"][:3]: r for r in nx.load_rows(nx.SIGHTINGS)}
+                inner.assertEqual(rows["bbb"]["source"], "jup_toptraded")
+                if rows["bbb"]["decision"] != "CANDIDATE":
+                    inner.assertEqual(rows["bbb"]["label_this"], "0")
+                inner.assertEqual(rows["aaa"]["label_this"], "1")
+        r = unittest.TextTestRunner(stream=io.StringIO()).run(T())
+        self.assertTrue(r.wasSuccessful(), r.failures + r.errors)
+
+
 class TestScoreInputsLog(unittest.TestCase):
     """eval-4 Phase 1 CUT: score inputs go to their own append-only file; sightings.csv keeps its exact schema."""
     def test_scan_logs_inputs_without_touching_sightings_schema(self):

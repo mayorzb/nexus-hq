@@ -56,3 +56,20 @@
 - Outcome and comparison: big-loss rate (net <= -20, primary 24h trail-15% exit) for pull vs no-pull, ONLY among
   primary-arm mints that have a qualifying earlier reading. Reported with its coverage share. Never a gate, never a
   live rule in eval-5. Decision point: 600 primary-arm mints, not 300.
+
+## eval-5 addendum 2 (7 Dec 2026, 20:05 UTC): feeds admitted, registered BEFORE any Jupiter-sourced sighting exists
+- Admitted on the owner's 10-minute probe (7 Dec ~19:50 UTC) under the admission rule: Jupiter Top Traded 1h (8 eligible
+  mints first seen after poll 1 -> ~53/h) and Jupiter Top Organic 1h (4 -> ~27/h); both Solana-only. Raydium Top Volume
+  rejected (flow 0). The http criterion (200 on >= 9 of 10 polls) is checked from feed_status.csv over the first 10
+  scans; a feed that fails it is removed and that removal reported.
+- Boundary: sightings whose source starts with "jup_" are the new feeds. Every eval-5 report shows the primary arm
+  (a) existing feeds only, (b) all feeds, (c) Jupiter-sourced only, plus the code_commit boundary. The verdict is
+  computed on (b); (a) is shown so the feed change cannot hide a change in results.
+- Jupiter-sourced tokens get no short-horizon (5-240 min) labels (they are scored from the 24h archive) and take deep
+  checks only after existing-feed tokens (so Tier A/B coverage of existing feeds is unchanged). Fill log capped at 20
+  signals per scan by a seeded sample (seed = scan_id).
+- Milestone: still revised once from measured supply; the extra supply is measured from feed_status.csv and sightings,
+  not from the probe's per-hour figure (which is top-list churn).
+- Ops for the one-off stock intake: 24h queue capacity raised from 60 to 90 sightings per session; heartbeat gap from 75
+  to 90 min to match the longer queue step. The stop rule (queue grows across two sessions in a row -> pause and report)
+  is NOT changed; if the intake trips it, collection pauses and the report says so.
