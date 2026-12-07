@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 532 |
-| sightings | 32210 |
-| liquid sightings | 12732 |
-| first liquid sightings = unique tokens with an outcome row | 2596 |
-|   young | 1743 |
-|   mature | 763 |
+| eval-2 scans | 533 |
+| sightings | 32270 |
+| liquid sightings | 12757 |
+| first liquid sightings = unique tokens with an outcome row | 2602 |
+|   young | 1747 |
+|   mature | 765 |
 |   other | 90 |
-| young with a comparator (cap 2) | 275 |
-| young without a comparator | 1468 |
+| young with a comparator (cap 2) | 276 |
+| young without a comparator | 1471 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 102 |
+|   pairs: young or mature outcome not yet usable | 103 |
 | complete pairs (both 60m outcomes labelled) | 165 |
 | scans contributing a complete pair | 105 |
 
 ## 60m outcome status by group
 
-- young: labelled 1346/1743, no_valid_entry 54/1743, pending 9/1743, unknown 250/1743, unreliable 84/1743
-- mature: labelled 701/763, pending 8/763, unknown 54/763
-- no valid entry: young 54/1743, mature 0/763
+- young: labelled 1346/1747, no_valid_entry 54/1747, pending 12/1747, unknown 250/1747, unreliable 85/1747
+- mature: labelled 703/765, pending 8/765, unknown 54/765
+- no valid entry: young 54/1747, mature 0/765
 
 ## Effect (after costs; unit = scan)
 
@@ -1878,7 +1878,7 @@
 | 20261207T140502 | NEUTRAL | 4GACHA | 15423.74 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261207T143501 | NEUTRAL | Dotbot | 86102.15 | labelled | -100.0 | QST | 158634.86 | labelled | 1.35 |  |
 | 20261207T143501 | NEUTRAL | LOU | 49986.25 | labelled | -39.29 |  |  |  | None | no eligible comparator |
-| 20261207T150501 | NEUTRAL | FMUSK | 22174.41 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T150501 | NEUTRAL | FMUSK | 22174.41 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261207T153500 | NEUTRAL | CelebrityGPT | 18631.77 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T153500 | NEUTRAL | POPPY | 16344.85 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T153500 | NEUTRAL | Poppy | 16273.42 | pending | None |  |  |  | None | no eligible comparator |
@@ -1887,3 +1887,7 @@
 | 20261207T160500 | NEUTRAL | Lone | 18539.95 | pending | None | duh | 31006.89 | pending | None |  |
 | 20261207T160500 | NEUTRAL | QUANTOSHI | 16382.76 | pending | None |  |  |  | None | comparators used twice |
 | 20261207T160500 | NEUTRAL | HASH | 16120.09 | pending | None |  |  |  | None | comparators used twice |
+| 20261207T163718 | NEUTRAL | Raaaage | 80115.59 | pending | None | Pois | 131469.64 | pending | None |  |
+| 20261207T163718 | NEUTRAL | SAT | 17803.50 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T163718 | NEUTRAL | QI | 17648.73 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T163718 | NEUTRAL | INCARNA | 16163.49 | pending | None |  |  |  | None | no eligible comparator |
