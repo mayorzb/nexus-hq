@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 573 |
-| sightings | 37237 |
-| liquid sightings | 16169 |
-| first liquid sightings = unique tokens with an outcome row | 2722 |
+| eval-2 scans | 574 |
+| sightings | 37365 |
+| liquid sightings | 16259 |
+| first liquid sightings = unique tokens with an outcome row | 2723 |
 |   young | 1821 |
-|   mature | 810 |
+|   mature | 811 |
 |   other | 91 |
 | young with a comparator (cap 2) | 288 |
 | young without a comparator | 1533 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1410/1821, no_valid_entry 55/1821, pending 5/1821, unknown 261/1821, unreliable 90/1821
-- mature: labelled 745/810, pending 6/810, unknown 59/810
-- no valid entry: young 55/1821, mature 0/810
+- young: labelled 1411/1821, no_valid_entry 55/1821, pending 2/1821, unknown 261/1821, unreliable 92/1821
+- mature: labelled 747/811, pending 5/811, unknown 59/811
+- no valid entry: young 55/1821, mature 0/811
 
 ## Effect (after costs; unit = scan)
 
@@ -1962,8 +1962,8 @@
 | 20261208T110936 | NEUTRAL | URANUS | 33506.24 | labelled | -30.92 |  |  |  | None | no eligible comparator |
 | 20261208T110936 | NEUTRAL | WEIRDCAT | 15449.07 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261208T113936 | NEUTRAL | FMUSK | 20327.40 | labelled | 36.82 |  |  |  | None | no eligible comparator |
-| 20261208T120936 | NEUTRAL | 梁杰财 | 26580.82 | pending | None |  |  |  | None | no eligible comparator |
-| 20261208T120936 | NEUTRAL | Monkeypox | 17967.36 | pending | None |  |  |  | None | no eligible comparator |
-| 20261208T120936 | NEUTRAL | MONKEYPOX | 16267.64 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T120936 | NEUTRAL | 梁杰财 | 26580.82 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261208T120936 | NEUTRAL | Monkeypox | 17967.36 | labelled | 36.69 |  |  |  | None | no eligible comparator |
+| 20261208T120936 | NEUTRAL | MONKEYPOX | 16267.64 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261208T123935 | NEUTRAL | 100001 | 18051.05 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T130934 | NEUTRAL | MonkeyPox | 16888.16 | pending | None |  |  |  | None | no eligible comparator |
