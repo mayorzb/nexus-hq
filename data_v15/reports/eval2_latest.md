@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 554 |
-| sightings | 34600 |
-| liquid sightings | 14308 |
-| first liquid sightings = unique tokens with an outcome row | 2691 |
-|   young | 1801 |
+| eval-2 scans | 555 |
+| sightings | 34735 |
+| liquid sightings | 14406 |
+| first liquid sightings = unique tokens with an outcome row | 2693 |
+|   young | 1803 |
 |   mature | 799 |
 |   other | 91 |
 | young with a comparator (cap 2) | 287 |
-| young without a comparator | 1514 |
+| young without a comparator | 1516 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 172 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1391/1801, no_valid_entry 54/1801, pending 10/1801, unknown 256/1801, unreliable 90/1801
-- mature: labelled 736/799, pending 5/799, unknown 58/799
-- no valid entry: young 54/1801, mature 0/799
+- young: labelled 1393/1803, no_valid_entry 54/1803, pending 10/1803, unknown 256/1803, unreliable 90/1803
+- mature: labelled 738/799, pending 3/799, unknown 58/799
+- no valid entry: young 54/1803, mature 0/799
 
 ## Effect (after costs; unit = scan)
 
@@ -1938,8 +1938,8 @@
 | 20261208T013949 | NEUTRAL | GT$$$$$AA | 22108.87 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T013949 | NEUTRAL | XStrategy | 21726.22 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261208T020948 | NEUTRAL | ballhog | 28690.73 | labelled | -30.26 |  |  |  | None | no eligible comparator |
-| 20261208T023947 | NEUTRAL | GRINDOOR | 33205.98 | pending | None |  |  |  | None | no eligible comparator |
-| 20261208T023947 | NEUTRAL | SATINU | 26850.12 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T023947 | NEUTRAL | GRINDOOR | 33205.98 | labelled | -65.93 |  |  |  | None | no eligible comparator |
+| 20261208T023947 | NEUTRAL | SATINU | 26850.12 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261208T023947 | NEUTRAL | daVinci | 15051.92 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T030946 | RED | Flokimas | 36563.18 | pending | None | SI-01 | 22627.89 | pending | None |  |
 | 20261208T030946 | RED | MEMELESS | 18105.04 | pending | None | SI-01 | 22627.89 | pending | None |  |
@@ -1947,3 +1947,5 @@
 | 20261208T033945 | NEUTRAL | Beichip | 72538.29 | pending | None | Pois | 117759.93 | pending | None |  |
 | 20261208T033945 | NEUTRAL | Fox | 29479.70 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T033945 | NEUTRAL | (.)(.) | 15624.94 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T040944 | RED | GRINDOOR | 49676.69 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T040944 | RED | CATE | 25289.48 | pending | None |  |  |  | None | no eligible comparator |
