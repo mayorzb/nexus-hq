@@ -1,19 +1,19 @@
-DAILY HEALTH 2026-12-08 00:20 UTC (review-1.4) - overall: ALERT
+DAILY HEALTH 2026-12-08 00:48 UTC (review-1.4) - overall: ALERT
 
 | Check | Value | Status |
 | --- | --- | --- |
 | Scan coverage (hours with a scan, last 24h) | 16/24 (67%) | ALERT |
 | Longest gap between scans | 3375 min | ALERT |
 | Shortest gap between scans (last 24h) | 30 min (at 09:45 UTC) | ALERT |
-| Scans tagged with a data-only or missing code commit | 0 of 27 | OK |
-| Scans with errors | 0 of 27 | OK |
+| Scans tagged with a data-only or missing code commit | 0 of 28 | OK |
+| Scans with errors | 0 of 28 | OK |
 | Tokens seen / liquid (median per scan) | 60 / 25 | OK |
-| Deep-checked coins left UNVERIFIED | 40 of 216 (19%) | OK |
+| Deep-checked coins left UNVERIFIED | 43 of 224 (19%) | OK |
 | Safety canary (deep checks run when no coin reached them) | 0 checked, 0 unverified, 0 on-chain errors | INFO |
-| Gate-passers skipped by check budget | 848 of 1065 | WARN |
-| Paper candidates (last 24h) | 42 | INFO |
-| Labels finished / unknown or unreliable (last 24h) | 593 / 84 | ALERT |
+| Gate-passers skipped by check budget | 929 of 1154 | WARN |
+| Paper candidates (last 24h) | 43 | INFO |
+| Labels finished / unknown or unreliable (last 24h) | 611 / 89 | ALERT |
 | Labels overdue (> 6h past due) | 0 | OK |
-| Rules versions in use | 1.5.3-e42f07 (27) | OK |
+| Rules versions in use | 1.5.3-e42f07 (28) | OK |
 
-Candidates: QST (09:45), QST (10:15), QST (10:45), Pois (10:45), Pois (11:15), QST (11:15), QST (11:45), QST (12:15), QST (13:35), Pois (13:35), STONK (13:35), QST (14:05), STONK (14:05), QST (14:35), STONK (14:35), QST (15:05), STONK (15:05), Pois (15:35), QST (15:35), STONK (15:35), Pois (16:05), QST (16:05), Pois (16:37), QST (16:37), QST (17:07), Pois (17:37), QST (17:37), QST (18:07), QST (18:37), QST (19:07), Pois (19:39), QST (19:39), PQC (20:32), QST (20:32), STONK (21:02), Pois (21:32), Pois (22:02), Pois (23:02), CATE (23:02), Pois (23:39), CATE (23:39), Pois (00:09)
+Candidates: QST (09:45), QST (10:15), QST (10:45), Pois (10:45), Pois (11:15), QST (11:15), QST (11:45), QST (12:15), QST (13:35), Pois (13:35), STONK (13:35), QST (14:05), STONK (14:05), QST (14:35), STONK (14:35), QST (15:05), STONK (15:05), Pois (15:35), QST (15:35), STONK (15:35), Pois (16:05), QST (16:05), Pois (16:37), QST (16:37), QST (17:07), Pois (17:37), QST (17:37), QST (18:07), QST (18:37), QST (19:07), Pois (19:39), QST (19:39), PQC (20:32), QST (20:32), STONK (21:02), Pois (21:32), Pois (22:02), Pois (23:02), CATE (23:02), Pois (23:39), CATE (23:39), Pois (00:09), Pois (00:39)

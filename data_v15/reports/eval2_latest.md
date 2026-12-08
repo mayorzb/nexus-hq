@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 547 |
-| sightings | 33665 |
-| liquid sightings | 13645 |
-| first liquid sightings = unique tokens with an outcome row | 2661 |
-|   young | 1784 |
-|   mature | 786 |
+| eval-2 scans | 548 |
+| sightings | 33800 |
+| liquid sightings | 13739 |
+| first liquid sightings = unique tokens with an outcome row | 2663 |
+|   young | 1785 |
+|   mature | 787 |
 |   other | 91 |
 | young with a comparator (cap 2) | 284 |
-| young without a comparator | 1500 |
+| young without a comparator | 1501 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 104 |
 | complete pairs (both 60m outcomes labelled) | 172 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1380/1784, no_valid_entry 54/1784, pending 9/1784, unknown 253/1784, unreliable 88/1784
-- mature: labelled 723/786, pending 5/786, unknown 58/786
-- no valid entry: young 54/1784, mature 0/786
+- young: labelled 1380/1785, no_valid_entry 54/1785, pending 8/1785, unknown 253/1785, unreliable 90/1785
+- mature: labelled 725/787, pending 4/787, unknown 58/787
+- no valid entry: young 54/1785, mature 0/787
 
 ## Effect (after costs; unit = scan)
 
@@ -1922,10 +1922,11 @@
 | 20261207T220240 | NEUTRAL | MOTY | 18953.63 | labelled | 36.75 |  |  |  | None | no eligible comparator |
 | 20261207T223239 | NEUTRAL | AXOLOTL | 17057.54 | labelled | -37.28 |  |  |  | None | no eligible comparator |
 | 20261207T223239 | NEUTRAL | ZAP | 15420.84 | labelled | -44.76 |  |  |  | None | no eligible comparator |
-| 20261207T230238 | NEUTRAL | SANTAHAT | 25278.58 | pending | None |  |  |  | None | no eligible comparator |
-| 20261207T230238 | NEUTRAL | WASHINGTON | 16445.87 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T230238 | NEUTRAL | SANTAHAT | 25278.58 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261207T230238 | NEUTRAL | WASHINGTON | 16445.87 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261207T233953 | NEUTRAL | Washington | 21677.29 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T233953 | NEUTRAL | PJ.2.1 | 19260.07 | pending | None |  |  |  | None | no eligible comparator |
 | 20261207T233953 | NEUTRAL | washington | 17753.69 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T000952 | NEUTRAL | ZOGE | 29204.19 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T000952 | NEUTRAL | QC | 25829.76 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T003951 | NEUTRAL | SANTAPEPE | 19292.89 | pending | None |  |  |  | None | no eligible comparator |
