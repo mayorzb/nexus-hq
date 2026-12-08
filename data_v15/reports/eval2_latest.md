@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 558 |
-| sightings | 35148 |
-| liquid sightings | 14692 |
-| first liquid sightings = unique tokens with an outcome row | 2696 |
-|   young | 1805 |
+| eval-2 scans | 559 |
+| sightings | 35288 |
+| liquid sightings | 14787 |
+| first liquid sightings = unique tokens with an outcome row | 2697 |
+|   young | 1806 |
 |   mature | 800 |
 |   other | 91 |
 | young with a comparator (cap 2) | 287 |
-| young without a comparator | 1518 |
+| young without a comparator | 1519 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 106 |
 | complete pairs (both 60m outcomes labelled) | 173 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1399/1805, no_valid_entry 54/1805, pending 5/1805, unknown 257/1805, unreliable 90/1805
-- mature: labelled 740/800, pending 2/800, unknown 58/800
-- no valid entry: young 54/1805, mature 0/800
+- young: labelled 1400/1806, no_valid_entry 54/1806, pending 5/1806, unknown 257/1806, unreliable 90/1806
+- mature: labelled 741/800, pending 1/800, unknown 58/800
+- no valid entry: young 54/1806, mature 0/800
 
 ## Effect (after costs; unit = scan)
 
@@ -1949,5 +1949,6 @@
 | 20261208T033945 | NEUTRAL | (.)(.) | 15624.94 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261208T040944 | RED | GRINDOOR | 49676.69 | labelled | -64.68 |  |  |  | None | no eligible comparator |
 | 20261208T040944 | RED | CATE | 25289.48 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261208T043943 | NEUTRAL | GRINDOOR | 59402.33 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T043943 | NEUTRAL | GRINDOOR | 59402.33 | labelled | -39.57 |  |  |  | None | no eligible comparator |
 | 20261208T053943 | RED | MIM | 34352.61 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T060942 | RED | USAID | 78663.42 | pending | None |  |  |  | None | no eligible comparator |
