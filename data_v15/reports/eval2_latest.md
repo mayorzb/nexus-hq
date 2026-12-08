@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 552 |
-| sightings | 34349 |
-| liquid sightings | 14124 |
-| first liquid sightings = unique tokens with an outcome row | 2682 |
-|   young | 1795 |
-|   mature | 796 |
+| eval-2 scans | 553 |
+| sightings | 34483 |
+| liquid sightings | 14222 |
+| first liquid sightings = unique tokens with an outcome row | 2686 |
+|   young | 1798 |
+|   mature | 797 |
 |   other | 91 |
-| young with a comparator (cap 2) | 284 |
-| young without a comparator | 1511 |
+| young with a comparator (cap 2) | 286 |
+| young without a comparator | 1512 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 104 |
+|   pairs: young or mature outcome not yet usable | 106 |
 | complete pairs (both 60m outcomes labelled) | 172 |
 | scans contributing a complete pair | 110 |
 
 ## 60m outcome status by group
 
-- young: labelled 1389/1795, no_valid_entry 54/1795, pending 7/1795, unknown 255/1795, unreliable 90/1795
-- mature: labelled 732/796, pending 6/796, unknown 58/796
-- no valid entry: young 54/1795, mature 0/796
+- young: labelled 1390/1798, no_valid_entry 54/1798, pending 9/1798, unknown 255/1798, unreliable 90/1798
+- mature: labelled 734/797, pending 5/797, unknown 58/797
+- no valid entry: young 54/1798, mature 0/797
 
 ## Effect (after costs; unit = scan)
 
@@ -140,6 +140,7 @@
 - 20261207T133502-71kobFx8: SCHRÖDERS (20261207T133502), Schröders (20261207T133502)
 - 20261207T160500-ngwxpGYd: POPPY (20261207T160500), Lone (20261207T160500)
 - 20261207T203242-7K52aYQW: MIAOMIAO (20261207T203242), WORTH (20261207T203242)
+- 20261208T030946-F5eymT86: Flokimas (20261208T030946), MEMELESS (20261208T030946)
 
 ## Every pair
 
@@ -1933,10 +1934,13 @@
 | 20261208T010950 | NEUTRAL | Squirrel | 29968.60 | labelled | 37.13 |  |  |  | None | no eligible comparator |
 | 20261208T010950 | NEUTRAL |  treeusk | 26099.96 | labelled | 37.04 |  |  |  | None | no eligible comparator |
 | 20261208T010950 | NEUTRAL | Washington | 15355.28 | labelled | -29.31 |  |  |  | None | no eligible comparator |
-| 20261208T013949 | NEUTRAL | BitJesus | 38047.88 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T013949 | NEUTRAL | BitJesus | 38047.88 | labelled | -35.31 |  |  |  | None | no eligible comparator |
 | 20261208T013949 | NEUTRAL | GT$$$$$AA | 22108.87 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T013949 | NEUTRAL | XStrategy | 21726.22 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T020948 | NEUTRAL | ballhog | 28690.73 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T023947 | NEUTRAL | GRINDOOR | 33205.98 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T023947 | NEUTRAL | SATINU | 26850.12 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T023947 | NEUTRAL | daVinci | 15051.92 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T030946 | RED | Flokimas | 36563.18 | pending | None | SI-01 | 22627.89 | pending | None |  |
+| 20261208T030946 | RED | MEMELESS | 18105.04 | pending | None | SI-01 | 22627.89 | pending | None |  |
+| 20261208T030946 | RED | Jerkbot | 15670.27 | pending | None |  |  |  | None | comparators used twice |
