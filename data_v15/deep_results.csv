@@ -263,3 +263,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261208T033945-DKu9kykS,REJECT,3,1,RugCheck danger flags: Top 10 holders high ownership; only 16 wallets made the last 300 trades (a few wallets dominate); one wallet drives 46% of recent volume,holder concentration unreadable
 20261208T033945-FZqdw6oS,REJECT,1,1,already 64% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable
 20261208T033945-HsRpHQn6,REJECT,2,1,"mint authority NOT revoked (dev can print more supply); RugCheck danger flags: Mint Authority still enabled, Large Amount of LP Unlocked",holder concentration unreadable
+20261208T043943-2j5SaS7x,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261208T043943-7K52aYQW,REJECT,1,0,already 61% below its 48h peak (spike-then-bleed pattern),
+20261208T043943-A7bdiYdS,REJECT,3,1,mint authority NOT revoked (dev can print more supply); RugCheck danger flags: Mint Authority still enabled; one wallet drives 38% of recent volume,holder concentration unreadable
+20261208T043943-Ai66LHZG,WATCH,0,0,,
+20261208T043943-CM65K38b,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261208T043943-DKu9kykS,REJECT,3,1,RugCheck danger flags: Top 10 holders high ownership; only 38 wallets made the last 300 trades (a few wallets dominate); one wallet drives 40% of recent volume,holder concentration unreadable
+20261208T043943-FZqdw6oS,REJECT,1,1,already 67% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable
+20261208T043943-HsRpHQn6,REJECT,4,1,"mint authority NOT revoked (dev can print more supply); RugCheck danger flags: Mint Authority still enabled, Large Amount of LP Unlocked; one wallet drives 61% of recent volume; bot-like round-tripping wallets drive 77% of volume",holder concentration unreadable

@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 555 |
-| sightings | 34735 |
-| liquid sightings | 14406 |
-| first liquid sightings = unique tokens with an outcome row | 2693 |
-|   young | 1803 |
-|   mature | 799 |
+| eval-2 scans | 556 |
+| sightings | 34869 |
+| liquid sightings | 14500 |
+| first liquid sightings = unique tokens with an outcome row | 2695 |
+|   young | 1804 |
+|   mature | 800 |
 |   other | 91 |
 | young with a comparator (cap 2) | 287 |
-| young without a comparator | 1516 |
+| young without a comparator | 1517 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 172 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1393/1803, no_valid_entry 54/1803, pending 10/1803, unknown 256/1803, unreliable 90/1803
-- mature: labelled 738/799, pending 3/799, unknown 58/799
-- no valid entry: young 54/1803, mature 0/799
+- young: labelled 1396/1804, no_valid_entry 54/1804, pending 8/1804, unknown 256/1804, unreliable 90/1804
+- mature: labelled 738/800, pending 4/800, unknown 58/800
+- no valid entry: young 54/1804, mature 0/800
 
 ## Effect (after costs; unit = scan)
 
@@ -1941,11 +1941,12 @@
 | 20261208T023947 | NEUTRAL | GRINDOOR | 33205.98 | labelled | -65.93 |  |  |  | None | no eligible comparator |
 | 20261208T023947 | NEUTRAL | SATINU | 26850.12 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261208T023947 | NEUTRAL | daVinci | 15051.92 | pending | None |  |  |  | None | no eligible comparator |
-| 20261208T030946 | RED | Flokimas | 36563.18 | pending | None | SI-01 | 22627.89 | pending | None |  |
-| 20261208T030946 | RED | MEMELESS | 18105.04 | pending | None | SI-01 | 22627.89 | pending | None |  |
-| 20261208T030946 | RED | Jerkbot | 15670.27 | pending | None |  |  |  | None | comparators used twice |
+| 20261208T030946 | RED | Flokimas | 36563.18 | labelled | 37.25 | SI-01 | 22627.89 | pending | None |  |
+| 20261208T030946 | RED | MEMELESS | 18105.04 | labelled | -34.65 | SI-01 | 22627.89 | pending | None |  |
+| 20261208T030946 | RED | Jerkbot | 15670.27 | labelled | -35.98 |  |  |  | None | comparators used twice |
 | 20261208T033945 | NEUTRAL | Beichip | 72538.29 | pending | None | Pois | 117759.93 | pending | None |  |
 | 20261208T033945 | NEUTRAL | Fox | 29479.70 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T033945 | NEUTRAL | (.)(.) | 15624.94 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T040944 | RED | GRINDOOR | 49676.69 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T040944 | RED | CATE | 25289.48 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T043943 | NEUTRAL | GRINDOOR | 59402.33 | pending | None |  |  |  | None | no eligible comparator |
