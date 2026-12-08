@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 574 |
-| sightings | 37365 |
-| liquid sightings | 16259 |
-| first liquid sightings = unique tokens with an outcome row | 2723 |
-|   young | 1821 |
-|   mature | 811 |
+| eval-2 scans | 575 |
+| sightings | 37498 |
+| liquid sightings | 16357 |
+| first liquid sightings = unique tokens with an outcome row | 2728 |
+|   young | 1825 |
+|   mature | 812 |
 |   other | 91 |
-| young with a comparator (cap 2) | 288 |
-| young without a comparator | 1533 |
+| young with a comparator (cap 2) | 290 |
+| young without a comparator | 1535 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 106 |
+|   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 174 |
 | scans contributing a complete pair | 112 |
 
 ## 60m outcome status by group
 
-- young: labelled 1411/1821, no_valid_entry 55/1821, pending 2/1821, unknown 261/1821, unreliable 92/1821
-- mature: labelled 747/811, pending 5/811, unknown 59/811
-- no valid entry: young 55/1821, mature 0/811
+- young: labelled 1411/1825, no_valid_entry 55/1825, pending 6/1825, unknown 261/1825, unreliable 92/1825
+- mature: labelled 749/812, pending 4/812, unknown 59/812
+- no valid entry: young 55/1825, mature 0/812
 
 ## Effect (after costs; unit = scan)
 
@@ -141,6 +141,7 @@
 - 20261207T160500-ngwxpGYd: POPPY (20261207T160500), Lone (20261207T160500)
 - 20261207T203242-7K52aYQW: MIAOMIAO (20261207T203242), WORTH (20261207T203242)
 - 20261208T030946-F5eymT86: Flokimas (20261208T030946), MEMELESS (20261208T030946)
+- 20261208T140934-2nP9yKQN: ALM (20261208T140934), Blip (20261208T140934)
 
 ## Every pair
 
@@ -1967,3 +1968,7 @@
 | 20261208T120936 | NEUTRAL | MONKEYPOX | 16267.64 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261208T123935 | NEUTRAL | 100001 | 18051.05 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T130934 | NEUTRAL | MonkeyPox | 16888.16 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T140934 | NEUTRAL | ALM | 73813.00 | pending | None | PsyopAnime | 117587.58 | pending | None |  |
+| 20261208T140934 | NEUTRAL | Blip | 72386.72 | pending | None | PsyopAnime | 117587.58 | pending | None |  |
+| 20261208T140934 | NEUTRAL | Shitcoin | 16894.61 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T140934 | NEUTRAL | SPACEDOG | 15679.31 | pending | None |  |  |  | None | no eligible comparator |
