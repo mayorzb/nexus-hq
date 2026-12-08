@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 577 |
-| sightings | 37765 |
-| liquid sightings | 16550 |
-| first liquid sightings = unique tokens with an outcome row | 2735 |
+| eval-2 scans | 578 |
+| sightings | 37902 |
+| liquid sightings | 16648 |
+| first liquid sightings = unique tokens with an outcome row | 2736 |
 |   young | 1828 |
 |   mature | 816 |
-|   other | 91 |
+|   other | 92 |
 | young with a comparator (cap 2) | 290 |
 | young without a comparator | 1538 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 108 |
-| complete pairs (both 60m outcomes labelled) | 174 |
-| scans contributing a complete pair | 112 |
+|   pairs: young or mature outcome not yet usable | 107 |
+| complete pairs (both 60m outcomes labelled) | 175 |
+| scans contributing a complete pair | 113 |
 
 ## 60m outcome status by group
 
-- young: labelled 1412/1828, no_valid_entry 55/1828, pending 8/1828, unknown 261/1828, unreliable 92/1828
-- mature: labelled 752/816, pending 5/816, unknown 59/816
+- young: labelled 1415/1828, no_valid_entry 55/1828, pending 4/1828, unknown 262/1828, unreliable 92/1828
+- mature: labelled 753/816, pending 4/816, unknown 59/816
 - no valid entry: young 55/1828, mature 0/816
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -30.33 points, 95% interval (-40.26, -20.55); scans with young worse 80/112
-- Pairs with young worse: 128/174 (73.6%); pair mean -27.16, median -29.41
-- Big loss (<= -20%): young 126/174, mature 45/174
+- Scan-level mean difference (young - mature): -29.81 points, 95% interval (-39.35, -20.03); scans with young worse 80/113
+- Pairs with young worse: 128/175 (73.1%); pair mean -26.84, median -29.28
+- Big loss (<= -20%): young 126/175, mature 45/175
 
 ## Comparator reuse (cap 2)
 
@@ -1966,12 +1966,12 @@
 | 20261208T120936 | NEUTRAL | 梁杰财 | 26580.82 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261208T120936 | NEUTRAL | Monkeypox | 17967.36 | labelled | 36.69 |  |  |  | None | no eligible comparator |
 | 20261208T120936 | NEUTRAL | MONKEYPOX | 16267.64 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261208T123935 | NEUTRAL | 100001 | 18051.05 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T123935 | NEUTRAL | 100001 | 18051.05 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261208T130934 | NEUTRAL | MonkeyPox | 16888.16 | labelled | -35.02 |  |  |  | None | no eligible comparator |
-| 20261208T140934 | NEUTRAL | ALM | 73813.00 | pending | None | PsyopAnime | 117587.58 | pending | None |  |
-| 20261208T140934 | NEUTRAL | Blip | 72386.72 | pending | None | PsyopAnime | 117587.58 | pending | None |  |
-| 20261208T140934 | NEUTRAL | Shitcoin | 16894.61 | pending | None |  |  |  | None | no eligible comparator |
-| 20261208T140934 | NEUTRAL | SPACEDOG | 15679.31 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T140934 | NEUTRAL | ALM | 73813.00 | labelled | 26.62 | PsyopAnime | 117587.58 | labelled | -2.62 |  |
+| 20261208T140934 | NEUTRAL | Blip | 72386.72 | pending | None | PsyopAnime | 117587.58 | labelled | -2.62 |  |
+| 20261208T140934 | NEUTRAL | Shitcoin | 16894.61 | labelled | 36.62 |  |  |  | None | no eligible comparator |
+| 20261208T140934 | NEUTRAL | SPACEDOG | 15679.31 | labelled | -28.61 |  |  |  | None | no eligible comparator |
 | 20261208T143933 | NEUTRAL | Shitcoin | 16342.76 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T143933 | NEUTRAL | QFINE | 15056.10 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T150932 | NEUTRAL | BISONS | 15014.82 | pending | None |  |  |  | None | no eligible comparator |
