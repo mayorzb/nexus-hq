@@ -247,3 +247,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261208T020948-DKu9kykS,REJECT,4,1,RugCheck danger flags: Top 10 holders high ownership; only 36 wallets made the last 300 trades (a few wallets dominate); one wallet drives 50% of recent volume; bot-like round-tripping wallets drive 50% of volume,holder concentration unreadable
 20261208T020948-Dz9mQ9Nz,REJECT,2,1,only 43 wallets made the last 300 trades (a few wallets dominate); one wallet drives 43% of recent volume,holder concentration unreadable
 20261208T020948-FZqdw6oS,REJECT,1,1,already 61% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable
+20261208T023947-2j5SaS7x,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261208T023947-9BB6NFEc,REJECT,1,0,one wallet drives 56% of recent volume,
+20261208T023947-A7bdiYdS,REJECT,2,1,mint authority NOT revoked (dev can print more supply); RugCheck danger flags: Mint Authority still enabled,holder concentration unreadable
+20261208T023947-Ai66LHZG,WATCH,0,0,,
+20261208T023947-CM65K38b,WATCH,0,0,,
+20261208T023947-DKu9kykS,REJECT,4,1,RugCheck danger flags: Top 10 holders high ownership; only 28 wallets made the last 300 trades (a few wallets dominate); one wallet drives 51% of recent volume; bot-like round-tripping wallets drive 51% of volume,holder concentration unreadable
+20261208T023947-Dz9mQ9Nz,REJECT,3,1,only 33 wallets made the last 300 trades (a few wallets dominate); one wallet drives 46% of recent volume; bot-like round-tripping wallets drive 47% of volume,holder concentration unreadable
+20261208T023947-FZqdw6oS,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
