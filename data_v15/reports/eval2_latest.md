@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 562 |
-| sightings | 35708 |
-| liquid sightings | 15084 |
+| eval-2 scans | 563 |
+| sightings | 35846 |
+| liquid sightings | 15181 |
 | first liquid sightings = unique tokens with an outcome row | 2699 |
 |   young | 1808 |
 |   mature | 800 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1402/1808, no_valid_entry 54/1808, pending 4/1808, unknown 258/1808, unreliable 90/1808
+- young: labelled 1402/1808, no_valid_entry 54/1808, pending 3/1808, unknown 259/1808, unreliable 90/1808
 - mature: labelled 741/800, pending 1/800, unknown 58/800
 - no valid entry: young 54/1808, mature 0/800
 
@@ -1940,7 +1940,7 @@
 | 20261208T020948 | NEUTRAL | ballhog | 28690.73 | labelled | -30.26 |  |  |  | None | no eligible comparator |
 | 20261208T023947 | NEUTRAL | GRINDOOR | 33205.98 | labelled | -65.93 |  |  |  | None | no eligible comparator |
 | 20261208T023947 | NEUTRAL | SATINU | 26850.12 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261208T023947 | NEUTRAL | daVinci | 15051.92 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T023947 | NEUTRAL | daVinci | 15051.92 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261208T030946 | RED | Flokimas | 36563.18 | labelled | 37.25 | SI-01 | 22627.89 | pending | None |  |
 | 20261208T030946 | RED | MEMELESS | 18105.04 | labelled | -34.65 | SI-01 | 22627.89 | pending | None |  |
 | 20261208T030946 | RED | Jerkbot | 15670.27 | labelled | -35.98 |  |  |  | None | comparators used twice |
