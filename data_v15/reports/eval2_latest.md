@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 549 |
-| sightings | 33944 |
-| liquid sightings | 13841 |
-| first liquid sightings = unique tokens with an outcome row | 2669 |
-|   young | 1788 |
-|   mature | 790 |
+| eval-2 scans | 550 |
+| sightings | 34080 |
+| liquid sightings | 13933 |
+| first liquid sightings = unique tokens with an outcome row | 2674 |
+|   young | 1791 |
+|   mature | 792 |
 |   other | 91 |
 | young with a comparator (cap 2) | 284 |
-| young without a comparator | 1504 |
+| young without a comparator | 1507 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 104 |
 | complete pairs (both 60m outcomes labelled) | 172 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1383/1788, no_valid_entry 54/1788, pending 7/1788, unknown 254/1788, unreliable 90/1788
-- mature: labelled 727/790, pending 5/790, unknown 58/790
-- no valid entry: young 54/1788, mature 0/790
+- young: labelled 1385/1791, no_valid_entry 54/1791, pending 7/1791, unknown 255/1791, unreliable 90/1791
+- mature: labelled 728/792, pending 6/792, unknown 58/792
+- no valid entry: young 54/1791, mature 0/792
 
 ## Effect (after costs; unit = scan)
 
@@ -1912,7 +1912,7 @@
 | 20261207T193931 | NEUTRAL | BTC | 17272.98 | labelled | -38.32 |  |  |  | None | no eligible comparator |
 | 20261207T203242 | NEUTRAL | MIAOMIAO | 20552.53 | labelled | -29.34 | PQC | 34957.38 | labelled | -3.5 |  |
 | 20261207T203242 | NEUTRAL | WORTH | 20232.42 | labelled | 36.82 | PQC | 34957.38 | labelled | -3.5 |  |
-| 20261207T203242 | NEUTRAL | Capi | 15524.98 | pending | None |  |  |  | None | no eligible comparator |
+| 20261207T203242 | NEUTRAL | Capi | 15524.98 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261207T210241 | NEUTRAL | MIAOMIAO | 64419.57 | labelled | 23.5 |  |  |  | None | no eligible comparator |
 | 20261207T210241 | NEUTRAL | MINT | 22996.25 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261207T210241 | NEUTRAL | Pikku | 15773.46 | labelled | -28.56 |  |  |  | None | no eligible comparator |
@@ -1927,9 +1927,12 @@
 | 20261207T233953 | NEUTRAL | Washington | 21677.29 | labelled | 36.88 |  |  |  | None | no eligible comparator |
 | 20261207T233953 | NEUTRAL | PJ.2.1 | 19260.07 | labelled | 36.77 |  |  |  | None | no eligible comparator |
 | 20261207T233953 | NEUTRAL | washington | 17753.69 | labelled | -29.88 |  |  |  | None | no eligible comparator |
-| 20261208T000952 | NEUTRAL | ZOGE | 29204.19 | pending | None |  |  |  | None | no eligible comparator |
-| 20261208T000952 | NEUTRAL | QC | 25829.76 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T000952 | NEUTRAL | ZOGE | 29204.19 | labelled | -29.54 |  |  |  | None | no eligible comparator |
+| 20261208T000952 | NEUTRAL | QC | 25829.76 | labelled | 37.03 |  |  |  | None | no eligible comparator |
 | 20261208T003951 | NEUTRAL | SANTAPEPE | 19292.89 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T010950 | NEUTRAL | Squirrel | 29968.60 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T010950 | NEUTRAL |  treeusk | 26099.96 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T010950 | NEUTRAL | Washington | 15355.28 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T013949 | NEUTRAL | BitJesus | 38047.88 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T013949 | NEUTRAL | GT$$$$$AA | 22108.87 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T013949 | NEUTRAL | XStrategy | 21726.22 | pending | None |  |  |  | None | no eligible comparator |
