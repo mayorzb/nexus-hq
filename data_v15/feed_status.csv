@@ -27,3 +27,6 @@ scan_id,feed,status,n_mints,n_added,detail
 20261208T023947,jup_toporganic,ok,100,51,
 20261208T030946,jup_toptraded,ok,100,85,
 20261208T030946,jup_toporganic,ok,100,46,
+20261208T033945,jup_toptraded,ok,100,83,
+20261208T033945,jup_toporganic,ok,100,46,
+20261208T033945,jup_resolve,error,30,0,TimeoutError: The read operation timed out

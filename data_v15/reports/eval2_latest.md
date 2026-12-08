@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 553 |
-| sightings | 34483 |
-| liquid sightings | 14222 |
-| first liquid sightings = unique tokens with an outcome row | 2686 |
-|   young | 1798 |
-|   mature | 797 |
+| eval-2 scans | 554 |
+| sightings | 34600 |
+| liquid sightings | 14308 |
+| first liquid sightings = unique tokens with an outcome row | 2691 |
+|   young | 1801 |
+|   mature | 799 |
 |   other | 91 |
-| young with a comparator (cap 2) | 286 |
-| young without a comparator | 1512 |
+| young with a comparator (cap 2) | 287 |
+| young without a comparator | 1514 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 106 |
+|   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 172 |
 | scans contributing a complete pair | 110 |
 
 ## 60m outcome status by group
 
-- young: labelled 1390/1798, no_valid_entry 54/1798, pending 9/1798, unknown 255/1798, unreliable 90/1798
-- mature: labelled 734/797, pending 5/797, unknown 58/797
-- no valid entry: young 54/1798, mature 0/797
+- young: labelled 1391/1801, no_valid_entry 54/1801, pending 10/1801, unknown 256/1801, unreliable 90/1801
+- mature: labelled 736/799, pending 5/799, unknown 58/799
+- no valid entry: young 54/1801, mature 0/799
 
 ## Effect (after costs; unit = scan)
 
@@ -1936,11 +1936,14 @@
 | 20261208T010950 | NEUTRAL | Washington | 15355.28 | labelled | -29.31 |  |  |  | None | no eligible comparator |
 | 20261208T013949 | NEUTRAL | BitJesus | 38047.88 | labelled | -35.31 |  |  |  | None | no eligible comparator |
 | 20261208T013949 | NEUTRAL | GT$$$$$AA | 22108.87 | pending | None |  |  |  | None | no eligible comparator |
-| 20261208T013949 | NEUTRAL | XStrategy | 21726.22 | pending | None |  |  |  | None | no eligible comparator |
-| 20261208T020948 | NEUTRAL | ballhog | 28690.73 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T013949 | NEUTRAL | XStrategy | 21726.22 | unknown | None |  |  |  | None | no eligible comparator |
+| 20261208T020948 | NEUTRAL | ballhog | 28690.73 | labelled | -30.26 |  |  |  | None | no eligible comparator |
 | 20261208T023947 | NEUTRAL | GRINDOOR | 33205.98 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T023947 | NEUTRAL | SATINU | 26850.12 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T023947 | NEUTRAL | daVinci | 15051.92 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T030946 | RED | Flokimas | 36563.18 | pending | None | SI-01 | 22627.89 | pending | None |  |
 | 20261208T030946 | RED | MEMELESS | 18105.04 | pending | None | SI-01 | 22627.89 | pending | None |  |
 | 20261208T030946 | RED | Jerkbot | 15670.27 | pending | None |  |  |  | None | comparators used twice |
+| 20261208T033945 | NEUTRAL | Beichip | 72538.29 | pending | None | Pois | 117759.93 | pending | None |  |
+| 20261208T033945 | NEUTRAL | Fox | 29479.70 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T033945 | NEUTRAL | (.)(.) | 15624.94 | pending | None |  |  |  | None | no eligible comparator |
