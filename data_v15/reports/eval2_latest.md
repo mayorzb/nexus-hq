@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 572 |
-| sightings | 37096 |
-| liquid sightings | 16068 |
-| first liquid sightings = unique tokens with an outcome row | 2719 |
-|   young | 1820 |
-|   mature | 808 |
+| eval-2 scans | 573 |
+| sightings | 37237 |
+| liquid sightings | 16169 |
+| first liquid sightings = unique tokens with an outcome row | 2722 |
+|   young | 1821 |
+|   mature | 810 |
 |   other | 91 |
 | young with a comparator (cap 2) | 288 |
-| young without a comparator | 1532 |
+| young without a comparator | 1533 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 107 |
-| complete pairs (both 60m outcomes labelled) | 173 |
-| scans contributing a complete pair | 111 |
+|   pairs: young or mature outcome not yet usable | 106 |
+| complete pairs (both 60m outcomes labelled) | 174 |
+| scans contributing a complete pair | 112 |
 
 ## 60m outcome status by group
 
-- young: labelled 1408/1820, no_valid_entry 55/1820, pending 7/1820, unknown 260/1820, unreliable 90/1820
-- mature: labelled 743/808, pending 6/808, unknown 59/808
-- no valid entry: young 55/1820, mature 0/808
+- young: labelled 1410/1821, no_valid_entry 55/1821, pending 5/1821, unknown 261/1821, unreliable 90/1821
+- mature: labelled 745/810, pending 6/810, unknown 59/810
+- no valid entry: young 55/1821, mature 0/810
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -29.77 points, 95% interval (-39.53, -20.0); scans with young worse 79/111
-- Pairs with young worse: 127/173 (73.4%); pair mean -26.79, median -29.28
-- Big loss (<= -20%): young 125/173, mature 45/173
+- Scan-level mean difference (young - mature): -30.33 points, 95% interval (-40.26, -20.55); scans with young worse 80/112
+- Pairs with young worse: 128/174 (73.6%); pair mean -27.16, median -29.41
+- Big loss (<= -20%): young 126/174, mature 45/174
 
 ## Comparator reuse (cap 2)
 
@@ -1958,11 +1958,12 @@
 | 20261208T090939 | RED | Santa hat | 25760.42 | labelled | 37.03 |  |  |  | None | no eligible comparator |
 | 20261208T090939 | RED | PFP | 21069.71 | labelled | -31.22 |  |  |  | None | no eligible comparator |
 | 20261208T090939 | RED | WAJ | 16556.61 | labelled | -28.49 |  |  |  | None | no eligible comparator |
-| 20261208T110936 | NEUTRAL | GTARADIO | 81388.17 | pending | None | PsyopAnime | 124543.09 | labelled | -7.41 |  |
+| 20261208T110936 | NEUTRAL | GTARADIO | 81388.17 | labelled | -100.0 | PsyopAnime | 124543.09 | labelled | -7.41 |  |
 | 20261208T110936 | NEUTRAL | URANUS | 33506.24 | labelled | -30.92 |  |  |  | None | no eligible comparator |
-| 20261208T110936 | NEUTRAL | WEIRDCAT | 15449.07 | pending | None |  |  |  | None | no eligible comparator |
-| 20261208T113936 | NEUTRAL | FMUSK | 20327.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T110936 | NEUTRAL | WEIRDCAT | 15449.07 | unknown | None |  |  |  | None | no eligible comparator |
+| 20261208T113936 | NEUTRAL | FMUSK | 20327.40 | labelled | 36.82 |  |  |  | None | no eligible comparator |
 | 20261208T120936 | NEUTRAL | 梁杰财 | 26580.82 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T120936 | NEUTRAL | Monkeypox | 17967.36 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T120936 | NEUTRAL | MONKEYPOX | 16267.64 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T123935 | NEUTRAL | 100001 | 18051.05 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T130934 | NEUTRAL | MonkeyPox | 16888.16 | pending | None |  |  |  | None | no eligible comparator |
