@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 571 |
-| sightings | 36956 |
-| liquid sightings | 15968 |
-| first liquid sightings = unique tokens with an outcome row | 2716 |
-|   young | 1819 |
-|   mature | 806 |
+| eval-2 scans | 572 |
+| sightings | 37096 |
+| liquid sightings | 16068 |
+| first liquid sightings = unique tokens with an outcome row | 2719 |
+|   young | 1820 |
+|   mature | 808 |
 |   other | 91 |
 | young with a comparator (cap 2) | 288 |
-| young without a comparator | 1531 |
+| young without a comparator | 1532 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 173 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1407/1819, no_valid_entry 55/1819, pending 7/1819, unknown 260/1819, unreliable 90/1819
-- mature: labelled 741/806, pending 6/806, unknown 59/806
-- no valid entry: young 55/1819, mature 0/806
+- young: labelled 1408/1820, no_valid_entry 55/1820, pending 7/1820, unknown 260/1820, unreliable 90/1820
+- mature: labelled 743/808, pending 6/808, unknown 59/808
+- no valid entry: young 55/1820, mature 0/808
 
 ## Effect (after costs; unit = scan)
 
@@ -1958,10 +1958,11 @@
 | 20261208T090939 | RED | Santa hat | 25760.42 | labelled | 37.03 |  |  |  | None | no eligible comparator |
 | 20261208T090939 | RED | PFP | 21069.71 | labelled | -31.22 |  |  |  | None | no eligible comparator |
 | 20261208T090939 | RED | WAJ | 16556.61 | labelled | -28.49 |  |  |  | None | no eligible comparator |
-| 20261208T110936 | NEUTRAL | GTARADIO | 81388.17 | pending | None | PsyopAnime | 124543.09 | pending | None |  |
-| 20261208T110936 | NEUTRAL | URANUS | 33506.24 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T110936 | NEUTRAL | GTARADIO | 81388.17 | pending | None | PsyopAnime | 124543.09 | labelled | -7.41 |  |
+| 20261208T110936 | NEUTRAL | URANUS | 33506.24 | labelled | -30.92 |  |  |  | None | no eligible comparator |
 | 20261208T110936 | NEUTRAL | WEIRDCAT | 15449.07 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T113936 | NEUTRAL | FMUSK | 20327.40 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T120936 | NEUTRAL | 梁杰财 | 26580.82 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T120936 | NEUTRAL | Monkeypox | 17967.36 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T120936 | NEUTRAL | MONKEYPOX | 16267.64 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T123935 | NEUTRAL | 100001 | 18051.05 | pending | None |  |  |  | None | no eligible comparator |
