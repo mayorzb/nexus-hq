@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 563 |
-| sightings | 35846 |
-| liquid sightings | 15181 |
-| first liquid sightings = unique tokens with an outcome row | 2699 |
-|   young | 1808 |
+| eval-2 scans | 564 |
+| sightings | 35983 |
+| liquid sightings | 15277 |
+| first liquid sightings = unique tokens with an outcome row | 2700 |
+|   young | 1809 |
 |   mature | 800 |
 |   other | 91 |
 | young with a comparator (cap 2) | 287 |
-| young without a comparator | 1521 |
+| young without a comparator | 1522 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 106 |
 | complete pairs (both 60m outcomes labelled) | 173 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1402/1808, no_valid_entry 54/1808, pending 3/1808, unknown 259/1808, unreliable 90/1808
-- mature: labelled 741/800, pending 1/800, unknown 58/800
-- no valid entry: young 54/1808, mature 0/800
+- young: labelled 1403/1809, no_valid_entry 54/1809, pending 3/1809, unknown 259/1809, unreliable 90/1809
+- mature: labelled 741/800, unknown 59/800
+- no valid entry: young 54/1809, mature 0/800
 
 ## Effect (after costs; unit = scan)
 
@@ -1941,8 +1941,8 @@
 | 20261208T023947 | NEUTRAL | GRINDOOR | 33205.98 | labelled | -65.93 |  |  |  | None | no eligible comparator |
 | 20261208T023947 | NEUTRAL | SATINU | 26850.12 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261208T023947 | NEUTRAL | daVinci | 15051.92 | unknown | None |  |  |  | None | no eligible comparator |
-| 20261208T030946 | RED | Flokimas | 36563.18 | labelled | 37.25 | SI-01 | 22627.89 | pending | None |  |
-| 20261208T030946 | RED | MEMELESS | 18105.04 | labelled | -34.65 | SI-01 | 22627.89 | pending | None |  |
+| 20261208T030946 | RED | Flokimas | 36563.18 | labelled | 37.25 | SI-01 | 22627.89 | unknown | None |  |
+| 20261208T030946 | RED | MEMELESS | 18105.04 | labelled | -34.65 | SI-01 | 22627.89 | unknown | None |  |
 | 20261208T030946 | RED | Jerkbot | 15670.27 | labelled | -35.98 |  |  |  | None | comparators used twice |
 | 20261208T033945 | NEUTRAL | Beichip | 72538.29 | labelled | -100.0 | Pois | 117759.93 | labelled | -1.02 |  |
 | 20261208T033945 | NEUTRAL | Fox | 29479.70 | pending | None |  |  |  | None | no eligible comparator |
@@ -1952,5 +1952,6 @@
 | 20261208T043943 | NEUTRAL | GRINDOOR | 59402.33 | labelled | -39.57 |  |  |  | None | no eligible comparator |
 | 20261208T053943 | RED | MIM | 34352.61 | labelled | 37.22 |  |  |  | None | no eligible comparator |
 | 20261208T060942 | RED | USAID | 78663.42 | labelled | 37.55 |  |  |  | None | no eligible comparator |
-| 20261208T070941 | RED | Even | 26833.52 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T070941 | RED | Even | 26833.52 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261208T073941 | RED | Manish | 75047.31 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T083940 | RED | S | 16459.52 | pending | None |  |  |  | None | no eligible comparator |
