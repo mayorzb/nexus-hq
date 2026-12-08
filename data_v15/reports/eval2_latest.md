@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 570 |
-| sightings | 36816 |
-| liquid sightings | 15866 |
-| first liquid sightings = unique tokens with an outcome row | 2711 |
-|   young | 1816 |
-|   mature | 804 |
+| eval-2 scans | 571 |
+| sightings | 36956 |
+| liquid sightings | 15968 |
+| first liquid sightings = unique tokens with an outcome row | 2716 |
+|   young | 1819 |
+|   mature | 806 |
 |   other | 91 |
 | young with a comparator (cap 2) | 288 |
-| young without a comparator | 1528 |
+| young without a comparator | 1531 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 173 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1407/1816, no_valid_entry 55/1816, pending 4/1816, unknown 260/1816, unreliable 90/1816
-- mature: labelled 741/804, pending 4/804, unknown 59/804
-- no valid entry: young 55/1816, mature 0/804
+- young: labelled 1407/1819, no_valid_entry 55/1819, pending 7/1819, unknown 260/1819, unreliable 90/1819
+- mature: labelled 741/806, pending 6/806, unknown 59/806
+- no valid entry: young 55/1819, mature 0/806
 
 ## Effect (after costs; unit = scan)
 
@@ -1962,3 +1962,6 @@
 | 20261208T110936 | NEUTRAL | URANUS | 33506.24 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T110936 | NEUTRAL | WEIRDCAT | 15449.07 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T113936 | NEUTRAL | FMUSK | 20327.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T120936 | NEUTRAL | 梁杰财 | 26580.82 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T120936 | NEUTRAL | Monkeypox | 17967.36 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T120936 | NEUTRAL | MONKEYPOX | 16267.64 | pending | None |  |  |  | None | no eligible comparator |
