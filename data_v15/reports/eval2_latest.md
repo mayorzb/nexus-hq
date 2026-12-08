@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 550 |
-| sightings | 34080 |
-| liquid sightings | 13933 |
-| first liquid sightings = unique tokens with an outcome row | 2674 |
-|   young | 1791 |
-|   mature | 792 |
+| eval-2 scans | 551 |
+| sightings | 34213 |
+| liquid sightings | 14024 |
+| first liquid sightings = unique tokens with an outcome row | 2677 |
+|   young | 1792 |
+|   mature | 794 |
 |   other | 91 |
 | young with a comparator (cap 2) | 284 |
-| young without a comparator | 1507 |
+| young without a comparator | 1508 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 104 |
 | complete pairs (both 60m outcomes labelled) | 172 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1385/1791, no_valid_entry 54/1791, pending 7/1791, unknown 255/1791, unreliable 90/1791
-- mature: labelled 728/792, pending 6/792, unknown 58/792
-- no valid entry: young 54/1791, mature 0/792
+- young: labelled 1386/1792, no_valid_entry 54/1792, pending 7/1792, unknown 255/1792, unreliable 90/1792
+- mature: labelled 729/794, pending 7/794, unknown 58/794
+- no valid entry: young 54/1792, mature 0/794
 
 ## Effect (after costs; unit = scan)
 
@@ -1929,10 +1929,11 @@
 | 20261207T233953 | NEUTRAL | washington | 17753.69 | labelled | -29.88 |  |  |  | None | no eligible comparator |
 | 20261208T000952 | NEUTRAL | ZOGE | 29204.19 | labelled | -29.54 |  |  |  | None | no eligible comparator |
 | 20261208T000952 | NEUTRAL | QC | 25829.76 | labelled | 37.03 |  |  |  | None | no eligible comparator |
-| 20261208T003951 | NEUTRAL | SANTAPEPE | 19292.89 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T003951 | NEUTRAL | SANTAPEPE | 19292.89 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261208T010950 | NEUTRAL | Squirrel | 29968.60 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T010950 | NEUTRAL |  treeusk | 26099.96 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T010950 | NEUTRAL | Washington | 15355.28 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T013949 | NEUTRAL | BitJesus | 38047.88 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T013949 | NEUTRAL | GT$$$$$AA | 22108.87 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T013949 | NEUTRAL | XStrategy | 21726.22 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T020948 | NEUTRAL | ballhog | 28690.73 | pending | None |  |  |  | None | no eligible comparator |
