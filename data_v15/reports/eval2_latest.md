@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 567 |
-| sightings | 36399 |
-| liquid sightings | 15572 |
+| eval-2 scans | 568 |
+| sightings | 36536 |
+| liquid sightings | 15668 |
 | first liquid sightings = unique tokens with an outcome row | 2703 |
 |   young | 1812 |
 |   mature | 800 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1404/1812, no_valid_entry 55/1812, pending 3/1812, unknown 260/1812, unreliable 90/1812
+- young: labelled 1407/1812, no_valid_entry 55/1812, unknown 260/1812, unreliable 90/1812
 - mature: labelled 741/800, unknown 59/800
 - no valid entry: young 55/1812, mature 0/800
 
@@ -1955,6 +1955,6 @@
 | 20261208T070941 | RED | Even | 26833.52 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261208T073941 | RED | Manish | 75047.31 | labelled | 37.53 |  |  |  | None | no eligible comparator |
 | 20261208T083940 | RED | S | 16459.52 | no_valid_entry | None |  |  |  | None | no eligible comparator |
-| 20261208T090939 | RED | Santa hat | 25760.42 | pending | None |  |  |  | None | no eligible comparator |
-| 20261208T090939 | RED | PFP | 21069.71 | pending | None |  |  |  | None | no eligible comparator |
-| 20261208T090939 | RED | WAJ | 16556.61 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T090939 | RED | Santa hat | 25760.42 | labelled | 37.03 |  |  |  | None | no eligible comparator |
+| 20261208T090939 | RED | PFP | 21069.71 | labelled | -31.22 |  |  |  | None | no eligible comparator |
+| 20261208T090939 | RED | WAJ | 16556.61 | labelled | -28.49 |  |  |  | None | no eligible comparator |
