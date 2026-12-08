@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 556 |
-| sightings | 34869 |
-| liquid sightings | 14500 |
+| eval-2 scans | 557 |
+| sightings | 35011 |
+| liquid sightings | 14599 |
 | first liquid sightings = unique tokens with an outcome row | 2695 |
 |   young | 1804 |
 |   mature | 800 |
@@ -16,21 +16,21 @@
 | young with a comparator (cap 2) | 287 |
 | young without a comparator | 1517 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 107 |
-| complete pairs (both 60m outcomes labelled) | 172 |
-| scans contributing a complete pair | 110 |
+|   pairs: young or mature outcome not yet usable | 106 |
+| complete pairs (both 60m outcomes labelled) | 173 |
+| scans contributing a complete pair | 111 |
 
 ## 60m outcome status by group
 
-- young: labelled 1396/1804, no_valid_entry 54/1804, pending 8/1804, unknown 256/1804, unreliable 90/1804
-- mature: labelled 738/800, pending 4/800, unknown 58/800
+- young: labelled 1397/1804, no_valid_entry 54/1804, pending 7/1804, unknown 256/1804, unreliable 90/1804
+- mature: labelled 740/800, pending 2/800, unknown 58/800
 - no valid entry: young 54/1804, mature 0/800
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -29.14 points, 95% interval (-39.13, -19.13); scans with young worse 78/110
-- Pairs with young worse: 126/172 (73.3%); pair mean -26.37, median -28.47
-- Big loss (<= -20%): young 124/172, mature 45/172
+- Scan-level mean difference (young - mature): -29.77 points, 95% interval (-39.53, -20.0); scans with young worse 79/111
+- Pairs with young worse: 127/173 (73.4%); pair mean -26.79, median -29.28
+- Big loss (<= -20%): young 125/173, mature 45/173
 
 ## Comparator reuse (cap 2)
 
@@ -1944,7 +1944,7 @@
 | 20261208T030946 | RED | Flokimas | 36563.18 | labelled | 37.25 | SI-01 | 22627.89 | pending | None |  |
 | 20261208T030946 | RED | MEMELESS | 18105.04 | labelled | -34.65 | SI-01 | 22627.89 | pending | None |  |
 | 20261208T030946 | RED | Jerkbot | 15670.27 | labelled | -35.98 |  |  |  | None | comparators used twice |
-| 20261208T033945 | NEUTRAL | Beichip | 72538.29 | pending | None | Pois | 117759.93 | pending | None |  |
+| 20261208T033945 | NEUTRAL | Beichip | 72538.29 | labelled | -100.0 | Pois | 117759.93 | labelled | -1.02 |  |
 | 20261208T033945 | NEUTRAL | Fox | 29479.70 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T033945 | NEUTRAL | (.)(.) | 15624.94 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T040944 | RED | GRINDOOR | 49676.69 | pending | None |  |  |  | None | no eligible comparator |

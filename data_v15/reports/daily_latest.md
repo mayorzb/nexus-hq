@@ -1,20 +1,20 @@
-DAILY HEALTH 2026-12-08 04:48 UTC (review-1.4) - overall: ALERT
+DAILY HEALTH 2026-12-08 05:14 UTC (review-1.4) - overall: ALERT
 
 | Check | Value | Status |
 | --- | --- | --- |
-| Scan coverage (hours with a scan, last 24h) | 20/24 (83%) | WARN |
+| Scan coverage (hours with a scan, last 24h) | 21/24 (88%) | WARN |
 | Longest gap between scans | 3375 min | ALERT |
 | Shortest gap between scans (last 24h) | 30 min (at 09:45 UTC) | ALERT |
-| Scans tagged with a data-only or missing code commit | 0 of 36 | OK |
-| Scans with errors | 2 of 36 | WARN |
+| Scans tagged with a data-only or missing code commit | 0 of 37 | OK |
+| Scans with errors | 2 of 37 | WARN |
 | Tokens seen / liquid (median per scan) | 61 / 27 | OK |
 | Deep-checked coins left UNVERIFIED | 53 of 272 (19%) | OK |
-| Safety canary (deep checks run when no coin reached them) | 4 checked, 0 unverified, 0 on-chain errors | OK |
+| Safety canary (deep checks run when no coin reached them) | 6 checked, 0 unverified, 0 on-chain errors | OK |
 | Gate-passers skipped by check budget | 1411 of 1684 | WARN |
 | Paper candidates (last 24h) | 54 | INFO |
-| Labels finished / unknown or unreliable (last 24h) | 759 / 103 | ALERT |
+| Labels finished / unknown or unreliable (last 24h) | 772 / 105 | ALERT |
 | Labels overdue (> 6h past due) | 0 | OK |
-| Rules versions in use | 1.5.3-e42f07 (36) | OK |
+| Rules versions in use | 1.5.3-e42f07 (37) | OK |
 
 Errors seen: feed errors: jup_resolve; pool reserves lookup failed: TimeoutError: The read operation timed out
 
