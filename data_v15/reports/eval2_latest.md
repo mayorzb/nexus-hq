@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 557 |
-| sightings | 35011 |
-| liquid sightings | 14599 |
-| first liquid sightings = unique tokens with an outcome row | 2695 |
-|   young | 1804 |
+| eval-2 scans | 558 |
+| sightings | 35148 |
+| liquid sightings | 14692 |
+| first liquid sightings = unique tokens with an outcome row | 2696 |
+|   young | 1805 |
 |   mature | 800 |
 |   other | 91 |
 | young with a comparator (cap 2) | 287 |
-| young without a comparator | 1517 |
+| young without a comparator | 1518 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 106 |
 | complete pairs (both 60m outcomes labelled) | 173 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1397/1804, no_valid_entry 54/1804, pending 7/1804, unknown 256/1804, unreliable 90/1804
+- young: labelled 1399/1805, no_valid_entry 54/1805, pending 5/1805, unknown 257/1805, unreliable 90/1805
 - mature: labelled 740/800, pending 2/800, unknown 58/800
-- no valid entry: young 54/1804, mature 0/800
+- no valid entry: young 54/1805, mature 0/800
 
 ## Effect (after costs; unit = scan)
 
@@ -1946,7 +1946,8 @@
 | 20261208T030946 | RED | Jerkbot | 15670.27 | labelled | -35.98 |  |  |  | None | comparators used twice |
 | 20261208T033945 | NEUTRAL | Beichip | 72538.29 | labelled | -100.0 | Pois | 117759.93 | labelled | -1.02 |  |
 | 20261208T033945 | NEUTRAL | Fox | 29479.70 | pending | None |  |  |  | None | no eligible comparator |
-| 20261208T033945 | NEUTRAL | (.)(.) | 15624.94 | pending | None |  |  |  | None | no eligible comparator |
-| 20261208T040944 | RED | GRINDOOR | 49676.69 | pending | None |  |  |  | None | no eligible comparator |
-| 20261208T040944 | RED | CATE | 25289.48 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T033945 | NEUTRAL | (.)(.) | 15624.94 | unknown | None |  |  |  | None | no eligible comparator |
+| 20261208T040944 | RED | GRINDOOR | 49676.69 | labelled | -64.68 |  |  |  | None | no eligible comparator |
+| 20261208T040944 | RED | CATE | 25289.48 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261208T043943 | NEUTRAL | GRINDOOR | 59402.33 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T053943 | RED | MIM | 34352.61 | pending | None |  |  |  | None | no eligible comparator |
