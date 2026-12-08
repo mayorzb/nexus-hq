@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 575 |
-| sightings | 37498 |
-| liquid sightings | 16357 |
-| first liquid sightings = unique tokens with an outcome row | 2728 |
-|   young | 1825 |
-|   mature | 812 |
+| eval-2 scans | 576 |
+| sightings | 37631 |
+| liquid sightings | 16452 |
+| first liquid sightings = unique tokens with an outcome row | 2732 |
+|   young | 1827 |
+|   mature | 814 |
 |   other | 91 |
 | young with a comparator (cap 2) | 290 |
-| young without a comparator | 1535 |
+| young without a comparator | 1537 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 174 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1411/1825, no_valid_entry 55/1825, pending 6/1825, unknown 261/1825, unreliable 92/1825
-- mature: labelled 749/812, pending 4/812, unknown 59/812
-- no valid entry: young 55/1825, mature 0/812
+- young: labelled 1412/1827, no_valid_entry 55/1827, pending 7/1827, unknown 261/1827, unreliable 92/1827
+- mature: labelled 751/814, pending 4/814, unknown 59/814
+- no valid entry: young 55/1827, mature 0/814
 
 ## Effect (after costs; unit = scan)
 
@@ -1967,8 +1967,10 @@
 | 20261208T120936 | NEUTRAL | Monkeypox | 17967.36 | labelled | 36.69 |  |  |  | None | no eligible comparator |
 | 20261208T120936 | NEUTRAL | MONKEYPOX | 16267.64 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261208T123935 | NEUTRAL | 100001 | 18051.05 | pending | None |  |  |  | None | no eligible comparator |
-| 20261208T130934 | NEUTRAL | MonkeyPox | 16888.16 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T130934 | NEUTRAL | MonkeyPox | 16888.16 | labelled | -35.02 |  |  |  | None | no eligible comparator |
 | 20261208T140934 | NEUTRAL | ALM | 73813.00 | pending | None | PsyopAnime | 117587.58 | pending | None |  |
 | 20261208T140934 | NEUTRAL | Blip | 72386.72 | pending | None | PsyopAnime | 117587.58 | pending | None |  |
 | 20261208T140934 | NEUTRAL | Shitcoin | 16894.61 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T140934 | NEUTRAL | SPACEDOG | 15679.31 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T143933 | NEUTRAL | Shitcoin | 16342.76 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T143933 | NEUTRAL | QFINE | 15056.10 | pending | None |  |  |  | None | no eligible comparator |
