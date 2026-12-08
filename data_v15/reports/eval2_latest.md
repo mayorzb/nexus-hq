@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 576 |
-| sightings | 37631 |
-| liquid sightings | 16452 |
-| first liquid sightings = unique tokens with an outcome row | 2732 |
-|   young | 1827 |
-|   mature | 814 |
+| eval-2 scans | 577 |
+| sightings | 37765 |
+| liquid sightings | 16550 |
+| first liquid sightings = unique tokens with an outcome row | 2735 |
+|   young | 1828 |
+|   mature | 816 |
 |   other | 91 |
 | young with a comparator (cap 2) | 290 |
-| young without a comparator | 1537 |
+| young without a comparator | 1538 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 174 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1412/1827, no_valid_entry 55/1827, pending 7/1827, unknown 261/1827, unreliable 92/1827
-- mature: labelled 751/814, pending 4/814, unknown 59/814
-- no valid entry: young 55/1827, mature 0/814
+- young: labelled 1412/1828, no_valid_entry 55/1828, pending 8/1828, unknown 261/1828, unreliable 92/1828
+- mature: labelled 752/816, pending 5/816, unknown 59/816
+- no valid entry: young 55/1828, mature 0/816
 
 ## Effect (after costs; unit = scan)
 
@@ -1974,3 +1974,4 @@
 | 20261208T140934 | NEUTRAL | SPACEDOG | 15679.31 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T143933 | NEUTRAL | Shitcoin | 16342.76 | pending | None |  |  |  | None | no eligible comparator |
 | 20261208T143933 | NEUTRAL | QFINE | 15056.10 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T150932 | NEUTRAL | BISONS | 15014.82 | pending | None |  |  |  | None | no eligible comparator |
