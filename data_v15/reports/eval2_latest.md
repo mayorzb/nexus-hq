@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 593 |
-| sightings | 39957 |
-| liquid sightings | 18113 |
-| first liquid sightings = unique tokens with an outcome row | 2776 |
-|   young | 1851 |
-|   mature | 833 |
+| eval-2 scans | 594 |
+| sightings | 40095 |
+| liquid sightings | 18209 |
+| first liquid sightings = unique tokens with an outcome row | 2779 |
+|   young | 1853 |
+|   mature | 834 |
 |   other | 92 |
 | young with a comparator (cap 2) | 292 |
-| young without a comparator | 1559 |
+| young without a comparator | 1561 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 106 |
 | complete pairs (both 60m outcomes labelled) | 178 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1433/1851, no_valid_entry 55/1851, pending 6/1851, unknown 262/1851, unreliable 95/1851
-- mature: labelled 770/833, pending 2/833, unknown 61/833
-- no valid entry: young 55/1851, mature 0/833
+- young: labelled 1435/1853, no_valid_entry 55/1853, pending 6/1853, unknown 262/1853, unreliable 95/1853
+- mature: labelled 770/834, pending 3/834, unknown 61/834
+- no valid entry: young 55/1853, mature 0/834
 
 ## Effect (after costs; unit = scan)
 
@@ -1995,7 +1995,9 @@
 | 20261209T043443 | NEUTRAL | XAU999 | 21225.22 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261209T050442 | NEUTRAL | Retail | 26866.01 | labelled | -31.62 |  |  |  | None | no eligible comparator |
 | 20261209T050442 | NEUTRAL | URANUS | 23728.13 | labelled | 36.96 |  |  |  | None | no eligible comparator |
-| 20261209T053442 | NEUTRAL | Cupsey | 28533.72 | pending | None |  |  |  | None | no eligible comparator |
-| 20261209T053442 | NEUTRAL | QC | 26606.86 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T053442 | NEUTRAL | Cupsey | 28533.72 | labelled | -77.9 |  |  |  | None | no eligible comparator |
+| 20261209T053442 | NEUTRAL | QC | 26606.86 | labelled | 37.05 |  |  |  | None | no eligible comparator |
 | 20261209T060441 | NEUTRAL | Retail | 25383.01 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T063440 | NEUTRAL | ForeFork | 23275.61 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T070440 | NEUTRAL | Piket | 18922.59 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T070440 | NEUTRAL | ®️ | 15636.16 | pending | None |  |  |  | None | no eligible comparator |
