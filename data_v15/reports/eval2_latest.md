@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 583 |
-| sightings | 38572 |
-| liquid sightings | 17128 |
-| first liquid sightings = unique tokens with an outcome row | 2747 |
-|   young | 1836 |
-|   mature | 819 |
+| eval-2 scans | 584 |
+| sightings | 38709 |
+| liquid sightings | 17223 |
+| first liquid sightings = unique tokens with an outcome row | 2749 |
+|   young | 1837 |
+|   mature | 820 |
 |   other | 92 |
 | young with a comparator (cap 2) | 292 |
-| young without a comparator | 1544 |
+| young without a comparator | 1545 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 176 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1421/1836, no_valid_entry 55/1836, pending 6/1836, unknown 262/1836, unreliable 92/1836
-- mature: labelled 757/819, pending 3/819, unknown 59/819
-- no valid entry: young 55/1836, mature 0/819
+- young: labelled 1421/1837, no_valid_entry 55/1837, pending 7/1837, unknown 262/1837, unreliable 92/1837
+- mature: labelled 757/820, pending 4/820, unknown 59/820
+- no valid entry: young 55/1837, mature 0/820
 
 ## Effect (after costs; unit = scan)
 
@@ -1984,3 +1984,4 @@
 | 20261209T010036 | NEUTRAL | ButtInu | 28796.03 | pending | None |  |  |  | None | comparators used twice |
 | 20261209T010036 | NEUTRAL | RUMORS | 16426.85 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T010036 | NEUTRAL | NEW | 15223.86 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T020035 | NEUTRAL | ETCHY | 26059.43 | pending | None |  |  |  | None | no eligible comparator |
