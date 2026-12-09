@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 607 |
-| sightings | 41867 |
-| liquid sightings | 19482 |
-| first liquid sightings = unique tokens with an outcome row | 2805 |
+| eval-2 scans | 608 |
+| sightings | 42001 |
+| liquid sightings | 19581 |
+| first liquid sightings = unique tokens with an outcome row | 2808 |
 |   young | 1866 |
-|   mature | 847 |
+|   mature | 850 |
 |   other | 92 |
 | young with a comparator (cap 2) | 293 |
 | young without a comparator | 1573 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1446/1866, no_valid_entry 56/1866, pending 4/1866, unknown 265/1866, unreliable 95/1866
-- mature: labelled 782/847, pending 3/847, unknown 62/847
-- no valid entry: young 56/1866, mature 0/847
+- young: labelled 1449/1866, no_valid_entry 56/1866, pending 1/1866, unknown 265/1866, unreliable 95/1866
+- mature: labelled 783/850, pending 5/850, unknown 62/850
+- no valid entry: young 56/1866, mature 0/850
 
 ## Effect (after costs; unit = scan)
 
@@ -2010,7 +2010,7 @@
 | 20261209T113434 | NEUTRAL | QC | 27862.23 | labelled | 37.08 |  |  |  | None | no eligible comparator |
 | 20261209T113434 | NEUTRAL | oi | 25383.91 | labelled | 37.02 |  |  |  | None | no eligible comparator |
 | 20261209T113434 | NEUTRAL | Solanka | 18452.91 | no_valid_entry | None |  |  |  | None | no eligible comparator |
-| 20261209T123433 | NEUTRAL | MOTTU | 84640.84 | pending | None |  |  |  | None | no eligible comparator |
-| 20261209T123433 | NEUTRAL | UPDOG | 21095.46 | pending | None |  |  |  | None | no eligible comparator |
-| 20261209T123433 | NEUTRAL | Pumpball | 17047.29 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T123433 | NEUTRAL | MOTTU | 84640.84 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261209T123433 | NEUTRAL | UPDOG | 21095.46 | labelled | -34.3 |  |  |  | None | no eligible comparator |
+| 20261209T123433 | NEUTRAL | Pumpball | 17047.29 | labelled | 36.63 |  |  |  | None | no eligible comparator |
 | 20261209T130433 | GREEN | SFNC | 25310.42 | pending | None |  |  |  | None | no eligible comparator |
