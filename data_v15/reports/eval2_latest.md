@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 601 |
-| sightings | 41071 |
-| liquid sightings | 18899 |
-| first liquid sightings = unique tokens with an outcome row | 2793 |
-|   young | 1858 |
+| eval-2 scans | 602 |
+| sightings | 41205 |
+| liquid sightings | 18995 |
+| first liquid sightings = unique tokens with an outcome row | 2794 |
+|   young | 1859 |
 |   mature | 843 |
 |   other | 92 |
 | young with a comparator (cap 2) | 293 |
-| young without a comparator | 1565 |
+| young without a comparator | 1566 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 178 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1441/1858, no_valid_entry 55/1858, pending 2/1858, unknown 265/1858, unreliable 95/1858
-- mature: labelled 778/843, pending 3/843, unknown 62/843
-- no valid entry: young 55/1858, mature 0/843
+- young: labelled 1442/1859, no_valid_entry 55/1859, pending 2/1859, unknown 265/1859, unreliable 95/1859
+- mature: labelled 779/843, pending 2/843, unknown 62/843
+- no valid entry: young 55/1859, mature 0/843
 
 ## Effect (after costs; unit = scan)
 
@@ -2004,5 +2004,6 @@
 | 20261209T073440 | NEUTRAL | Clownflare | 20094.23 | labelled | -40.68 | UNRUG | 15986.09 | unknown | None |  |
 | 20261209T080439 | NEUTRAL | LDR | 17586.75 | labelled | 36.67 |  |  |  | None | no eligible comparator |
 | 20261209T083438 | NEUTRAL | W&K | 17045.43 | labelled | -28.47 |  |  |  | None | no eligible comparator |
-| 20261209T093437 | NEUTRAL | W&K | 21804.51 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T093437 | NEUTRAL | W&K | 21804.51 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261209T103435 | NEUTRAL | JOSE | 16009.56 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T110434 | NEUTRAL | Arkash | 21304.02 | pending | None |  |  |  | None | no eligible comparator |
