@@ -575,3 +575,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261209T150431-GJAFwWjJ,REJECT,4,0,"top-10 wallets own 76% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 28 wallets made the last 300 trades (a few wallets dominate); one wallet drives 52% of recent volume",
 20261209T150431-LRxbtkvP,REJECT,1,1,86% of recent trades are the same size (bot fingerprint),holder concentration unreadable
 20261209T150431-SPCXxcqX,REJECT,5,1,mint authority NOT revoked (dev can print more supply); freeze authority NOT revoked (dev can freeze your tokens); Token-2022 trap: a permanent delegate can move or burn tokens out of ANY wallet; Token-2022 trap: an authority can pause all transfers; RugCheck danger flags: Mint Authority still enabl,holder concentration unreadable
+20261209T153430-6AJcP7wu,REJECT,2,1,only 35 wallets made the last 300 trades (a few wallets dominate); one wallet drives 74% of recent volume,holder concentration unreadable
+20261209T153430-6GmAFSYs,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261209T153430-Ai66LHZG,WATCH,0,0,,
+20261209T153430-DezXAZ8z,REJECT,1,1,one wallet drives 52% of recent volume,holder concentration unreadable
+20261209T153430-Dz9mQ9Nz,REJECT,1,1,only 39 wallets made the last 300 trades (a few wallets dominate),holder concentration unreadable
+20261209T153430-GJAFwWjJ,REJECT,4,0,"top-10 wallets own 76% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 24 wallets made the last 300 trades (a few wallets dominate); one wallet drives 53% of recent volume",
+20261209T153430-LRxbtkvP,REJECT,1,1,79% of recent trades are the same size (bot fingerprint),holder concentration unreadable
+20261209T153430-SPCXxcqX,REJECT,5,1,mint authority NOT revoked (dev can print more supply); freeze authority NOT revoked (dev can freeze your tokens); Token-2022 trap: a permanent delegate can move or burn tokens out of ANY wallet; Token-2022 trap: an authority can pause all transfers; RugCheck danger flags: Mint Authority still enabl,holder concentration unreadable

@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 610 |
-| sightings | 42279 |
-| liquid sightings | 19785 |
-| first liquid sightings = unique tokens with an outcome row | 2814 |
-|   young | 1869 |
-|   mature | 852 |
+| eval-2 scans | 611 |
+| sightings | 42417 |
+| liquid sightings | 19884 |
+| first liquid sightings = unique tokens with an outcome row | 2818 |
+|   young | 1872 |
+|   mature | 853 |
 |   other | 93 |
 | young with a comparator (cap 2) | 293 |
-| young without a comparator | 1576 |
+| young without a comparator | 1579 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 178 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1450/1869, no_valid_entry 56/1869, pending 3/1869, unknown 265/1869, unreliable 95/1869
-- mature: labelled 785/852, pending 5/852, unknown 62/852
-- no valid entry: young 56/1869, mature 0/852
+- young: labelled 1450/1872, no_valid_entry 56/1872, pending 6/1872, unknown 265/1872, unreliable 95/1872
+- mature: labelled 788/853, pending 3/853, unknown 62/853
+- no valid entry: young 56/1872, mature 0/853
 
 ## Effect (after costs; unit = scan)
 
@@ -2017,3 +2017,6 @@
 | 20261209T143431 | GREEN | TEPCROW | 84913.15 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T143431 | GREEN | Xmas Cat | 27924.61 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T150431 | GREEN | Pikachu | 28455.11 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T153430 | GREEN | beer | 40782.53 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T153430 | GREEN | PQC | 29230.18 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T153430 | GREEN | 乖巧宝宝 | 28382.32 | pending | None |  |  |  | None | no eligible comparator |
