@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 585 |
-| sightings | 38848 |
-| liquid sightings | 17320 |
-| first liquid sightings = unique tokens with an outcome row | 2753 |
-|   young | 1839 |
-|   mature | 822 |
+| eval-2 scans | 586 |
+| sightings | 38986 |
+| liquid sightings | 17419 |
+| first liquid sightings = unique tokens with an outcome row | 2756 |
+|   young | 1840 |
+|   mature | 824 |
 |   other | 92 |
 | young with a comparator (cap 2) | 292 |
-| young without a comparator | 1547 |
+| young without a comparator | 1548 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 106 |
 | complete pairs (both 60m outcomes labelled) | 178 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1427/1839, no_valid_entry 55/1839, pending 3/1839, unknown 262/1839, unreliable 92/1839
-- mature: labelled 759/822, pending 4/822, unknown 59/822
-- no valid entry: young 55/1839, mature 0/822
+- young: labelled 1427/1840, no_valid_entry 55/1840, pending 4/1840, unknown 262/1840, unreliable 92/1840
+- mature: labelled 760/824, pending 5/824, unknown 59/824
+- no valid entry: young 55/1840, mature 0/824
 
 ## Effect (after costs; unit = scan)
 
@@ -1987,3 +1987,4 @@
 | 20261209T020035 | NEUTRAL | ETCHY | 26059.43 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T023034 | NEUTRAL | LASER | 16783.34 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T023034 | NEUTRAL | Whopper | 15583.99 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T030033 | NEUTRAL | CLAVICULAR | 22816.86 | pending | None |  |  |  | None | no eligible comparator |
