@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 609 |
-| sightings | 42139 |
-| liquid sightings | 19684 |
-| first liquid sightings = unique tokens with an outcome row | 2812 |
-|   young | 1868 |
-|   mature | 851 |
+| eval-2 scans | 610 |
+| sightings | 42279 |
+| liquid sightings | 19785 |
+| first liquid sightings = unique tokens with an outcome row | 2814 |
+|   young | 1869 |
+|   mature | 852 |
 |   other | 93 |
 | young with a comparator (cap 2) | 293 |
-| young without a comparator | 1575 |
+| young without a comparator | 1576 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 178 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1449/1868, no_valid_entry 56/1868, pending 3/1868, unknown 265/1868, unreliable 95/1868
-- mature: labelled 784/851, pending 5/851, unknown 62/851
-- no valid entry: young 56/1868, mature 0/851
+- young: labelled 1450/1869, no_valid_entry 56/1869, pending 3/1869, unknown 265/1869, unreliable 95/1869
+- mature: labelled 785/852, pending 5/852, unknown 62/852
+- no valid entry: young 56/1869, mature 0/852
 
 ## Effect (after costs; unit = scan)
 
@@ -2013,6 +2013,7 @@
 | 20261209T123433 | NEUTRAL | MOTTU | 84640.84 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261209T123433 | NEUTRAL | UPDOG | 21095.46 | labelled | -34.3 |  |  |  | None | no eligible comparator |
 | 20261209T123433 | NEUTRAL | Pumpball | 17047.29 | labelled | 36.63 |  |  |  | None | no eligible comparator |
-| 20261209T130433 | GREEN | SFNC | 25310.42 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T130433 | GREEN | SFNC | 25310.42 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261209T143431 | GREEN | TEPCROW | 84913.15 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T143431 | GREEN | Xmas Cat | 27924.61 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T150431 | GREEN | Pikachu | 28455.11 | pending | None |  |  |  | None | no eligible comparator |
