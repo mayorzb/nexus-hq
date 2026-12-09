@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 594 |
-| sightings | 40095 |
-| liquid sightings | 18209 |
-| first liquid sightings = unique tokens with an outcome row | 2779 |
-|   young | 1853 |
-|   mature | 834 |
+| eval-2 scans | 595 |
+| sightings | 40235 |
+| liquid sightings | 18308 |
+| first liquid sightings = unique tokens with an outcome row | 2782 |
+|   young | 1854 |
+|   mature | 836 |
 |   other | 92 |
-| young with a comparator (cap 2) | 292 |
+| young with a comparator (cap 2) | 293 |
 | young without a comparator | 1561 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 106 |
+|   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 178 |
 | scans contributing a complete pair | 114 |
 
 ## 60m outcome status by group
 
-- young: labelled 1435/1853, no_valid_entry 55/1853, pending 6/1853, unknown 262/1853, unreliable 95/1853
-- mature: labelled 770/834, pending 3/834, unknown 61/834
-- no valid entry: young 55/1853, mature 0/834
+- young: labelled 1435/1854, no_valid_entry 55/1854, pending 6/1854, unknown 263/1854, unreliable 95/1854
+- mature: labelled 771/836, pending 4/836, unknown 61/836
+- no valid entry: young 55/1854, mature 0/836
 
 ## Effect (after costs; unit = scan)
 
@@ -1986,7 +1986,7 @@
 | 20261209T010036 | NEUTRAL | NEW | 15223.86 | labelled | 36.49 |  |  |  | None | no eligible comparator |
 | 20261209T020035 | NEUTRAL | ETCHY | 26059.43 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261209T023034 | NEUTRAL | LASER | 16783.34 | labelled | -25.96 |  |  |  | None | no eligible comparator |
-| 20261209T023034 | NEUTRAL | Whopper | 15583.99 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T023034 | NEUTRAL | Whopper | 15583.99 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261209T030033 | NEUTRAL | CLAVICULAR | 22816.86 | labelled | -30.76 |  |  |  | None | no eligible comparator |
 | 20261209T033032 | NEUTRAL | Xmas Cat | 26628.71 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261209T040443 | NEUTRAL | DUGE | 54097.72 | labelled | -30.31 |  |  |  | None | no eligible comparator |
@@ -2001,3 +2001,4 @@
 | 20261209T063440 | NEUTRAL | ForeFork | 23275.61 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T070440 | NEUTRAL | Piket | 18922.59 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T070440 | NEUTRAL | ®️ | 15636.16 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T073440 | NEUTRAL | Clownflare | 20094.23 | pending | None | UNRUG | 15986.09 | pending | None |  |

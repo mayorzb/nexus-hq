@@ -447,3 +447,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261209T070440-GJAFwWjJ,REJECT,2,0,"top-10 wallets own 76% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership",
 20261209T070440-Hg5Ja55T,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
 20261209T070440-SPCXxcqX,REJECT,5,1,mint authority NOT revoked (dev can print more supply); freeze authority NOT revoked (dev can freeze your tokens); Token-2022 trap: a permanent delegate can move or burn tokens out of ANY wallet; Token-2022 trap: an authority can pause all transfers; RugCheck danger flags: Mint Authority still enabl,holder concentration unreadable
+20261209T073440-2j5SaS7x,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261209T073440-6GmAFSYs,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261209T073440-Ai66LHZG,WATCH,0,0,,
+20261209T073440-DEW9dSN6,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261209T073440-DKu9kykS,REJECT,4,1,RugCheck danger flags: Top 10 holders high ownership; only 27 wallets made the last 300 trades (a few wallets dominate); one wallet drives 53% of recent volume; bot-like round-tripping wallets drive 53% of volume,holder concentration unreadable
+20261209T073440-GJAFwWjJ,REJECT,3,0,"top-10 wallets own 76% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 40 wallets made the last 300 trades (a few wallets dominate)",
+20261209T073440-Hg5Ja55T,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261209T073440-SPCXxcqX,REJECT,5,1,mint authority NOT revoked (dev can print more supply); freeze authority NOT revoked (dev can freeze your tokens); Token-2022 trap: a permanent delegate can move or burn tokens out of ANY wallet; Token-2022 trap: an authority can pause all transfers; RugCheck danger flags: Mint Authority still enabl,holder concentration unreadable
