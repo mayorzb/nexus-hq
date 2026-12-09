@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 603 |
-| sightings | 41333 |
-| liquid sightings | 19088 |
-| first liquid sightings = unique tokens with an outcome row | 2797 |
+| eval-2 scans | 604 |
+| sightings | 41466 |
+| liquid sightings | 19184 |
+| first liquid sightings = unique tokens with an outcome row | 2798 |
 |   young | 1862 |
-|   mature | 843 |
+|   mature | 844 |
 |   other | 92 |
 | young with a comparator (cap 2) | 293 |
 | young without a comparator | 1569 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1442/1862, no_valid_entry 55/1862, pending 5/1862, unknown 265/1862, unreliable 95/1862
-- mature: labelled 780/843, pending 1/843, unknown 62/843
-- no valid entry: young 55/1862, mature 0/843
+- young: labelled 1443/1862, no_valid_entry 55/1862, pending 4/1862, unknown 265/1862, unreliable 95/1862
+- mature: labelled 781/844, pending 1/844, unknown 62/844
+- no valid entry: young 55/1862, mature 0/844
 
 ## Effect (after costs; unit = scan)
 
@@ -2005,7 +2005,7 @@
 | 20261209T080439 | NEUTRAL | LDR | 17586.75 | labelled | 36.67 |  |  |  | None | no eligible comparator |
 | 20261209T083438 | NEUTRAL | W&K | 17045.43 | labelled | -28.47 |  |  |  | None | no eligible comparator |
 | 20261209T093437 | NEUTRAL | W&K | 21804.51 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261209T103435 | NEUTRAL | JOSE | 16009.56 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T103435 | NEUTRAL | JOSE | 16009.56 | labelled | -36.11 |  |  |  | None | no eligible comparator |
 | 20261209T110434 | NEUTRAL | Arkash | 21304.02 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T113434 | NEUTRAL | QC | 27862.23 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T113434 | NEUTRAL | oi | 25383.91 | pending | None |  |  |  | None | no eligible comparator |
