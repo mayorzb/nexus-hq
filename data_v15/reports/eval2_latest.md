@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 581 |
-| sightings | 38302 |
-| liquid sightings | 16937 |
-| first liquid sightings = unique tokens with an outcome row | 2738 |
-|   young | 1830 |
-|   mature | 816 |
+| eval-2 scans | 582 |
+| sightings | 38434 |
+| liquid sightings | 17032 |
+| first liquid sightings = unique tokens with an outcome row | 2746 |
+|   young | 1836 |
+|   mature | 818 |
 |   other | 92 |
-| young with a comparator (cap 2) | 290 |
-| young without a comparator | 1540 |
+| young with a comparator (cap 2) | 292 |
+| young without a comparator | 1544 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 106 |
+|   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 176 |
 | scans contributing a complete pair | 113 |
 
 ## 60m outcome status by group
 
-- young: labelled 1419/1830, no_valid_entry 55/1830, pending 2/1830, unknown 262/1830, unreliable 92/1830
-- mature: labelled 757/816, unknown 59/816
-- no valid entry: young 55/1830, mature 0/816
+- young: labelled 1421/1836, no_valid_entry 55/1836, pending 6/1836, unknown 262/1836, unreliable 92/1836
+- mature: labelled 757/818, pending 2/818, unknown 59/818
+- no valid entry: young 55/1836, mature 0/818
 
 ## Effect (after costs; unit = scan)
 
@@ -142,6 +142,7 @@
 - 20261207T203242-7K52aYQW: MIAOMIAO (20261207T203242), WORTH (20261207T203242)
 - 20261208T030946-F5eymT86: Flokimas (20261208T030946), MEMELESS (20261208T030946)
 - 20261208T140934-2nP9yKQN: ALM (20261208T140934), Blip (20261208T140934)
+- 20261209T010036-GVzhPxhx: AMEP (20261209T010036), bullieve (20261209T010036)
 
 ## Every pair
 
@@ -1975,5 +1976,11 @@
 | 20261208T143933 | NEUTRAL | Shitcoin | 16342.76 | labelled | 36.58 |  |  |  | None | no eligible comparator |
 | 20261208T143933 | NEUTRAL | QFINE | 15056.10 | labelled | -30.48 |  |  |  | None | no eligible comparator |
 | 20261208T150932 | NEUTRAL | BISONS | 15014.82 | labelled | -34.51 |  |  |  | None | no eligible comparator |
-| 20261208T163930 | RED | Edworm | 24587.83 | pending | None |  |  |  | None | no eligible comparator |
-| 20261208T170930 | RED | hug | 24849.24 | pending | None |  |  |  | None | no eligible comparator |
+| 20261208T163930 | RED | Edworm | 24587.83 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261208T170930 | RED | hug | 24849.24 | labelled | -31.74 |  |  |  | None | no eligible comparator |
+| 20261209T010036 | NEUTRAL | AMEP | 36598.91 | pending | None | FUNNY | 42602.66 | pending | None |  |
+| 20261209T010036 | NEUTRAL | bullieve | 35935.32 | pending | None | FUNNY | 42602.66 | pending | None |  |
+| 20261209T010036 | NEUTRAL | BITCAT | 34718.81 | pending | None |  |  |  | None | comparators used twice |
+| 20261209T010036 | NEUTRAL | ButtInu | 28796.03 | pending | None |  |  |  | None | comparators used twice |
+| 20261209T010036 | NEUTRAL | RUMORS | 16426.85 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T010036 | NEUTRAL | NEW | 15223.86 | pending | None |  |  |  | None | no eligible comparator |
