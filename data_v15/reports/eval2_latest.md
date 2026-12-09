@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 584 |
-| sightings | 38709 |
-| liquid sightings | 17223 |
-| first liquid sightings = unique tokens with an outcome row | 2749 |
-|   young | 1837 |
-|   mature | 820 |
+| eval-2 scans | 585 |
+| sightings | 38848 |
+| liquid sightings | 17320 |
+| first liquid sightings = unique tokens with an outcome row | 2753 |
+|   young | 1839 |
+|   mature | 822 |
 |   other | 92 |
 | young with a comparator (cap 2) | 292 |
-| young without a comparator | 1545 |
+| young without a comparator | 1547 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 108 |
-| complete pairs (both 60m outcomes labelled) | 176 |
-| scans contributing a complete pair | 113 |
+|   pairs: young or mature outcome not yet usable | 106 |
+| complete pairs (both 60m outcomes labelled) | 178 |
+| scans contributing a complete pair | 114 |
 
 ## 60m outcome status by group
 
-- young: labelled 1421/1837, no_valid_entry 55/1837, pending 7/1837, unknown 262/1837, unreliable 92/1837
-- mature: labelled 757/820, pending 4/820, unknown 59/820
-- no valid entry: young 55/1837, mature 0/820
+- young: labelled 1427/1839, no_valid_entry 55/1839, pending 3/1839, unknown 262/1839, unreliable 92/1839
+- mature: labelled 759/822, pending 4/822, unknown 59/822
+- no valid entry: young 55/1839, mature 0/822
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -30.37 points, 95% interval (-39.56, -20.53); scans with young worse 81/113
-- Pairs with young worse: 129/176 (73.3%); pair mean -27.24, median -29.41
-- Big loss (<= -20%): young 127/176, mature 45/176
+- Scan-level mean difference (young - mature): -29.99 points, 95% interval (-39.4, -20.77); scans with young worse 81/114
+- Pairs with young worse: 130/178 (73.0%); pair mean -26.8, median -28.47
+- Big loss (<= -20%): young 128/178, mature 45/178
 
 ## Comparator reuse (cap 2)
 
@@ -1978,10 +1978,12 @@
 | 20261208T150932 | NEUTRAL | BISONS | 15014.82 | labelled | -34.51 |  |  |  | None | no eligible comparator |
 | 20261208T163930 | RED | Edworm | 24587.83 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261208T170930 | RED | hug | 24849.24 | labelled | -31.74 |  |  |  | None | no eligible comparator |
-| 20261209T010036 | NEUTRAL | AMEP | 36598.91 | pending | None | FUNNY | 42602.66 | pending | None |  |
-| 20261209T010036 | NEUTRAL | bullieve | 35935.32 | pending | None | FUNNY | 42602.66 | pending | None |  |
-| 20261209T010036 | NEUTRAL | BITCAT | 34718.81 | pending | None |  |  |  | None | comparators used twice |
-| 20261209T010036 | NEUTRAL | ButtInu | 28796.03 | pending | None |  |  |  | None | comparators used twice |
-| 20261209T010036 | NEUTRAL | RUMORS | 16426.85 | pending | None |  |  |  | None | no eligible comparator |
-| 20261209T010036 | NEUTRAL | NEW | 15223.86 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T010036 | NEUTRAL | AMEP | 36598.91 | labelled | 37.26 | FUNNY | 42602.66 | labelled | -8.42 |  |
+| 20261209T010036 | NEUTRAL | bullieve | 35935.32 | labelled | -29.49 | FUNNY | 42602.66 | labelled | -8.42 |  |
+| 20261209T010036 | NEUTRAL | BITCAT | 34718.81 | labelled | -33.89 |  |  |  | None | comparators used twice |
+| 20261209T010036 | NEUTRAL | ButtInu | 28796.03 | labelled | -33.42 |  |  |  | None | comparators used twice |
+| 20261209T010036 | NEUTRAL | RUMORS | 16426.85 | labelled | -29.65 |  |  |  | None | no eligible comparator |
+| 20261209T010036 | NEUTRAL | NEW | 15223.86 | labelled | 36.49 |  |  |  | None | no eligible comparator |
 | 20261209T020035 | NEUTRAL | ETCHY | 26059.43 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T023034 | NEUTRAL | LASER | 16783.34 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T023034 | NEUTRAL | Whopper | 15583.99 | pending | None |  |  |  | None | no eligible comparator |
