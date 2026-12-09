@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 592 |
-| sightings | 39817 |
-| liquid sightings | 18017 |
-| first liquid sightings = unique tokens with an outcome row | 2774 |
-|   young | 1850 |
-|   mature | 832 |
+| eval-2 scans | 593 |
+| sightings | 39957 |
+| liquid sightings | 18113 |
+| first liquid sightings = unique tokens with an outcome row | 2776 |
+|   young | 1851 |
+|   mature | 833 |
 |   other | 92 |
 | young with a comparator (cap 2) | 292 |
-| young without a comparator | 1558 |
+| young without a comparator | 1559 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 106 |
 | complete pairs (both 60m outcomes labelled) | 178 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1431/1850, no_valid_entry 55/1850, pending 7/1850, unknown 262/1850, unreliable 95/1850
-- mature: labelled 769/832, pending 2/832, unknown 61/832
-- no valid entry: young 55/1850, mature 0/832
+- young: labelled 1433/1851, no_valid_entry 55/1851, pending 6/1851, unknown 262/1851, unreliable 95/1851
+- mature: labelled 770/833, pending 2/833, unknown 61/833
+- no valid entry: young 55/1851, mature 0/833
 
 ## Effect (after costs; unit = scan)
 
@@ -1993,8 +1993,9 @@
 | 20261209T040443 | NEUTRAL | mmrich | 30068.83 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T043443 | NEUTRAL | Clownflare | 25085.60 | labelled | 37.01 |  |  |  | None | no eligible comparator |
 | 20261209T043443 | NEUTRAL | XAU999 | 21225.22 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261209T050442 | NEUTRAL | Retail | 26866.01 | pending | None |  |  |  | None | no eligible comparator |
-| 20261209T050442 | NEUTRAL | URANUS | 23728.13 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T050442 | NEUTRAL | Retail | 26866.01 | labelled | -31.62 |  |  |  | None | no eligible comparator |
+| 20261209T050442 | NEUTRAL | URANUS | 23728.13 | labelled | 36.96 |  |  |  | None | no eligible comparator |
 | 20261209T053442 | NEUTRAL | Cupsey | 28533.72 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T053442 | NEUTRAL | QC | 26606.86 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T060441 | NEUTRAL | Retail | 25383.01 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T063440 | NEUTRAL | ForeFork | 23275.61 | pending | None |  |  |  | None | no eligible comparator |
