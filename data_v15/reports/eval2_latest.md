@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 582 |
-| sightings | 38434 |
-| liquid sightings | 17032 |
-| first liquid sightings = unique tokens with an outcome row | 2746 |
+| eval-2 scans | 583 |
+| sightings | 38572 |
+| liquid sightings | 17128 |
+| first liquid sightings = unique tokens with an outcome row | 2747 |
 |   young | 1836 |
-|   mature | 818 |
+|   mature | 819 |
 |   other | 92 |
 | young with a comparator (cap 2) | 292 |
 | young without a comparator | 1544 |
@@ -23,8 +23,8 @@
 ## 60m outcome status by group
 
 - young: labelled 1421/1836, no_valid_entry 55/1836, pending 6/1836, unknown 262/1836, unreliable 92/1836
-- mature: labelled 757/818, pending 2/818, unknown 59/818
-- no valid entry: young 55/1836, mature 0/818
+- mature: labelled 757/819, pending 3/819, unknown 59/819
+- no valid entry: young 55/1836, mature 0/819
 
 ## Effect (after costs; unit = scan)
 
