@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 597 |
-| sightings | 40520 |
-| liquid sightings | 18508 |
-| first liquid sightings = unique tokens with an outcome row | 2786 |
+| eval-2 scans | 598 |
+| sightings | 40664 |
+| liquid sightings | 18611 |
+| first liquid sightings = unique tokens with an outcome row | 2788 |
 |   young | 1856 |
-|   mature | 838 |
+|   mature | 840 |
 |   other | 92 |
 | young with a comparator (cap 2) | 293 |
 | young without a comparator | 1563 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1438/1856, no_valid_entry 55/1856, pending 4/1856, unknown 264/1856, unreliable 95/1856
-- mature: labelled 773/838, pending 4/838, unknown 61/838
-- no valid entry: young 55/1856, mature 0/838
+- young: labelled 1439/1856, no_valid_entry 55/1856, pending 3/1856, unknown 264/1856, unreliable 95/1856
+- mature: labelled 774/840, pending 5/840, unknown 61/840
+- no valid entry: young 55/1856, mature 0/840
 
 ## Effect (after costs; unit = scan)
 
@@ -2001,6 +2001,6 @@
 | 20261209T063440 | NEUTRAL | ForeFork | 23275.61 | labelled | -28.75 |  |  |  | None | no eligible comparator |
 | 20261209T070440 | NEUTRAL | Piket | 18922.59 | labelled | -36.07 |  |  |  | None | no eligible comparator |
 | 20261209T070440 | NEUTRAL | ®️ | 15636.16 | labelled | -33.38 |  |  |  | None | no eligible comparator |
-| 20261209T073440 | NEUTRAL | Clownflare | 20094.23 | pending | None | UNRUG | 15986.09 | pending | None |  |
+| 20261209T073440 | NEUTRAL | Clownflare | 20094.23 | labelled | -40.68 | UNRUG | 15986.09 | pending | None |  |
 | 20261209T080439 | NEUTRAL | LDR | 17586.75 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T083438 | NEUTRAL | W&K | 17045.43 | pending | None |  |  |  | None | no eligible comparator |
