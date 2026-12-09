@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 595 |
-| sightings | 40235 |
-| liquid sightings | 18308 |
-| first liquid sightings = unique tokens with an outcome row | 2782 |
-|   young | 1854 |
-|   mature | 836 |
+| eval-2 scans | 596 |
+| sightings | 40379 |
+| liquid sightings | 18409 |
+| first liquid sightings = unique tokens with an outcome row | 2784 |
+|   young | 1855 |
+|   mature | 837 |
 |   other | 92 |
 | young with a comparator (cap 2) | 293 |
-| young without a comparator | 1561 |
+| young without a comparator | 1562 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 178 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1435/1854, no_valid_entry 55/1854, pending 6/1854, unknown 263/1854, unreliable 95/1854
-- mature: labelled 771/836, pending 4/836, unknown 61/836
-- no valid entry: young 55/1854, mature 0/836
+- young: labelled 1436/1855, no_valid_entry 55/1855, pending 6/1855, unknown 263/1855, unreliable 95/1855
+- mature: labelled 772/837, pending 4/837, unknown 61/837
+- no valid entry: young 55/1855, mature 0/837
 
 ## Effect (after costs; unit = scan)
 
@@ -1998,7 +1998,8 @@
 | 20261209T053442 | NEUTRAL | Cupsey | 28533.72 | labelled | -77.9 |  |  |  | None | no eligible comparator |
 | 20261209T053442 | NEUTRAL | QC | 26606.86 | labelled | 37.05 |  |  |  | None | no eligible comparator |
 | 20261209T060441 | NEUTRAL | Retail | 25383.01 | pending | None |  |  |  | None | no eligible comparator |
-| 20261209T063440 | NEUTRAL | ForeFork | 23275.61 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T063440 | NEUTRAL | ForeFork | 23275.61 | labelled | -28.75 |  |  |  | None | no eligible comparator |
 | 20261209T070440 | NEUTRAL | Piket | 18922.59 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T070440 | NEUTRAL | ®️ | 15636.16 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T073440 | NEUTRAL | Clownflare | 20094.23 | pending | None | UNRUG | 15986.09 | pending | None |  |
+| 20261209T080439 | NEUTRAL | LDR | 17586.75 | pending | None |  |  |  | None | no eligible comparator |
