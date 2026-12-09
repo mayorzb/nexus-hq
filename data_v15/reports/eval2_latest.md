@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 589 |
-| sightings | 39403 |
-| liquid sightings | 17722 |
-| first liquid sightings = unique tokens with an outcome row | 2767 |
-|   young | 1845 |
-|   mature | 830 |
+| eval-2 scans | 590 |
+| sightings | 39546 |
+| liquid sightings | 17825 |
+| first liquid sightings = unique tokens with an outcome row | 2770 |
+|   young | 1847 |
+|   mature | 831 |
 |   other | 92 |
 | young with a comparator (cap 2) | 292 |
-| young without a comparator | 1553 |
+| young without a comparator | 1555 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 106 |
 | complete pairs (both 60m outcomes labelled) | 178 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1429/1845, no_valid_entry 55/1845, pending 6/1845, unknown 262/1845, unreliable 93/1845
-- mature: labelled 764/830, pending 6/830, unknown 60/830
-- no valid entry: young 55/1845, mature 0/830
+- young: labelled 1429/1847, no_valid_entry 55/1847, pending 7/1847, unknown 262/1847, unreliable 94/1847
+- mature: labelled 765/831, pending 5/831, unknown 61/831
+- no valid entry: young 55/1847, mature 0/831
 
 ## Effect (after costs; unit = scan)
 
@@ -1988,8 +1988,10 @@
 | 20261209T023034 | NEUTRAL | LASER | 16783.34 | labelled | -25.96 |  |  |  | None | no eligible comparator |
 | 20261209T023034 | NEUTRAL | Whopper | 15583.99 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T030033 | NEUTRAL | CLAVICULAR | 22816.86 | labelled | -30.76 |  |  |  | None | no eligible comparator |
-| 20261209T033032 | NEUTRAL | Xmas Cat | 26628.71 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T033032 | NEUTRAL | Xmas Cat | 26628.71 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261209T040443 | NEUTRAL | DUGE | 54097.72 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T040443 | NEUTRAL | mmrich | 30068.83 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T043443 | NEUTRAL | Clownflare | 25085.60 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T043443 | NEUTRAL | XAU999 | 21225.22 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T050442 | NEUTRAL | Retail | 26866.01 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T050442 | NEUTRAL | URANUS | 23728.13 | pending | None |  |  |  | None | no eligible comparator |
