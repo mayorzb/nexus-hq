@@ -399,3 +399,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261209T040443-GJAFwWjJ,REJECT,3,0,"top-10 wallets own 76% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; one wallet drives 43% of recent volume",
 20261209T040443-Hg5Ja55T,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
 20261209T040443-SPCXxcqX,REJECT,5,1,mint authority NOT revoked (dev can print more supply); freeze authority NOT revoked (dev can freeze your tokens); Token-2022 trap: a permanent delegate can move or burn tokens out of ANY wallet; Token-2022 trap: an authority can pause all transfers; RugCheck danger flags: Mint Authority still enabl,holder concentration unreadable
+20261209T043443-2nP9yKQN,WATCH,0,0,,
+20261209T043443-6GmAFSYs,REJECT,1,1,one wallet drives 52% of recent volume,holder concentration unreadable
+20261209T043443-9cRCn9rG,REJECT,1,1,RugCheck danger flags: Single holder ownership,holder concentration unreadable
+20261209T043443-Ai66LHZG,WATCH,0,0,,
+20261209T043443-DKu9kykS,REJECT,2,1,RugCheck danger flags: Top 10 holders high ownership; only 28 wallets made the last 300 trades (a few wallets dominate),holder concentration unreadable
+20261209T043443-GJAFwWjJ,REJECT,3,0,"top-10 wallets own 76% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; one wallet drives 39% of recent volume",
+20261209T043443-Hg5Ja55T,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261209T043443-SPCXxcqX,REJECT,5,1,mint authority NOT revoked (dev can print more supply); freeze authority NOT revoked (dev can freeze your tokens); Token-2022 trap: a permanent delegate can move or burn tokens out of ANY wallet; Token-2022 trap: an authority can pause all transfers; RugCheck danger flags: Mint Authority still enabl,holder concentration unreadable
