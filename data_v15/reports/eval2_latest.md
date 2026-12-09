@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 590 |
-| sightings | 39546 |
-| liquid sightings | 17825 |
-| first liquid sightings = unique tokens with an outcome row | 2770 |
-|   young | 1847 |
+| eval-2 scans | 591 |
+| sightings | 39682 |
+| liquid sightings | 17924 |
+| first liquid sightings = unique tokens with an outcome row | 2772 |
+|   young | 1849 |
 |   mature | 831 |
 |   other | 92 |
 | young with a comparator (cap 2) | 292 |
-| young without a comparator | 1555 |
+| young without a comparator | 1557 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 106 |
 | complete pairs (both 60m outcomes labelled) | 178 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1429/1847, no_valid_entry 55/1847, pending 7/1847, unknown 262/1847, unreliable 94/1847
-- mature: labelled 765/831, pending 5/831, unknown 61/831
-- no valid entry: young 55/1847, mature 0/831
+- young: labelled 1430/1849, no_valid_entry 55/1849, pending 8/1849, unknown 262/1849, unreliable 94/1849
+- mature: labelled 767/831, pending 3/831, unknown 61/831
+- no valid entry: young 55/1849, mature 0/831
 
 ## Effect (after costs; unit = scan)
 
@@ -1989,9 +1989,11 @@
 | 20261209T023034 | NEUTRAL | Whopper | 15583.99 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T030033 | NEUTRAL | CLAVICULAR | 22816.86 | labelled | -30.76 |  |  |  | None | no eligible comparator |
 | 20261209T033032 | NEUTRAL | Xmas Cat | 26628.71 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261209T040443 | NEUTRAL | DUGE | 54097.72 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T040443 | NEUTRAL | DUGE | 54097.72 | labelled | -30.31 |  |  |  | None | no eligible comparator |
 | 20261209T040443 | NEUTRAL | mmrich | 30068.83 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T043443 | NEUTRAL | Clownflare | 25085.60 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T043443 | NEUTRAL | XAU999 | 21225.22 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T050442 | NEUTRAL | Retail | 26866.01 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T050442 | NEUTRAL | URANUS | 23728.13 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T053442 | NEUTRAL | Cupsey | 28533.72 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T053442 | NEUTRAL | QC | 26606.86 | pending | None |  |  |  | None | no eligible comparator |
