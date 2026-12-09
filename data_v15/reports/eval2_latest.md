@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 600 |
-| sightings | 40936 |
-| liquid sightings | 18806 |
-| first liquid sightings = unique tokens with an outcome row | 2791 |
-|   young | 1857 |
-|   mature | 842 |
+| eval-2 scans | 601 |
+| sightings | 41071 |
+| liquid sightings | 18899 |
+| first liquid sightings = unique tokens with an outcome row | 2793 |
+|   young | 1858 |
+|   mature | 843 |
 |   other | 92 |
 | young with a comparator (cap 2) | 293 |
-| young without a comparator | 1564 |
+| young without a comparator | 1565 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 178 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1441/1857, no_valid_entry 55/1857, pending 1/1857, unknown 265/1857, unreliable 95/1857
-- mature: labelled 776/842, pending 4/842, unknown 62/842
-- no valid entry: young 55/1857, mature 0/842
+- young: labelled 1441/1858, no_valid_entry 55/1858, pending 2/1858, unknown 265/1858, unreliable 95/1858
+- mature: labelled 778/843, pending 3/843, unknown 62/843
+- no valid entry: young 55/1858, mature 0/843
 
 ## Effect (after costs; unit = scan)
 
@@ -2005,3 +2005,4 @@
 | 20261209T080439 | NEUTRAL | LDR | 17586.75 | labelled | 36.67 |  |  |  | None | no eligible comparator |
 | 20261209T083438 | NEUTRAL | W&K | 17045.43 | labelled | -28.47 |  |  |  | None | no eligible comparator |
 | 20261209T093437 | NEUTRAL | W&K | 21804.51 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T103435 | NEUTRAL | JOSE | 16009.56 | pending | None |  |  |  | None | no eligible comparator |
