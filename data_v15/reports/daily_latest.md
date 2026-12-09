@@ -1,21 +1,19 @@
-DAILY HEALTH 2026-12-09 03:37 UTC (review-1.4) - overall: ALERT
+DAILY HEALTH 2026-12-09 04:11 UTC (review-1.4) - overall: ALERT
 
 | Check | Value | Status |
 | --- | --- | --- |
 | Scan coverage (hours with a scan, last 24h) | 18/24 (75%) | ALERT |
 | Longest gap between scans | 471 min | ALERT |
-| Shortest gap between scans (last 24h) | 30 min (at 03:09 UTC) | ALERT |
-| Scans tagged with a data-only or missing code commit | 0 of 34 | OK |
-| Scans with errors | 2 of 34 | WARN |
-| Tokens seen / liquid (median per scan) | 137 / 98 | OK |
-| Deep-checked coins left UNVERIFIED | 25 of 136 (18%) | OK |
-| Safety canary (deep checks run when no coin reached them) | 34 checked, 0 unverified, 0 on-chain errors | OK |
-| Gate-passers skipped by check budget | 1442 of 1578 | WARN |
-| Paper candidates (last 24h) | 28 | INFO |
-| Labels finished / unknown or unreliable (last 24h) | 389 / 62 | ALERT |
+| Shortest gap between scans (last 24h) | 30 min (at 04:09 UTC) | ALERT |
+| Scans tagged with a data-only or missing code commit | 0 of 33 | OK |
+| Scans with errors | 0 of 33 | OK |
+| Tokens seen / liquid (median per scan) | 138 / 98 | OK |
+| Deep-checked coins left UNVERIFIED | 26 of 136 (19%) | OK |
+| Safety canary (deep checks run when no coin reached them) | 32 checked, 0 unverified, 0 on-chain errors | OK |
+| Gate-passers skipped by check budget | 1462 of 1598 | WARN |
+| Paper candidates (last 24h) | 27 | INFO |
+| Labels finished / unknown or unreliable (last 24h) | 359 / 59 | ALERT |
 | Labels overdue (> 6h past due) | 0 | OK |
-| Rules versions in use | 1.5.3-e42f07 (34) | OK |
+| Rules versions in use | 1.5.3-e42f07 (33) | OK |
 
-Errors seen: feed errors: jup_resolve; pool reserves lookup failed: TimeoutError: The read operation timed out
-
-Candidates: Pois (03:39), CATE (03:39), CATE (04:39), PsyopAnime (11:09), CATE (11:09), PsyopAnime (11:39), CATE (11:39), PsyopAnime (12:09), CATE (12:09), PsyopAnime (12:39), CATE (12:39), PsyopAnime (13:09), CATE (13:09), PsyopAnime (13:39), PsyopAnime (14:09), PsyopAnime (14:39), CATE (14:39), PsyopAnime (15:09), CATE (15:09), PsyopAnime (01:00), PsyopAnime (01:30), PsyopAnime (02:00), CATE (02:30), PsyopAnime (02:30), CATE (03:00), PsyopAnime (03:00), CATE (03:30), PsyopAnime (03:30)
+Candidates: CATE (04:39), PsyopAnime (11:09), CATE (11:09), PsyopAnime (11:39), CATE (11:39), PsyopAnime (12:09), CATE (12:09), PsyopAnime (12:39), CATE (12:39), PsyopAnime (13:09), CATE (13:09), PsyopAnime (13:39), PsyopAnime (14:09), PsyopAnime (14:39), CATE (14:39), PsyopAnime (15:09), CATE (15:09), PsyopAnime (01:00), PsyopAnime (01:30), PsyopAnime (02:00), CATE (02:30), PsyopAnime (02:30), CATE (03:00), PsyopAnime (03:00), CATE (03:30), PsyopAnime (03:30), PsyopAnime (04:04)

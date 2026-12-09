@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 587 |
-| sightings | 39125 |
-| liquid sightings | 17520 |
-| first liquid sightings = unique tokens with an outcome row | 2759 |
-|   young | 1841 |
-|   mature | 826 |
+| eval-2 scans | 588 |
+| sightings | 39263 |
+| liquid sightings | 17621 |
+| first liquid sightings = unique tokens with an outcome row | 2763 |
+|   young | 1843 |
+|   mature | 828 |
 |   other | 92 |
 | young with a comparator (cap 2) | 292 |
-| young without a comparator | 1549 |
+| young without a comparator | 1551 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 106 |
 | complete pairs (both 60m outcomes labelled) | 178 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1427/1841, no_valid_entry 55/1841, pending 4/1841, unknown 262/1841, unreliable 93/1841
-- mature: labelled 760/826, pending 7/826, unknown 59/826
-- no valid entry: young 55/1841, mature 0/826
+- young: labelled 1428/1843, no_valid_entry 55/1843, pending 5/1843, unknown 262/1843, unreliable 93/1843
+- mature: labelled 762/828, pending 6/828, unknown 60/828
+- no valid entry: young 55/1843, mature 0/828
 
 ## Effect (after costs; unit = scan)
 
@@ -1985,7 +1985,9 @@
 | 20261209T010036 | NEUTRAL | RUMORS | 16426.85 | labelled | -29.65 |  |  |  | None | no eligible comparator |
 | 20261209T010036 | NEUTRAL | NEW | 15223.86 | labelled | 36.49 |  |  |  | None | no eligible comparator |
 | 20261209T020035 | NEUTRAL | ETCHY | 26059.43 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261209T023034 | NEUTRAL | LASER | 16783.34 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T023034 | NEUTRAL | LASER | 16783.34 | labelled | -25.96 |  |  |  | None | no eligible comparator |
 | 20261209T023034 | NEUTRAL | Whopper | 15583.99 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T030033 | NEUTRAL | CLAVICULAR | 22816.86 | pending | None |  |  |  | None | no eligible comparator |
 | 20261209T033032 | NEUTRAL | Xmas Cat | 26628.71 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T040443 | NEUTRAL | DUGE | 54097.72 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T040443 | NEUTRAL | mmrich | 30068.83 | pending | None |  |  |  | None | no eligible comparator |
