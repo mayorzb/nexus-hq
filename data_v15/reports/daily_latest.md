@@ -1,19 +1,19 @@
-DAILY HEALTH 2026-12-10 16:47 UTC (review-1.4) - overall: ALERT
+DAILY HEALTH 2026-12-10 17:18 UTC (review-1.4) - overall: ALERT
 
 | Check | Value | Status |
 | --- | --- | --- |
-| Scan coverage (hours with a scan, last 24h) | 13/24 (54%) | ALERT |
+| Scan coverage (hours with a scan, last 24h) | 14/24 (58%) | ALERT |
 | Longest gap between scans | 759 min | ALERT |
 | Shortest gap between scans (last 24h) | 30 min (at 04:13 UTC) | ALERT |
-| Scans tagged with a data-only or missing code commit | 0 of 26 | OK |
-| Scans with errors | 0 of 26 | OK |
-| Tokens seen / liquid (median per scan) | 138 / 97 | OK |
+| Scans tagged with a data-only or missing code commit | 0 of 27 | OK |
+| Scans with errors | 0 of 27 | OK |
+| Tokens seen / liquid (median per scan) | 137 / 96 | OK |
 | Deep-checked coins left UNVERIFIED | 51 of 160 (32%) | ALERT |
-| Safety canary (deep checks run when no coin reached them) | 12 checked, 5 unverified, 0 on-chain errors | WARN |
+| Safety canary (deep checks run when no coin reached them) | 14 checked, 5 unverified, 0 on-chain errors | WARN |
 | Gate-passers skipped by check budget | 1690 of 1851 | WARN |
 | Paper candidates (last 24h) | 55 | INFO |
-| Labels finished / unknown or unreliable (last 24h) | 521 / 82 | ALERT |
+| Labels finished / unknown or unreliable (last 24h) | 542 / 86 | ALERT |
 | Labels overdue (> 6h past due) | 0 | OK |
-| Rules versions in use | 1.5.3-e42f07 (26) | OK |
+| Rules versions in use | 1.5.3-e42f07 (27) | OK |
 
 Candidates: TripleT (04:13), Punch (04:13), CATE (04:13), Fartcoin (04:13), Pois (04:13), TripleT (04:43), Punch (04:43), CATE (04:43), Fartcoin (04:43), TripleT (05:13), Punch (05:13), CATE (05:13), Fartcoin (05:13), TripleT (05:43), Punch (05:43), CATE (05:43), Fartcoin (05:43), TripleT (06:13), CATE (06:13), Fartcoin (06:13), TripleT (06:43), CATE (06:43), Fartcoin (06:43), TripleT (07:13), CATE (07:13), Fartcoin (07:13), TripleT (07:43), CATE (07:43), Fartcoin (07:43), TripleT (08:13), CATE (08:13), Fartcoin (08:13), TripleT (08:43), CATE (08:43), TripleT (09:13), CATE (09:13), Fartcoin (09:13), TripleT (09:43), CATE (09:43), Fartcoin (09:43), TripleT (10:13), CATE (10:13), Fartcoin (10:13), TripleT (10:43), Fartcoin (10:43), CATE (10:43), TripleT (11:13), CATE (11:13), TripleT (11:43), TripleT (12:13), CATE (12:13), TripleT (12:43), CATE (12:43), TripleT (13:13), TripleT (14:13)
