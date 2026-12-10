@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 639 |
-| sightings | 46248 |
-| liquid sightings | 22567 |
-| first liquid sightings = unique tokens with an outcome row | 2934 |
-|   young | 1925 |
+| eval-2 scans | 640 |
+| sightings | 46378 |
+| liquid sightings | 22672 |
+| first liquid sightings = unique tokens with an outcome row | 2940 |
+|   young | 1931 |
 |   mature | 914 |
 |   other | 95 |
 | young with a comparator (cap 2) | 296 |
-| young without a comparator | 1629 |
+| young without a comparator | 1635 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 109 |
 | complete pairs (both 60m outcomes labelled) | 179 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1482/1925, no_valid_entry 59/1925, pending 11/1925, unknown 273/1925, unreliable 100/1925
+- young: labelled 1487/1931, no_valid_entry 59/1931, pending 12/1931, unknown 273/1931, unreliable 100/1931
 - mature: labelled 850/914, pending 1/914, unknown 63/914
-- no valid entry: young 59/1925, mature 0/914
+- no valid entry: young 59/1931, mature 0/914
 
 ## Effect (after costs; unit = scan)
 
@@ -2064,13 +2064,19 @@
 | 20261210T154327 | DEEP_RED | 1 | 18149.98 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T154327 | DEEP_RED | Netunyehu | 17338.96 | labelled | 36.65 |  |  |  | None | no eligible comparator |
 | 20261210T161326 | DEEP_RED | QEPE | 22827.27 | labelled | 36.93 |  |  |  | None | no eligible comparator |
-| 20261210T164325 | RED | SHT | 26936.81 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T164325 | RED | BABYBTC | 20214.33 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T164325 | RED | YHCTE | 20035.14 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T164325 | RED | bob | 18149.83 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T164325 | RED | BOB | 17159.13 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T164325 | RED | SHT | 26936.81 | labelled | 37.06 |  |  |  | None | no eligible comparator |
+| 20261210T164325 | RED | BABYBTC | 20214.33 | labelled | -30.74 |  |  |  | None | no eligible comparator |
+| 20261210T164325 | RED | YHCTE | 20035.14 | labelled | -59.89 |  |  |  | None | no eligible comparator |
+| 20261210T164325 | RED | bob | 18149.83 | labelled | 36.7 |  |  |  | None | no eligible comparator |
+| 20261210T164325 | RED | BOB | 17159.13 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T171324 | RED | TUFO | 26883.58 | pending | None | NEURABOOK | 22966.61 | pending | None |  |
 | 20261210T171324 | RED | call | 16260.33 | pending | None | NEURABOOK | 22966.61 | pending | None |  |
 | 20261210T171324 | RED | ZINU | 15180.32 | pending | None |  |  |  | None | comparators used twice |
 | 20261210T174323 | RED | FOMOCAT | 24489.08 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T174323 | RED | QOGE | 23358.68 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T181322 | RED | qrBTC | 64293.51 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T181322 | RED | BITPE | 50187.86 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T181322 | RED | QLAUDIA | 35754.83 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T181322 | RED | Mittens | 28871.28 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T181322 | RED | PUMPCHAN | 17452.78 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T181322 | RED | SATOSHI | 15618.63 | pending | None |  |  |  | None | no eligible comparator |
