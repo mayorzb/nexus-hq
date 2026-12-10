@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 615 |
-| sightings | 42958 |
-| liquid sightings | 20267 |
-| first liquid sightings = unique tokens with an outcome row | 2846 |
-|   young | 1880 |
-|   mature | 873 |
+| eval-2 scans | 616 |
+| sightings | 43100 |
+| liquid sightings | 20370 |
+| first liquid sightings = unique tokens with an outcome row | 2850 |
+|   young | 1881 |
+|   mature | 876 |
 |   other | 93 |
 | young with a comparator (cap 2) | 294 |
-| young without a comparator | 1586 |
+| young without a comparator | 1587 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 108 |
-| complete pairs (both 60m outcomes labelled) | 178 |
-| scans contributing a complete pair | 114 |
+|   pairs: young or mature outcome not yet usable | 107 |
+| complete pairs (both 60m outcomes labelled) | 179 |
+| scans contributing a complete pair | 115 |
 
 ## 60m outcome status by group
 
-- young: labelled 1454/1880, no_valid_entry 56/1880, pending 6/1880, unknown 267/1880, unreliable 97/1880
-- mature: labelled 798/873, pending 13/873, unknown 62/873
-- no valid entry: young 56/1880, mature 0/873
+- young: labelled 1455/1881, no_valid_entry 56/1881, pending 6/1881, unknown 267/1881, unreliable 97/1881
+- mature: labelled 803/876, pending 11/876, unknown 62/876
+- no valid entry: young 56/1881, mature 0/876
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -29.99 points, 95% interval (-39.4, -20.77); scans with young worse 81/114
-- Pairs with young worse: 130/178 (73.0%); pair mean -26.8, median -28.47
-- Big loss (<= -20%): young 128/178, mature 45/178
+- Scan-level mean difference (young - mature): -29.44 points, 95% interval (-38.91, -19.69); scans with young worse 81/115
+- Pairs with young worse: 130/179 (72.6%); pair mean -26.46, median -27.66
+- Big loss (<= -20%): young 128/179, mature 45/179
 
 ## Comparator reuse (cap 2)
 
@@ -2024,7 +2024,8 @@
 | 20261210T041339 | GREEN | QDOGE | 35209.81 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T041339 | GREEN | QOGE | 16305.80 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261210T041339 | GREEN | TITCOIN | 15884.46 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T044338 | GREEN | QOGE | 29835.17 | pending | None | BEANCAT | 30158.54 | pending | None |  |
+| 20261210T044338 | GREEN | QOGE | 29835.17 | labelled | 37.13 | BEANCAT | 30158.54 | labelled | 3.29 |  |
 | 20261210T054337 | GREEN | QOGE | 24995.27 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T054337 | GREEN | NEBULA | 17876.48 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T054337 | GREEN | QINU | 17165.65 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T061336 | GREEN | 1 | 25055.89 | pending | None |  |  |  | None | no eligible comparator |
