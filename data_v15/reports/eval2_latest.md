@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 647 |
-| sightings | 47306 |
-| liquid sightings | 23341 |
+| eval-2 scans | 648 |
+| sightings | 47437 |
+| liquid sightings | 23428 |
 | first liquid sightings = unique tokens with an outcome row | 2953 |
 |   young | 1944 |
 |   mature | 914 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1503/1944, no_valid_entry 59/1944, pending 7/1944, unknown 274/1944, unreliable 101/1944
+- young: labelled 1506/1944, no_valid_entry 59/1944, pending 4/1944, unknown 274/1944, unreliable 101/1944
 - mature: labelled 851/914, unknown 63/914
 - no valid entry: young 59/1944, mature 0/914
 
@@ -2089,7 +2089,7 @@
 | 20261210T194320 | RED | 梁杰财 | 19275.86 | labelled | 29.47 |  |  |  | None | no eligible comparator |
 | 20261210T201320 | RED | ROBOT | 43383.52 | labelled | 15.41 |  |  |  | None | no eligible comparator |
 | 20261210T201320 | RED | Caesar | 22813.81 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T204320 | RED | ABTC | 23055.44 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T204320 | RED | NOVA | 18852.04 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T204320 | RED | CHART | 18458.65 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T204320 | RED | ABTC | 23055.44 | labelled | 36.94 |  |  |  | None | no eligible comparator |
+| 20261210T204320 | RED | NOVA | 18852.04 | labelled | 36.74 |  |  |  | None | no eligible comparator |
+| 20261210T204320 | RED | CHART | 18458.65 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T214319 | RED | REGNEMO | 83181.61 | pending | None |  |  |  | None | no eligible comparator |
