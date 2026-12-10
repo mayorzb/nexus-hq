@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 645 |
-| sightings | 47027 |
-| liquid sightings | 23136 |
+| eval-2 scans | 646 |
+| sightings | 47168 |
+| liquid sightings | 23238 |
 | first liquid sightings = unique tokens with an outcome row | 2952 |
 |   young | 1943 |
 |   mature | 914 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1501/1943, no_valid_entry 59/1943, pending 9/1943, unknown 274/1943, unreliable 100/1943
+- young: labelled 1502/1943, no_valid_entry 59/1943, pending 7/1943, unknown 274/1943, unreliable 101/1943
 - mature: labelled 851/914, unknown 63/914
 - no valid entry: young 59/1943, mature 0/914
 
@@ -2085,8 +2085,8 @@
 | 20261210T191321 | RED | trust | 19537.52 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T191321 | RED | call | 15285.19 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T191321 | RED | BASKO | 15195.64 | labelled | 36.49 |  |  |  | None | no eligible comparator |
-| 20261210T194320 | RED | QLAUDIA | 24786.07 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T194320 | RED | 梁杰财 | 19275.86 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T194320 | RED | QLAUDIA | 24786.07 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261210T194320 | RED | 梁杰财 | 19275.86 | labelled | 29.47 |  |  |  | None | no eligible comparator |
 | 20261210T201320 | RED | ROBOT | 43383.52 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T201320 | RED | Caesar | 22813.81 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T204320 | RED | ABTC | 23055.44 | pending | None |  |  |  | None | no eligible comparator |
