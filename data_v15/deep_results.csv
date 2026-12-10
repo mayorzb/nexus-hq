@@ -607,3 +607,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261210T051338-Dz9mQ9Nz,REJECT,1,1,one wallet drives 37% of recent volume,holder concentration unreadable
 20261210T051338-J8PSdNP3,WATCH,0,0,,
 20261210T051338-NV2RYH95,WATCH,0,0,,
+20261210T054337-6AJcP7wu,REJECT,2,1,one wallet drives 56% of recent volume; bot-like round-tripping wallets drive 65% of volume,holder concentration unreadable
+20261210T054337-9BB6NFEc,WATCH,0,0,,
+20261210T054337-9cRCn9rG,REJECT,1,1,RugCheck danger flags: Single holder ownership,holder concentration unreadable
+20261210T054337-Ai66LHZG,WATCH,0,0,,
+20261210T054337-CM65K38b,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261210T054337-Dz9mQ9Nz,REJECT,1,1,only 43 wallets made the last 300 trades (a few wallets dominate),holder concentration unreadable
+20261210T054337-J8PSdNP3,WATCH,0,0,,
+20261210T054337-NV2RYH95,WATCH,0,0,,

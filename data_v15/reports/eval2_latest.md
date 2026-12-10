@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 614 |
-| sightings | 42822 |
-| liquid sightings | 20167 |
-| first liquid sightings = unique tokens with an outcome row | 2839 |
-|   young | 1877 |
-|   mature | 869 |
+| eval-2 scans | 615 |
+| sightings | 42958 |
+| liquid sightings | 20267 |
+| first liquid sightings = unique tokens with an outcome row | 2846 |
+|   young | 1880 |
+|   mature | 873 |
 |   other | 93 |
 | young with a comparator (cap 2) | 294 |
-| young without a comparator | 1583 |
+| young without a comparator | 1586 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 178 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1453/1877, no_valid_entry 56/1877, pending 5/1877, unknown 267/1877, unreliable 96/1877
-- mature: labelled 791/869, pending 16/869, unknown 62/869
-- no valid entry: young 56/1877, mature 0/869
+- young: labelled 1454/1880, no_valid_entry 56/1880, pending 6/1880, unknown 267/1880, unreliable 97/1880
+- mature: labelled 798/873, pending 13/873, unknown 62/873
+- no valid entry: young 56/1880, mature 0/873
 
 ## Effect (after costs; unit = scan)
 
@@ -2020,8 +2020,11 @@
 | 20261209T153430 | GREEN | beer | 40782.53 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261209T153430 | GREEN | PQC | 29230.18 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261209T153430 | GREEN | 乖巧宝宝 | 28382.32 | labelled | 37.1 |  |  |  | None | no eligible comparator |
-| 20261210T041339 | GREEN | QOGE | 35909.38 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T041339 | GREEN | QOGE | 35909.38 | labelled | -35.27 |  |  |  | None | no eligible comparator |
 | 20261210T041339 | GREEN | QDOGE | 35209.81 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T041339 | GREEN | QOGE | 16305.80 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T041339 | GREEN | QOGE | 16305.80 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261210T041339 | GREEN | TITCOIN | 15884.46 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T044338 | GREEN | QOGE | 29835.17 | pending | None | BEANCAT | 30158.54 | pending | None |  |
+| 20261210T054337 | GREEN | QOGE | 24995.27 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T054337 | GREEN | NEBULA | 17876.48 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T054337 | GREEN | QINU | 17165.65 | pending | None |  |  |  | None | no eligible comparator |
