@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 635 |
-| sightings | 45720 |
-| liquid sightings | 22201 |
-| first liquid sightings = unique tokens with an outcome row | 2922 |
-|   young | 1914 |
+| eval-2 scans | 636 |
+| sightings | 45859 |
+| liquid sightings | 22293 |
+| first liquid sightings = unique tokens with an outcome row | 2923 |
+|   young | 1915 |
 |   mature | 913 |
 |   other | 95 |
 | young with a comparator (cap 2) | 294 |
-| young without a comparator | 1620 |
+| young without a comparator | 1621 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 179 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1475/1914, no_valid_entry 59/1914, pending 8/1914, unknown 272/1914, unreliable 100/1914
+- young: labelled 1476/1915, no_valid_entry 59/1915, pending 8/1915, unknown 272/1915, unreliable 100/1915
 - mature: labelled 850/913, unknown 63/913
-- no valid entry: young 59/1914, mature 0/913
+- no valid entry: young 59/1915, mature 0/913
 
 ## Effect (after costs; unit = scan)
 
@@ -2056,9 +2056,10 @@
 | 20261210T141329 | NEUTRAL | SOOTS | 103712.83 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T141329 | NEUTRAL | CIH😊 | 24681.92 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261210T141329 | NEUTRAL | SC | 21094.54 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261210T144329 | RED | SC | 26712.42 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T144329 | RED | SC | 26712.42 | labelled | 37.05 |  |  |  | None | no eligible comparator |
 | 20261210T151328 | DEEP_RED | 梁杰财 | 28172.96 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T154327 | DEEP_RED | 1 | 23905.95 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T154327 | DEEP_RED | durio  | 20811.18 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T154327 | DEEP_RED | 1 | 18149.98 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T154327 | DEEP_RED | Netunyehu | 17338.96 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T161326 | DEEP_RED | QEPE | 22827.27 | pending | None |  |  |  | None | no eligible comparator |
