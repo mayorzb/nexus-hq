@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 626 |
-| sightings | 44479 |
-| liquid sightings | 21331 |
-| first liquid sightings = unique tokens with an outcome row | 2894 |
-|   young | 1894 |
-|   mature | 906 |
+| eval-2 scans | 627 |
+| sightings | 44618 |
+| liquid sightings | 21426 |
+| first liquid sightings = unique tokens with an outcome row | 2896 |
+|   young | 1895 |
+|   mature | 907 |
 |   other | 94 |
 | young with a comparator (cap 2) | 294 |
-| young without a comparator | 1600 |
+| young without a comparator | 1601 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 179 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1464/1894, no_valid_entry 58/1894, pending 4/1894, unknown 270/1894, unreliable 98/1894
-- mature: labelled 835/906, pending 8/906, unknown 63/906
-- no valid entry: young 58/1894, mature 0/906
+- young: labelled 1464/1895, no_valid_entry 58/1895, pending 4/1895, unknown 270/1895, unreliable 99/1895
+- mature: labelled 838/907, pending 6/907, unknown 63/907
+- no valid entry: young 58/1895, mature 0/907
 
 ## Effect (after costs; unit = scan)
 
@@ -2039,6 +2039,7 @@
 | 20261210T091334 | NEUTRAL | Democat | 23485.17 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261210T094334 | NEUTRAL | KANSPIR | 84072.23 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T094334 | NEUTRAL | TOH | 19288.96 | labelled | -42.06 |  |  |  | None | no eligible comparator |
-| 20261210T101333 | NEUTRAL | TWO | 24300.29 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T101333 | NEUTRAL | TWO | 24300.29 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261210T104332 | NEUTRAL | Democat | 23282.51 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T104332 | NEUTRAL | TAPPR | 16178.14 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T114331 | NEUTRAL | CIH😊 | 24168.13 | pending | None |  |  |  | None | no eligible comparator |
