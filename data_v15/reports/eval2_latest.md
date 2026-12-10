@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 632 |
-| sightings | 45303 |
-| liquid sightings | 21912 |
-| first liquid sightings = unique tokens with an outcome row | 2915 |
-|   young | 1908 |
+| eval-2 scans | 633 |
+| sightings | 45444 |
+| liquid sightings | 22009 |
+| first liquid sightings = unique tokens with an outcome row | 2917 |
+|   young | 1909 |
 |   mature | 913 |
-|   other | 94 |
+|   other | 95 |
 | young with a comparator (cap 2) | 294 |
-| young without a comparator | 1614 |
+| young without a comparator | 1615 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 179 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1468/1908, no_valid_entry 58/1908, pending 11/1908, unknown 271/1908, unreliable 100/1908
-- mature: labelled 848/913, pending 2/913, unknown 63/913
-- no valid entry: young 58/1908, mature 0/913
+- young: labelled 1470/1909, no_valid_entry 58/1909, pending 10/1909, unknown 271/1909, unreliable 100/1909
+- mature: labelled 849/913, pending 1/913, unknown 63/913
+- no valid entry: young 58/1909, mature 0/913
 
 ## Effect (after costs; unit = scan)
 
@@ -2047,8 +2047,8 @@
 | 20261210T121331 | NEUTRAL | HYPNOTOAD | 18428.78 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T121331 | NEUTRAL | JEF | 15109.66 | labelled | 36.49 |  |  |  | None | no eligible comparator |
 | 20261210T131330 | NEUTRAL | SOOTS | 43696.89 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T131330 | NEUTRAL | NEX Ai | 24465.95 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T131330 | NEUTRAL | CATE | 18529.12 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T131330 | NEUTRAL | NEX Ai | 24465.95 | labelled | 36.99 |  |  |  | None | no eligible comparator |
+| 20261210T131330 | NEUTRAL | CATE | 18529.12 | labelled | 36.73 |  |  |  | None | no eligible comparator |
 | 20261210T134329 | RED | BITLEN | 27025.80 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T134329 | RED | SOLQBIT | 17482.86 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T134329 | RED | Calypso | 17143.74 | pending | None |  |  |  | None | no eligible comparator |
@@ -2056,3 +2056,4 @@
 | 20261210T141329 | NEUTRAL | SOOTS | 103712.83 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T141329 | NEUTRAL | CIH😊 | 24681.92 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T141329 | NEUTRAL | SC | 21094.54 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T144329 | RED | SC | 26712.42 | pending | None |  |  |  | None | no eligible comparator |
