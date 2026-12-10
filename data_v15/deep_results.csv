@@ -599,3 +599,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261210T044338-Dz9mQ9Nz,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
 20261210T044338-J8PSdNP3,WATCH,0,0,,
 20261210T044338-NV2RYH95,WATCH,0,0,,
+20261210T051338-6AJcP7wu,REJECT,1,1,one wallet drives 44% of recent volume,holder concentration unreadable
+20261210T051338-9BB6NFEc,WATCH,0,0,,
+20261210T051338-9cRCn9rG,REJECT,1,1,RugCheck danger flags: Single holder ownership,holder concentration unreadable
+20261210T051338-Ai66LHZG,WATCH,0,0,,
+20261210T051338-CM65K38b,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261210T051338-Dz9mQ9Nz,REJECT,1,1,one wallet drives 37% of recent volume,holder concentration unreadable
+20261210T051338-J8PSdNP3,WATCH,0,0,,
+20261210T051338-NV2RYH95,WATCH,0,0,,
