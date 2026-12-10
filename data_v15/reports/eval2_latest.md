@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 646 |
-| sightings | 47168 |
-| liquid sightings | 23238 |
-| first liquid sightings = unique tokens with an outcome row | 2952 |
-|   young | 1943 |
+| eval-2 scans | 647 |
+| sightings | 47306 |
+| liquid sightings | 23341 |
+| first liquid sightings = unique tokens with an outcome row | 2953 |
+|   young | 1944 |
 |   mature | 914 |
 |   other | 95 |
 | young with a comparator (cap 2) | 296 |
-| young without a comparator | 1647 |
+| young without a comparator | 1648 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 181 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1502/1943, no_valid_entry 59/1943, pending 7/1943, unknown 274/1943, unreliable 101/1943
+- young: labelled 1503/1944, no_valid_entry 59/1944, pending 7/1944, unknown 274/1944, unreliable 101/1944
 - mature: labelled 851/914, unknown 63/914
-- no valid entry: young 59/1943, mature 0/914
+- no valid entry: young 59/1944, mature 0/914
 
 ## Effect (after costs; unit = scan)
 
@@ -2087,8 +2087,9 @@
 | 20261210T191321 | RED | BASKO | 15195.64 | labelled | 36.49 |  |  |  | None | no eligible comparator |
 | 20261210T194320 | RED | QLAUDIA | 24786.07 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261210T194320 | RED | 梁杰财 | 19275.86 | labelled | 29.47 |  |  |  | None | no eligible comparator |
-| 20261210T201320 | RED | ROBOT | 43383.52 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T201320 | RED | ROBOT | 43383.52 | labelled | 15.41 |  |  |  | None | no eligible comparator |
 | 20261210T201320 | RED | Caesar | 22813.81 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T204320 | RED | ABTC | 23055.44 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T204320 | RED | NOVA | 18852.04 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T204320 | RED | CHART | 18458.65 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T214319 | RED | REGNEMO | 83181.61 | pending | None |  |  |  | None | no eligible comparator |
