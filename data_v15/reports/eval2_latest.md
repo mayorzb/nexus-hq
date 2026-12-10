@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 617 |
-| sightings | 43241 |
-| liquid sightings | 20468 |
-| first liquid sightings = unique tokens with an outcome row | 2853 |
-|   young | 1881 |
-|   mature | 879 |
+| eval-2 scans | 618 |
+| sightings | 43384 |
+| liquid sightings | 20568 |
+| first liquid sightings = unique tokens with an outcome row | 2858 |
+|   young | 1883 |
+|   mature | 882 |
 |   other | 93 |
 | young with a comparator (cap 2) | 294 |
-| young without a comparator | 1587 |
+| young without a comparator | 1589 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 179 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1455/1881, no_valid_entry 56/1881, pending 6/1881, unknown 267/1881, unreliable 97/1881
-- mature: labelled 807/879, pending 10/879, unknown 62/879
-- no valid entry: young 56/1881, mature 0/879
+- young: labelled 1457/1883, no_valid_entry 56/1883, pending 6/1883, unknown 267/1883, unreliable 97/1883
+- mature: labelled 811/882, pending 9/882, unknown 62/882
+- no valid entry: young 56/1883, mature 0/882
 
 ## Effect (after costs; unit = scan)
 
@@ -2025,7 +2025,9 @@
 | 20261210T041339 | GREEN | QOGE | 16305.80 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261210T041339 | GREEN | TITCOIN | 15884.46 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T044338 | GREEN | QOGE | 29835.17 | labelled | 37.13 | BEANCAT | 30158.54 | labelled | 3.29 |  |
-| 20261210T054337 | GREEN | QOGE | 24995.27 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T054337 | GREEN | NEBULA | 17876.48 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T054337 | GREEN | QOGE | 24995.27 | labelled | -68.26 |  |  |  | None | no eligible comparator |
+| 20261210T054337 | GREEN | NEBULA | 17876.48 | labelled | -42.27 |  |  |  | None | no eligible comparator |
 | 20261210T054337 | GREEN | QINU | 17165.65 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T061336 | GREEN | 1 | 25055.89 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T071335 | GREEN | 9 | 91959.87 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T071335 | GREEN | satoshipad | 16754.06 | pending | None |  |  |  | None | no eligible comparator |
