@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 640 |
-| sightings | 46378 |
-| liquid sightings | 22672 |
-| first liquid sightings = unique tokens with an outcome row | 2940 |
-|   young | 1931 |
+| eval-2 scans | 641 |
+| sightings | 46517 |
+| liquid sightings | 22779 |
+| first liquid sightings = unique tokens with an outcome row | 2942 |
+|   young | 1933 |
 |   mature | 914 |
 |   other | 95 |
 | young with a comparator (cap 2) | 296 |
-| young without a comparator | 1635 |
+| young without a comparator | 1637 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 109 |
-| complete pairs (both 60m outcomes labelled) | 179 |
-| scans contributing a complete pair | 115 |
+|   pairs: young or mature outcome not yet usable | 107 |
+| complete pairs (both 60m outcomes labelled) | 181 |
+| scans contributing a complete pair | 116 |
 
 ## 60m outcome status by group
 
-- young: labelled 1487/1931, no_valid_entry 59/1931, pending 12/1931, unknown 273/1931, unreliable 100/1931
-- mature: labelled 850/914, pending 1/914, unknown 63/914
-- no valid entry: young 59/1931, mature 0/914
+- young: labelled 1490/1933, no_valid_entry 59/1933, pending 11/1933, unknown 273/1933, unreliable 100/1933
+- mature: labelled 851/914, unknown 63/914
+- no valid entry: young 59/1933, mature 0/914
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -29.44 points, 95% interval (-38.91, -19.69); scans with young worse 81/115
-- Pairs with young worse: 130/179 (72.6%); pair mean -26.46, median -27.66
-- Big loss (<= -20%): young 128/179, mature 45/179
+- Scan-level mean difference (young - mature): -29.77 points, 95% interval (-39.46, -20.37); scans with young worse 82/116
+- Pairs with young worse: 131/181 (72.4%); pair mean -26.92, median -27.66
+- Big loss (<= -20%): young 129/181, mature 45/181
 
 ## Comparator reuse (cap 2)
 
@@ -2069,9 +2069,9 @@
 | 20261210T164325 | RED | YHCTE | 20035.14 | labelled | -59.89 |  |  |  | None | no eligible comparator |
 | 20261210T164325 | RED | bob | 18149.83 | labelled | 36.7 |  |  |  | None | no eligible comparator |
 | 20261210T164325 | RED | BOB | 17159.13 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261210T171324 | RED | TUFO | 26883.58 | pending | None | NEURABOOK | 22966.61 | pending | None |  |
-| 20261210T171324 | RED | call | 16260.33 | pending | None | NEURABOOK | 22966.61 | pending | None |  |
-| 20261210T171324 | RED | ZINU | 15180.32 | pending | None |  |  |  | None | comparators used twice |
+| 20261210T171324 | RED | TUFO | 26883.58 | labelled | 37.06 | NEURABOOK | 22966.61 | labelled | 36.93 |  |
+| 20261210T171324 | RED | call | 16260.33 | labelled | -100.0 | NEURABOOK | 22966.61 | labelled | 36.93 |  |
+| 20261210T171324 | RED | ZINU | 15180.32 | labelled | -32.83 |  |  |  | None | comparators used twice |
 | 20261210T174323 | RED | FOMOCAT | 24489.08 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T174323 | RED | QOGE | 23358.68 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T181322 | RED | qrBTC | 64293.51 | pending | None |  |  |  | None | no eligible comparator |
@@ -2080,3 +2080,5 @@
 | 20261210T181322 | RED | Mittens | 28871.28 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T181322 | RED | PUMPCHAN | 17452.78 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T181322 | RED | SATOSHI | 15618.63 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T184321 | RED | PQC | 51964.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T184321 | RED | ABTC | 16305.28 | pending | None |  |  |  | None | no eligible comparator |
