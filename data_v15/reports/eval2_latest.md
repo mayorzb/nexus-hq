@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 619 |
-| sightings | 43519 |
-| liquid sightings | 20662 |
-| first liquid sightings = unique tokens with an outcome row | 2863 |
-|   young | 1885 |
-|   mature | 885 |
+| eval-2 scans | 620 |
+| sightings | 43653 |
+| liquid sightings | 20754 |
+| first liquid sightings = unique tokens with an outcome row | 2867 |
+|   young | 1886 |
+|   mature | 888 |
 |   other | 93 |
 | young with a comparator (cap 2) | 294 |
-| young without a comparator | 1591 |
+| young without a comparator | 1592 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 179 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1458/1885, no_valid_entry 56/1885, pending 7/1885, unknown 267/1885, unreliable 97/1885
-- mature: labelled 813/885, pending 10/885, unknown 62/885
-- no valid entry: young 56/1885, mature 0/885
+- young: labelled 1458/1886, no_valid_entry 56/1886, pending 8/1886, unknown 267/1886, unreliable 97/1886
+- mature: labelled 816/888, pending 9/888, unknown 63/888
+- no valid entry: young 56/1886, mature 0/888
 
 ## Effect (after costs; unit = scan)
 
@@ -2033,3 +2033,4 @@
 | 20261210T071335 | GREEN | satoshipad | 16754.06 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T074335 | NEUTRAL | satoshipad | 27911.11 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T074335 | NEUTRAL | satoship | 16782.99 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T081334 | NEUTRAL | WIFMAS | 15952.85 | pending | None |  |  |  | None | no eligible comparator |
