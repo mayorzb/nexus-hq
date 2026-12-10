@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 634 |
-| sightings | 45584 |
-| liquid sightings | 22106 |
-| first liquid sightings = unique tokens with an outcome row | 2918 |
-|   young | 1910 |
+| eval-2 scans | 635 |
+| sightings | 45720 |
+| liquid sightings | 22201 |
+| first liquid sightings = unique tokens with an outcome row | 2922 |
+|   young | 1914 |
 |   mature | 913 |
 |   other | 95 |
 | young with a comparator (cap 2) | 294 |
-| young without a comparator | 1616 |
+| young without a comparator | 1620 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 179 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1474/1910, no_valid_entry 58/1910, pending 7/1910, unknown 271/1910, unreliable 100/1910
-- mature: labelled 849/913, pending 1/913, unknown 63/913
-- no valid entry: young 58/1910, mature 0/913
+- young: labelled 1475/1914, no_valid_entry 59/1914, pending 8/1914, unknown 272/1914, unreliable 100/1914
+- mature: labelled 850/913, unknown 63/913
+- no valid entry: young 59/1914, mature 0/913
 
 ## Effect (after costs; unit = scan)
 
@@ -2046,7 +2046,7 @@
 | 20261210T121331 | NEUTRAL | Snowball | 18910.33 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T121331 | NEUTRAL | HYPNOTOAD | 18428.78 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T121331 | NEUTRAL | JEF | 15109.66 | labelled | 36.49 |  |  |  | None | no eligible comparator |
-| 20261210T131330 | NEUTRAL | SOOTS | 43696.89 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T131330 | NEUTRAL | SOOTS | 43696.89 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261210T131330 | NEUTRAL | NEX Ai | 24465.95 | labelled | 36.99 |  |  |  | None | no eligible comparator |
 | 20261210T131330 | NEUTRAL | CATE | 18529.12 | labelled | 36.73 |  |  |  | None | no eligible comparator |
 | 20261210T134329 | RED | BITLEN | 27025.80 | labelled | -100.0 |  |  |  | None | no eligible comparator |
@@ -2054,7 +2054,11 @@
 | 20261210T134329 | RED | Calypso | 17143.74 | labelled | -30.38 |  |  |  | None | no eligible comparator |
 | 20261210T134329 | RED | TWOTRENCHE | 16672.37 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T141329 | NEUTRAL | SOOTS | 103712.83 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T141329 | NEUTRAL | CIH😊 | 24681.92 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T141329 | NEUTRAL | SC | 21094.54 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T141329 | NEUTRAL | CIH😊 | 24681.92 | no_valid_entry | None |  |  |  | None | no eligible comparator |
+| 20261210T141329 | NEUTRAL | SC | 21094.54 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T144329 | RED | SC | 26712.42 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T151328 | DEEP_RED | 梁杰财 | 28172.96 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T154327 | DEEP_RED | 1 | 23905.95 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T154327 | DEEP_RED | durio  | 20811.18 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T154327 | DEEP_RED | 1 | 18149.98 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T154327 | DEEP_RED | Netunyehu | 17338.96 | pending | None |  |  |  | None | no eligible comparator |
