@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 643 |
-| sightings | 46771 |
-| liquid sightings | 22961 |
-| first liquid sightings = unique tokens with an outcome row | 2947 |
-|   young | 1938 |
+| eval-2 scans | 644 |
+| sightings | 46893 |
+| liquid sightings | 23044 |
+| first liquid sightings = unique tokens with an outcome row | 2949 |
+|   young | 1940 |
 |   mature | 914 |
 |   other | 95 |
 | young with a comparator (cap 2) | 296 |
-| young without a comparator | 1642 |
+| young without a comparator | 1644 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 181 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1498/1938, no_valid_entry 59/1938, pending 7/1938, unknown 274/1938, unreliable 100/1938
+- young: labelled 1500/1940, no_valid_entry 59/1940, pending 7/1940, unknown 274/1940, unreliable 100/1940
 - mature: labelled 851/914, unknown 63/914
-- no valid entry: young 59/1938, mature 0/914
+- no valid entry: young 59/1940, mature 0/914
 
 ## Effect (after costs; unit = scan)
 
@@ -2080,10 +2080,12 @@
 | 20261210T181322 | RED | Mittens | 28871.28 | labelled | -29.32 |  |  |  | None | no eligible comparator |
 | 20261210T181322 | RED | PUMPCHAN | 17452.78 | labelled | -28.39 |  |  |  | None | no eligible comparator |
 | 20261210T181322 | RED | SATOSHI | 15618.63 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261210T184321 | RED | PQC | 51964.40 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T184321 | RED | ABTC | 16305.28 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T184321 | RED | PQC | 51964.40 | labelled | -53.5 |  |  |  | None | no eligible comparator |
+| 20261210T184321 | RED | ABTC | 16305.28 | labelled | -32.66 |  |  |  | None | no eligible comparator |
 | 20261210T191321 | RED | trust | 19537.52 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T191321 | RED | call | 15285.19 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T191321 | RED | BASKO | 15195.64 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T194320 | RED | QLAUDIA | 24786.07 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T194320 | RED | 梁杰财 | 19275.86 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T201320 | RED | ROBOT | 43383.52 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T201320 | RED | Caesar | 22813.81 | pending | None |  |  |  | None | no eligible comparator |
