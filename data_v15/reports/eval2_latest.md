@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 630 |
-| sightings | 45041 |
-| liquid sightings | 21727 |
-| first liquid sightings = unique tokens with an outcome row | 2907 |
-|   young | 1901 |
+| eval-2 scans | 631 |
+| sightings | 45174 |
+| liquid sightings | 21820 |
+| first liquid sightings = unique tokens with an outcome row | 2911 |
+|   young | 1905 |
 |   mature | 912 |
 |   other | 94 |
 | young with a comparator (cap 2) | 294 |
-| young without a comparator | 1607 |
+| young without a comparator | 1611 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 179 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1466/1901, no_valid_entry 58/1901, pending 6/1901, unknown 271/1901, unreliable 100/1901
-- mature: labelled 844/912, pending 5/912, unknown 63/912
-- no valid entry: young 58/1901, mature 0/912
+- young: labelled 1468/1905, no_valid_entry 58/1905, pending 8/1905, unknown 271/1905, unreliable 100/1905
+- mature: labelled 846/912, pending 3/912, unknown 63/912
+- no valid entry: young 58/1905, mature 0/912
 
 ## Effect (after costs; unit = scan)
 
@@ -2043,9 +2043,13 @@
 | 20261210T104332 | NEUTRAL | Democat | 23282.51 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T104332 | NEUTRAL | TAPPR | 16178.14 | labelled | 36.57 |  |  |  | None | no eligible comparator |
 | 20261210T114331 | NEUTRAL | CIH😊 | 24168.13 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261210T121331 | NEUTRAL | Snowball | 18910.33 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T121331 | NEUTRAL | Snowball | 18910.33 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T121331 | NEUTRAL | HYPNOTOAD | 18428.78 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T121331 | NEUTRAL | JEF | 15109.66 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T121331 | NEUTRAL | JEF | 15109.66 | labelled | 36.49 |  |  |  | None | no eligible comparator |
 | 20261210T131330 | NEUTRAL | SOOTS | 43696.89 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T131330 | NEUTRAL | NEX Ai | 24465.95 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T131330 | NEUTRAL | CATE | 18529.12 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T134329 | RED | BITLEN | 27025.80 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T134329 | RED | SOLQBIT | 17482.86 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T134329 | RED | Calypso | 17143.74 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T134329 | RED | TWOTRENCHE | 16672.37 | pending | None |  |  |  | None | no eligible comparator |
