@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 624 |
-| sightings | 44193 |
-| liquid sightings | 21134 |
-| first liquid sightings = unique tokens with an outcome row | 2887 |
-|   young | 1892 |
-|   mature | 901 |
+| eval-2 scans | 625 |
+| sightings | 44333 |
+| liquid sightings | 21230 |
+| first liquid sightings = unique tokens with an outcome row | 2892 |
+|   young | 1894 |
+|   mature | 904 |
 |   other | 94 |
 | young with a comparator (cap 2) | 294 |
-| young without a comparator | 1598 |
+| young without a comparator | 1600 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 179 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1461/1892, no_valid_entry 57/1892, pending 7/1892, unknown 269/1892, unreliable 98/1892
-- mature: labelled 827/901, pending 11/901, unknown 63/901
-- no valid entry: young 57/1892, mature 0/901
+- young: labelled 1462/1894, no_valid_entry 58/1894, pending 7/1894, unknown 269/1894, unreliable 98/1894
+- mature: labelled 831/904, pending 10/904, unknown 63/904
+- no valid entry: young 58/1894, mature 0/904
 
 ## Effect (after costs; unit = scan)
 
@@ -2035,8 +2035,10 @@
 | 20261210T074335 | NEUTRAL | satoship | 16782.99 | labelled | -29.23 |  |  |  | None | no eligible comparator |
 | 20261210T081334 | NEUTRAL | WIFMAS | 15952.85 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T084334 | NEUTRAL | SC | 23426.16 | labelled | -35.47 |  |  |  | None | no eligible comparator |
-| 20261210T091334 | NEUTRAL | מלחמה | 24899.52 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T091334 | NEUTRAL | Democat | 23485.17 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T091334 | NEUTRAL | מלחמה | 24899.52 | labelled | -36.33 |  |  |  | None | no eligible comparator |
+| 20261210T091334 | NEUTRAL | Democat | 23485.17 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261210T094334 | NEUTRAL | KANSPIR | 84072.23 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T094334 | NEUTRAL | TOH | 19288.96 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T101333 | NEUTRAL | TWO | 24300.29 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T104332 | NEUTRAL | Democat | 23282.51 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T104332 | NEUTRAL | TAPPR | 16178.14 | pending | None |  |  |  | None | no eligible comparator |
