@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 625 |
-| sightings | 44333 |
-| liquid sightings | 21230 |
-| first liquid sightings = unique tokens with an outcome row | 2892 |
+| eval-2 scans | 626 |
+| sightings | 44479 |
+| liquid sightings | 21331 |
+| first liquid sightings = unique tokens with an outcome row | 2894 |
 |   young | 1894 |
-|   mature | 904 |
+|   mature | 906 |
 |   other | 94 |
 | young with a comparator (cap 2) | 294 |
 | young without a comparator | 1600 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1462/1894, no_valid_entry 58/1894, pending 7/1894, unknown 269/1894, unreliable 98/1894
-- mature: labelled 831/904, pending 10/904, unknown 63/904
-- no valid entry: young 58/1894, mature 0/904
+- young: labelled 1464/1894, no_valid_entry 58/1894, pending 4/1894, unknown 270/1894, unreliable 98/1894
+- mature: labelled 835/906, pending 8/906, unknown 63/906
+- no valid entry: young 58/1894, mature 0/906
 
 ## Effect (after costs; unit = scan)
 
@@ -2027,7 +2027,7 @@
 | 20261210T044338 | GREEN | QOGE | 29835.17 | labelled | 37.13 | BEANCAT | 30158.54 | labelled | 3.29 |  |
 | 20261210T054337 | GREEN | QOGE | 24995.27 | labelled | -68.26 |  |  |  | None | no eligible comparator |
 | 20261210T054337 | GREEN | NEBULA | 17876.48 | labelled | -42.27 |  |  |  | None | no eligible comparator |
-| 20261210T054337 | GREEN | QINU | 17165.65 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T054337 | GREEN | QINU | 17165.65 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261210T061336 | GREEN | 1 | 25055.89 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T071335 | GREEN | 9 | 91959.87 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261210T071335 | GREEN | satoshipad | 16754.06 | unreliable | None |  |  |  | None | no eligible comparator |
@@ -2037,8 +2037,8 @@
 | 20261210T084334 | NEUTRAL | SC | 23426.16 | labelled | -35.47 |  |  |  | None | no eligible comparator |
 | 20261210T091334 | NEUTRAL | מלחמה | 24899.52 | labelled | -36.33 |  |  |  | None | no eligible comparator |
 | 20261210T091334 | NEUTRAL | Democat | 23485.17 | no_valid_entry | None |  |  |  | None | no eligible comparator |
-| 20261210T094334 | NEUTRAL | KANSPIR | 84072.23 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T094334 | NEUTRAL | TOH | 19288.96 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T094334 | NEUTRAL | KANSPIR | 84072.23 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261210T094334 | NEUTRAL | TOH | 19288.96 | labelled | -42.06 |  |  |  | None | no eligible comparator |
 | 20261210T101333 | NEUTRAL | TWO | 24300.29 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T104332 | NEUTRAL | Democat | 23282.51 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T104332 | NEUTRAL | TAPPR | 16178.14 | pending | None |  |  |  | None | no eligible comparator |
