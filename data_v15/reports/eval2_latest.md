@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 631 |
-| sightings | 45174 |
-| liquid sightings | 21820 |
-| first liquid sightings = unique tokens with an outcome row | 2911 |
-|   young | 1905 |
-|   mature | 912 |
+| eval-2 scans | 632 |
+| sightings | 45303 |
+| liquid sightings | 21912 |
+| first liquid sightings = unique tokens with an outcome row | 2915 |
+|   young | 1908 |
+|   mature | 913 |
 |   other | 94 |
 | young with a comparator (cap 2) | 294 |
-| young without a comparator | 1611 |
+| young without a comparator | 1614 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 179 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1468/1905, no_valid_entry 58/1905, pending 8/1905, unknown 271/1905, unreliable 100/1905
-- mature: labelled 846/912, pending 3/912, unknown 63/912
-- no valid entry: young 58/1905, mature 0/912
+- young: labelled 1468/1908, no_valid_entry 58/1908, pending 11/1908, unknown 271/1908, unreliable 100/1908
+- mature: labelled 848/913, pending 2/913, unknown 63/913
+- no valid entry: young 58/1908, mature 0/913
 
 ## Effect (after costs; unit = scan)
 
@@ -2053,3 +2053,6 @@
 | 20261210T134329 | RED | SOLQBIT | 17482.86 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T134329 | RED | Calypso | 17143.74 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T134329 | RED | TWOTRENCHE | 16672.37 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T141329 | NEUTRAL | SOOTS | 103712.83 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T141329 | NEUTRAL | CIH😊 | 24681.92 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T141329 | NEUTRAL | SC | 21094.54 | pending | None |  |  |  | None | no eligible comparator |

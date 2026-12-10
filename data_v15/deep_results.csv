@@ -735,3 +735,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261210T131330-Dz9mQ9Nz,REJECT,3,1,only 40 wallets made the last 300 trades (a few wallets dominate); one wallet drives 49% of recent volume; bot-like round-tripping wallets drive 49% of volume,holder concentration unreadable
 20261210T131330-J8PSdNP3,WATCH,0,0,,
 20261210T131330-NV2RYH95,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261210T141329-6GmAFSYs,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261210T141329-9BB6NFEc,REJECT,1,1,one wallet drives 35% of recent volume,holder concentration unreadable
+20261210T141329-9cRCn9rG,REJECT,1,1,RugCheck danger flags: Single holder ownership,holder concentration unreadable
+20261210T141329-CASHx9KJ,REJECT,4,1,"mint authority NOT revoked (dev can print more supply); freeze authority NOT revoked (dev can freeze your tokens); Token-2022 trap: a permanent delegate can move or burn tokens out of ANY wallet; RugCheck danger flags: Mint Authority still enabled, Permanent Control Enabled, Freeze Authority still e",holder concentration unreadable
+20261210T141329-DEW9dSN6,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261210T141329-Dz9mQ9Nz,REJECT,2,1,only 37 wallets made the last 300 trades (a few wallets dominate); one wallet drives 40% of recent volume,holder concentration unreadable
+20261210T141329-J8PSdNP3,WATCH,0,0,,
+20261210T141329-NV2RYH95,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
