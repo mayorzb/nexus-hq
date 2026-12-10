@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 612 |
-| sightings | 42549 |
-| liquid sightings | 19977 |
-| first liquid sightings = unique tokens with an outcome row | 2829 |
-|   young | 1876 |
-|   mature | 860 |
+| eval-2 scans | 613 |
+| sightings | 42686 |
+| liquid sightings | 20075 |
+| first liquid sightings = unique tokens with an outcome row | 2835 |
+|   young | 1877 |
+|   mature | 865 |
 |   other | 93 |
-| young with a comparator (cap 2) | 293 |
+| young with a comparator (cap 2) | 294 |
 | young without a comparator | 1583 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 107 |
+|   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 178 |
 | scans contributing a complete pair | 114 |
 
 ## 60m outcome status by group
 
-- young: labelled 1453/1876, no_valid_entry 56/1876, pending 4/1876, unknown 267/1876, unreliable 96/1876
-- mature: labelled 791/860, pending 7/860, unknown 62/860
-- no valid entry: young 56/1876, mature 0/860
+- young: labelled 1453/1877, no_valid_entry 56/1877, pending 5/1877, unknown 267/1877, unreliable 96/1877
+- mature: labelled 791/865, pending 12/865, unknown 62/865
+- no valid entry: young 56/1877, mature 0/865
 
 ## Effect (after costs; unit = scan)
 
@@ -2024,3 +2024,4 @@
 | 20261210T041339 | GREEN | QDOGE | 35209.81 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T041339 | GREEN | QOGE | 16305.80 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T041339 | GREEN | TITCOIN | 15884.46 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T044338 | GREEN | QOGE | 29835.17 | pending | None | BEANCAT | 30158.54 | pending | None |  |
