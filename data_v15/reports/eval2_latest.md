@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 629 |
-| sightings | 44900 |
-| liquid sightings | 21630 |
-| first liquid sightings = unique tokens with an outcome row | 2903 |
-|   young | 1898 |
-|   mature | 911 |
+| eval-2 scans | 630 |
+| sightings | 45041 |
+| liquid sightings | 21727 |
+| first liquid sightings = unique tokens with an outcome row | 2907 |
+|   young | 1901 |
+|   mature | 912 |
 |   other | 94 |
 | young with a comparator (cap 2) | 294 |
-| young without a comparator | 1604 |
+| young without a comparator | 1607 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 179 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1466/1898, no_valid_entry 58/1898, pending 5/1898, unknown 270/1898, unreliable 99/1898
-- mature: labelled 843/911, pending 5/911, unknown 63/911
-- no valid entry: young 58/1898, mature 0/911
+- young: labelled 1466/1901, no_valid_entry 58/1901, pending 6/1901, unknown 271/1901, unreliable 100/1901
+- mature: labelled 844/912, pending 5/912, unknown 63/912
+- no valid entry: young 58/1901, mature 0/912
 
 ## Effect (after costs; unit = scan)
 
@@ -2031,7 +2031,7 @@
 | 20261210T061336 | GREEN | 1 | 25055.89 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T071335 | GREEN | 9 | 91959.87 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261210T071335 | GREEN | satoshipad | 16754.06 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261210T074335 | NEUTRAL | satoshipad | 27911.11 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T074335 | NEUTRAL | satoshipad | 27911.11 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261210T074335 | NEUTRAL | satoship | 16782.99 | labelled | -29.23 |  |  |  | None | no eligible comparator |
 | 20261210T081334 | NEUTRAL | WIFMAS | 15952.85 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T084334 | NEUTRAL | SC | 23426.16 | labelled | -35.47 |  |  |  | None | no eligible comparator |
@@ -2042,7 +2042,10 @@
 | 20261210T101333 | NEUTRAL | TWO | 24300.29 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261210T104332 | NEUTRAL | Democat | 23282.51 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T104332 | NEUTRAL | TAPPR | 16178.14 | labelled | 36.57 |  |  |  | None | no eligible comparator |
-| 20261210T114331 | NEUTRAL | CIH😊 | 24168.13 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T114331 | NEUTRAL | CIH😊 | 24168.13 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261210T121331 | NEUTRAL | Snowball | 18910.33 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T121331 | NEUTRAL | HYPNOTOAD | 18428.78 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T121331 | NEUTRAL | JEF | 15109.66 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T131330 | NEUTRAL | SOOTS | 43696.89 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T131330 | NEUTRAL | NEX Ai | 24465.95 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T131330 | NEUTRAL | CATE | 18529.12 | pending | None |  |  |  | None | no eligible comparator |
