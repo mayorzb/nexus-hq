@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 618 |
-| sightings | 43384 |
-| liquid sightings | 20568 |
-| first liquid sightings = unique tokens with an outcome row | 2858 |
-|   young | 1883 |
-|   mature | 882 |
+| eval-2 scans | 619 |
+| sightings | 43519 |
+| liquid sightings | 20662 |
+| first liquid sightings = unique tokens with an outcome row | 2863 |
+|   young | 1885 |
+|   mature | 885 |
 |   other | 93 |
 | young with a comparator (cap 2) | 294 |
-| young without a comparator | 1589 |
+| young without a comparator | 1591 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 179 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1457/1883, no_valid_entry 56/1883, pending 6/1883, unknown 267/1883, unreliable 97/1883
-- mature: labelled 811/882, pending 9/882, unknown 62/882
-- no valid entry: young 56/1883, mature 0/882
+- young: labelled 1458/1885, no_valid_entry 56/1885, pending 7/1885, unknown 267/1885, unreliable 97/1885
+- mature: labelled 813/885, pending 10/885, unknown 62/885
+- no valid entry: young 56/1885, mature 0/885
 
 ## Effect (after costs; unit = scan)
 
@@ -2028,6 +2028,8 @@
 | 20261210T054337 | GREEN | QOGE | 24995.27 | labelled | -68.26 |  |  |  | None | no eligible comparator |
 | 20261210T054337 | GREEN | NEBULA | 17876.48 | labelled | -42.27 |  |  |  | None | no eligible comparator |
 | 20261210T054337 | GREEN | QINU | 17165.65 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T061336 | GREEN | 1 | 25055.89 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T061336 | GREEN | 1 | 25055.89 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T071335 | GREEN | 9 | 91959.87 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T071335 | GREEN | satoshipad | 16754.06 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T074335 | NEUTRAL | satoshipad | 27911.11 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T074335 | NEUTRAL | satoship | 16782.99 | pending | None |  |  |  | None | no eligible comparator |
