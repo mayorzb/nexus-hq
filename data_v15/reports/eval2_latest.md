@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 611 |
-| sightings | 42417 |
-| liquid sightings | 19884 |
-| first liquid sightings = unique tokens with an outcome row | 2818 |
-|   young | 1872 |
-|   mature | 853 |
+| eval-2 scans | 612 |
+| sightings | 42549 |
+| liquid sightings | 19977 |
+| first liquid sightings = unique tokens with an outcome row | 2829 |
+|   young | 1876 |
+|   mature | 860 |
 |   other | 93 |
 | young with a comparator (cap 2) | 293 |
-| young without a comparator | 1579 |
+| young without a comparator | 1583 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 178 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1450/1872, no_valid_entry 56/1872, pending 6/1872, unknown 265/1872, unreliable 95/1872
-- mature: labelled 788/853, pending 3/853, unknown 62/853
-- no valid entry: young 56/1872, mature 0/853
+- young: labelled 1453/1876, no_valid_entry 56/1876, pending 4/1876, unknown 267/1876, unreliable 96/1876
+- mature: labelled 791/860, pending 7/860, unknown 62/860
+- no valid entry: young 56/1876, mature 0/860
 
 ## Effect (after costs; unit = scan)
 
@@ -2014,9 +2014,13 @@
 | 20261209T123433 | NEUTRAL | UPDOG | 21095.46 | labelled | -34.3 |  |  |  | None | no eligible comparator |
 | 20261209T123433 | NEUTRAL | Pumpball | 17047.29 | labelled | 36.63 |  |  |  | None | no eligible comparator |
 | 20261209T130433 | GREEN | SFNC | 25310.42 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261209T143431 | GREEN | TEPCROW | 84913.15 | pending | None |  |  |  | None | no eligible comparator |
-| 20261209T143431 | GREEN | Xmas Cat | 27924.61 | pending | None |  |  |  | None | no eligible comparator |
-| 20261209T150431 | GREEN | Pikachu | 28455.11 | pending | None |  |  |  | None | no eligible comparator |
-| 20261209T153430 | GREEN | beer | 40782.53 | pending | None |  |  |  | None | no eligible comparator |
-| 20261209T153430 | GREEN | PQC | 29230.18 | pending | None |  |  |  | None | no eligible comparator |
-| 20261209T153430 | GREEN | 乖巧宝宝 | 28382.32 | pending | None |  |  |  | None | no eligible comparator |
+| 20261209T143431 | GREEN | TEPCROW | 84913.15 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261209T143431 | GREEN | Xmas Cat | 27924.61 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261209T150431 | GREEN | Pikachu | 28455.11 | labelled | 37.1 |  |  |  | None | no eligible comparator |
+| 20261209T153430 | GREEN | beer | 40782.53 | unknown | None |  |  |  | None | no eligible comparator |
+| 20261209T153430 | GREEN | PQC | 29230.18 | unknown | None |  |  |  | None | no eligible comparator |
+| 20261209T153430 | GREEN | 乖巧宝宝 | 28382.32 | labelled | 37.1 |  |  |  | None | no eligible comparator |
+| 20261210T041339 | GREEN | QOGE | 35909.38 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T041339 | GREEN | QDOGE | 35209.81 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T041339 | GREEN | QOGE | 16305.80 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T041339 | GREEN | TITCOIN | 15884.46 | pending | None |  |  |  | None | no eligible comparator |
