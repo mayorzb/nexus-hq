@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 622 |
-| sightings | 43919 |
-| liquid sightings | 20939 |
-| first liquid sightings = unique tokens with an outcome row | 2876 |
-|   young | 1889 |
-|   mature | 894 |
-|   other | 93 |
+| eval-2 scans | 623 |
+| sightings | 44054 |
+| liquid sightings | 21038 |
+| first liquid sightings = unique tokens with an outcome row | 2883 |
+|   young | 1891 |
+|   mature | 898 |
+|   other | 94 |
 | young with a comparator (cap 2) | 294 |
-| young without a comparator | 1595 |
+| young without a comparator | 1597 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 179 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1459/1889, no_valid_entry 57/1889, pending 8/1889, unknown 267/1889, unreliable 98/1889
-- mature: labelled 822/894, pending 9/894, unknown 63/894
-- no valid entry: young 57/1889, mature 0/894
+- young: labelled 1460/1891, no_valid_entry 57/1891, pending 7/1891, unknown 269/1891, unreliable 98/1891
+- mature: labelled 825/898, pending 10/898, unknown 63/898
+- no valid entry: young 57/1891, mature 0/898
 
 ## Effect (after costs; unit = scan)
 
@@ -2021,9 +2021,9 @@
 | 20261209T153430 | GREEN | PQC | 29230.18 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261209T153430 | GREEN | 乖巧宝宝 | 28382.32 | labelled | 37.1 |  |  |  | None | no eligible comparator |
 | 20261210T041339 | GREEN | QOGE | 35909.38 | labelled | -35.27 |  |  |  | None | no eligible comparator |
-| 20261210T041339 | GREEN | QDOGE | 35209.81 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T041339 | GREEN | QDOGE | 35209.81 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261210T041339 | GREEN | QOGE | 16305.80 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261210T041339 | GREEN | TITCOIN | 15884.46 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T041339 | GREEN | TITCOIN | 15884.46 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261210T044338 | GREEN | QOGE | 29835.17 | labelled | 37.13 | BEANCAT | 30158.54 | labelled | 3.29 |  |
 | 20261210T054337 | GREEN | QOGE | 24995.27 | labelled | -68.26 |  |  |  | None | no eligible comparator |
 | 20261210T054337 | GREEN | NEBULA | 17876.48 | labelled | -42.27 |  |  |  | None | no eligible comparator |
@@ -2033,7 +2033,9 @@
 | 20261210T071335 | GREEN | satoshipad | 16754.06 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261210T074335 | NEUTRAL | satoshipad | 27911.11 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T074335 | NEUTRAL | satoship | 16782.99 | labelled | -29.23 |  |  |  | None | no eligible comparator |
-| 20261210T081334 | NEUTRAL | WIFMAS | 15952.85 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T081334 | NEUTRAL | WIFMAS | 15952.85 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T084334 | NEUTRAL | SC | 23426.16 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T091334 | NEUTRAL | מלחמה | 24899.52 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T091334 | NEUTRAL | Democat | 23485.17 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T094334 | NEUTRAL | KANSPIR | 84072.23 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T094334 | NEUTRAL | TOH | 19288.96 | pending | None |  |  |  | None | no eligible comparator |
