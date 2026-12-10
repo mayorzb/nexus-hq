@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 650 |
-| sightings | 47709 |
-| liquid sightings | 23618 |
-| first liquid sightings = unique tokens with an outcome row | 2958 |
-|   young | 1949 |
+| eval-2 scans | 651 |
+| sightings | 47851 |
+| liquid sightings | 23713 |
+| first liquid sightings = unique tokens with an outcome row | 2959 |
+|   young | 1950 |
 |   mature | 914 |
 |   other | 95 |
 | young with a comparator (cap 2) | 296 |
-| young without a comparator | 1653 |
+| young without a comparator | 1654 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 181 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1506/1949, no_valid_entry 60/1949, pending 8/1949, unknown 274/1949, unreliable 101/1949
+- young: labelled 1506/1950, no_valid_entry 60/1950, pending 9/1950, unknown 274/1950, unreliable 101/1950
 - mature: labelled 851/914, unknown 63/914
-- no valid entry: young 60/1949, mature 0/914
+- no valid entry: young 60/1950, mature 0/914
 
 ## Effect (after costs; unit = scan)
 
@@ -2098,3 +2098,4 @@
 | 20261210T231317 | DEEP_RED | RSI | 17704.00 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T231317 | DEEP_RED | Callouts | 15582.19 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T231317 | DEEP_RED | PIXIE | 15444.76 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T234316 | DEEP_RED | BITBUX | 26279.29 | pending | None |  |  |  | None | no eligible comparator |
