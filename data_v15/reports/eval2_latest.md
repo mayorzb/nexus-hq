@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 621 |
-| sightings | 43782 |
-| liquid sightings | 20841 |
-| first liquid sightings = unique tokens with an outcome row | 2870 |
-|   young | 1887 |
-|   mature | 890 |
+| eval-2 scans | 622 |
+| sightings | 43919 |
+| liquid sightings | 20939 |
+| first liquid sightings = unique tokens with an outcome row | 2876 |
+|   young | 1889 |
+|   mature | 894 |
 |   other | 93 |
 | young with a comparator (cap 2) | 294 |
-| young without a comparator | 1593 |
+| young without a comparator | 1595 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 179 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1458/1887, no_valid_entry 57/1887, pending 7/1887, unknown 267/1887, unreliable 98/1887
-- mature: labelled 819/890, pending 8/890, unknown 63/890
-- no valid entry: young 57/1887, mature 0/890
+- young: labelled 1459/1889, no_valid_entry 57/1889, pending 8/1889, unknown 267/1889, unreliable 98/1889
+- mature: labelled 822/894, pending 9/894, unknown 63/894
+- no valid entry: young 57/1889, mature 0/894
 
 ## Effect (after costs; unit = scan)
 
@@ -2032,6 +2032,8 @@
 | 20261210T071335 | GREEN | 9 | 91959.87 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261210T071335 | GREEN | satoshipad | 16754.06 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261210T074335 | NEUTRAL | satoshipad | 27911.11 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T074335 | NEUTRAL | satoship | 16782.99 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T074335 | NEUTRAL | satoship | 16782.99 | labelled | -29.23 |  |  |  | None | no eligible comparator |
 | 20261210T081334 | NEUTRAL | WIFMAS | 15952.85 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T084334 | NEUTRAL | SC | 23426.16 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T091334 | NEUTRAL | מלחמה | 24899.52 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T091334 | NEUTRAL | Democat | 23485.17 | pending | None |  |  |  | None | no eligible comparator |
