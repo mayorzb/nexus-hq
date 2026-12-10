@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 641 |
-| sightings | 46517 |
-| liquid sightings | 22779 |
-| first liquid sightings = unique tokens with an outcome row | 2942 |
-|   young | 1933 |
+| eval-2 scans | 642 |
+| sightings | 46655 |
+| liquid sightings | 22879 |
+| first liquid sightings = unique tokens with an outcome row | 2945 |
+|   young | 1936 |
 |   mature | 914 |
 |   other | 95 |
 | young with a comparator (cap 2) | 296 |
-| young without a comparator | 1637 |
+| young without a comparator | 1640 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 181 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1490/1933, no_valid_entry 59/1933, pending 11/1933, unknown 273/1933, unreliable 100/1933
+- young: labelled 1492/1936, no_valid_entry 59/1936, pending 12/1936, unknown 273/1936, unreliable 100/1936
 - mature: labelled 851/914, unknown 63/914
-- no valid entry: young 59/1933, mature 0/914
+- no valid entry: young 59/1936, mature 0/914
 
 ## Effect (after costs; unit = scan)
 
@@ -2072,8 +2072,8 @@
 | 20261210T171324 | RED | TUFO | 26883.58 | labelled | 37.06 | NEURABOOK | 22966.61 | labelled | 36.93 |  |
 | 20261210T171324 | RED | call | 16260.33 | labelled | -100.0 | NEURABOOK | 22966.61 | labelled | 36.93 |  |
 | 20261210T171324 | RED | ZINU | 15180.32 | labelled | -32.83 |  |  |  | None | comparators used twice |
-| 20261210T174323 | RED | FOMOCAT | 24489.08 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T174323 | RED | QOGE | 23358.68 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T174323 | RED | FOMOCAT | 24489.08 | labelled | 36.99 |  |  |  | None | no eligible comparator |
+| 20261210T174323 | RED | QOGE | 23358.68 | labelled | -33.33 |  |  |  | None | no eligible comparator |
 | 20261210T181322 | RED | qrBTC | 64293.51 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T181322 | RED | BITPE | 50187.86 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T181322 | RED | QLAUDIA | 35754.83 | pending | None |  |  |  | None | no eligible comparator |
@@ -2082,3 +2082,6 @@
 | 20261210T181322 | RED | SATOSHI | 15618.63 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T184321 | RED | PQC | 51964.40 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T184321 | RED | ABTC | 16305.28 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T191321 | RED | trust | 19537.52 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T191321 | RED | call | 15285.19 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T191321 | RED | BASKO | 15195.64 | pending | None |  |  |  | None | no eligible comparator |
