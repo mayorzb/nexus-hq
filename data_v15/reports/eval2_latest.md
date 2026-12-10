@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 648 |
-| sightings | 47437 |
-| liquid sightings | 23428 |
-| first liquid sightings = unique tokens with an outcome row | 2953 |
-|   young | 1944 |
+| eval-2 scans | 649 |
+| sightings | 47574 |
+| liquid sightings | 23521 |
+| first liquid sightings = unique tokens with an outcome row | 2954 |
+|   young | 1945 |
 |   mature | 914 |
 |   other | 95 |
 | young with a comparator (cap 2) | 296 |
-| young without a comparator | 1648 |
+| young without a comparator | 1649 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 181 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1506/1944, no_valid_entry 59/1944, pending 4/1944, unknown 274/1944, unreliable 101/1944
+- young: labelled 1506/1945, no_valid_entry 59/1945, pending 5/1945, unknown 274/1945, unreliable 101/1945
 - mature: labelled 851/914, unknown 63/914
-- no valid entry: young 59/1944, mature 0/914
+- no valid entry: young 59/1945, mature 0/914
 
 ## Effect (after costs; unit = scan)
 
@@ -2093,3 +2093,4 @@
 | 20261210T204320 | RED | NOVA | 18852.04 | labelled | 36.74 |  |  |  | None | no eligible comparator |
 | 20261210T204320 | RED | CHART | 18458.65 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T214319 | RED | REGNEMO | 83181.61 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T224318 | RED | RTM | 17641.50 | pending | None |  |  |  | None | no eligible comparator |
