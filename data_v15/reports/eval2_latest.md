@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 633 |
-| sightings | 45444 |
-| liquid sightings | 22009 |
-| first liquid sightings = unique tokens with an outcome row | 2917 |
-|   young | 1909 |
+| eval-2 scans | 634 |
+| sightings | 45584 |
+| liquid sightings | 22106 |
+| first liquid sightings = unique tokens with an outcome row | 2918 |
+|   young | 1910 |
 |   mature | 913 |
 |   other | 95 |
 | young with a comparator (cap 2) | 294 |
-| young without a comparator | 1615 |
+| young without a comparator | 1616 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 107 |
 | complete pairs (both 60m outcomes labelled) | 179 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1470/1909, no_valid_entry 58/1909, pending 10/1909, unknown 271/1909, unreliable 100/1909
+- young: labelled 1474/1910, no_valid_entry 58/1910, pending 7/1910, unknown 271/1910, unreliable 100/1910
 - mature: labelled 849/913, pending 1/913, unknown 63/913
-- no valid entry: young 58/1909, mature 0/913
+- no valid entry: young 58/1910, mature 0/913
 
 ## Effect (after costs; unit = scan)
 
@@ -2049,11 +2049,12 @@
 | 20261210T131330 | NEUTRAL | SOOTS | 43696.89 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T131330 | NEUTRAL | NEX Ai | 24465.95 | labelled | 36.99 |  |  |  | None | no eligible comparator |
 | 20261210T131330 | NEUTRAL | CATE | 18529.12 | labelled | 36.73 |  |  |  | None | no eligible comparator |
-| 20261210T134329 | RED | BITLEN | 27025.80 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T134329 | RED | SOLQBIT | 17482.86 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T134329 | RED | Calypso | 17143.74 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T134329 | RED | TWOTRENCHE | 16672.37 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T134329 | RED | BITLEN | 27025.80 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261210T134329 | RED | SOLQBIT | 17482.86 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261210T134329 | RED | Calypso | 17143.74 | labelled | -30.38 |  |  |  | None | no eligible comparator |
+| 20261210T134329 | RED | TWOTRENCHE | 16672.37 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T141329 | NEUTRAL | SOOTS | 103712.83 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T141329 | NEUTRAL | CIH😊 | 24681.92 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T141329 | NEUTRAL | SC | 21094.54 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T144329 | RED | SC | 26712.42 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T151328 | DEEP_RED | 梁杰财 | 28172.96 | pending | None |  |  |  | None | no eligible comparator |
