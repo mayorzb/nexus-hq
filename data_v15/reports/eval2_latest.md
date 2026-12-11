@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 662 |
-| sightings | 49379 |
-| liquid sightings | 24790 |
-| first liquid sightings = unique tokens with an outcome row | 2977 |
-|   young | 1964 |
+| eval-2 scans | 663 |
+| sightings | 49510 |
+| liquid sightings | 24884 |
+| first liquid sightings = unique tokens with an outcome row | 2980 |
+|   young | 1967 |
 |   mature | 917 |
 |   other | 96 |
 | young with a comparator (cap 2) | 298 |
-| young without a comparator | 1666 |
+| young without a comparator | 1669 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 182 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1522/1964, no_valid_entry 61/1964, pending 1/1964, unknown 278/1964, unreliable 102/1964
-- mature: labelled 853/917, pending 1/917, unknown 63/917
-- no valid entry: young 61/1964, mature 0/917
+- young: labelled 1522/1967, no_valid_entry 61/1967, pending 3/1967, unknown 279/1967, unreliable 102/1967
+- mature: labelled 853/917, unknown 64/917
+- no valid entry: young 61/1967, mature 0/917
 
 ## Effect (after costs; unit = scan)
 
@@ -2100,7 +2100,7 @@
 | 20261210T231317 | DEEP_RED | PIXIE | 15444.76 | labelled | -30.14 |  |  |  | None | no eligible comparator |
 | 20261210T234316 | DEEP_RED | BITBUX | 26279.29 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261211T001315 | DEEP_RED | CLAVTOSHI | 47604.88 | labelled | -35.01 |  |  |  | None | no eligible comparator |
-| 20261211T001315 | DEEP_RED | CLOSET | 19571.42 | pending | None | AMC | 16522.52 | pending | None |  |
+| 20261211T001315 | DEEP_RED | CLOSET | 19571.42 | unknown | None | AMC | 16522.52 | unknown | None |  |
 | 20261211T004315 | RED | QWOJAK | 29611.71 | labelled | -35.64 |  |  |  | None | no eligible comparator |
 | 20261211T014313 | RED | MOONCAT | 76500.08 | labelled | -28.93 | FAKEBEAR | 52231.46 | labelled | -4.1 |  |
 | 20261211T021312 | RED | QWOJAK | 34438.42 | labelled | -39.31 |  |  |  | None | no eligible comparator |
@@ -2113,3 +2113,6 @@
 | 20261211T034309 | RED | Minechy | 28564.12 | labelled | -30.63 |  |  |  | None | no eligible comparator |
 | 20261211T034309 | RED | GORP | 26609.33 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261211T034309 | RED | MOONCAT | 21795.46 | labelled | -28.71 |  |  |  | None | no eligible comparator |
+| 20261211T054306 | RED | FIREFLY | 25377.42 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T054306 | RED | Bubblana | 23978.58 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T054306 | RED | ALFRED | 15241.50 | pending | None |  |  |  | None | no eligible comparator |
