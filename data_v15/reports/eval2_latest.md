@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 669 |
-| sightings | 50343 |
-| liquid sightings | 25485 |
-| first liquid sightings = unique tokens with an outcome row | 2995 |
-|   young | 1980 |
+| eval-2 scans | 670 |
+| sightings | 50481 |
+| liquid sightings | 25587 |
+| first liquid sightings = unique tokens with an outcome row | 2998 |
+|   young | 1983 |
 |   mature | 918 |
 |   other | 97 |
 | young with a comparator (cap 2) | 298 |
-| young without a comparator | 1682 |
+| young without a comparator | 1685 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 182 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1526/1980, no_valid_entry 62/1980, pending 9/1980, unknown 279/1980, unreliable 104/1980
+- young: labelled 1529/1983, no_valid_entry 62/1983, pending 9/1983, unknown 279/1983, unreliable 104/1983
 - mature: labelled 853/918, unknown 64/918, unreliable 1/918
-- no valid entry: young 62/1980, mature 0/918
+- no valid entry: young 62/1983, mature 0/918
 
 ## Effect (after costs; unit = scan)
 
@@ -2121,11 +2121,14 @@
 | 20261211T071304 | RED | Punch | 70039.70 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T071304 | RED | poteto | 25008.90 | labelled | 37.0 |  |  |  | None | no eligible comparator |
 | 20261211T071304 | RED | poteto | 23398.09 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261211T074303 | RED | LEDLOCK | 76705.32 | pending | None |  |  |  | None | no eligible comparator |
-| 20261211T074303 | RED | GOAT | 23841.44 | pending | None |  |  |  | None | no eligible comparator |
-| 20261211T074303 | RED | MERKLE | 19105.84 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T074303 | RED | LEDLOCK | 76705.32 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261211T074303 | RED | GOAT | 23841.44 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261211T074303 | RED | MERKLE | 19105.84 | labelled | -32.06 |  |  |  | None | no eligible comparator |
 | 20261211T081303 | RED | SOLICE | 84285.72 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T081303 | RED | FOOM | 26108.06 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T081303 | RED | Ei | 23247.67 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T081303 | RED | GOAT | 21226.55 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T084303 | RED | AU79 | 85218.94 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T091302 | RED | パンチ | 29772.90 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T091302 | RED | PUNCH | 22503.50 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T091302 | RED | パンチ | 16311.22 | pending | None |  |  |  | None | no eligible comparator |
