@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 661 |
-| sightings | 49248 |
-| liquid sightings | 24700 |
+| eval-2 scans | 662 |
+| sightings | 49379 |
+| liquid sightings | 24790 |
 | first liquid sightings = unique tokens with an outcome row | 2977 |
 |   young | 1964 |
 |   mature | 917 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1518/1964, no_valid_entry 61/1964, pending 7/1964, unknown 277/1964, unreliable 101/1964
+- young: labelled 1522/1964, no_valid_entry 61/1964, pending 1/1964, unknown 278/1964, unreliable 102/1964
 - mature: labelled 853/917, pending 1/917, unknown 63/917
 - no valid entry: young 61/1964, mature 0/917
 
@@ -2098,7 +2098,7 @@
 | 20261210T231317 | DEEP_RED | RSI | 17704.00 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261210T231317 | DEEP_RED | Callouts | 15582.19 | labelled | -51.15 |  |  |  | None | no eligible comparator |
 | 20261210T231317 | DEEP_RED | PIXIE | 15444.76 | labelled | -30.14 |  |  |  | None | no eligible comparator |
-| 20261210T234316 | DEEP_RED | BITBUX | 26279.29 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T234316 | DEEP_RED | BITBUX | 26279.29 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261211T001315 | DEEP_RED | CLAVTOSHI | 47604.88 | labelled | -35.01 |  |  |  | None | no eligible comparator |
 | 20261211T001315 | DEEP_RED | CLOSET | 19571.42 | pending | None | AMC | 16522.52 | pending | None |  |
 | 20261211T004315 | RED | QWOJAK | 29611.71 | labelled | -35.64 |  |  |  | None | no eligible comparator |
@@ -2107,9 +2107,9 @@
 | 20261211T024311 | RED | CLAVTOSHI | 60824.20 | labelled | -32.32 |  |  |  | None | no eligible comparator |
 | 20261211T024311 | RED | MOONDOG | 27304.56 | labelled | -29.0 |  |  |  | None | no eligible comparator |
 | 20261211T024311 | RED | OPENFACE | 15688.59 | labelled | -40.09 |  |  |  | None | no eligible comparator |
-| 20261211T031310 | RED | Ndqlan | 80504.20 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T031310 | RED | Ndqlan | 80504.20 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261211T031310 | RED | BELIEVE | 21587.56 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261211T034309 | RED | Sasha | 31363.23 | pending | None |  |  |  | None | no eligible comparator |
-| 20261211T034309 | RED | Minechy | 28564.12 | pending | None |  |  |  | None | no eligible comparator |
-| 20261211T034309 | RED | GORP | 26609.33 | pending | None |  |  |  | None | no eligible comparator |
-| 20261211T034309 | RED | MOONCAT | 21795.46 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T034309 | RED | Sasha | 31363.23 | labelled | -30.21 |  |  |  | None | no eligible comparator |
+| 20261211T034309 | RED | Minechy | 28564.12 | labelled | -30.63 |  |  |  | None | no eligible comparator |
+| 20261211T034309 | RED | GORP | 26609.33 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261211T034309 | RED | MOONCAT | 21795.46 | labelled | -28.71 |  |  |  | None | no eligible comparator |
