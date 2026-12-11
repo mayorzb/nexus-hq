@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 655 |
-| sightings | 48416 |
-| liquid sightings | 24104 |
-| first liquid sightings = unique tokens with an outcome row | 2966 |
-|   young | 1954 |
+| eval-2 scans | 656 |
+| sightings | 48551 |
+| liquid sightings | 24195 |
+| first liquid sightings = unique tokens with an outcome row | 2967 |
+|   young | 1955 |
 |   mature | 917 |
 |   other | 95 |
 | young with a comparator (cap 2) | 298 |
-| young without a comparator | 1656 |
+| young without a comparator | 1657 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 109 |
 | complete pairs (both 60m outcomes labelled) | 181 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1511/1954, no_valid_entry 61/1954, pending 4/1954, unknown 277/1954, unreliable 101/1954
+- young: labelled 1512/1955, no_valid_entry 61/1955, pending 4/1955, unknown 277/1955, unreliable 101/1955
 - mature: labelled 851/917, pending 3/917, unknown 63/917
-- no valid entry: young 61/1954, mature 0/917
+- no valid entry: young 61/1955, mature 0/917
 
 ## Effect (after costs; unit = scan)
 
@@ -2101,5 +2101,6 @@
 | 20261210T234316 | DEEP_RED | BITBUX | 26279.29 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T001315 | DEEP_RED | CLAVTOSHI | 47604.88 | labelled | -35.01 |  |  |  | None | no eligible comparator |
 | 20261211T001315 | DEEP_RED | CLOSET | 19571.42 | pending | None | AMC | 16522.52 | pending | None |  |
-| 20261211T004315 | RED | QWOJAK | 29611.71 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T004315 | RED | QWOJAK | 29611.71 | labelled | -35.64 |  |  |  | None | no eligible comparator |
 | 20261211T014313 | RED | MOONCAT | 76500.08 | pending | None | FAKEBEAR | 52231.46 | pending | None |  |
+| 20261211T021312 | RED | QWOJAK | 34438.42 | pending | None |  |  |  | None | no eligible comparator |
