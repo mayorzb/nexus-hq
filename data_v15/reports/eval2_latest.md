@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 665 |
-| sightings | 49784 |
-| liquid sightings | 25076 |
-| first liquid sightings = unique tokens with an outcome row | 2983 |
-|   young | 1969 |
+| eval-2 scans | 666 |
+| sightings | 49922 |
+| liquid sightings | 25174 |
+| first liquid sightings = unique tokens with an outcome row | 2986 |
+|   young | 1972 |
 |   mature | 918 |
 |   other | 96 |
 | young with a comparator (cap 2) | 298 |
-| young without a comparator | 1671 |
+| young without a comparator | 1674 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 182 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1522/1969, no_valid_entry 61/1969, pending 5/1969, unknown 279/1969, unreliable 102/1969
+- young: labelled 1524/1972, no_valid_entry 62/1972, pending 5/1972, unknown 279/1972, unreliable 102/1972
 - mature: labelled 853/918, pending 1/918, unknown 64/918
-- no valid entry: young 61/1969, mature 0/918
+- no valid entry: young 62/1972, mature 0/918
 
 ## Effect (after costs; unit = scan)
 
@@ -2113,8 +2113,11 @@
 | 20261211T034309 | RED | Minechy | 28564.12 | labelled | -30.63 |  |  |  | None | no eligible comparator |
 | 20261211T034309 | RED | GORP | 26609.33 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261211T034309 | RED | MOONCAT | 21795.46 | labelled | -28.71 |  |  |  | None | no eligible comparator |
-| 20261211T054306 | RED | FIREFLY | 25377.42 | pending | None |  |  |  | None | no eligible comparator |
-| 20261211T054306 | RED | Bubblana | 23978.58 | pending | None |  |  |  | None | no eligible comparator |
-| 20261211T054306 | RED | ALFRED | 15241.50 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T054306 | RED | FIREFLY | 25377.42 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261211T054306 | RED | Bubblana | 23978.58 | labelled | -28.61 |  |  |  | None | no eligible comparator |
+| 20261211T054306 | RED | ALFRED | 15241.50 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261211T061305 | RED | QC | 25859.50 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T061305 | RED | memecoins | 15374.09 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T071304 | RED | Punch | 70039.70 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T071304 | RED | poteto | 25008.90 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T071304 | RED | poteto | 23398.09 | pending | None |  |  |  | None | no eligible comparator |
