@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 654 |
-| sightings | 48279 |
-| liquid sightings | 24004 |
-| first liquid sightings = unique tokens with an outcome row | 2963 |
-|   young | 1953 |
-|   mature | 915 |
+| eval-2 scans | 655 |
+| sightings | 48416 |
+| liquid sightings | 24104 |
+| first liquid sightings = unique tokens with an outcome row | 2966 |
+|   young | 1954 |
+|   mature | 917 |
 |   other | 95 |
-| young with a comparator (cap 2) | 297 |
+| young with a comparator (cap 2) | 298 |
 | young without a comparator | 1656 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 108 |
+|   pairs: young or mature outcome not yet usable | 109 |
 | complete pairs (both 60m outcomes labelled) | 181 |
 | scans contributing a complete pair | 116 |
 
 ## 60m outcome status by group
 
-- young: labelled 1510/1953, no_valid_entry 61/1953, pending 5/1953, unknown 276/1953, unreliable 101/1953
-- mature: labelled 851/915, pending 1/915, unknown 63/915
-- no valid entry: young 61/1953, mature 0/915
+- young: labelled 1511/1954, no_valid_entry 61/1954, pending 4/1954, unknown 277/1954, unreliable 101/1954
+- mature: labelled 851/917, pending 3/917, unknown 63/917
+- no valid entry: young 61/1954, mature 0/917
 
 ## Effect (after costs; unit = scan)
 
@@ -2088,7 +2088,7 @@
 | 20261210T194320 | RED | QLAUDIA | 24786.07 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261210T194320 | RED | 梁杰财 | 19275.86 | labelled | 29.47 |  |  |  | None | no eligible comparator |
 | 20261210T201320 | RED | ROBOT | 43383.52 | labelled | 15.41 |  |  |  | None | no eligible comparator |
-| 20261210T201320 | RED | Caesar | 22813.81 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T201320 | RED | Caesar | 22813.81 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261210T204320 | RED | ABTC | 23055.44 | labelled | 36.94 |  |  |  | None | no eligible comparator |
 | 20261210T204320 | RED | NOVA | 18852.04 | labelled | 36.74 |  |  |  | None | no eligible comparator |
 | 20261210T204320 | RED | CHART | 18458.65 | labelled | -100.0 |  |  |  | None | no eligible comparator |
@@ -2099,6 +2099,7 @@
 | 20261210T231317 | DEEP_RED | Callouts | 15582.19 | labelled | -51.15 |  |  |  | None | no eligible comparator |
 | 20261210T231317 | DEEP_RED | PIXIE | 15444.76 | labelled | -30.14 |  |  |  | None | no eligible comparator |
 | 20261210T234316 | DEEP_RED | BITBUX | 26279.29 | pending | None |  |  |  | None | no eligible comparator |
-| 20261211T001315 | DEEP_RED | CLAVTOSHI | 47604.88 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T001315 | DEEP_RED | CLAVTOSHI | 47604.88 | labelled | -35.01 |  |  |  | None | no eligible comparator |
 | 20261211T001315 | DEEP_RED | CLOSET | 19571.42 | pending | None | AMC | 16522.52 | pending | None |  |
 | 20261211T004315 | RED | QWOJAK | 29611.71 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T014313 | RED | MOONCAT | 76500.08 | pending | None | FAKEBEAR | 52231.46 | pending | None |  |
