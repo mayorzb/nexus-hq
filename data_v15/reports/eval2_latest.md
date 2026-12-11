@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 679 |
-| sightings | 51695 |
-| liquid sightings | 26483 |
-| first liquid sightings = unique tokens with an outcome row | 3011 |
-|   young | 1993 |
+| eval-2 scans | 680 |
+| sightings | 51831 |
+| liquid sightings | 26584 |
+| first liquid sightings = unique tokens with an outcome row | 3013 |
+|   young | 1995 |
 |   mature | 921 |
 |   other | 97 |
 | young with a comparator (cap 2) | 299 |
-| young without a comparator | 1694 |
-|   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 109 |
+| young without a comparator | 1696 |
+|   pairs: young had no valid entry (counted, not scored) | 9 |
+|   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 182 |
 | scans contributing a complete pair | 117 |
 
 ## 60m outcome status by group
 
-- young: labelled 1540/1993, no_valid_entry 64/1993, pending 2/1993, unknown 280/1993, unreliable 107/1993
-- mature: labelled 853/921, pending 2/921, unknown 65/921, unreliable 1/921
-- no valid entry: young 64/1993, mature 0/921
+- young: labelled 1540/1995, no_valid_entry 65/1995, pending 3/1995, unknown 280/1995, unreliable 107/1995
+- mature: labelled 854/921, pending 1/921, unknown 65/921, unreliable 1/921
+- no valid entry: young 65/1995, mature 0/921
 
 ## Effect (after costs; unit = scan)
 
@@ -2140,5 +2140,7 @@
 | 20261211T114259 | RED | Punch | 25968.12 | labelled | -33.39 |  |  |  | None | no eligible comparator |
 | 20261211T121258 | RED | JELLY | 25364.83 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261211T121258 | RED | Koji | 16470.18 | labelled | 36.59 |  |  |  | None | no eligible comparator |
-| 20261211T124257 | RED | Alice Smit | 18355.62 | pending | None | TOT | 15734.56 | pending | None |  |
+| 20261211T124257 | RED | Alice Smit | 18355.62 | no_valid_entry | None | TOT | 15734.56 | labelled | 4.08 |  |
 | 20261211T131336 | RED | LIANG | 16833.62 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T141336 | RED | SCHRODY | 17197.41 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T141336 | RED | Pnut | 16885.13 | pending | None |  |  |  | None | no eligible comparator |
