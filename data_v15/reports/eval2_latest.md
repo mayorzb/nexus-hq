@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 673 |
-| sightings | 50895 |
-| liquid sightings | 25891 |
-| first liquid sightings = unique tokens with an outcome row | 3002 |
-|   young | 1986 |
+| eval-2 scans | 674 |
+| sightings | 51028 |
+| liquid sightings | 25987 |
+| first liquid sightings = unique tokens with an outcome row | 3004 |
+|   young | 1988 |
 |   mature | 919 |
 |   other | 97 |
 | young with a comparator (cap 2) | 298 |
-| young without a comparator | 1688 |
+| young without a comparator | 1690 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 182 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1535/1986, no_valid_entry 62/1986, pending 3/1986, unknown 280/1986, unreliable 106/1986
+- young: labelled 1536/1988, no_valid_entry 62/1988, pending 4/1988, unknown 280/1988, unreliable 106/1988
 - mature: labelled 853/919, pending 1/919, unknown 64/919, unreliable 1/919
-- no valid entry: young 62/1986, mature 0/919
+- no valid entry: young 62/1988, mature 0/919
 
 ## Effect (after costs; unit = scan)
 
@@ -2132,6 +2132,8 @@
 | 20261211T091302 | RED | パンチ | 29772.90 | labelled | -48.35 |  |  |  | None | no eligible comparator |
 | 20261211T091302 | RED | PUNCH | 22503.50 | labelled | -38.97 |  |  |  | None | no eligible comparator |
 | 20261211T091302 | RED | パンチ | 16311.22 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261211T094301 | RED | XMAS | 22280.35 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T094301 | RED | XMAS | 22280.35 | labelled | 36.91 |  |  |  | None | no eligible comparator |
 | 20261211T101301 | RED | AC | 24512.91 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T104301 | RED | Punch | 23217.51 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T111300 | RED | Jack | 33603.16 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T111300 | RED | BULLCA𝖳 | 26883.48 | pending | None |  |  |  | None | no eligible comparator |
