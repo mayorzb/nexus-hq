@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 667 |
-| sightings | 50062 |
-| liquid sightings | 25278 |
-| first liquid sightings = unique tokens with an outcome row | 2990 |
-|   young | 1975 |
+| eval-2 scans | 668 |
+| sightings | 50201 |
+| liquid sightings | 25381 |
+| first liquid sightings = unique tokens with an outcome row | 2994 |
+|   young | 1979 |
 |   mature | 918 |
 |   other | 97 |
 | young with a comparator (cap 2) | 298 |
-| young without a comparator | 1677 |
+| young without a comparator | 1681 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 182 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1525/1975, no_valid_entry 62/1975, pending 6/1975, unknown 279/1975, unreliable 103/1975
-- mature: labelled 853/918, pending 1/918, unknown 64/918
-- no valid entry: young 62/1975, mature 0/918
+- young: labelled 1525/1979, no_valid_entry 62/1979, pending 10/1979, unknown 279/1979, unreliable 103/1979
+- mature: labelled 853/918, unknown 64/918, unreliable 1/918
+- no valid entry: young 62/1979, mature 0/918
 
 ## Effect (after costs; unit = scan)
 
@@ -2124,3 +2124,7 @@
 | 20261211T074303 | RED | LEDLOCK | 76705.32 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T074303 | RED | GOAT | 23841.44 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T074303 | RED | MERKLE | 19105.84 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T081303 | RED | SOLICE | 84285.72 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T081303 | RED | FOOM | 26108.06 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T081303 | RED | Ei | 23247.67 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T081303 | RED | GOAT | 21226.55 | pending | None |  |  |  | None | no eligible comparator |
