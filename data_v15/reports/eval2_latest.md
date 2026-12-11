@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 657 |
-| sightings | 48687 |
-| liquid sightings | 24290 |
-| first liquid sightings = unique tokens with an outcome row | 2970 |
-|   young | 1958 |
+| eval-2 scans | 658 |
+| sightings | 48818 |
+| liquid sightings | 24389 |
+| first liquid sightings = unique tokens with an outcome row | 2972 |
+|   young | 1960 |
 |   mature | 917 |
 |   other | 95 |
 | young with a comparator (cap 2) | 298 |
-| young without a comparator | 1660 |
+| young without a comparator | 1662 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 109 |
-| complete pairs (both 60m outcomes labelled) | 181 |
-| scans contributing a complete pair | 116 |
+|   pairs: young or mature outcome not yet usable | 108 |
+| complete pairs (both 60m outcomes labelled) | 182 |
+| scans contributing a complete pair | 117 |
 
 ## 60m outcome status by group
 
-- young: labelled 1512/1958, no_valid_entry 61/1958, pending 7/1958, unknown 277/1958, unreliable 101/1958
-- mature: labelled 851/917, pending 3/917, unknown 63/917
-- no valid entry: young 61/1958, mature 0/917
+- young: labelled 1513/1960, no_valid_entry 61/1960, pending 8/1960, unknown 277/1960, unreliable 101/1960
+- mature: labelled 853/917, pending 1/917, unknown 63/917
+- no valid entry: young 61/1960, mature 0/917
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -29.77 points, 95% interval (-39.46, -20.37); scans with young worse 82/116
-- Pairs with young worse: 131/181 (72.4%); pair mean -26.92, median -27.66
-- Big loss (<= -20%): young 129/181, mature 45/181
+- Scan-level mean difference (young - mature): -29.73 points, 95% interval (-39.15, -20.26); scans with young worse 83/117
+- Pairs with young worse: 132/182 (72.5%); pair mean -26.91, median -27.57
+- Big loss (<= -20%): young 130/182, mature 45/182
 
 ## Comparator reuse (cap 2)
 
@@ -2102,8 +2102,10 @@
 | 20261211T001315 | DEEP_RED | CLAVTOSHI | 47604.88 | labelled | -35.01 |  |  |  | None | no eligible comparator |
 | 20261211T001315 | DEEP_RED | CLOSET | 19571.42 | pending | None | AMC | 16522.52 | pending | None |  |
 | 20261211T004315 | RED | QWOJAK | 29611.71 | labelled | -35.64 |  |  |  | None | no eligible comparator |
-| 20261211T014313 | RED | MOONCAT | 76500.08 | pending | None | FAKEBEAR | 52231.46 | pending | None |  |
+| 20261211T014313 | RED | MOONCAT | 76500.08 | labelled | -28.93 | FAKEBEAR | 52231.46 | labelled | -4.1 |  |
 | 20261211T021312 | RED | QWOJAK | 34438.42 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T024311 | RED | CLAVTOSHI | 60824.20 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T024311 | RED | MOONDOG | 27304.56 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T024311 | RED | OPENFACE | 15688.59 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T031310 | RED | Ndqlan | 80504.20 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T031310 | RED | BELIEVE | 21587.56 | pending | None |  |  |  | None | no eligible comparator |
