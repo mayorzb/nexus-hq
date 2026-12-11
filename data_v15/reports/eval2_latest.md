@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 663 |
-| sightings | 49510 |
-| liquid sightings | 24884 |
-| first liquid sightings = unique tokens with an outcome row | 2980 |
-|   young | 1967 |
+| eval-2 scans | 664 |
+| sightings | 49649 |
+| liquid sightings | 24983 |
+| first liquid sightings = unique tokens with an outcome row | 2982 |
+|   young | 1969 |
 |   mature | 917 |
 |   other | 96 |
 | young with a comparator (cap 2) | 298 |
-| young without a comparator | 1669 |
+| young without a comparator | 1671 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 182 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1522/1967, no_valid_entry 61/1967, pending 3/1967, unknown 279/1967, unreliable 102/1967
+- young: labelled 1522/1969, no_valid_entry 61/1969, pending 5/1969, unknown 279/1969, unreliable 102/1969
 - mature: labelled 853/917, unknown 64/917
-- no valid entry: young 61/1967, mature 0/917
+- no valid entry: young 61/1969, mature 0/917
 
 ## Effect (after costs; unit = scan)
 
@@ -2116,3 +2116,5 @@
 | 20261211T054306 | RED | FIREFLY | 25377.42 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T054306 | RED | Bubblana | 23978.58 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T054306 | RED | ALFRED | 15241.50 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T061305 | RED | QC | 25859.50 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T061305 | RED | memecoins | 15374.09 | pending | None |  |  |  | None | no eligible comparator |
