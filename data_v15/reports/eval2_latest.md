@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 675 |
-| sightings | 51160 |
-| liquid sightings | 26081 |
-| first liquid sightings = unique tokens with an outcome row | 3005 |
-|   young | 1989 |
+| eval-2 scans | 676 |
+| sightings | 51289 |
+| liquid sightings | 26174 |
+| first liquid sightings = unique tokens with an outcome row | 3007 |
+|   young | 1991 |
 |   mature | 919 |
 |   other | 97 |
 | young with a comparator (cap 2) | 298 |
-| young without a comparator | 1691 |
+| young without a comparator | 1693 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 182 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1536/1989, no_valid_entry 63/1989, pending 4/1989, unknown 280/1989, unreliable 106/1989
-- mature: labelled 853/919, pending 1/919, unknown 64/919, unreliable 1/919
-- no valid entry: young 63/1989, mature 0/919
+- young: labelled 1536/1991, no_valid_entry 63/1991, pending 5/1991, unknown 280/1991, unreliable 107/1991
+- mature: labelled 853/919, unknown 65/919, unreliable 1/919
+- no valid entry: young 63/1991, mature 0/919
 
 ## Effect (after costs; unit = scan)
 
@@ -2134,7 +2134,9 @@
 | 20261211T091302 | RED | パンチ | 16311.22 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261211T094301 | RED | XMAS | 22280.35 | labelled | 36.91 |  |  |  | None | no eligible comparator |
 | 20261211T101301 | RED | AC | 24512.91 | no_valid_entry | None |  |  |  | None | no eligible comparator |
-| 20261211T104301 | RED | Punch | 23217.51 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T104301 | RED | Punch | 23217.51 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261211T111300 | RED | Jack | 33603.16 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T111300 | RED | BULLCA𝖳 | 26883.48 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T114259 | RED | Punch | 25968.12 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T121258 | RED | JELLY | 25364.83 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T121258 | RED | Koji | 16470.18 | pending | None |  |  |  | None | no eligible comparator |
