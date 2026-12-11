@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 652 |
-| sightings | 47994 |
-| liquid sightings | 23810 |
-| first liquid sightings = unique tokens with an outcome row | 2962 |
-|   young | 1952 |
+| eval-2 scans | 653 |
+| sightings | 48136 |
+| liquid sightings | 23907 |
+| first liquid sightings = unique tokens with an outcome row | 2963 |
+|   young | 1953 |
 |   mature | 915 |
 |   other | 95 |
 | young with a comparator (cap 2) | 297 |
-| young without a comparator | 1655 |
+| young without a comparator | 1656 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 181 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1507/1952, no_valid_entry 60/1952, pending 10/1952, unknown 274/1952, unreliable 101/1952
+- young: labelled 1510/1953, no_valid_entry 61/1953, pending 5/1953, unknown 276/1953, unreliable 101/1953
 - mature: labelled 851/915, pending 1/915, unknown 63/915
-- no valid entry: young 60/1952, mature 0/915
+- no valid entry: young 61/1953, mature 0/915
 
 ## Effect (after costs; unit = scan)
 
@@ -2082,8 +2082,8 @@
 | 20261210T181322 | RED | SATOSHI | 15618.63 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T184321 | RED | PQC | 51964.40 | labelled | -53.5 |  |  |  | None | no eligible comparator |
 | 20261210T184321 | RED | ABTC | 16305.28 | labelled | -32.66 |  |  |  | None | no eligible comparator |
-| 20261210T191321 | RED | trust | 19537.52 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T191321 | RED | call | 15285.19 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T191321 | RED | trust | 19537.52 | unknown | None |  |  |  | None | no eligible comparator |
+| 20261210T191321 | RED | call | 15285.19 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261210T191321 | RED | BASKO | 15195.64 | labelled | 36.49 |  |  |  | None | no eligible comparator |
 | 20261210T194320 | RED | QLAUDIA | 24786.07 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261210T194320 | RED | 梁杰财 | 19275.86 | labelled | 29.47 |  |  |  | None | no eligible comparator |
@@ -2094,10 +2094,11 @@
 | 20261210T204320 | RED | CHART | 18458.65 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T214319 | RED | REGNEMO | 83181.61 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261210T224318 | RED | RTM | 17641.50 | labelled | 36.67 |  |  |  | None | no eligible comparator |
-| 20261210T231317 | DEEP_RED | QWOJAK | 29651.31 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T231317 | DEEP_RED | RSI | 17704.00 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T231317 | DEEP_RED | Callouts | 15582.19 | pending | None |  |  |  | None | no eligible comparator |
-| 20261210T231317 | DEEP_RED | PIXIE | 15444.76 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T231317 | DEEP_RED | QWOJAK | 29651.31 | labelled | -51.62 |  |  |  | None | no eligible comparator |
+| 20261210T231317 | DEEP_RED | RSI | 17704.00 | no_valid_entry | None |  |  |  | None | no eligible comparator |
+| 20261210T231317 | DEEP_RED | Callouts | 15582.19 | labelled | -51.15 |  |  |  | None | no eligible comparator |
+| 20261210T231317 | DEEP_RED | PIXIE | 15444.76 | labelled | -30.14 |  |  |  | None | no eligible comparator |
 | 20261210T234316 | DEEP_RED | BITBUX | 26279.29 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T001315 | DEEP_RED | CLAVTOSHI | 47604.88 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T001315 | DEEP_RED | CLOSET | 19571.42 | pending | None | AMC | 16522.52 | pending | None |  |
+| 20261211T004315 | RED | QWOJAK | 29611.71 | pending | None |  |  |  | None | no eligible comparator |
