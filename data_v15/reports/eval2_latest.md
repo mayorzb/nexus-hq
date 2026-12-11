@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 672 |
-| sightings | 50757 |
-| liquid sightings | 25789 |
-| first liquid sightings = unique tokens with an outcome row | 3001 |
-|   young | 1985 |
+| eval-2 scans | 673 |
+| sightings | 50895 |
+| liquid sightings | 25891 |
+| first liquid sightings = unique tokens with an outcome row | 3002 |
+|   young | 1986 |
 |   mature | 919 |
 |   other | 97 |
 | young with a comparator (cap 2) | 298 |
-| young without a comparator | 1687 |
+| young without a comparator | 1688 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 182 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1533/1985, no_valid_entry 62/1985, pending 5/1985, unknown 280/1985, unreliable 105/1985
+- young: labelled 1535/1986, no_valid_entry 62/1986, pending 3/1986, unknown 280/1986, unreliable 106/1986
 - mature: labelled 853/919, pending 1/919, unknown 64/919, unreliable 1/919
-- no valid entry: young 62/1985, mature 0/919
+- no valid entry: young 62/1986, mature 0/919
 
 ## Effect (after costs; unit = scan)
 
@@ -2129,8 +2129,9 @@
 | 20261211T081303 | RED | Ei | 23247.67 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261211T081303 | RED | GOAT | 21226.55 | labelled | -49.62 |  |  |  | None | no eligible comparator |
 | 20261211T084303 | RED | AU79 | 85218.94 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261211T091302 | RED | パンチ | 29772.90 | pending | None |  |  |  | None | no eligible comparator |
-| 20261211T091302 | RED | PUNCH | 22503.50 | pending | None |  |  |  | None | no eligible comparator |
-| 20261211T091302 | RED | パンチ | 16311.22 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T091302 | RED | パンチ | 29772.90 | labelled | -48.35 |  |  |  | None | no eligible comparator |
+| 20261211T091302 | RED | PUNCH | 22503.50 | labelled | -38.97 |  |  |  | None | no eligible comparator |
+| 20261211T091302 | RED | パンチ | 16311.22 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261211T094301 | RED | XMAS | 22280.35 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T101301 | RED | AC | 24512.91 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T104301 | RED | Punch | 23217.51 | pending | None |  |  |  | None | no eligible comparator |
