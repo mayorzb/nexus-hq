@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 671 |
-| sightings | 50621 |
-| liquid sightings | 25689 |
-| first liquid sightings = unique tokens with an outcome row | 2999 |
-|   young | 1984 |
-|   mature | 918 |
+| eval-2 scans | 672 |
+| sightings | 50757 |
+| liquid sightings | 25789 |
+| first liquid sightings = unique tokens with an outcome row | 3001 |
+|   young | 1985 |
+|   mature | 919 |
 |   other | 97 |
 | young with a comparator (cap 2) | 298 |
-| young without a comparator | 1686 |
+| young without a comparator | 1687 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 182 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1532/1984, no_valid_entry 62/1984, pending 6/1984, unknown 280/1984, unreliable 104/1984
-- mature: labelled 853/918, unknown 64/918, unreliable 1/918
-- no valid entry: young 62/1984, mature 0/918
+- young: labelled 1533/1985, no_valid_entry 62/1985, pending 5/1985, unknown 280/1985, unreliable 105/1985
+- mature: labelled 853/919, pending 1/919, unknown 64/919, unreliable 1/919
+- no valid entry: young 62/1985, mature 0/919
 
 ## Effect (after costs; unit = scan)
 
@@ -2126,10 +2126,11 @@
 | 20261211T074303 | RED | MERKLE | 19105.84 | labelled | -32.06 |  |  |  | None | no eligible comparator |
 | 20261211T081303 | RED | SOLICE | 84285.72 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261211T081303 | RED | FOOM | 26108.06 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261211T081303 | RED | Ei | 23247.67 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T081303 | RED | Ei | 23247.67 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261211T081303 | RED | GOAT | 21226.55 | labelled | -49.62 |  |  |  | None | no eligible comparator |
-| 20261211T084303 | RED | AU79 | 85218.94 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T084303 | RED | AU79 | 85218.94 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261211T091302 | RED | パンチ | 29772.90 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T091302 | RED | PUNCH | 22503.50 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T091302 | RED | パンチ | 16311.22 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T094301 | RED | XMAS | 22280.35 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T101301 | RED | AC | 24512.91 | pending | None |  |  |  | None | no eligible comparator |
