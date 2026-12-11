@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 651 |
-| sightings | 47851 |
-| liquid sightings | 23713 |
-| first liquid sightings = unique tokens with an outcome row | 2959 |
-|   young | 1950 |
-|   mature | 914 |
+| eval-2 scans | 652 |
+| sightings | 47994 |
+| liquid sightings | 23810 |
+| first liquid sightings = unique tokens with an outcome row | 2962 |
+|   young | 1952 |
+|   mature | 915 |
 |   other | 95 |
-| young with a comparator (cap 2) | 296 |
-| young without a comparator | 1654 |
+| young with a comparator (cap 2) | 297 |
+| young without a comparator | 1655 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
-|   pairs: young or mature outcome not yet usable | 107 |
+|   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 181 |
 | scans contributing a complete pair | 116 |
 
 ## 60m outcome status by group
 
-- young: labelled 1506/1950, no_valid_entry 60/1950, pending 9/1950, unknown 274/1950, unreliable 101/1950
-- mature: labelled 851/914, unknown 63/914
-- no valid entry: young 60/1950, mature 0/914
+- young: labelled 1507/1952, no_valid_entry 60/1952, pending 10/1952, unknown 274/1952, unreliable 101/1952
+- mature: labelled 851/915, pending 1/915, unknown 63/915
+- no valid entry: young 60/1952, mature 0/915
 
 ## Effect (after costs; unit = scan)
 
@@ -2093,9 +2093,11 @@
 | 20261210T204320 | RED | NOVA | 18852.04 | labelled | 36.74 |  |  |  | None | no eligible comparator |
 | 20261210T204320 | RED | CHART | 18458.65 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261210T214319 | RED | REGNEMO | 83181.61 | no_valid_entry | None |  |  |  | None | no eligible comparator |
-| 20261210T224318 | RED | RTM | 17641.50 | pending | None |  |  |  | None | no eligible comparator |
+| 20261210T224318 | RED | RTM | 17641.50 | labelled | 36.67 |  |  |  | None | no eligible comparator |
 | 20261210T231317 | DEEP_RED | QWOJAK | 29651.31 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T231317 | DEEP_RED | RSI | 17704.00 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T231317 | DEEP_RED | Callouts | 15582.19 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T231317 | DEEP_RED | PIXIE | 15444.76 | pending | None |  |  |  | None | no eligible comparator |
 | 20261210T234316 | DEEP_RED | BITBUX | 26279.29 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T001315 | DEEP_RED | CLAVTOSHI | 47604.88 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T001315 | DEEP_RED | CLOSET | 19571.42 | pending | None | AMC | 16522.52 | pending | None |  |
