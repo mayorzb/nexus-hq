@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 666 |
-| sightings | 49922 |
-| liquid sightings | 25174 |
-| first liquid sightings = unique tokens with an outcome row | 2986 |
-|   young | 1972 |
+| eval-2 scans | 667 |
+| sightings | 50062 |
+| liquid sightings | 25278 |
+| first liquid sightings = unique tokens with an outcome row | 2990 |
+|   young | 1975 |
 |   mature | 918 |
-|   other | 96 |
+|   other | 97 |
 | young with a comparator (cap 2) | 298 |
-| young without a comparator | 1674 |
+| young without a comparator | 1677 |
 |   pairs: young had no valid entry (counted, not scored) | 8 |
 |   pairs: young or mature outcome not yet usable | 108 |
 | complete pairs (both 60m outcomes labelled) | 182 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1524/1972, no_valid_entry 62/1972, pending 5/1972, unknown 279/1972, unreliable 102/1972
+- young: labelled 1525/1975, no_valid_entry 62/1975, pending 6/1975, unknown 279/1975, unreliable 103/1975
 - mature: labelled 853/918, pending 1/918, unknown 64/918
-- no valid entry: young 62/1972, mature 0/918
+- no valid entry: young 62/1975, mature 0/918
 
 ## Effect (after costs; unit = scan)
 
@@ -2116,8 +2116,11 @@
 | 20261211T054306 | RED | FIREFLY | 25377.42 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261211T054306 | RED | Bubblana | 23978.58 | labelled | -28.61 |  |  |  | None | no eligible comparator |
 | 20261211T054306 | RED | ALFRED | 15241.50 | no_valid_entry | None |  |  |  | None | no eligible comparator |
-| 20261211T061305 | RED | QC | 25859.50 | pending | None |  |  |  | None | no eligible comparator |
-| 20261211T061305 | RED | memecoins | 15374.09 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T061305 | RED | QC | 25859.50 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261211T061305 | RED | memecoins | 15374.09 | labelled | 36.51 |  |  |  | None | no eligible comparator |
 | 20261211T071304 | RED | Punch | 70039.70 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T071304 | RED | poteto | 25008.90 | pending | None |  |  |  | None | no eligible comparator |
 | 20261211T071304 | RED | poteto | 23398.09 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T074303 | RED | LEDLOCK | 76705.32 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T074303 | RED | GOAT | 23841.44 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T074303 | RED | MERKLE | 19105.84 | pending | None |  |  |  | None | no eligible comparator |
