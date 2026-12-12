@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 698 |
-| sightings | 54220 |
-| liquid sightings | 28330 |
-| first liquid sightings = unique tokens with an outcome row | 3085 |
-|   young | 2026 |
-|   mature | 962 |
+| eval-2 scans | 699 |
+| sightings | 54361 |
+| liquid sightings | 28429 |
+| first liquid sightings = unique tokens with an outcome row | 3088 |
+|   young | 2027 |
+|   mature | 964 |
 |   other | 97 |
 | young with a comparator (cap 2) | 308 |
-| young without a comparator | 1718 |
+| young without a comparator | 1719 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 113 |
-| complete pairs (both 60m outcomes labelled) | 186 |
-| scans contributing a complete pair | 120 |
+|   pairs: young or mature outcome not yet usable | 112 |
+| complete pairs (both 60m outcomes labelled) | 187 |
+| scans contributing a complete pair | 121 |
 
 ## 60m outcome status by group
 
-- young: labelled 1561/2026, no_valid_entry 67/2026, pending 5/2026, unknown 283/2026, unreliable 110/2026
-- mature: labelled 887/962, pending 9/962, unknown 65/962, unreliable 1/962
-- no valid entry: young 67/2026, mature 0/962
+- young: labelled 1562/2027, no_valid_entry 67/2027, pending 5/2027, unknown 283/2027, unreliable 110/2027
+- mature: labelled 890/964, pending 7/964, unknown 66/964, unreliable 1/964
+- no valid entry: young 67/2027, mature 0/964
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.93 points, 95% interval (-38.2, -19.74); scans with young worse 85/120
-- Pairs with young worse: 135/186 (72.6%); pair mean -26.44, median -27.11
-- Big loss (<= -20%): young 133/186, mature 45/186
+- Scan-level mean difference (young - mature): -29.51 points, 95% interval (-39.11, -20.07); scans with young worse 86/121
+- Pairs with young worse: 136/187 (72.7%); pair mean -26.82, median -27.29
+- Big loss (<= -20%): young 134/187, mature 45/187
 
 ## Comparator reuse (cap 2)
 
@@ -2173,8 +2173,9 @@
 | 20261212T081726 | NEUTRAL | MOMMALIEN | 16750.11 | labelled | -28.84 |  |  |  | None | no eligible comparator |
 | 20261212T084725 | NEUTRAL | GOAT | 25121.07 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261212T091725 | NEUTRAL | BTK | 24968.07 | labelled | 37.0 |  |  |  | None | no eligible comparator |
-| 20261212T094724 | NEUTRAL | Ratewiz | 80714.10 | pending | None | AgenC | 134681.40 | pending | None |  |
+| 20261212T094724 | NEUTRAL | Ratewiz | 80714.10 | labelled | -100.0 | AgenC | 134681.40 | labelled | -1.64 |  |
 | 20261212T101723 | NEUTRAL | Wow | 71944.93 | pending | None | AgenC | 132713.01 | pending | None |  |
 | 20261212T101723 | NEUTRAL | WOW | 17563.97 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T101723 | NEUTRAL | POINTLESS | 16505.24 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T104722 | NEUTRAL | QC | 25971.99 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T111722 | NEUTRAL | XMAS PEPE | 26538.69 | pending | None |  |  |  | None | no eligible comparator |
