@@ -895,3 +895,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261212T124719-F5tfztTn,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
 20261212T124719-Ge87Etsj,WATCH,0,0,,
 20261212T124719-NV2RYH95,REJECT,1,1,already 65% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable
+20261212T131719-2j5SaS7x,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261212T131719-4CxjZyMN,WATCH,0,0,,
+20261212T131719-5yC9BM8K,WATCH,0,0,,
+20261212T131719-5z3EqYQo,REJECT,1,1,mint authority NOT revoked (dev can print more supply),holder concentration unreadable
+20261212T131719-8Jx8AAHj,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261212T131719-F5tfztTn,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261212T131719-Ge87Etsj,WATCH,0,0,,
+20261212T131719-NV2RYH95,REJECT,1,1,already 66% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable
