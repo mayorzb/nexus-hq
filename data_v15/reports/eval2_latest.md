@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 692 |
-| sightings | 53401 |
-| liquid sightings | 27746 |
-| first liquid sightings = unique tokens with an outcome row | 3061 |
-|   young | 2017 |
-|   mature | 947 |
+| eval-2 scans | 693 |
+| sightings | 53534 |
+| liquid sightings | 27843 |
+| first liquid sightings = unique tokens with an outcome row | 3065 |
+|   young | 2019 |
+|   mature | 949 |
 |   other | 97 |
 | young with a comparator (cap 2) | 306 |
-| young without a comparator | 1711 |
+| young without a comparator | 1713 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 112 |
-| complete pairs (both 60m outcomes labelled) | 185 |
-| scans contributing a complete pair | 119 |
+|   pairs: young or mature outcome not yet usable | 111 |
+| complete pairs (both 60m outcomes labelled) | 186 |
+| scans contributing a complete pair | 120 |
 
 ## 60m outcome status by group
 
-- young: labelled 1555/2017, no_valid_entry 67/2017, pending 5/2017, unknown 281/2017, unreliable 109/2017
-- mature: labelled 874/947, pending 7/947, unknown 65/947, unreliable 1/947
-- no valid entry: young 67/2017, mature 0/947
+- young: labelled 1557/2019, no_valid_entry 67/2019, pending 3/2019, unknown 282/2019, unreliable 110/2019
+- mature: labelled 877/949, pending 6/949, unknown 65/949, unreliable 1/949
+- no valid entry: young 67/2019, mature 0/949
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -29.64 points, 95% interval (-38.96, -20.35); scans with young worse 85/119
-- Pairs with young worse: 135/185 (73.0%); pair mean -26.88, median -27.29
-- Big loss (<= -20%): young 133/185, mature 45/185
+- Scan-level mean difference (young - mature): -28.93 points, 95% interval (-38.2, -19.74); scans with young worse 85/120
+- Pairs with young worse: 135/186 (72.6%); pair mean -26.44, median -27.11
+- Big loss (<= -20%): young 133/186, mature 45/186
 
 ## Comparator reuse (cap 2)
 
@@ -2164,8 +2164,10 @@
 | 20261212T051729 | NEUTRAL | AC | 23068.55 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261212T054728 | NEUTRAL | BEAT | 37907.27 | labelled | -37.05 |  |  |  | None | no eligible comparator |
 | 20261212T054728 | NEUTRAL | HEART | 18264.08 | labelled | 36.71 |  |  |  | None | no eligible comparator |
-| 20261212T061728 | NEUTRAL | NOAF | 581494.67 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T061728 | NEUTRAL | NOAF | 581494.67 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261212T061728 | NEUTRAL | Seedkeep | 73869.64 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261212T064727 | NEUTRAL | BEAT | 24548.32 | pending | None | BRUCE | 21626.72 | pending | None |  |
-| 20261212T064727 | NEUTRAL | DUBS | 18583.06 | pending | None | BRUCE | 21626.72 | pending | None |  |
-| 20261212T064727 | NEUTRAL | CLAVICULAR | 17912.70 | pending | None |  |  |  | None | comparators used twice |
+| 20261212T064727 | NEUTRAL | BEAT | 24548.32 | unreliable | None | BRUCE | 21626.72 | labelled | -18.21 |  |
+| 20261212T064727 | NEUTRAL | DUBS | 18583.06 | labelled | 36.73 | BRUCE | 21626.72 | labelled | -18.21 |  |
+| 20261212T064727 | NEUTRAL | CLAVICULAR | 17912.70 | labelled | -28.65 |  |  |  | None | comparators used twice |
+| 20261212T081726 | NEUTRAL | BROK | 23018.26 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T081726 | NEUTRAL | MOMMALIEN | 16750.11 | pending | None |  |  |  | None | no eligible comparator |
