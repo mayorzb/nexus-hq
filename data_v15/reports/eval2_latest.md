@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 687 |
-| sightings | 52750 |
-| liquid sightings | 27265 |
-| first liquid sightings = unique tokens with an outcome row | 3043 |
-|   young | 2010 |
-|   mature | 936 |
+| eval-2 scans | 688 |
+| sightings | 52877 |
+| liquid sightings | 27361 |
+| first liquid sightings = unique tokens with an outcome row | 3047 |
+|   young | 2012 |
+|   mature | 938 |
 |   other | 97 |
 | young with a comparator (cap 2) | 304 |
-| young without a comparator | 1706 |
+| young without a comparator | 1708 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 112 |
-| complete pairs (both 60m outcomes labelled) | 183 |
-| scans contributing a complete pair | 118 |
+|   pairs: young or mature outcome not yet usable | 110 |
+| complete pairs (both 60m outcomes labelled) | 185 |
+| scans contributing a complete pair | 119 |
 
 ## 60m outcome status by group
 
-- young: labelled 1549/2010, no_valid_entry 66/2010, pending 6/2010, unknown 281/2010, unreliable 108/2010
-- mature: labelled 860/936, pending 10/936, unknown 65/936, unreliable 1/936
-- no valid entry: young 66/2010, mature 0/936
+- young: labelled 1551/2012, no_valid_entry 66/2012, pending 5/2012, unknown 281/2012, unreliable 109/2012
+- mature: labelled 864/938, pending 8/938, unknown 65/938, unreliable 1/938
+- no valid entry: young 66/2012, mature 0/938
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -29.67 points, 95% interval (-39.0, -20.25); scans with young worse 84/118
-- Pairs with young worse: 133/183 (72.7%); pair mean -26.89, median -27.47
-- Big loss (<= -20%): young 131/183, mature 45/183
+- Scan-level mean difference (young - mature): -29.64 points, 95% interval (-38.96, -20.35); scans with young worse 85/119
+- Pairs with young worse: 135/185 (73.0%); pair mean -26.88, median -27.29
+- Big loss (<= -20%): young 133/185, mature 45/185
 
 ## Comparator reuse (cap 2)
 
@@ -2156,8 +2156,10 @@
 | 20261212T034732 | NEUTRAL | bnbxrpsolanatronhype | 25162.76 | labelled | -3.41 |  |  |  | None | no eligible comparator |
 | 20261212T034732 | NEUTRAL | doge64 | 20295.29 | labelled | -69.82 |  |  |  | None | no eligible comparator |
 | 20261212T034732 | NEUTRAL | ELON | 15461.00 | labelled | -33.4 |  |  |  | None | no eligible comparator |
-| 20261212T041731 | NEUTRAL | STRN | 66462.54 | pending | None | PENGUIN | 125583.92 | pending | None |  |
-| 20261212T041731 | NEUTRAL | HORSE | 37753.80 | pending | None | VLT | 26127.88 | pending | None |  |
-| 20261212T041731 | NEUTRAL | TRUMPMAS | 18980.34 | pending | None | VLT | 26127.88 | pending | None |  |
+| 20261212T041731 | NEUTRAL | STRN | 66462.54 | unreliable | None | PENGUIN | 125583.92 | labelled | 6.22 |  |
+| 20261212T041731 | NEUTRAL | HORSE | 37753.80 | labelled | -28.31 | VLT | 26127.88 | labelled | -3.11 |  |
+| 20261212T041731 | NEUTRAL | TRUMPMAS | 18980.34 | labelled | -30.04 | VLT | 26127.88 | labelled | -3.11 |  |
 | 20261212T051729 | NEUTRAL | Bstrategy | 27636.43 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T051729 | NEUTRAL | AC | 23068.55 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T054728 | NEUTRAL | BEAT | 37907.27 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T054728 | NEUTRAL | HEART | 18264.08 | pending | None |  |  |  | None | no eligible comparator |
