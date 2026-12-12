@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 693 |
-| sightings | 53534 |
-| liquid sightings | 27843 |
-| first liquid sightings = unique tokens with an outcome row | 3065 |
-|   young | 2019 |
-|   mature | 949 |
+| eval-2 scans | 694 |
+| sightings | 53667 |
+| liquid sightings | 27941 |
+| first liquid sightings = unique tokens with an outcome row | 3068 |
+|   young | 2020 |
+|   mature | 951 |
 |   other | 97 |
 | young with a comparator (cap 2) | 306 |
-| young without a comparator | 1713 |
+| young without a comparator | 1714 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 186 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1557/2019, no_valid_entry 67/2019, pending 3/2019, unknown 282/2019, unreliable 110/2019
-- mature: labelled 877/949, pending 6/949, unknown 65/949, unreliable 1/949
-- no valid entry: young 67/2019, mature 0/949
+- young: labelled 1557/2020, no_valid_entry 67/2020, pending 4/2020, unknown 282/2020, unreliable 110/2020
+- mature: labelled 879/951, pending 6/951, unknown 65/951, unreliable 1/951
+- no valid entry: young 67/2020, mature 0/951
 
 ## Effect (after costs; unit = scan)
 
@@ -2171,3 +2171,4 @@
 | 20261212T064727 | NEUTRAL | CLAVICULAR | 17912.70 | labelled | -28.65 |  |  |  | None | comparators used twice |
 | 20261212T081726 | NEUTRAL | BROK | 23018.26 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T081726 | NEUTRAL | MOMMALIEN | 16750.11 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T084725 | NEUTRAL | GOAT | 25121.07 | pending | None |  |  |  | None | no eligible comparator |
