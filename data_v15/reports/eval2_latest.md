@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 694 |
-| sightings | 53667 |
-| liquid sightings | 27941 |
-| first liquid sightings = unique tokens with an outcome row | 3068 |
-|   young | 2020 |
-|   mature | 951 |
+| eval-2 scans | 695 |
+| sightings | 53798 |
+| liquid sightings | 28036 |
+| first liquid sightings = unique tokens with an outcome row | 3072 |
+|   young | 2021 |
+|   mature | 954 |
 |   other | 97 |
 | young with a comparator (cap 2) | 306 |
-| young without a comparator | 1714 |
+| young without a comparator | 1715 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 186 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1557/2020, no_valid_entry 67/2020, pending 4/2020, unknown 282/2020, unreliable 110/2020
-- mature: labelled 879/951, pending 6/951, unknown 65/951, unreliable 1/951
-- no valid entry: young 67/2020, mature 0/951
+- young: labelled 1557/2021, no_valid_entry 67/2021, pending 4/2021, unknown 283/2021, unreliable 110/2021
+- mature: labelled 881/954, pending 7/954, unknown 65/954, unreliable 1/954
+- no valid entry: young 67/2021, mature 0/954
 
 ## Effect (after costs; unit = scan)
 
@@ -2152,7 +2152,7 @@
 | 20261211T154334 | RED | TPA | 46462.56 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261211T154334 | RED | BULLISH | 26104.29 | labelled | -23.8 |  |  |  | None | no eligible comparator |
 | 20261212T034732 | NEUTRAL | MoonPepe | 54547.14 | labelled | -29.5 | Aliens | 56982.46 | labelled | -6.96 |  |
-| 20261212T034732 | NEUTRAL | BRAVEGOA | 38573.33 | pending | None | Aliens | 56982.46 | labelled | -6.96 |  |
+| 20261212T034732 | NEUTRAL | BRAVEGOA | 38573.33 | unknown | None | Aliens | 56982.46 | labelled | -6.96 |  |
 | 20261212T034732 | NEUTRAL | Calypsius | 35553.71 | labelled | 37.24 |  |  |  | None | comparators used twice |
 | 20261212T034732 | NEUTRAL | bnbxrpsolanatronhype | 25162.76 | labelled | -3.41 |  |  |  | None | no eligible comparator |
 | 20261212T034732 | NEUTRAL | doge64 | 20295.29 | labelled | -69.82 |  |  |  | None | no eligible comparator |
@@ -2172,3 +2172,4 @@
 | 20261212T081726 | NEUTRAL | BROK | 23018.26 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T081726 | NEUTRAL | MOMMALIEN | 16750.11 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T084725 | NEUTRAL | GOAT | 25121.07 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T091725 | NEUTRAL | BTK | 24968.07 | pending | None |  |  |  | None | no eligible comparator |
