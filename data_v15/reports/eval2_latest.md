@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 703 |
-| sightings | 54909 |
-| liquid sightings | 28816 |
-| first liquid sightings = unique tokens with an outcome row | 3101 |
-|   young | 2029 |
-|   mature | 975 |
+| eval-2 scans | 704 |
+| sightings | 55046 |
+| liquid sightings | 28911 |
+| first liquid sightings = unique tokens with an outcome row | 3104 |
+|   young | 2030 |
+|   mature | 977 |
 |   other | 97 |
 | young with a comparator (cap 2) | 308 |
-| young without a comparator | 1721 |
+| young without a comparator | 1722 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 188 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1565/2029, no_valid_entry 67/2029, pending 2/2029, unknown 283/2029, unreliable 112/2029
-- mature: labelled 899/975, pending 9/975, unknown 66/975, unreliable 1/975
-- no valid entry: young 67/2029, mature 0/975
+- young: labelled 1566/2030, no_valid_entry 67/2030, pending 2/2030, unknown 283/2030, unreliable 112/2030
+- mature: labelled 900/977, pending 10/977, unknown 66/977, unreliable 1/977
+- no valid entry: young 67/2030, mature 0/977
 
 ## Effect (after costs; unit = scan)
 
@@ -2180,4 +2180,5 @@
 | 20261212T104722 | NEUTRAL | QC | 25971.99 | labelled | 37.03 |  |  |  | None | no eligible comparator |
 | 20261212T111722 | NEUTRAL | XMAS PEPE | 26538.69 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261212T114721 | NEUTRAL | GOATFACE | 18596.61 | labelled | -39.4 |  |  |  | None | no eligible comparator |
-| 20261212T121720 | NEUTRAL | WOW | 17798.46 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T121720 | NEUTRAL | WOW | 17798.46 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261212T134719 | NEUTRAL | BROK | 15875.69 | pending | None |  |  |  | None | no eligible comparator |
