@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 722 |
-| sightings | 57383 |
-| liquid sightings | 30545 |
-| first liquid sightings = unique tokens with an outcome row | 3157 |
-|   young | 2051 |
-|   mature | 1007 |
+| eval-2 scans | 723 |
+| sightings | 57515 |
+| liquid sightings | 30638 |
+| first liquid sightings = unique tokens with an outcome row | 3161 |
+|   young | 2053 |
+|   mature | 1009 |
 |   other | 99 |
 | young with a comparator (cap 2) | 308 |
-| young without a comparator | 1743 |
+| young without a comparator | 1745 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 188 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1577/2051, no_valid_entry 68/2051, pending 7/2051, unknown 285/2051, unreliable 114/2051
-- mature: labelled 930/1007, pending 7/1007, unknown 69/1007, unreliable 1/1007
-- no valid entry: young 68/2051, mature 0/1007
+- young: labelled 1578/2053, no_valid_entry 68/2053, pending 8/2053, unknown 285/2053, unreliable 114/2053
+- mature: labelled 931/1009, pending 7/1009, unknown 70/1009, unreliable 1/1009
+- no valid entry: young 68/2053, mature 0/1009
 
 ## Effect (after costs; unit = scan)
 
@@ -2198,8 +2198,10 @@
 | 20261212T201708 | GREEN | NEX Ai | 25065.30 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261212T201708 | GREEN | 梁杰财 | 17326.97 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261212T204707 | GREEN | dart frog | 22043.69 | no_valid_entry | None |  |  |  | None | no eligible comparator |
-| 20261212T214706 | GREEN | GAS | 22585.84 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T214706 | GREEN | GAS | 22585.84 | labelled | -40.52 |  |  |  | None | no eligible comparator |
 | 20261212T221705 | GREEN | PENG | 19925.13 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T221705 | GREEN | SMH | 19210.78 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T224704 | NEUTRAL | PUMPBEAT | 31752.13 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T224704 | NEUTRAL | BOOM | 23774.96 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T231703 | NEUTRAL | CONCENTRIC | 44472.97 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T231703 | NEUTRAL | PUMPMAS | 18153.18 | pending | None |  |  |  | None | no eligible comparator |
