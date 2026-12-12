@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 683 |
-| sightings | 52220 |
-| liquid sightings | 26872 |
-| first liquid sightings = unique tokens with an outcome row | 3017 |
-|   young | 1999 |
-|   mature | 921 |
+| eval-2 scans | 684 |
+| sightings | 52353 |
+| liquid sightings | 26970 |
+| first liquid sightings = unique tokens with an outcome row | 3028 |
+|   young | 2005 |
+|   mature | 926 |
 |   other | 97 |
-| young with a comparator (cap 2) | 299 |
-| young without a comparator | 1700 |
+| young with a comparator (cap 2) | 301 |
+| young without a comparator | 1704 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 108 |
+|   pairs: young or mature outcome not yet usable | 110 |
 | complete pairs (both 60m outcomes labelled) | 182 |
 | scans contributing a complete pair | 117 |
 
 ## 60m outcome status by group
 
-- young: labelled 1541/1999, no_valid_entry 65/1999, pending 5/1999, unknown 280/1999, unreliable 108/1999
-- mature: labelled 855/921, unknown 65/921, unreliable 1/921
-- no valid entry: young 65/1999, mature 0/921
+- young: labelled 1544/2005, no_valid_entry 66/2005, pending 6/2005, unknown 281/2005, unreliable 108/2005
+- mature: labelled 855/926, pending 5/926, unknown 65/926, unreliable 1/926
+- no valid entry: young 66/2005, mature 0/926
 
 ## Effect (after costs; unit = scan)
 
@@ -144,6 +144,7 @@
 - 20261208T140934-2nP9yKQN: ALM (20261208T140934), Blip (20261208T140934)
 - 20261209T010036-GVzhPxhx: AMEP (20261209T010036), bullieve (20261209T010036)
 - 20261210T171324-EqFSGHMq: TUFO (20261210T171324), call (20261210T171324)
+- 20261212T034732-F5tfztTn: MoonPepe (20261212T034732), BRAVEGOA (20261212T034732)
 
 ## Every pair
 
@@ -2143,8 +2144,14 @@
 | 20261211T124257 | RED | Alice Smit | 18355.62 | no_valid_entry | None | TOT | 15734.56 | labelled | 4.08 |  |
 | 20261211T131336 | RED | LIANG | 16833.62 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261211T141336 | RED | SCHRODY | 17197.41 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261211T141336 | RED | Pnut | 16885.13 | pending | None |  |  |  | None | no eligible comparator |
-| 20261211T144336 | RED | PERPUP | 29454.23 | pending | None |  |  |  | None | no eligible comparator |
-| 20261211T151335 | RED | PIXIU | 25205.39 | pending | None |  |  |  | None | no eligible comparator |
-| 20261211T154334 | RED | TPA | 46462.56 | pending | None |  |  |  | None | no eligible comparator |
-| 20261211T154334 | RED | BULLISH | 26104.29 | pending | None |  |  |  | None | no eligible comparator |
+| 20261211T141336 | RED | Pnut | 16885.13 | unknown | None |  |  |  | None | no eligible comparator |
+| 20261211T144336 | RED | PERPUP | 29454.23 | labelled | -40.89 |  |  |  | None | no eligible comparator |
+| 20261211T151335 | RED | PIXIU | 25205.39 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261211T154334 | RED | TPA | 46462.56 | no_valid_entry | None |  |  |  | None | no eligible comparator |
+| 20261211T154334 | RED | BULLISH | 26104.29 | labelled | -23.8 |  |  |  | None | no eligible comparator |
+| 20261212T034732 | NEUTRAL | MoonPepe | 54547.14 | pending | None | Aliens | 56982.46 | pending | None |  |
+| 20261212T034732 | NEUTRAL | BRAVEGOA | 38573.33 | pending | None | Aliens | 56982.46 | pending | None |  |
+| 20261212T034732 | NEUTRAL | Calypsius | 35553.71 | pending | None |  |  |  | None | comparators used twice |
+| 20261212T034732 | NEUTRAL | bnbxrpsolanatronhype | 25162.76 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T034732 | NEUTRAL | doge64 | 20295.29 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T034732 | NEUTRAL | ELON | 15461.00 | pending | None |  |  |  | None | no eligible comparator |

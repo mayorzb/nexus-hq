@@ -743,3 +743,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261210T141329-Dz9mQ9Nz,REJECT,2,1,only 37 wallets made the last 300 trades (a few wallets dominate); one wallet drives 40% of recent volume,holder concentration unreadable
 20261210T141329-J8PSdNP3,WATCH,0,0,,
 20261210T141329-NV2RYH95,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261212T034732-2j5SaS7x,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261212T034732-4CxjZyMN,WATCH,0,0,,
+20261212T034732-5z3EqYQo,REJECT,1,1,mint authority NOT revoked (dev can print more supply),holder concentration unreadable
+20261212T034732-8Jx8AAHj,WATCH,0,0,,
+20261212T034732-Ai66LHZG,WATCH,0,0,,
+20261212T034732-DEW9dSN6,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261212T034732-F5tfztTn,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261212T034732-NV2RYH95,REJECT,1,0,already 64% below its 48h peak (spike-then-bleed pattern),
