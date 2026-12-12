@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 708 |
-| sightings | 55565 |
-| liquid sightings | 29275 |
-| first liquid sightings = unique tokens with an outcome row | 3112 |
-|   young | 2033 |
-|   mature | 981 |
+| eval-2 scans | 709 |
+| sightings | 55688 |
+| liquid sightings | 29365 |
+| first liquid sightings = unique tokens with an outcome row | 3114 |
+|   young | 2034 |
+|   mature | 982 |
 |   other | 98 |
 | young with a comparator (cap 2) | 308 |
-| young without a comparator | 1725 |
+| young without a comparator | 1726 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 188 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1568/2033, no_valid_entry 67/2033, pending 2/2033, unknown 284/2033, unreliable 112/2033
-- mature: labelled 911/981, pending 2/981, unknown 67/981, unreliable 1/981
-- no valid entry: young 67/2033, mature 0/981
+- young: labelled 1569/2034, no_valid_entry 67/2034, pending 2/2034, unknown 284/2034, unreliable 112/2034
+- mature: labelled 912/982, pending 2/982, unknown 67/982, unreliable 1/982
+- no valid entry: young 67/2034, mature 0/982
 
 ## Effect (after costs; unit = scan)
 
@@ -2183,5 +2183,6 @@
 | 20261212T121720 | NEUTRAL | WOW | 17798.46 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261212T134719 | NEUTRAL | BROK | 15875.69 | labelled | 36.55 |  |  |  | None | no eligible comparator |
 | 20261212T141718 | GREEN | モエ | 16087.31 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261212T144717 | GREEN | RAIDB | 19172.97 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T144717 | GREEN | RAIDB | 19172.97 | labelled | 7.92 |  |  |  | None | no eligible comparator |
 | 20261212T151716 | GREEN | BLOXIOM | 17394.43 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T161715 | GREEN | モエ | 17640.04 | pending | None |  |  |  | None | no eligible comparator |
