@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 684 |
-| sightings | 52353 |
-| liquid sightings | 26970 |
-| first liquid sightings = unique tokens with an outcome row | 3028 |
-|   young | 2005 |
-|   mature | 926 |
+| eval-2 scans | 685 |
+| sightings | 52482 |
+| liquid sightings | 27067 |
+| first liquid sightings = unique tokens with an outcome row | 3035 |
+|   young | 2008 |
+|   mature | 930 |
 |   other | 97 |
-| young with a comparator (cap 2) | 301 |
+| young with a comparator (cap 2) | 304 |
 | young without a comparator | 1704 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 110 |
+|   pairs: young or mature outcome not yet usable | 113 |
 | complete pairs (both 60m outcomes labelled) | 182 |
 | scans contributing a complete pair | 117 |
 
 ## 60m outcome status by group
 
-- young: labelled 1544/2005, no_valid_entry 66/2005, pending 6/2005, unknown 281/2005, unreliable 108/2005
-- mature: labelled 855/926, pending 5/926, unknown 65/926, unreliable 1/926
-- no valid entry: young 66/2005, mature 0/926
+- young: labelled 1544/2008, no_valid_entry 66/2008, pending 9/2008, unknown 281/2008, unreliable 108/2008
+- mature: labelled 855/930, pending 9/930, unknown 65/930, unreliable 1/930
+- no valid entry: young 66/2008, mature 0/930
 
 ## Effect (after costs; unit = scan)
 
@@ -145,6 +145,7 @@
 - 20261209T010036-GVzhPxhx: AMEP (20261209T010036), bullieve (20261209T010036)
 - 20261210T171324-EqFSGHMq: TUFO (20261210T171324), call (20261210T171324)
 - 20261212T034732-F5tfztTn: MoonPepe (20261212T034732), BRAVEGOA (20261212T034732)
+- 20261212T041731-GAV5a9WJ: HORSE (20261212T041731), TRUMPMAS (20261212T041731)
 
 ## Every pair
 
@@ -2155,3 +2156,6 @@
 | 20261212T034732 | NEUTRAL | bnbxrpsolanatronhype | 25162.76 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T034732 | NEUTRAL | doge64 | 20295.29 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T034732 | NEUTRAL | ELON | 15461.00 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T041731 | NEUTRAL | STRN | 66462.54 | pending | None | PENGUIN | 125583.92 | pending | None |  |
+| 20261212T041731 | NEUTRAL | HORSE | 37753.80 | pending | None | VLT | 26127.88 | pending | None |  |
+| 20261212T041731 | NEUTRAL | TRUMPMAS | 18980.34 | pending | None | VLT | 26127.88 | pending | None |  |
