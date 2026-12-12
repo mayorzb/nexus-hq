@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 720 |
-| sightings | 57122 |
-| liquid sightings | 30361 |
-| first liquid sightings = unique tokens with an outcome row | 3149 |
-|   young | 2047 |
-|   mature | 1003 |
+| eval-2 scans | 721 |
+| sightings | 57253 |
+| liquid sightings | 30456 |
+| first liquid sightings = unique tokens with an outcome row | 3153 |
+|   young | 2049 |
+|   mature | 1005 |
 |   other | 99 |
 | young with a comparator (cap 2) | 308 |
-| young without a comparator | 1739 |
+| young without a comparator | 1741 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 188 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1577/2047, no_valid_entry 67/2047, pending 5/2047, unknown 284/2047, unreliable 114/2047
-- mature: labelled 927/1003, pending 6/1003, unknown 69/1003, unreliable 1/1003
-- no valid entry: young 67/2047, mature 0/1003
+- young: labelled 1577/2049, no_valid_entry 68/2049, pending 5/2049, unknown 285/2049, unreliable 114/2049
+- mature: labelled 929/1005, pending 6/1005, unknown 69/1005, unreliable 1/1005
+- no valid entry: young 68/2049, mature 0/1005
 
 ## Effect (after costs; unit = scan)
 
@@ -2186,7 +2186,7 @@
 | 20261212T144717 | GREEN | RAIDB | 19172.97 | labelled | 7.92 |  |  |  | None | no eligible comparator |
 | 20261212T151716 | GREEN | BLOXIOM | 17394.43 | labelled | 36.66 |  |  |  | None | no eligible comparator |
 | 20261212T161715 | GREEN | モエ | 17640.04 | labelled | -30.11 |  |  |  | None | no eligible comparator |
-| 20261212T164714 | GREEN | CHARLOT | 34142.14 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T164714 | GREEN | CHARLOT | 34142.14 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261212T181712 | NEUTRAL | FAUCAT | 30133.76 | labelled | -38.55 |  |  |  | None | no eligible comparator |
 | 20261212T181712 | NEUTRAL | 401k | 21771.68 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261212T184711 | NEUTRAL | RAGEPROMPT | 26166.92 | labelled | -100.0 |  |  |  | None | no eligible comparator |
@@ -2197,5 +2197,7 @@
 | 20261212T194709 | GREEN | BINARY | 16901.04 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T201708 | GREEN | NEX Ai | 25065.30 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261212T201708 | GREEN | 梁杰财 | 17326.97 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261212T204707 | GREEN | dart frog | 22043.69 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T204707 | GREEN | dart frog | 22043.69 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261212T214706 | GREEN | GAS | 22585.84 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T221705 | GREEN | PENG | 19925.13 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T221705 | GREEN | SMH | 19210.78 | pending | None |  |  |  | None | no eligible comparator |
