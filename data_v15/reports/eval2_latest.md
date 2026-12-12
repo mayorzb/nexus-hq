@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 719 |
-| sightings | 56993 |
-| liquid sightings | 30275 |
-| first liquid sightings = unique tokens with an outcome row | 3145 |
-|   young | 2046 |
-|   mature | 1001 |
-|   other | 98 |
+| eval-2 scans | 720 |
+| sightings | 57122 |
+| liquid sightings | 30361 |
+| first liquid sightings = unique tokens with an outcome row | 3149 |
+|   young | 2047 |
+|   mature | 1003 |
+|   other | 99 |
 | young with a comparator (cap 2) | 308 |
-| young without a comparator | 1738 |
+| young without a comparator | 1739 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 188 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1577/2046, no_valid_entry 67/2046, pending 6/2046, unknown 284/2046, unreliable 112/2046
-- mature: labelled 925/1001, pending 7/1001, unknown 68/1001, unreliable 1/1001
-- no valid entry: young 67/2046, mature 0/1001
+- young: labelled 1577/2047, no_valid_entry 67/2047, pending 5/2047, unknown 284/2047, unreliable 114/2047
+- mature: labelled 927/1003, pending 6/1003, unknown 69/1003, unreliable 1/1003
+- no valid entry: young 67/2047, mature 0/1003
 
 ## Effect (after costs; unit = scan)
 
@@ -2195,6 +2195,7 @@
 | 20261212T184711 | NEUTRAL | RAGEPROMPT | 16719.73 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261212T191710 | NEUTRAL | CRAP | 15810.31 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T194709 | GREEN | BINARY | 16901.04 | pending | None |  |  |  | None | no eligible comparator |
-| 20261212T201708 | GREEN | NEX Ai | 25065.30 | pending | None |  |  |  | None | no eligible comparator |
-| 20261212T201708 | GREEN | 梁杰财 | 17326.97 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T201708 | GREEN | NEX Ai | 25065.30 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261212T201708 | GREEN | 梁杰财 | 17326.97 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261212T204707 | GREEN | dart frog | 22043.69 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T214706 | GREEN | GAS | 22585.84 | pending | None |  |  |  | None | no eligible comparator |
