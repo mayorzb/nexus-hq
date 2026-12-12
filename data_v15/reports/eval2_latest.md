@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 721 |
-| sightings | 57253 |
-| liquid sightings | 30456 |
-| first liquid sightings = unique tokens with an outcome row | 3153 |
-|   young | 2049 |
-|   mature | 1005 |
+| eval-2 scans | 722 |
+| sightings | 57383 |
+| liquid sightings | 30545 |
+| first liquid sightings = unique tokens with an outcome row | 3157 |
+|   young | 2051 |
+|   mature | 1007 |
 |   other | 99 |
 | young with a comparator (cap 2) | 308 |
-| young without a comparator | 1741 |
+| young without a comparator | 1743 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 188 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1577/2049, no_valid_entry 68/2049, pending 5/2049, unknown 285/2049, unreliable 114/2049
-- mature: labelled 929/1005, pending 6/1005, unknown 69/1005, unreliable 1/1005
-- no valid entry: young 68/2049, mature 0/1005
+- young: labelled 1577/2051, no_valid_entry 68/2051, pending 7/2051, unknown 285/2051, unreliable 114/2051
+- mature: labelled 930/1007, pending 7/1007, unknown 69/1007, unreliable 1/1007
+- no valid entry: young 68/2051, mature 0/1007
 
 ## Effect (after costs; unit = scan)
 
@@ -2201,3 +2201,5 @@
 | 20261212T214706 | GREEN | GAS | 22585.84 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T221705 | GREEN | PENG | 19925.13 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T221705 | GREEN | SMH | 19210.78 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T224704 | NEUTRAL | PUMPBEAT | 31752.13 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T224704 | NEUTRAL | BOOM | 23774.96 | pending | None |  |  |  | None | no eligible comparator |
