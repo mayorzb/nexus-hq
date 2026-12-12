@@ -759,3 +759,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261212T041731-DEW9dSN6,REJECT,2,1,one wallet drives 36% of recent volume; bot-like round-tripping wallets drive 36% of volume,holder concentration unreadable
 20261212T041731-F5tfztTn,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
 20261212T041731-NV2RYH95,REJECT,1,0,already 65% below its 48h peak (spike-then-bleed pattern),
+20261212T044730-2j5SaS7x,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261212T044730-4CxjZyMN,WATCH,0,0,,
+20261212T044730-5z3EqYQo,REJECT,1,1,mint authority NOT revoked (dev can print more supply),holder concentration unreadable
+20261212T044730-8Jx8AAHj,WATCH,0,0,,
+20261212T044730-Ai66LHZG,WATCH,0,0,,
+20261212T044730-DEW9dSN6,REJECT,2,1,one wallet drives 36% of recent volume; bot-like round-tripping wallets drive 36% of volume,holder concentration unreadable
+20261212T044730-F5tfztTn,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261212T044730-NV2RYH95,REJECT,2,0,already 66% below its 48h peak (spike-then-bleed pattern); one wallet drives 37% of recent volume,
