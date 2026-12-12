@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 696 |
-| sightings | 53940 |
-| liquid sightings | 28133 |
-| first liquid sightings = unique tokens with an outcome row | 3076 |
-|   young | 2022 |
-|   mature | 957 |
+| eval-2 scans | 697 |
+| sightings | 54080 |
+| liquid sightings | 28233 |
+| first liquid sightings = unique tokens with an outcome row | 3082 |
+|   young | 2025 |
+|   mature | 960 |
 |   other | 97 |
-| young with a comparator (cap 2) | 307 |
-| young without a comparator | 1715 |
+| young with a comparator (cap 2) | 308 |
+| young without a comparator | 1717 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 112 |
+|   pairs: young or mature outcome not yet usable | 113 |
 | complete pairs (both 60m outcomes labelled) | 186 |
 | scans contributing a complete pair | 120 |
 
 ## 60m outcome status by group
 
-- young: labelled 1559/2022, no_valid_entry 67/2022, pending 3/2022, unknown 283/2022, unreliable 110/2022
-- mature: labelled 883/957, pending 8/957, unknown 65/957, unreliable 1/957
-- no valid entry: young 67/2022, mature 0/957
+- young: labelled 1560/2025, no_valid_entry 67/2025, pending 5/2025, unknown 283/2025, unreliable 110/2025
+- mature: labelled 885/960, pending 9/960, unknown 65/960, unreliable 1/960
+- no valid entry: young 67/2025, mature 0/960
 
 ## Effect (after costs; unit = scan)
 
@@ -2171,6 +2171,9 @@
 | 20261212T064727 | NEUTRAL | CLAVICULAR | 17912.70 | labelled | -28.65 |  |  |  | None | comparators used twice |
 | 20261212T081726 | NEUTRAL | BROK | 23018.26 | labelled | 36.93 |  |  |  | None | no eligible comparator |
 | 20261212T081726 | NEUTRAL | MOMMALIEN | 16750.11 | labelled | -28.84 |  |  |  | None | no eligible comparator |
-| 20261212T084725 | NEUTRAL | GOAT | 25121.07 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T084725 | NEUTRAL | GOAT | 25121.07 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261212T091725 | NEUTRAL | BTK | 24968.07 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T094724 | NEUTRAL | Ratewiz | 80714.10 | pending | None | AgenC | 134681.40 | pending | None |  |
+| 20261212T101723 | NEUTRAL | Wow | 71944.93 | pending | None | AgenC | 132713.01 | pending | None |  |
+| 20261212T101723 | NEUTRAL | WOW | 17563.97 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T101723 | NEUTRAL | POINTLESS | 16505.24 | pending | None |  |  |  | None | no eligible comparator |
