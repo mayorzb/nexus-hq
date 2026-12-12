@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 711 |
-| sightings | 55953 |
-| liquid sightings | 29554 |
-| first liquid sightings = unique tokens with an outcome row | 3118 |
+| eval-2 scans | 712 |
+| sightings | 56085 |
+| liquid sightings | 29649 |
+| first liquid sightings = unique tokens with an outcome row | 3120 |
 |   young | 2035 |
-|   mature | 985 |
+|   mature | 987 |
 |   other | 98 |
 | young with a comparator (cap 2) | 308 |
 | young without a comparator | 1727 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1570/2035, no_valid_entry 67/2035, pending 2/2035, unknown 284/2035, unreliable 112/2035
-- mature: labelled 913/985, pending 4/985, unknown 67/985, unreliable 1/985
-- no valid entry: young 67/2035, mature 0/985
+- young: labelled 1571/2035, no_valid_entry 67/2035, pending 1/2035, unknown 284/2035, unreliable 112/2035
+- mature: labelled 914/987, pending 5/987, unknown 67/987, unreliable 1/987
+- no valid entry: young 67/2035, mature 0/987
 
 ## Effect (after costs; unit = scan)
 
@@ -2185,5 +2185,5 @@
 | 20261212T141718 | GREEN | モエ | 16087.31 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261212T144717 | GREEN | RAIDB | 19172.97 | labelled | 7.92 |  |  |  | None | no eligible comparator |
 | 20261212T151716 | GREEN | BLOXIOM | 17394.43 | labelled | 36.66 |  |  |  | None | no eligible comparator |
-| 20261212T161715 | GREEN | モエ | 17640.04 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T161715 | GREEN | モエ | 17640.04 | labelled | -30.11 |  |  |  | None | no eligible comparator |
 | 20261212T164714 | GREEN | CHARLOT | 34142.14 | pending | None |  |  |  | None | no eligible comparator |
