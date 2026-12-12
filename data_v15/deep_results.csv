@@ -919,3 +919,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261212T141718-A7bdiYdS,REJECT,2,1,mint authority NOT revoked (dev can print more supply); RugCheck danger flags: Mint Authority still enabled,holder concentration unreadable
 20261212T141718-F5tfztTn,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
 20261212T141718-NV2RYH95,REJECT,1,1,already 65% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable
+20261212T144717-2j5SaS7x,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261212T144717-5yC9BM8K,WATCH,0,0,,
+20261212T144717-5z3EqYQo,REJECT,1,1,mint authority NOT revoked (dev can print more supply),holder concentration unreadable
+20261212T144717-8Jx8AAHj,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261212T144717-A7bdiYdS,REJECT,2,1,mint authority NOT revoked (dev can print more supply); RugCheck danger flags: Mint Authority still enabled,holder concentration unreadable
+20261212T144717-DvjbEsdc,REJECT,1,1,one wallet drives 49% of recent volume,holder concentration unreadable
+20261212T144717-F5tfztTn,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261212T144717-NV2RYH95,REJECT,1,1,already 65% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable

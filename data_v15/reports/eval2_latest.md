@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 705 |
-| sightings | 55180 |
-| liquid sightings | 29003 |
-| first liquid sightings = unique tokens with an outcome row | 3107 |
-|   young | 2031 |
-|   mature | 979 |
+| eval-2 scans | 706 |
+| sightings | 55308 |
+| liquid sightings | 29093 |
+| first liquid sightings = unique tokens with an outcome row | 3109 |
+|   young | 2032 |
+|   mature | 980 |
 |   other | 97 |
 | young with a comparator (cap 2) | 308 |
-| young without a comparator | 1723 |
+| young without a comparator | 1724 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 188 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1566/2031, no_valid_entry 67/2031, pending 3/2031, unknown 283/2031, unreliable 112/2031
-- mature: labelled 905/979, pending 7/979, unknown 66/979, unreliable 1/979
-- no valid entry: young 67/2031, mature 0/979
+- young: labelled 1566/2032, no_valid_entry 67/2032, pending 4/2032, unknown 283/2032, unreliable 112/2032
+- mature: labelled 907/980, pending 6/980, unknown 66/980, unreliable 1/980
+- no valid entry: young 67/2032, mature 0/980
 
 ## Effect (after costs; unit = scan)
 
@@ -2183,3 +2183,4 @@
 | 20261212T121720 | NEUTRAL | WOW | 17798.46 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261212T134719 | NEUTRAL | BROK | 15875.69 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T141718 | GREEN | モエ | 16087.31 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T144717 | GREEN | RAIDB | 19172.97 | pending | None |  |  |  | None | no eligible comparator |
