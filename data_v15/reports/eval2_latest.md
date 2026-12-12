@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 709 |
-| sightings | 55688 |
-| liquid sightings | 29365 |
-| first liquid sightings = unique tokens with an outcome row | 3114 |
-|   young | 2034 |
-|   mature | 982 |
+| eval-2 scans | 710 |
+| sightings | 55821 |
+| liquid sightings | 29460 |
+| first liquid sightings = unique tokens with an outcome row | 3116 |
+|   young | 2035 |
+|   mature | 983 |
 |   other | 98 |
 | young with a comparator (cap 2) | 308 |
-| young without a comparator | 1726 |
+| young without a comparator | 1727 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 188 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1569/2034, no_valid_entry 67/2034, pending 2/2034, unknown 284/2034, unreliable 112/2034
-- mature: labelled 912/982, pending 2/982, unknown 67/982, unreliable 1/982
-- no valid entry: young 67/2034, mature 0/982
+- young: labelled 1570/2035, no_valid_entry 67/2035, pending 2/2035, unknown 284/2035, unreliable 112/2035
+- mature: labelled 913/983, pending 2/983, unknown 67/983, unreliable 1/983
+- no valid entry: young 67/2035, mature 0/983
 
 ## Effect (after costs; unit = scan)
 
@@ -2184,5 +2184,6 @@
 | 20261212T134719 | NEUTRAL | BROK | 15875.69 | labelled | 36.55 |  |  |  | None | no eligible comparator |
 | 20261212T141718 | GREEN | モエ | 16087.31 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261212T144717 | GREEN | RAIDB | 19172.97 | labelled | 7.92 |  |  |  | None | no eligible comparator |
-| 20261212T151716 | GREEN | BLOXIOM | 17394.43 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T151716 | GREEN | BLOXIOM | 17394.43 | labelled | 36.66 |  |  |  | None | no eligible comparator |
 | 20261212T161715 | GREEN | モエ | 17640.04 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T164714 | GREEN | CHARLOT | 34142.14 | pending | None |  |  |  | None | no eligible comparator |
