@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 715 |
-| sightings | 56474 |
-| liquid sightings | 29922 |
-| first liquid sightings = unique tokens with an outcome row | 3133 |
-|   young | 2042 |
-|   mature | 993 |
+| eval-2 scans | 716 |
+| sightings | 56606 |
+| liquid sightings | 30011 |
+| first liquid sightings = unique tokens with an outcome row | 3136 |
+|   young | 2043 |
+|   mature | 995 |
 |   other | 98 |
 | young with a comparator (cap 2) | 308 |
-| young without a comparator | 1734 |
+| young without a comparator | 1735 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 188 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1571/2042, no_valid_entry 67/2042, pending 8/2042, unknown 284/2042, unreliable 112/2042
-- mature: labelled 919/993, pending 6/993, unknown 67/993, unreliable 1/993
-- no valid entry: young 67/2042, mature 0/993
+- young: labelled 1573/2043, no_valid_entry 67/2043, pending 7/2043, unknown 284/2043, unreliable 112/2043
+- mature: labelled 921/995, pending 6/995, unknown 67/995, unreliable 1/995
+- no valid entry: young 67/2043, mature 0/995
 
 ## Effect (after costs; unit = scan)
 
@@ -2187,10 +2187,11 @@
 | 20261212T151716 | GREEN | BLOXIOM | 17394.43 | labelled | 36.66 |  |  |  | None | no eligible comparator |
 | 20261212T161715 | GREEN | モエ | 17640.04 | labelled | -30.11 |  |  |  | None | no eligible comparator |
 | 20261212T164714 | GREEN | CHARLOT | 34142.14 | pending | None |  |  |  | None | no eligible comparator |
-| 20261212T181712 | NEUTRAL | FAUCAT | 30133.76 | pending | None |  |  |  | None | no eligible comparator |
-| 20261212T181712 | NEUTRAL | 401k | 21771.68 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T181712 | NEUTRAL | FAUCAT | 30133.76 | labelled | -38.55 |  |  |  | None | no eligible comparator |
+| 20261212T181712 | NEUTRAL | 401k | 21771.68 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261212T184711 | NEUTRAL | RAGEPROMPT | 26166.92 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T184711 | NEUTRAL | RAGEPROMPT | 25521.66 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T184711 | NEUTRAL | GULP | 17096.21 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T184711 | NEUTRAL | RAGEPROMPT | 16719.73 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T191710 | NEUTRAL | CRAP | 15810.31 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T194709 | GREEN | BINARY | 16901.04 | pending | None |  |  |  | None | no eligible comparator |
