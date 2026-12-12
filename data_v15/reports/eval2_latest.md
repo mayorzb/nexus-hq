@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 686 |
-| sightings | 52614 |
-| liquid sightings | 27163 |
-| first liquid sightings = unique tokens with an outcome row | 3038 |
-|   young | 2008 |
-|   mature | 933 |
+| eval-2 scans | 687 |
+| sightings | 52750 |
+| liquid sightings | 27265 |
+| first liquid sightings = unique tokens with an outcome row | 3043 |
+|   young | 2010 |
+|   mature | 936 |
 |   other | 97 |
 | young with a comparator (cap 2) | 304 |
-| young without a comparator | 1704 |
+| young without a comparator | 1706 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 113 |
-| complete pairs (both 60m outcomes labelled) | 182 |
-| scans contributing a complete pair | 117 |
+|   pairs: young or mature outcome not yet usable | 112 |
+| complete pairs (both 60m outcomes labelled) | 183 |
+| scans contributing a complete pair | 118 |
 
 ## 60m outcome status by group
 
-- young: labelled 1544/2008, no_valid_entry 66/2008, pending 9/2008, unknown 281/2008, unreliable 108/2008
-- mature: labelled 855/933, pending 12/933, unknown 65/933, unreliable 1/933
-- no valid entry: young 66/2008, mature 0/933
+- young: labelled 1549/2010, no_valid_entry 66/2010, pending 6/2010, unknown 281/2010, unreliable 108/2010
+- mature: labelled 860/936, pending 10/936, unknown 65/936, unreliable 1/936
+- no valid entry: young 66/2010, mature 0/936
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -29.73 points, 95% interval (-39.15, -20.26); scans with young worse 83/117
-- Pairs with young worse: 132/182 (72.5%); pair mean -26.91, median -27.57
-- Big loss (<= -20%): young 130/182, mature 45/182
+- Scan-level mean difference (young - mature): -29.67 points, 95% interval (-39.0, -20.25); scans with young worse 84/118
+- Pairs with young worse: 133/183 (72.7%); pair mean -26.89, median -27.47
+- Big loss (<= -20%): young 131/183, mature 45/183
 
 ## Comparator reuse (cap 2)
 
@@ -2150,12 +2150,14 @@
 | 20261211T151335 | RED | PIXIU | 25205.39 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261211T154334 | RED | TPA | 46462.56 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261211T154334 | RED | BULLISH | 26104.29 | labelled | -23.8 |  |  |  | None | no eligible comparator |
-| 20261212T034732 | NEUTRAL | MoonPepe | 54547.14 | pending | None | Aliens | 56982.46 | pending | None |  |
-| 20261212T034732 | NEUTRAL | BRAVEGOA | 38573.33 | pending | None | Aliens | 56982.46 | pending | None |  |
-| 20261212T034732 | NEUTRAL | Calypsius | 35553.71 | pending | None |  |  |  | None | comparators used twice |
-| 20261212T034732 | NEUTRAL | bnbxrpsolanatronhype | 25162.76 | pending | None |  |  |  | None | no eligible comparator |
-| 20261212T034732 | NEUTRAL | doge64 | 20295.29 | pending | None |  |  |  | None | no eligible comparator |
-| 20261212T034732 | NEUTRAL | ELON | 15461.00 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T034732 | NEUTRAL | MoonPepe | 54547.14 | labelled | -29.5 | Aliens | 56982.46 | labelled | -6.96 |  |
+| 20261212T034732 | NEUTRAL | BRAVEGOA | 38573.33 | pending | None | Aliens | 56982.46 | labelled | -6.96 |  |
+| 20261212T034732 | NEUTRAL | Calypsius | 35553.71 | labelled | 37.24 |  |  |  | None | comparators used twice |
+| 20261212T034732 | NEUTRAL | bnbxrpsolanatronhype | 25162.76 | labelled | -3.41 |  |  |  | None | no eligible comparator |
+| 20261212T034732 | NEUTRAL | doge64 | 20295.29 | labelled | -69.82 |  |  |  | None | no eligible comparator |
+| 20261212T034732 | NEUTRAL | ELON | 15461.00 | labelled | -33.4 |  |  |  | None | no eligible comparator |
 | 20261212T041731 | NEUTRAL | STRN | 66462.54 | pending | None | PENGUIN | 125583.92 | pending | None |  |
 | 20261212T041731 | NEUTRAL | HORSE | 37753.80 | pending | None | VLT | 26127.88 | pending | None |  |
 | 20261212T041731 | NEUTRAL | TRUMPMAS | 18980.34 | pending | None | VLT | 26127.88 | pending | None |  |
+| 20261212T051729 | NEUTRAL | Bstrategy | 27636.43 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T051729 | NEUTRAL | AC | 23068.55 | pending | None |  |  |  | None | no eligible comparator |
