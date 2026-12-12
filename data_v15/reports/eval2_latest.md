@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 717 |
-| sightings | 56728 |
-| liquid sightings | 30093 |
-| first liquid sightings = unique tokens with an outcome row | 3140 |
-|   young | 2045 |
-|   mature | 997 |
+| eval-2 scans | 718 |
+| sightings | 56863 |
+| liquid sightings | 30188 |
+| first liquid sightings = unique tokens with an outcome row | 3143 |
+|   young | 2046 |
+|   mature | 999 |
 |   other | 98 |
 | young with a comparator (cap 2) | 308 |
-| young without a comparator | 1737 |
+| young without a comparator | 1738 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 188 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1577/2045, no_valid_entry 67/2045, pending 5/2045, unknown 284/2045, unreliable 112/2045
-- mature: labelled 923/997, pending 6/997, unknown 67/997, unreliable 1/997
-- no valid entry: young 67/2045, mature 0/997
+- young: labelled 1577/2046, no_valid_entry 67/2046, pending 6/2046, unknown 284/2046, unreliable 112/2046
+- mature: labelled 924/999, pending 7/999, unknown 67/999, unreliable 1/999
+- no valid entry: young 67/2046, mature 0/999
 
 ## Effect (after costs; unit = scan)
 
@@ -2197,3 +2197,4 @@
 | 20261212T194709 | GREEN | BINARY | 16901.04 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T201708 | GREEN | NEX Ai | 25065.30 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T201708 | GREEN | 梁杰财 | 17326.97 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T204707 | GREEN | dart frog | 22043.69 | pending | None |  |  |  | None | no eligible comparator |
