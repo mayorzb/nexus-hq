@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 707 |
-| sightings | 55436 |
-| liquid sightings | 29184 |
+| eval-2 scans | 708 |
+| sightings | 55565 |
+| liquid sightings | 29275 |
 | first liquid sightings = unique tokens with an outcome row | 3112 |
 |   young | 2033 |
 |   mature | 981 |
@@ -22,8 +22,8 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1567/2033, no_valid_entry 67/2033, pending 4/2033, unknown 283/2033, unreliable 112/2033
-- mature: labelled 909/981, pending 4/981, unknown 67/981, unreliable 1/981
+- young: labelled 1568/2033, no_valid_entry 67/2033, pending 2/2033, unknown 284/2033, unreliable 112/2033
+- mature: labelled 911/981, pending 2/981, unknown 67/981, unreliable 1/981
 - no valid entry: young 67/2033, mature 0/981
 
 ## Effect (after costs; unit = scan)
@@ -2176,12 +2176,12 @@
 | 20261212T094724 | NEUTRAL | Ratewiz | 80714.10 | labelled | -100.0 | AgenC | 134681.40 | labelled | -1.64 |  |
 | 20261212T101723 | NEUTRAL | Wow | 71944.93 | labelled | 10.56 | AgenC | 132713.01 | labelled | -1.75 |  |
 | 20261212T101723 | NEUTRAL | WOW | 17563.97 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261212T101723 | NEUTRAL | POINTLESS | 16505.24 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T101723 | NEUTRAL | POINTLESS | 16505.24 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261212T104722 | NEUTRAL | QC | 25971.99 | labelled | 37.03 |  |  |  | None | no eligible comparator |
 | 20261212T111722 | NEUTRAL | XMAS PEPE | 26538.69 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261212T114721 | NEUTRAL | GOATFACE | 18596.61 | labelled | -39.4 |  |  |  | None | no eligible comparator |
 | 20261212T121720 | NEUTRAL | WOW | 17798.46 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261212T134719 | NEUTRAL | BROK | 15875.69 | labelled | 36.55 |  |  |  | None | no eligible comparator |
-| 20261212T141718 | GREEN | モエ | 16087.31 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T141718 | GREEN | モエ | 16087.31 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261212T144717 | GREEN | RAIDB | 19172.97 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T151716 | GREEN | BLOXIOM | 17394.43 | pending | None |  |  |  | None | no eligible comparator |
