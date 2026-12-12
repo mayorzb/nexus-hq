@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 688 |
-| sightings | 52877 |
-| liquid sightings | 27361 |
-| first liquid sightings = unique tokens with an outcome row | 3047 |
-|   young | 2012 |
-|   mature | 938 |
+| eval-2 scans | 689 |
+| sightings | 53007 |
+| liquid sightings | 27457 |
+| first liquid sightings = unique tokens with an outcome row | 3051 |
+|   young | 2014 |
+|   mature | 940 |
 |   other | 97 |
 | young with a comparator (cap 2) | 304 |
-| young without a comparator | 1708 |
+| young without a comparator | 1710 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 110 |
 | complete pairs (both 60m outcomes labelled) | 185 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1551/2012, no_valid_entry 66/2012, pending 5/2012, unknown 281/2012, unreliable 109/2012
-- mature: labelled 864/938, pending 8/938, unknown 65/938, unreliable 1/938
-- no valid entry: young 66/2012, mature 0/938
+- young: labelled 1551/2014, no_valid_entry 66/2014, pending 7/2014, unknown 281/2014, unreliable 109/2014
+- mature: labelled 867/940, pending 7/940, unknown 65/940, unreliable 1/940
+- no valid entry: young 66/2014, mature 0/940
 
 ## Effect (after costs; unit = scan)
 
@@ -2163,3 +2163,5 @@
 | 20261212T051729 | NEUTRAL | AC | 23068.55 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T054728 | NEUTRAL | BEAT | 37907.27 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T054728 | NEUTRAL | HEART | 18264.08 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T061728 | NEUTRAL | NOAF | 581494.67 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T061728 | NEUTRAL | Seedkeep | 73869.64 | pending | None |  |  |  | None | no eligible comparator |
