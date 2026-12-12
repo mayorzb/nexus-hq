@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 700 |
-| sightings | 54500 |
-| liquid sightings | 28528 |
-| first liquid sightings = unique tokens with an outcome row | 3091 |
-|   young | 2028 |
-|   mature | 966 |
+| eval-2 scans | 701 |
+| sightings | 54640 |
+| liquid sightings | 28623 |
+| first liquid sightings = unique tokens with an outcome row | 3093 |
+|   young | 2029 |
+|   mature | 967 |
 |   other | 97 |
 | young with a comparator (cap 2) | 308 |
-| young without a comparator | 1720 |
+| young without a comparator | 1721 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 188 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1563/2028, no_valid_entry 67/2028, pending 4/2028, unknown 283/2028, unreliable 111/2028
-- mature: labelled 893/966, pending 6/966, unknown 66/966, unreliable 1/966
-- no valid entry: young 67/2028, mature 0/966
+- young: labelled 1564/2029, no_valid_entry 67/2029, pending 4/2029, unknown 283/2029, unreliable 111/2029
+- mature: labelled 895/967, pending 5/967, unknown 66/967, unreliable 1/967
+- no valid entry: young 67/2029, mature 0/967
 
 ## Effect (after costs; unit = scan)
 
@@ -2177,6 +2177,7 @@
 | 20261212T101723 | NEUTRAL | Wow | 71944.93 | labelled | 10.56 | AgenC | 132713.01 | labelled | -1.75 |  |
 | 20261212T101723 | NEUTRAL | WOW | 17563.97 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261212T101723 | NEUTRAL | POINTLESS | 16505.24 | pending | None |  |  |  | None | no eligible comparator |
-| 20261212T104722 | NEUTRAL | QC | 25971.99 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T104722 | NEUTRAL | QC | 25971.99 | labelled | 37.03 |  |  |  | None | no eligible comparator |
 | 20261212T111722 | NEUTRAL | XMAS PEPE | 26538.69 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T114721 | NEUTRAL | GOATFACE | 18596.61 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T121720 | NEUTRAL | WOW | 17798.46 | pending | None |  |  |  | None | no eligible comparator |
