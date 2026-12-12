@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 689 |
-| sightings | 53007 |
-| liquid sightings | 27457 |
-| first liquid sightings = unique tokens with an outcome row | 3051 |
-|   young | 2014 |
-|   mature | 940 |
+| eval-2 scans | 690 |
+| sightings | 53140 |
+| liquid sightings | 27556 |
+| first liquid sightings = unique tokens with an outcome row | 3057 |
+|   young | 2017 |
+|   mature | 943 |
 |   other | 97 |
-| young with a comparator (cap 2) | 304 |
-| young without a comparator | 1710 |
+| young with a comparator (cap 2) | 306 |
+| young without a comparator | 1711 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 110 |
+|   pairs: young or mature outcome not yet usable | 112 |
 | complete pairs (both 60m outcomes labelled) | 185 |
 | scans contributing a complete pair | 119 |
 
 ## 60m outcome status by group
 
-- young: labelled 1551/2014, no_valid_entry 66/2014, pending 7/2014, unknown 281/2014, unreliable 109/2014
-- mature: labelled 867/940, pending 7/940, unknown 65/940, unreliable 1/940
-- no valid entry: young 66/2014, mature 0/940
+- young: labelled 1552/2017, no_valid_entry 67/2017, pending 8/2017, unknown 281/2017, unreliable 109/2017
+- mature: labelled 870/943, pending 7/943, unknown 65/943, unreliable 1/943
+- no valid entry: young 67/2017, mature 0/943
 
 ## Effect (after costs; unit = scan)
 
@@ -146,6 +146,7 @@
 - 20261210T171324-EqFSGHMq: TUFO (20261210T171324), call (20261210T171324)
 - 20261212T034732-F5tfztTn: MoonPepe (20261212T034732), BRAVEGOA (20261212T034732)
 - 20261212T041731-GAV5a9WJ: HORSE (20261212T041731), TRUMPMAS (20261212T041731)
+- 20261212T064727-GHwx87cF: BEAT (20261212T064727), DUBS (20261212T064727)
 
 ## Every pair
 
@@ -2159,9 +2160,12 @@
 | 20261212T041731 | NEUTRAL | STRN | 66462.54 | unreliable | None | PENGUIN | 125583.92 | labelled | 6.22 |  |
 | 20261212T041731 | NEUTRAL | HORSE | 37753.80 | labelled | -28.31 | VLT | 26127.88 | labelled | -3.11 |  |
 | 20261212T041731 | NEUTRAL | TRUMPMAS | 18980.34 | labelled | -30.04 | VLT | 26127.88 | labelled | -3.11 |  |
-| 20261212T051729 | NEUTRAL | Bstrategy | 27636.43 | pending | None |  |  |  | None | no eligible comparator |
-| 20261212T051729 | NEUTRAL | AC | 23068.55 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T051729 | NEUTRAL | Bstrategy | 27636.43 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261212T051729 | NEUTRAL | AC | 23068.55 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261212T054728 | NEUTRAL | BEAT | 37907.27 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T054728 | NEUTRAL | HEART | 18264.08 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T061728 | NEUTRAL | NOAF | 581494.67 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T061728 | NEUTRAL | Seedkeep | 73869.64 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T064727 | NEUTRAL | BEAT | 24548.32 | pending | None | BRUCE | 21626.72 | pending | None |  |
+| 20261212T064727 | NEUTRAL | DUBS | 18583.06 | pending | None | BRUCE | 21626.72 | pending | None |  |
+| 20261212T064727 | NEUTRAL | CLAVICULAR | 17912.70 | pending | None |  |  |  | None | comparators used twice |
