@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 713 |
-| sightings | 56212 |
-| liquid sightings | 29736 |
-| first liquid sightings = unique tokens with an outcome row | 3124 |
-|   young | 2037 |
-|   mature | 989 |
+| eval-2 scans | 714 |
+| sightings | 56336 |
+| liquid sightings | 29825 |
+| first liquid sightings = unique tokens with an outcome row | 3130 |
+|   young | 2041 |
+|   mature | 991 |
 |   other | 98 |
 | young with a comparator (cap 2) | 308 |
-| young without a comparator | 1729 |
+| young without a comparator | 1733 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 188 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1571/2037, no_valid_entry 67/2037, pending 3/2037, unknown 284/2037, unreliable 112/2037
-- mature: labelled 915/989, pending 6/989, unknown 67/989, unreliable 1/989
-- no valid entry: young 67/2037, mature 0/989
+- young: labelled 1571/2041, no_valid_entry 67/2041, pending 7/2041, unknown 284/2041, unreliable 112/2041
+- mature: labelled 917/991, pending 6/991, unknown 67/991, unreliable 1/991
+- no valid entry: young 67/2041, mature 0/991
 
 ## Effect (after costs; unit = scan)
 
@@ -2189,3 +2189,7 @@
 | 20261212T164714 | GREEN | CHARLOT | 34142.14 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T181712 | NEUTRAL | FAUCAT | 30133.76 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T181712 | NEUTRAL | 401k | 21771.68 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T184711 | NEUTRAL | RAGEPROMPT | 26166.92 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T184711 | NEUTRAL | RAGEPROMPT | 25521.66 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T184711 | NEUTRAL | GULP | 17096.21 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T184711 | NEUTRAL | RAGEPROMPT | 16719.73 | pending | None |  |  |  | None | no eligible comparator |

@@ -983,3 +983,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261212T181712-F5tfztTn,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
 20261212T181712-J8PSdNP3,WATCH,0,0,,
 20261212T181712-NV2RYH95,REJECT,1,0,already 70% below its 48h peak (spike-then-bleed pattern),
+20261212T184711-2j5SaS7x,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261212T184711-5yC9BM8K,WATCH,0,0,,
+20261212T184711-5z3EqYQo,REJECT,2,1,mint authority NOT revoked (dev can print more supply); one wallet drives 40% of recent volume,holder concentration unreadable
+20261212T184711-8Jx8AAHj,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261212T184711-DvjbEsdc,REJECT,1,1,one wallet drives 54% of recent volume,holder concentration unreadable
+20261212T184711-F5tfztTn,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261212T184711-J8PSdNP3,WATCH,0,0,,
+20261212T184711-NV2RYH95,REJECT,1,0,already 72% below its 48h peak (spike-then-bleed pattern),
