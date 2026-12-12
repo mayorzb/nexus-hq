@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 690 |
-| sightings | 53140 |
-| liquid sightings | 27556 |
-| first liquid sightings = unique tokens with an outcome row | 3057 |
+| eval-2 scans | 691 |
+| sightings | 53270 |
+| liquid sightings | 27651 |
+| first liquid sightings = unique tokens with an outcome row | 3059 |
 |   young | 2017 |
-|   mature | 943 |
+|   mature | 945 |
 |   other | 97 |
 | young with a comparator (cap 2) | 306 |
 | young without a comparator | 1711 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1552/2017, no_valid_entry 67/2017, pending 8/2017, unknown 281/2017, unreliable 109/2017
-- mature: labelled 870/943, pending 7/943, unknown 65/943, unreliable 1/943
-- no valid entry: young 67/2017, mature 0/943
+- young: labelled 1554/2017, no_valid_entry 67/2017, pending 6/2017, unknown 281/2017, unreliable 109/2017
+- mature: labelled 872/945, pending 7/945, unknown 65/945, unreliable 1/945
+- no valid entry: young 67/2017, mature 0/945
 
 ## Effect (after costs; unit = scan)
 
@@ -2162,8 +2162,8 @@
 | 20261212T041731 | NEUTRAL | TRUMPMAS | 18980.34 | labelled | -30.04 | VLT | 26127.88 | labelled | -3.11 |  |
 | 20261212T051729 | NEUTRAL | Bstrategy | 27636.43 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261212T051729 | NEUTRAL | AC | 23068.55 | no_valid_entry | None |  |  |  | None | no eligible comparator |
-| 20261212T054728 | NEUTRAL | BEAT | 37907.27 | pending | None |  |  |  | None | no eligible comparator |
-| 20261212T054728 | NEUTRAL | HEART | 18264.08 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T054728 | NEUTRAL | BEAT | 37907.27 | labelled | -37.05 |  |  |  | None | no eligible comparator |
+| 20261212T054728 | NEUTRAL | HEART | 18264.08 | labelled | 36.71 |  |  |  | None | no eligible comparator |
 | 20261212T061728 | NEUTRAL | NOAF | 581494.67 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T061728 | NEUTRAL | Seedkeep | 73869.64 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T064727 | NEUTRAL | BEAT | 24548.32 | pending | None | BRUCE | 21626.72 | pending | None |  |
