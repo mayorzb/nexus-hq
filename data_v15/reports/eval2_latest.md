@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 730 |
-| sightings | 58479 |
-| liquid sightings | 31309 |
-| first liquid sightings = unique tokens with an outcome row | 3188 |
-|   young | 2067 |
-|   mature | 1022 |
+| eval-2 scans | 731 |
+| sightings | 58613 |
+| liquid sightings | 31403 |
+| first liquid sightings = unique tokens with an outcome row | 3193 |
+|   young | 2070 |
+|   mature | 1024 |
 |   other | 99 |
 | young with a comparator (cap 2) | 309 |
-| young without a comparator | 1758 |
+| young without a comparator | 1761 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 112 |
 | complete pairs (both 60m outcomes labelled) | 188 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1592/2067, no_valid_entry 68/2067, pending 6/2067, unknown 287/2067, unreliable 114/2067
-- mature: labelled 944/1022, pending 5/1022, unknown 72/1022, unreliable 1/1022
-- no valid entry: young 68/2067, mature 0/1022
+- young: labelled 1595/2070, no_valid_entry 68/2070, pending 6/2070, unknown 287/2070, unreliable 114/2070
+- mature: labelled 945/1024, pending 6/1024, unknown 72/1024, unreliable 1/1024
+- no valid entry: young 68/2070, mature 0/1024
 
 ## Effect (after costs; unit = scan)
 
@@ -2213,9 +2213,12 @@
 | 20261213T004703 | NEUTRAL | TAIL | 27305.42 | labelled | -41.6 |  |  |  | None | no eligible comparator |
 | 20261213T004703 | NEUTRAL | RETURN | 21527.46 | labelled | -28.16 |  |  |  | None | no eligible comparator |
 | 20261213T011702 | NEUTRAL | BTC | 27132.70 | labelled | -29.45 |  |  |  | None | no eligible comparator |
-| 20261213T014701 | NEUTRAL | TRUMPMAS | 36640.58 | pending | None |  |  |  | None | no eligible comparator |
-| 20261213T014701 | NEUTRAL | xQc | 34444.05 | pending | None |  |  |  | None | no eligible comparator |
-| 20261213T014701 | NEUTRAL | Anticipate | 18411.73 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T014701 | NEUTRAL | TRUMPMAS | 36640.58 | labelled | -28.24 |  |  |  | None | no eligible comparator |
+| 20261213T014701 | NEUTRAL | xQc | 34444.05 | labelled | -30.67 |  |  |  | None | no eligible comparator |
+| 20261213T014701 | NEUTRAL | Anticipate | 18411.73 | labelled | 36.72 |  |  |  | None | no eligible comparator |
 | 20261213T021700 | NEUTRAL | RAGEPROMPT | 16432.21 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T024659 | NEUTRAL | Optimus | 87172.52 | pending | None | AgenC | 143502.88 | pending | None |  |
 | 20261213T024659 | NEUTRAL | Floor | 17623.57 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T031659 | NEUTRAL | BITPENGU | 37708.74 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T031659 | NEUTRAL | CHEWNALD | 24422.65 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T031659 | NEUTRAL | CTO | 18735.46 | pending | None |  |  |  | None | no eligible comparator |
