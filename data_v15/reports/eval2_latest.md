@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 728 |
-| sightings | 58203 |
-| liquid sightings | 31121 |
-| first liquid sightings = unique tokens with an outcome row | 3181 |
-|   young | 2064 |
-|   mature | 1018 |
+| eval-2 scans | 729 |
+| sightings | 58340 |
+| liquid sightings | 31215 |
+| first liquid sightings = unique tokens with an outcome row | 3184 |
+|   young | 2065 |
+|   mature | 1020 |
 |   other | 99 |
 | young with a comparator (cap 2) | 308 |
-| young without a comparator | 1756 |
+| young without a comparator | 1757 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 188 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1588/2064, no_valid_entry 68/2064, pending 7/2064, unknown 287/2064, unreliable 114/2064
-- mature: labelled 940/1018, pending 6/1018, unknown 71/1018, unreliable 1/1018
-- no valid entry: young 68/2064, mature 0/1018
+- young: labelled 1591/2065, no_valid_entry 68/2065, pending 5/2065, unknown 287/2065, unreliable 114/2065
+- mature: labelled 942/1020, pending 5/1020, unknown 72/1020, unreliable 1/1020
+- no valid entry: young 68/2065, mature 0/1020
 
 ## Effect (after costs; unit = scan)
 
@@ -2209,10 +2209,11 @@
 | 20261212T234703 | NEUTRAL | BOOM | 28872.36 | labelled | 37.11 |  |  |  | None | no eligible comparator |
 | 20261212T234703 | NEUTRAL | DECINTERN | 19792.93 | labelled | -33.01 |  |  |  | None | no eligible comparator |
 | 20261213T001703 | NEUTRAL | BEATMAS | 21885.20 | labelled | -35.0 |  |  |  | None | no eligible comparator |
-| 20261213T004703 | NEUTRAL | BEPE | 58546.04 | pending | None |  |  |  | None | no eligible comparator |
-| 20261213T004703 | NEUTRAL | TAIL | 27305.42 | pending | None |  |  |  | None | no eligible comparator |
-| 20261213T004703 | NEUTRAL | RETURN | 21527.46 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T004703 | NEUTRAL | BEPE | 58546.04 | labelled | -30.1 |  |  |  | None | no eligible comparator |
+| 20261213T004703 | NEUTRAL | TAIL | 27305.42 | labelled | -41.6 |  |  |  | None | no eligible comparator |
+| 20261213T004703 | NEUTRAL | RETURN | 21527.46 | labelled | -28.16 |  |  |  | None | no eligible comparator |
 | 20261213T011702 | NEUTRAL | BTC | 27132.70 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T014701 | NEUTRAL | TRUMPMAS | 36640.58 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T014701 | NEUTRAL | xQc | 34444.05 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T014701 | NEUTRAL | Anticipate | 18411.73 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T021700 | NEUTRAL | RAGEPROMPT | 16432.21 | pending | None |  |  |  | None | no eligible comparator |
