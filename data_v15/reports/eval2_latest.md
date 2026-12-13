@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 744 |
-| sightings | 60312 |
-| liquid sightings | 32627 |
-| first liquid sightings = unique tokens with an outcome row | 3253 |
+| eval-2 scans | 745 |
+| sightings | 60450 |
+| liquid sightings | 32719 |
+| first liquid sightings = unique tokens with an outcome row | 3259 |
 |   young | 2090 |
-|   mature | 1064 |
-|   other | 99 |
+|   mature | 1069 |
+|   other | 100 |
 | young with a comparator (cap 2) | 311 |
 | young without a comparator | 1779 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 113 |
-| complete pairs (both 60m outcomes labelled) | 189 |
-| scans contributing a complete pair | 123 |
+|   pairs: young or mature outcome not yet usable | 111 |
+| complete pairs (both 60m outcomes labelled) | 191 |
+| scans contributing a complete pair | 124 |
 
 ## 60m outcome status by group
 
-- young: labelled 1609/2090, no_valid_entry 68/2090, pending 9/2090, unknown 287/2090, unreliable 117/2090
-- mature: labelled 980/1064, pending 11/1064, unknown 72/1064, unreliable 1/1064
-- no valid entry: young 68/2090, mature 0/1064
+- young: labelled 1612/2090, no_valid_entry 68/2090, pending 6/2090, unknown 287/2090, unreliable 117/2090
+- mature: labelled 985/1069, pending 11/1069, unknown 72/1069, unreliable 1/1069
+- no valid entry: young 68/2090, mature 0/1069
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.6 points, 95% interval (-37.78, -19.67); scans with young worse 86/123
-- Pairs with young worse: 136/189 (72.0%); pair mean -26.26, median -26.93
-- Big loss (<= -20%): young 134/189, mature 45/189
+- Scan-level mean difference (young - mature): -28.74 points, 95% interval (-38.03, -19.38); scans with young worse 87/124
+- Pairs with young worse: 138/191 (72.3%); pair mean -26.46, median -26.93
+- Big loss (<= -20%): young 136/191, mature 45/191
 
 ## Comparator reuse (cap 2)
 
@@ -2235,9 +2235,9 @@
 | 20261213T071653 | NEUTRAL | zk256 | 20427.88 | labelled | 36.83 |  |  |  | None | no eligible comparator |
 | 20261213T074653 | NEUTRAL | CALYPSO | 29690.81 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261213T074653 | NEUTRAL | xQc | 24490.36 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261213T084652 | NEUTRAL | PULSE | 27311.83 | pending | None | Krillion | 15207.25 | pending | None |  |
-| 20261213T084652 | NEUTRAL | CALYPSO | 23541.28 | pending | None | Krillion | 15207.25 | pending | None |  |
-| 20261213T084652 | NEUTRAL | zk256 | 21327.90 | pending | None |  |  |  | None | comparators used twice |
+| 20261213T084652 | NEUTRAL | PULSE | 27311.83 | labelled | -28.19 | Krillion | 15207.25 | labelled | -18.64 |  |
+| 20261213T084652 | NEUTRAL | CALYPSO | 23541.28 | labelled | -100.0 | Krillion | 15207.25 | labelled | -18.64 |  |
+| 20261213T084652 | NEUTRAL | zk256 | 21327.90 | labelled | -31.61 |  |  |  | None | comparators used twice |
 | 20261213T091652 | NEUTRAL | CONCENTRIC | 25424.77 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T091652 | NEUTRAL | NEX Ai | 24398.61 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T094738 | NEUTRAL | Uni | 19026.96 | pending | None |  |  |  | None | no eligible comparator |

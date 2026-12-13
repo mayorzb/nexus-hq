@@ -1231,3 +1231,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261213T094738-9Pq7aLAb,WATCH,0,0,,
 20261213T094738-J8PSdNP3,WATCH,0,0,,
 20261213T094738-NV2RYH95,REJECT,1,1,already 71% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable
+20261213T101738-4CxjZyMN,WATCH,0,0,,
+20261213T101738-5yC9BM8K,WATCH,0,0,,
+20261213T101738-8Jx8AAHj,WATCH,0,0,,
+20261213T101738-9Pq7aLAb,WATCH,0,0,,
+20261213T101738-DEW9dSN6,REJECT,2,1,one wallet drives 35% of recent volume; bot-like round-tripping wallets drive 35% of volume,holder concentration unreadable
+20261213T101738-FK7bc3fR,REJECT,1,1,already 66% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable
+20261213T101738-J8PSdNP3,WATCH,0,0,,
+20261213T101738-NV2RYH95,REJECT,1,1,already 70% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable
