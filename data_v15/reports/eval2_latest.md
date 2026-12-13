@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 742 |
-| sightings | 60054 |
-| liquid sightings | 32450 |
-| first liquid sightings = unique tokens with an outcome row | 3242 |
-|   young | 2085 |
-|   mature | 1058 |
+| eval-2 scans | 743 |
+| sightings | 60182 |
+| liquid sightings | 32537 |
+| first liquid sightings = unique tokens with an outcome row | 3245 |
+|   young | 2087 |
+|   mature | 1059 |
 |   other | 99 |
 | young with a comparator (cap 2) | 311 |
-| young without a comparator | 1774 |
+| young without a comparator | 1776 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 113 |
 | complete pairs (both 60m outcomes labelled) | 189 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1608/2085, no_valid_entry 68/2085, pending 6/2085, unknown 287/2085, unreliable 116/2085
-- mature: labelled 973/1058, pending 12/1058, unknown 72/1058, unreliable 1/1058
-- no valid entry: young 68/2085, mature 0/1058
+- young: labelled 1609/2087, no_valid_entry 68/2087, pending 6/2087, unknown 287/2087, unreliable 117/2087
+- mature: labelled 976/1059, pending 10/1059, unknown 72/1059, unreliable 1/1059
+- no valid entry: young 68/2087, mature 0/1059
 
 ## Effect (after costs; unit = scan)
 
@@ -2233,8 +2233,10 @@
 | 20261213T051657 | NEUTRAL | 1B | 16081.65 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T061655 | NEUTRAL | GAIA | 25513.66 | labelled | 37.02 |  |  |  | None | no eligible comparator |
 | 20261213T071653 | NEUTRAL | zk256 | 20427.88 | labelled | 36.83 |  |  |  | None | no eligible comparator |
-| 20261213T074653 | NEUTRAL | CALYPSO | 29690.81 | pending | None |  |  |  | None | no eligible comparator |
-| 20261213T074653 | NEUTRAL | xQc | 24490.36 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T074653 | NEUTRAL | CALYPSO | 29690.81 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261213T074653 | NEUTRAL | xQc | 24490.36 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261213T084652 | NEUTRAL | PULSE | 27311.83 | pending | None | Krillion | 15207.25 | pending | None |  |
 | 20261213T084652 | NEUTRAL | CALYPSO | 23541.28 | pending | None | Krillion | 15207.25 | pending | None |  |
 | 20261213T084652 | NEUTRAL | zk256 | 21327.90 | pending | None |  |  |  | None | comparators used twice |
+| 20261213T091652 | NEUTRAL | CONCENTRIC | 25424.77 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T091652 | NEUTRAL | NEX Ai | 24398.61 | pending | None |  |  |  | None | no eligible comparator |
