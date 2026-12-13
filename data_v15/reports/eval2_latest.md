@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 734 |
-| sightings | 59028 |
-| liquid sightings | 31707 |
-| first liquid sightings = unique tokens with an outcome row | 3203 |
-|   young | 2074 |
-|   mature | 1030 |
+| eval-2 scans | 735 |
+| sightings | 59158 |
+| liquid sightings | 31806 |
+| first liquid sightings = unique tokens with an outcome row | 3210 |
+|   young | 2078 |
+|   mature | 1033 |
 |   other | 99 |
 | young with a comparator (cap 2) | 309 |
-| young without a comparator | 1765 |
+| young without a comparator | 1769 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 189 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1601/2074, no_valid_entry 68/2074, pending 4/2074, unknown 287/2074, unreliable 114/2074
-- mature: labelled 951/1030, pending 6/1030, unknown 72/1030, unreliable 1/1030
-- no valid entry: young 68/2074, mature 0/1030
+- young: labelled 1604/2078, no_valid_entry 68/2078, pending 5/2078, unknown 287/2078, unreliable 114/2078
+- mature: labelled 953/1033, pending 7/1033, unknown 72/1033, unreliable 1/1033
+- no valid entry: young 68/2078, mature 0/1033
 
 ## Effect (after costs; unit = scan)
 
@@ -2222,7 +2222,11 @@
 | 20261213T031659 | NEUTRAL | BITPENGU | 37708.74 | labelled | 37.27 |  |  |  | None | no eligible comparator |
 | 20261213T031659 | NEUTRAL | CHEWNALD | 24422.65 | labelled | 36.98 |  |  |  | None | no eligible comparator |
 | 20261213T031659 | NEUTRAL | CTO | 18735.46 | labelled | -29.94 |  |  |  | None | no eligible comparator |
-| 20261213T034658 | NEUTRAL | Fatcoin | 25397.29 | pending | None |  |  |  | None | no eligible comparator |
-| 20261213T034658 | NEUTRAL | JEWDOLPH | 16814.90 | pending | None |  |  |  | None | no eligible comparator |
-| 20261213T034658 | NEUTRAL | João | 16565.80 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T034658 | NEUTRAL | Fatcoin | 25397.29 | labelled | -3.8 |  |  |  | None | no eligible comparator |
+| 20261213T034658 | NEUTRAL | JEWDOLPH | 16814.90 | labelled | -31.93 |  |  |  | None | no eligible comparator |
+| 20261213T034658 | NEUTRAL | João | 16565.80 | labelled | -37.0 |  |  |  | None | no eligible comparator |
 | 20261213T041658 | NEUTRAL | GAIA | 24850.82 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T051657 | NEUTRAL | Miami G20 | 25160.76 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T051657 | NEUTRAL | NEX Ai | 23752.49 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T051657 | NEUTRAL | PQBNB | 18681.24 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T051657 | NEUTRAL | 1B | 16081.65 | pending | None |  |  |  | None | no eligible comparator |
