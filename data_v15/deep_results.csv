@@ -1199,3 +1199,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261213T074653-DEW9dSN6,REJECT,1,1,bot-like round-tripping wallets drive 34% of volume,holder concentration unreadable
 20261213T074653-J8PSdNP3,WATCH,0,0,,
 20261213T074653-NV2RYH95,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261213T081652-2j5SaS7x,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261213T081652-5yC9BM8K,WATCH,0,0,,
+20261213T081652-5z3EqYQo,REJECT,1,1,mint authority NOT revoked (dev can print more supply),holder concentration unreadable
+20261213T081652-8Jx8AAHj,WATCH,0,0,,
+20261213T081652-CZ6ak9E8,REJECT,1,0,sell test failed: no sell route (TOKEN_NOT_TRADABLE) (possible honeypot),
+20261213T081652-DEW9dSN6,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261213T081652-J8PSdNP3,WATCH,0,0,,
+20261213T081652-NV2RYH95,REJECT,1,1,already 70% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable
