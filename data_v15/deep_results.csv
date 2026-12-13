@@ -1223,3 +1223,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261213T091652-EKpQGSJt,REJECT,3,1,only 26 wallets made the last 300 trades (a few wallets dominate); one wallet drives 52% of recent volume; bot-like round-tripping wallets drive 52% of volume,holder concentration unreadable
 20261213T091652-JUPyiwrY,REJECT,1,1,bot-like round-tripping wallets drive 30% of volume,holder concentration unreadable
 20261213T091652-orcaEKTd,REJECT,4,1,mint authority NOT revoked (dev can print more supply); RugCheck danger flags: Mint Authority still enabled; only 43 wallets made the last 300 trades (a few wallets dominate); one wallet drives 51% of recent volume,holder concentration unreadable
+20261213T094738-2j5SaS7x,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261213T094738-4CxjZyMN,WATCH,0,0,,
+20261213T094738-5yC9BM8K,WATCH,0,0,,
+20261213T094738-5z3EqYQo,REJECT,1,1,mint authority NOT revoked (dev can print more supply),holder concentration unreadable
+20261213T094738-8Jx8AAHj,WATCH,0,0,,
+20261213T094738-9Pq7aLAb,WATCH,0,0,,
+20261213T094738-J8PSdNP3,WATCH,0,0,,
+20261213T094738-NV2RYH95,REJECT,1,1,already 71% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable

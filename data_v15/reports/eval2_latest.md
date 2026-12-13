@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 743 |
-| sightings | 60182 |
-| liquid sightings | 32537 |
-| first liquid sightings = unique tokens with an outcome row | 3245 |
-|   young | 2087 |
-|   mature | 1059 |
+| eval-2 scans | 744 |
+| sightings | 60312 |
+| liquid sightings | 32627 |
+| first liquid sightings = unique tokens with an outcome row | 3253 |
+|   young | 2090 |
+|   mature | 1064 |
 |   other | 99 |
 | young with a comparator (cap 2) | 311 |
-| young without a comparator | 1776 |
+| young without a comparator | 1779 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 113 |
 | complete pairs (both 60m outcomes labelled) | 189 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1609/2087, no_valid_entry 68/2087, pending 6/2087, unknown 287/2087, unreliable 117/2087
-- mature: labelled 976/1059, pending 10/1059, unknown 72/1059, unreliable 1/1059
-- no valid entry: young 68/2087, mature 0/1059
+- young: labelled 1609/2090, no_valid_entry 68/2090, pending 9/2090, unknown 287/2090, unreliable 117/2090
+- mature: labelled 980/1064, pending 11/1064, unknown 72/1064, unreliable 1/1064
+- no valid entry: young 68/2090, mature 0/1064
 
 ## Effect (after costs; unit = scan)
 
@@ -2240,3 +2240,6 @@
 | 20261213T084652 | NEUTRAL | zk256 | 21327.90 | pending | None |  |  |  | None | comparators used twice |
 | 20261213T091652 | NEUTRAL | CONCENTRIC | 25424.77 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T091652 | NEUTRAL | NEX Ai | 24398.61 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T094738 | NEUTRAL | Uni | 19026.96 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T094738 | NEUTRAL | QCAT | 17958.35 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T094738 | NEUTRAL | ZK256 | 15433.94 | pending | None |  |  |  | None | no eligible comparator |
