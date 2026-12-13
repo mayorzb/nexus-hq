@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 754 |
-| sightings | 61662 |
-| liquid sightings | 33530 |
-| first liquid sightings = unique tokens with an outcome row | 3282 |
-|   young | 2095 |
-|   mature | 1087 |
+| eval-2 scans | 755 |
+| sightings | 61794 |
+| liquid sightings | 33621 |
+| first liquid sightings = unique tokens with an outcome row | 3284 |
+|   young | 2096 |
+|   mature | 1088 |
 |   other | 100 |
 | young with a comparator (cap 2) | 311 |
-| young without a comparator | 1784 |
+| young without a comparator | 1785 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 191 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1619/2095, no_valid_entry 68/2095, unknown 289/2095, unreliable 119/2095
-- mature: labelled 1011/1087, pending 3/1087, unknown 72/1087, unreliable 1/1087
-- no valid entry: young 68/2095, mature 0/1087
+- young: labelled 1619/2096, no_valid_entry 68/2096, pending 1/2096, unknown 289/2096, unreliable 119/2096
+- mature: labelled 1012/1088, pending 3/1088, unknown 72/1088, unreliable 1/1088
+- no valid entry: young 68/2096, mature 0/1088
 
 ## Effect (after costs; unit = scan)
 
@@ -2248,3 +2248,4 @@
 | 20261213T111737 | NEUTRAL | PRINTER | 23993.97 | labelled | -28.37 |  |  |  | None | no eligible comparator |
 | 20261213T131734 | NEUTRAL | 羊贵妃 | 25494.04 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261213T131734 | NEUTRAL | FUCKOFF | 15531.85 | labelled | -40.09 |  |  |  | None | no eligible comparator |
+| 20261213T151731 | NEUTRAL | Vibed | 17901.68 | pending | None |  |  |  | None | no eligible comparator |
