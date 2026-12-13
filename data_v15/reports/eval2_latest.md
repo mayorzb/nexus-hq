@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 725 |
-| sightings | 57783 |
-| liquid sightings | 30823 |
-| first liquid sightings = unique tokens with an outcome row | 3169 |
-|   young | 2057 |
-|   mature | 1013 |
+| eval-2 scans | 726 |
+| sightings | 57917 |
+| liquid sightings | 30919 |
+| first liquid sightings = unique tokens with an outcome row | 3174 |
+|   young | 2060 |
+|   mature | 1015 |
 |   other | 99 |
 | young with a comparator (cap 2) | 308 |
-| young without a comparator | 1749 |
+| young without a comparator | 1752 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 188 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1582/2057, no_valid_entry 68/2057, pending 8/2057, unknown 285/2057, unreliable 114/2057
-- mature: labelled 935/1013, pending 6/1013, unknown 71/1013, unreliable 1/1013
-- no valid entry: young 68/2057, mature 0/1013
+- young: labelled 1584/2060, no_valid_entry 68/2060, pending 8/2060, unknown 286/2060, unreliable 114/2060
+- mature: labelled 937/1015, pending 6/1015, unknown 71/1015, unreliable 1/1015
+- no valid entry: young 68/2060, mature 0/1015
 
 ## Effect (after costs; unit = scan)
 
@@ -2193,7 +2193,7 @@
 | 20261212T184711 | NEUTRAL | RAGEPROMPT | 25521.66 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261212T184711 | NEUTRAL | GULP | 17096.21 | labelled | -57.84 |  |  |  | None | no eligible comparator |
 | 20261212T184711 | NEUTRAL | RAGEPROMPT | 16719.73 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261212T191710 | NEUTRAL | CRAP | 15810.31 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T191710 | NEUTRAL | CRAP | 15810.31 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261212T194709 | GREEN | BINARY | 16901.04 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T201708 | GREEN | NEX Ai | 25065.30 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261212T201708 | GREEN | 梁杰财 | 17326.97 | unreliable | None |  |  |  | None | no eligible comparator |
@@ -2203,9 +2203,12 @@
 | 20261212T221705 | GREEN | SMH | 19210.78 | labelled | -33.17 |  |  |  | None | no eligible comparator |
 | 20261212T224704 | NEUTRAL | PUMPBEAT | 31752.13 | labelled | -31.54 |  |  |  | None | no eligible comparator |
 | 20261212T224704 | NEUTRAL | BOOM | 23774.96 | labelled | -29.93 |  |  |  | None | no eligible comparator |
-| 20261212T231703 | NEUTRAL | CONCENTRIC | 44472.97 | pending | None |  |  |  | None | no eligible comparator |
-| 20261212T231703 | NEUTRAL | PUMPMAS | 18153.18 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T231703 | NEUTRAL | CONCENTRIC | 44472.97 | labelled | -30.0 |  |  |  | None | no eligible comparator |
+| 20261212T231703 | NEUTRAL | PUMPMAS | 18153.18 | labelled | -35.87 |  |  |  | None | no eligible comparator |
 | 20261212T234703 | NEUTRAL | BEATCAT | 64743.47 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T234703 | NEUTRAL | BOOM | 28872.36 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T234703 | NEUTRAL | DECINTERN | 19792.93 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T001703 | NEUTRAL | BEATMAS | 21885.20 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T004703 | NEUTRAL | BEPE | 58546.04 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T004703 | NEUTRAL | TAIL | 27305.42 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T004703 | NEUTRAL | RETURN | 21527.46 | pending | None |  |  |  | None | no eligible comparator |
