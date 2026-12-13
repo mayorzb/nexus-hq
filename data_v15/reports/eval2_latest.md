@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 732 |
-| sightings | 58751 |
-| liquid sightings | 31503 |
-| first liquid sightings = unique tokens with an outcome row | 3198 |
-|   young | 2073 |
-|   mature | 1026 |
+| eval-2 scans | 733 |
+| sightings | 58885 |
+| liquid sightings | 31602 |
+| first liquid sightings = unique tokens with an outcome row | 3201 |
+|   young | 2074 |
+|   mature | 1028 |
 |   other | 99 |
 | young with a comparator (cap 2) | 309 |
-| young without a comparator | 1764 |
+| young without a comparator | 1765 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 112 |
-| complete pairs (both 60m outcomes labelled) | 188 |
-| scans contributing a complete pair | 122 |
+|   pairs: young or mature outcome not yet usable | 111 |
+| complete pairs (both 60m outcomes labelled) | 189 |
+| scans contributing a complete pair | 123 |
 
 ## 60m outcome status by group
 
-- young: labelled 1596/2073, no_valid_entry 68/2073, pending 8/2073, unknown 287/2073, unreliable 114/2073
-- mature: labelled 947/1026, pending 6/1026, unknown 72/1026, unreliable 1/1026
-- no valid entry: young 68/2073, mature 0/1026
+- young: labelled 1598/2074, no_valid_entry 68/2074, pending 7/2074, unknown 287/2074, unreliable 114/2074
+- mature: labelled 949/1028, pending 6/1028, unknown 72/1028, unreliable 1/1028
+- no valid entry: young 68/2074, mature 0/1028
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -29.16 points, 95% interval (-38.71, -20.01); scans with young worse 86/122
-- Pairs with young worse: 136/188 (72.3%); pair mean -26.62, median -27.11
-- Big loss (<= -20%): young 134/188, mature 45/188
+- Scan-level mean difference (young - mature): -28.6 points, 95% interval (-37.78, -19.67); scans with young worse 86/123
+- Pairs with young worse: 136/189 (72.0%); pair mean -26.26, median -26.93
+- Big loss (<= -20%): young 134/189, mature 45/189
 
 ## Comparator reuse (cap 2)
 
@@ -2217,11 +2217,12 @@
 | 20261213T014701 | NEUTRAL | xQc | 34444.05 | labelled | -30.67 |  |  |  | None | no eligible comparator |
 | 20261213T014701 | NEUTRAL | Anticipate | 18411.73 | labelled | 36.72 |  |  |  | None | no eligible comparator |
 | 20261213T021700 | NEUTRAL | RAGEPROMPT | 16432.21 | labelled | -31.46 |  |  |  | None | no eligible comparator |
-| 20261213T024659 | NEUTRAL | Optimus | 87172.52 | pending | None | AgenC | 143502.88 | pending | None |  |
-| 20261213T024659 | NEUTRAL | Floor | 17623.57 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T024659 | NEUTRAL | Optimus | 87172.52 | labelled | 37.57 | AgenC | 143502.88 | labelled | -2.48 |  |
+| 20261213T024659 | NEUTRAL | Floor | 17623.57 | labelled | -30.97 |  |  |  | None | no eligible comparator |
 | 20261213T031659 | NEUTRAL | BITPENGU | 37708.74 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T031659 | NEUTRAL | CHEWNALD | 24422.65 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T031659 | NEUTRAL | CTO | 18735.46 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T034658 | NEUTRAL | Fatcoin | 25397.29 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T034658 | NEUTRAL | JEWDOLPH | 16814.90 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T034658 | NEUTRAL | João | 16565.80 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T041658 | NEUTRAL | GAIA | 24850.82 | pending | None |  |  |  | None | no eligible comparator |
