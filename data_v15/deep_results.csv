@@ -1303,3 +1303,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261213T141733-GJAFwWjJ,REJECT,3,1,"top-10 wallets own 75% of supply (pools, curves and burns excluded); only 32 wallets made the last 300 trades (a few wallets dominate); bot-like round-tripping wallets drive 34% of volume",RugCheck failed (The read operation timed out)
 20261213T141733-J8PSdNP3,WATCH,0,1,,RugCheck failed (HTTP Error 400: Bad Request)
 20261213T141733-NV2RYH95,REJECT,2,2,already 63% below its 48h peak (spike-then-bleed pattern); bot-like round-tripping wallets drive 33% of volume,RugCheck failed (The read operation timed out); holder concentration unreadable
+20261213T144732-2j5SaS7x,UNVERIFIED,0,3,,RugCheck failed (The read operation timed out); holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261213T144732-4CxjZyMN,WATCH,0,1,,RugCheck failed (HTTP Error 400: Bad Request)
+20261213T144732-5yC9BM8K,WATCH,0,1,,RugCheck failed (The read operation timed out)
+20261213T144732-8Jx8AAHj,WATCH,0,1,,RugCheck failed (HTTP Error 400: Bad Request)
+20261213T144732-9Pq7aLAb,WATCH,0,1,,RugCheck failed (HTTP Error 400: Bad Request)
+20261213T144732-GJAFwWjJ,REJECT,2,1,"top-10 wallets own 75% of supply (pools, curves and burns excluded); only 36 wallets made the last 300 trades (a few wallets dominate)",RugCheck failed (HTTP Error 400: Bad Request)
+20261213T144732-J8PSdNP3,WATCH,0,1,,RugCheck failed (The read operation timed out)
+20261213T144732-NV2RYH95,REJECT,1,2,already 62% below its 48h peak (spike-then-bleed pattern),RugCheck failed (The read operation timed out); holder concentration unreadable
