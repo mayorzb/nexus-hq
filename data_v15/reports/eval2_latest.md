@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 737 |
-| sightings | 59422 |
-| liquid sightings | 31997 |
-| first liquid sightings = unique tokens with an outcome row | 3217 |
+| eval-2 scans | 738 |
+| sightings | 59549 |
+| liquid sightings | 32085 |
+| first liquid sightings = unique tokens with an outcome row | 3220 |
 |   young | 2079 |
-|   mature | 1039 |
+|   mature | 1042 |
 |   other | 99 |
 | young with a comparator (cap 2) | 309 |
 | young without a comparator | 1770 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1605/2079, no_valid_entry 68/2079, pending 5/2079, unknown 287/2079, unreliable 114/2079
-- mature: labelled 957/1039, pending 9/1039, unknown 72/1039, unreliable 1/1039
-- no valid entry: young 68/2079, mature 0/1039
+- young: labelled 1606/2079, no_valid_entry 68/2079, pending 2/2079, unknown 287/2079, unreliable 116/2079
+- mature: labelled 959/1042, pending 10/1042, unknown 72/1042, unreliable 1/1042
+- no valid entry: young 68/2079, mature 0/1042
 
 ## Effect (after costs; unit = scan)
 
@@ -2226,8 +2226,8 @@
 | 20261213T034658 | NEUTRAL | JEWDOLPH | 16814.90 | labelled | -31.93 |  |  |  | None | no eligible comparator |
 | 20261213T034658 | NEUTRAL | João | 16565.80 | labelled | -37.0 |  |  |  | None | no eligible comparator |
 | 20261213T041658 | NEUTRAL | GAIA | 24850.82 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261213T051657 | NEUTRAL | Miami G20 | 25160.76 | pending | None |  |  |  | None | no eligible comparator |
-| 20261213T051657 | NEUTRAL | NEX Ai | 23752.49 | pending | None |  |  |  | None | no eligible comparator |
-| 20261213T051657 | NEUTRAL | PQBNB | 18681.24 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T051657 | NEUTRAL | Miami G20 | 25160.76 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261213T051657 | NEUTRAL | NEX Ai | 23752.49 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261213T051657 | NEUTRAL | PQBNB | 18681.24 | labelled | 36.74 |  |  |  | None | no eligible comparator |
 | 20261213T051657 | NEUTRAL | 1B | 16081.65 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T061655 | NEUTRAL | GAIA | 25513.66 | pending | None |  |  |  | None | no eligible comparator |
