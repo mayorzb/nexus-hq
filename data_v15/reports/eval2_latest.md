@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 745 |
-| sightings | 60450 |
-| liquid sightings | 32719 |
-| first liquid sightings = unique tokens with an outcome row | 3259 |
-|   young | 2090 |
-|   mature | 1069 |
+| eval-2 scans | 746 |
+| sightings | 60587 |
+| liquid sightings | 32813 |
+| first liquid sightings = unique tokens with an outcome row | 3266 |
+|   young | 2092 |
+|   mature | 1074 |
 |   other | 100 |
 | young with a comparator (cap 2) | 311 |
-| young without a comparator | 1779 |
+| young without a comparator | 1781 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 191 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1612/2090, no_valid_entry 68/2090, pending 6/2090, unknown 287/2090, unreliable 117/2090
-- mature: labelled 985/1069, pending 11/1069, unknown 72/1069, unreliable 1/1069
-- no valid entry: young 68/2090, mature 0/1069
+- young: labelled 1612/2092, no_valid_entry 68/2092, pending 6/2092, unknown 288/2092, unreliable 118/2092
+- mature: labelled 986/1074, pending 15/1074, unknown 72/1074, unreliable 1/1074
+- no valid entry: young 68/2092, mature 0/1074
 
 ## Effect (after costs; unit = scan)
 
@@ -2230,7 +2230,7 @@
 | 20261213T051657 | NEUTRAL | Miami G20 | 25160.76 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261213T051657 | NEUTRAL | NEX Ai | 23752.49 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261213T051657 | NEUTRAL | PQBNB | 18681.24 | labelled | 36.74 |  |  |  | None | no eligible comparator |
-| 20261213T051657 | NEUTRAL | 1B | 16081.65 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T051657 | NEUTRAL | 1B | 16081.65 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261213T061655 | NEUTRAL | GAIA | 25513.66 | labelled | 37.02 |  |  |  | None | no eligible comparator |
 | 20261213T071653 | NEUTRAL | zk256 | 20427.88 | labelled | 36.83 |  |  |  | None | no eligible comparator |
 | 20261213T074653 | NEUTRAL | CALYPSO | 29690.81 | labelled | -100.0 |  |  |  | None | no eligible comparator |
@@ -2239,7 +2239,9 @@
 | 20261213T084652 | NEUTRAL | CALYPSO | 23541.28 | labelled | -100.0 | Krillion | 15207.25 | labelled | -18.64 |  |
 | 20261213T084652 | NEUTRAL | zk256 | 21327.90 | labelled | -31.61 |  |  |  | None | comparators used twice |
 | 20261213T091652 | NEUTRAL | CONCENTRIC | 25424.77 | pending | None |  |  |  | None | no eligible comparator |
-| 20261213T091652 | NEUTRAL | NEX Ai | 24398.61 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T091652 | NEUTRAL | NEX Ai | 24398.61 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261213T094738 | NEUTRAL | Uni | 19026.96 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T094738 | NEUTRAL | QCAT | 17958.35 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T094738 | NEUTRAL | ZK256 | 15433.94 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T104737 | NEUTRAL | 梁杰财 | 30809.14 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T104737 | NEUTRAL | Reindeer | 24988.01 | pending | None |  |  |  | None | no eligible comparator |
