@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 735 |
-| sightings | 59158 |
-| liquid sightings | 31806 |
-| first liquid sightings = unique tokens with an outcome row | 3210 |
+| eval-2 scans | 736 |
+| sightings | 59291 |
+| liquid sightings | 31903 |
+| first liquid sightings = unique tokens with an outcome row | 3213 |
 |   young | 2078 |
-|   mature | 1033 |
+|   mature | 1036 |
 |   other | 99 |
 | young with a comparator (cap 2) | 309 |
 | young without a comparator | 1769 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1604/2078, no_valid_entry 68/2078, pending 5/2078, unknown 287/2078, unreliable 114/2078
-- mature: labelled 953/1033, pending 7/1033, unknown 72/1033, unreliable 1/1033
-- no valid entry: young 68/2078, mature 0/1033
+- young: labelled 1605/2078, no_valid_entry 68/2078, pending 4/2078, unknown 287/2078, unreliable 114/2078
+- mature: labelled 955/1036, pending 8/1036, unknown 72/1036, unreliable 1/1036
+- no valid entry: young 68/2078, mature 0/1036
 
 ## Effect (after costs; unit = scan)
 
@@ -2225,7 +2225,7 @@
 | 20261213T034658 | NEUTRAL | Fatcoin | 25397.29 | labelled | -3.8 |  |  |  | None | no eligible comparator |
 | 20261213T034658 | NEUTRAL | JEWDOLPH | 16814.90 | labelled | -31.93 |  |  |  | None | no eligible comparator |
 | 20261213T034658 | NEUTRAL | João | 16565.80 | labelled | -37.0 |  |  |  | None | no eligible comparator |
-| 20261213T041658 | NEUTRAL | GAIA | 24850.82 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T041658 | NEUTRAL | GAIA | 24850.82 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261213T051657 | NEUTRAL | Miami G20 | 25160.76 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T051657 | NEUTRAL | NEX Ai | 23752.49 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T051657 | NEUTRAL | PQBNB | 18681.24 | pending | None |  |  |  | None | no eligible comparator |
