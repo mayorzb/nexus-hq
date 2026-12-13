@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 738 |
-| sightings | 59549 |
-| liquid sightings | 32085 |
-| first liquid sightings = unique tokens with an outcome row | 3220 |
-|   young | 2079 |
-|   mature | 1042 |
+| eval-2 scans | 739 |
+| sightings | 59662 |
+| liquid sightings | 32173 |
+| first liquid sightings = unique tokens with an outcome row | 3225 |
+|   young | 2080 |
+|   mature | 1046 |
 |   other | 99 |
 | young with a comparator (cap 2) | 309 |
-| young without a comparator | 1770 |
+| young without a comparator | 1771 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 189 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1606/2079, no_valid_entry 68/2079, pending 2/2079, unknown 287/2079, unreliable 116/2079
-- mature: labelled 959/1042, pending 10/1042, unknown 72/1042, unreliable 1/1042
-- no valid entry: young 68/2079, mature 0/1042
+- young: labelled 1606/2080, no_valid_entry 68/2080, pending 3/2080, unknown 287/2080, unreliable 116/2080
+- mature: labelled 962/1046, pending 11/1046, unknown 72/1046, unreliable 1/1046
+- no valid entry: young 68/2080, mature 0/1046
 
 ## Effect (after costs; unit = scan)
 
@@ -2231,3 +2231,4 @@
 | 20261213T051657 | NEUTRAL | PQBNB | 18681.24 | labelled | 36.74 |  |  |  | None | no eligible comparator |
 | 20261213T051657 | NEUTRAL | 1B | 16081.65 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T061655 | NEUTRAL | GAIA | 25513.66 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T071653 | NEUTRAL | zk256 | 20427.88 | pending | None |  |  |  | None | no eligible comparator |
