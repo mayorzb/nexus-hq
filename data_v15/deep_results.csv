@@ -1255,3 +1255,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261213T111737-FK7bc3fR,REJECT,1,0,already 64% below its 48h peak (spike-then-bleed pattern),
 20261213T111737-J8PSdNP3,WATCH,0,0,,
 20261213T111737-NV2RYH95,REJECT,1,1,already 71% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable
+20261213T114736-4CxjZyMN,WATCH,0,1,,RugCheck failed (HTTP Error 400: Bad Request)
+20261213T114736-5yC9BM8K,WATCH,0,1,,RugCheck failed (HTTP Error 400: Bad Request)
+20261213T114736-8Jx8AAHj,WATCH,0,0,,
+20261213T114736-9Pq7aLAb,WATCH,0,0,,
+20261213T114736-FK7bc3fR,REJECT,1,0,already 62% below its 48h peak (spike-then-bleed pattern),
+20261213T114736-GJAFwWjJ,REJECT,5,0,"top-10 wallets own 76% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 22 wallets made the last 300 trades (a few wallets dominate); one wallet drives 40% of recent volume; bot-like round-tripping wallets drive 56% of ",
+20261213T114736-J8PSdNP3,WATCH,0,1,,RugCheck failed (HTTP Error 400: Bad Request)
+20261213T114736-NV2RYH95,REJECT,1,1,already 71% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable
