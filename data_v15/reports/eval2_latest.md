@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 733 |
-| sightings | 58885 |
-| liquid sightings | 31602 |
-| first liquid sightings = unique tokens with an outcome row | 3201 |
+| eval-2 scans | 734 |
+| sightings | 59028 |
+| liquid sightings | 31707 |
+| first liquid sightings = unique tokens with an outcome row | 3203 |
 |   young | 2074 |
-|   mature | 1028 |
+|   mature | 1030 |
 |   other | 99 |
 | young with a comparator (cap 2) | 309 |
 | young without a comparator | 1765 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1598/2074, no_valid_entry 68/2074, pending 7/2074, unknown 287/2074, unreliable 114/2074
-- mature: labelled 949/1028, pending 6/1028, unknown 72/1028, unreliable 1/1028
-- no valid entry: young 68/2074, mature 0/1028
+- young: labelled 1601/2074, no_valid_entry 68/2074, pending 4/2074, unknown 287/2074, unreliable 114/2074
+- mature: labelled 951/1030, pending 6/1030, unknown 72/1030, unreliable 1/1030
+- no valid entry: young 68/2074, mature 0/1030
 
 ## Effect (after costs; unit = scan)
 
@@ -2219,9 +2219,9 @@
 | 20261213T021700 | NEUTRAL | RAGEPROMPT | 16432.21 | labelled | -31.46 |  |  |  | None | no eligible comparator |
 | 20261213T024659 | NEUTRAL | Optimus | 87172.52 | labelled | 37.57 | AgenC | 143502.88 | labelled | -2.48 |  |
 | 20261213T024659 | NEUTRAL | Floor | 17623.57 | labelled | -30.97 |  |  |  | None | no eligible comparator |
-| 20261213T031659 | NEUTRAL | BITPENGU | 37708.74 | pending | None |  |  |  | None | no eligible comparator |
-| 20261213T031659 | NEUTRAL | CHEWNALD | 24422.65 | pending | None |  |  |  | None | no eligible comparator |
-| 20261213T031659 | NEUTRAL | CTO | 18735.46 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T031659 | NEUTRAL | BITPENGU | 37708.74 | labelled | 37.27 |  |  |  | None | no eligible comparator |
+| 20261213T031659 | NEUTRAL | CHEWNALD | 24422.65 | labelled | 36.98 |  |  |  | None | no eligible comparator |
+| 20261213T031659 | NEUTRAL | CTO | 18735.46 | labelled | -29.94 |  |  |  | None | no eligible comparator |
 | 20261213T034658 | NEUTRAL | Fatcoin | 25397.29 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T034658 | NEUTRAL | JEWDOLPH | 16814.90 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T034658 | NEUTRAL | João | 16565.80 | pending | None |  |  |  | None | no eligible comparator |
