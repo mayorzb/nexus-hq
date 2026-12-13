@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 736 |
-| sightings | 59291 |
-| liquid sightings | 31903 |
-| first liquid sightings = unique tokens with an outcome row | 3213 |
-|   young | 2078 |
-|   mature | 1036 |
+| eval-2 scans | 737 |
+| sightings | 59422 |
+| liquid sightings | 31997 |
+| first liquid sightings = unique tokens with an outcome row | 3217 |
+|   young | 2079 |
+|   mature | 1039 |
 |   other | 99 |
 | young with a comparator (cap 2) | 309 |
-| young without a comparator | 1769 |
+| young without a comparator | 1770 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 189 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1605/2078, no_valid_entry 68/2078, pending 4/2078, unknown 287/2078, unreliable 114/2078
-- mature: labelled 955/1036, pending 8/1036, unknown 72/1036, unreliable 1/1036
-- no valid entry: young 68/2078, mature 0/1036
+- young: labelled 1605/2079, no_valid_entry 68/2079, pending 5/2079, unknown 287/2079, unreliable 114/2079
+- mature: labelled 957/1039, pending 9/1039, unknown 72/1039, unreliable 1/1039
+- no valid entry: young 68/2079, mature 0/1039
 
 ## Effect (after costs; unit = scan)
 
@@ -2230,3 +2230,4 @@
 | 20261213T051657 | NEUTRAL | NEX Ai | 23752.49 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T051657 | NEUTRAL | PQBNB | 18681.24 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T051657 | NEUTRAL | 1B | 16081.65 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T061655 | NEUTRAL | GAIA | 25513.66 | pending | None |  |  |  | None | no eligible comparator |
