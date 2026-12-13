@@ -1279,3 +1279,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261213T124735-GJAFwWjJ,REJECT,4,1,"top-10 wallets own 76% of supply (pools, curves and burns excluded); only 24 wallets made the last 300 trades (a few wallets dominate); one wallet drives 39% of recent volume; bot-like round-tripping wallets drive 66% of volume",RugCheck failed (HTTP Error 400: Bad Request)
 20261213T124735-J8PSdNP3,WATCH,0,1,,RugCheck failed (HTTP Error 400: Bad Request)
 20261213T124735-NV2RYH95,REJECT,1,2,already 70% below its 48h peak (spike-then-bleed pattern),RugCheck failed (HTTP Error 400: Bad Request); holder concentration unreadable
+20261213T131734-4CxjZyMN,REJECT,1,1,58% of recent trades are the same size (bot fingerprint),RugCheck failed (HTTP Error 400: Bad Request)
+20261213T131734-5yC9BM8K,WATCH,0,0,,
+20261213T131734-8Jx8AAHj,WATCH,0,1,,RugCheck failed (HTTP Error 400: Bad Request)
+20261213T131734-9Pq7aLAb,WATCH,0,0,,
+20261213T131734-FK7bc3fR,REJECT,1,1,already 71% below its 48h peak (spike-then-bleed pattern),RugCheck failed (The read operation timed out)
+20261213T131734-GJAFwWjJ,REJECT,3,1,"top-10 wallets own 76% of supply (pools, curves and burns excluded); only 35 wallets made the last 300 trades (a few wallets dominate); one wallet drives 39% of recent volume",RugCheck failed (HTTP Error 400: Bad Request)
+20261213T131734-J8PSdNP3,WATCH,0,1,,RugCheck failed (HTTP Error 400: Bad Request)
+20261213T131734-NV2RYH95,REJECT,1,1,already 71% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable

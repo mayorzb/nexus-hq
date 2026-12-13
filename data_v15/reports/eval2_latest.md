@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 750 |
-| sightings | 61135 |
-| liquid sightings | 33176 |
-| first liquid sightings = unique tokens with an outcome row | 3275 |
-|   young | 2093 |
-|   mature | 1082 |
+| eval-2 scans | 751 |
+| sightings | 61272 |
+| liquid sightings | 33267 |
+| first liquid sightings = unique tokens with an outcome row | 3279 |
+|   young | 2095 |
+|   mature | 1084 |
 |   other | 100 |
 | young with a comparator (cap 2) | 311 |
-| young without a comparator | 1782 |
+| young without a comparator | 1784 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 191 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1617/2093, no_valid_entry 68/2093, unknown 289/2093, unreliable 119/2093
-- mature: labelled 1006/1082, pending 3/1082, unknown 72/1082, unreliable 1/1082
-- no valid entry: young 68/2093, mature 0/1082
+- young: labelled 1617/2095, no_valid_entry 68/2095, pending 2/2095, unknown 289/2095, unreliable 119/2095
+- mature: labelled 1008/1084, pending 3/1084, unknown 72/1084, unreliable 1/1084
+- no valid entry: young 68/2095, mature 0/1084
 
 ## Effect (after costs; unit = scan)
 
@@ -2246,3 +2246,5 @@
 | 20261213T104737 | NEUTRAL | 梁杰财 | 30809.14 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261213T104737 | NEUTRAL | Reindeer | 24988.01 | labelled | 14.82 |  |  |  | None | no eligible comparator |
 | 20261213T111737 | NEUTRAL | PRINTER | 23993.97 | labelled | -28.37 |  |  |  | None | no eligible comparator |
+| 20261213T131734 | NEUTRAL | 羊贵妃 | 25494.04 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T131734 | NEUTRAL | FUCKOFF | 15531.85 | pending | None |  |  |  | None | no eligible comparator |
