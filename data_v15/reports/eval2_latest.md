@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 731 |
-| sightings | 58613 |
-| liquid sightings | 31403 |
-| first liquid sightings = unique tokens with an outcome row | 3193 |
-|   young | 2070 |
-|   mature | 1024 |
+| eval-2 scans | 732 |
+| sightings | 58751 |
+| liquid sightings | 31503 |
+| first liquid sightings = unique tokens with an outcome row | 3198 |
+|   young | 2073 |
+|   mature | 1026 |
 |   other | 99 |
 | young with a comparator (cap 2) | 309 |
-| young without a comparator | 1761 |
+| young without a comparator | 1764 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 112 |
 | complete pairs (both 60m outcomes labelled) | 188 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1595/2070, no_valid_entry 68/2070, pending 6/2070, unknown 287/2070, unreliable 114/2070
-- mature: labelled 945/1024, pending 6/1024, unknown 72/1024, unreliable 1/1024
-- no valid entry: young 68/2070, mature 0/1024
+- young: labelled 1596/2073, no_valid_entry 68/2073, pending 8/2073, unknown 287/2073, unreliable 114/2073
+- mature: labelled 947/1026, pending 6/1026, unknown 72/1026, unreliable 1/1026
+- no valid entry: young 68/2073, mature 0/1026
 
 ## Effect (after costs; unit = scan)
 
@@ -2216,9 +2216,12 @@
 | 20261213T014701 | NEUTRAL | TRUMPMAS | 36640.58 | labelled | -28.24 |  |  |  | None | no eligible comparator |
 | 20261213T014701 | NEUTRAL | xQc | 34444.05 | labelled | -30.67 |  |  |  | None | no eligible comparator |
 | 20261213T014701 | NEUTRAL | Anticipate | 18411.73 | labelled | 36.72 |  |  |  | None | no eligible comparator |
-| 20261213T021700 | NEUTRAL | RAGEPROMPT | 16432.21 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T021700 | NEUTRAL | RAGEPROMPT | 16432.21 | labelled | -31.46 |  |  |  | None | no eligible comparator |
 | 20261213T024659 | NEUTRAL | Optimus | 87172.52 | pending | None | AgenC | 143502.88 | pending | None |  |
 | 20261213T024659 | NEUTRAL | Floor | 17623.57 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T031659 | NEUTRAL | BITPENGU | 37708.74 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T031659 | NEUTRAL | CHEWNALD | 24422.65 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T031659 | NEUTRAL | CTO | 18735.46 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T034658 | NEUTRAL | Fatcoin | 25397.29 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T034658 | NEUTRAL | JEWDOLPH | 16814.90 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T034658 | NEUTRAL | João | 16565.80 | pending | None |  |  |  | None | no eligible comparator |
