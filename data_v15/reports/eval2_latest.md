@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 741 |
-| sightings | 59922 |
-| liquid sightings | 32359 |
-| first liquid sightings = unique tokens with an outcome row | 3234 |
-|   young | 2082 |
-|   mature | 1053 |
+| eval-2 scans | 742 |
+| sightings | 60054 |
+| liquid sightings | 32450 |
+| first liquid sightings = unique tokens with an outcome row | 3242 |
+|   young | 2085 |
+|   mature | 1058 |
 |   other | 99 |
-| young with a comparator (cap 2) | 309 |
-| young without a comparator | 1773 |
+| young with a comparator (cap 2) | 311 |
+| young without a comparator | 1774 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 111 |
+|   pairs: young or mature outcome not yet usable | 113 |
 | complete pairs (both 60m outcomes labelled) | 189 |
 | scans contributing a complete pair | 123 |
 
 ## 60m outcome status by group
 
-- young: labelled 1607/2082, no_valid_entry 68/2082, pending 4/2082, unknown 287/2082, unreliable 116/2082
-- mature: labelled 969/1053, pending 11/1053, unknown 72/1053, unreliable 1/1053
-- no valid entry: young 68/2082, mature 0/1053
+- young: labelled 1608/2085, no_valid_entry 68/2085, pending 6/2085, unknown 287/2085, unreliable 116/2085
+- mature: labelled 973/1058, pending 12/1058, unknown 72/1058, unreliable 1/1058
+- no valid entry: young 68/2085, mature 0/1058
 
 ## Effect (after costs; unit = scan)
 
@@ -147,6 +147,7 @@
 - 20261212T034732-F5tfztTn: MoonPepe (20261212T034732), BRAVEGOA (20261212T034732)
 - 20261212T041731-GAV5a9WJ: HORSE (20261212T041731), TRUMPMAS (20261212T041731)
 - 20261212T064727-GHwx87cF: BEAT (20261212T064727), DUBS (20261212T064727)
+- 20261213T084652-8V62jmYa: PULSE (20261213T084652), CALYPSO (20261213T084652)
 
 ## Every pair
 
@@ -2231,6 +2232,9 @@
 | 20261213T051657 | NEUTRAL | PQBNB | 18681.24 | labelled | 36.74 |  |  |  | None | no eligible comparator |
 | 20261213T051657 | NEUTRAL | 1B | 16081.65 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T061655 | NEUTRAL | GAIA | 25513.66 | labelled | 37.02 |  |  |  | None | no eligible comparator |
-| 20261213T071653 | NEUTRAL | zk256 | 20427.88 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T071653 | NEUTRAL | zk256 | 20427.88 | labelled | 36.83 |  |  |  | None | no eligible comparator |
 | 20261213T074653 | NEUTRAL | CALYPSO | 29690.81 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T074653 | NEUTRAL | xQc | 24490.36 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T084652 | NEUTRAL | PULSE | 27311.83 | pending | None | Krillion | 15207.25 | pending | None |  |
+| 20261213T084652 | NEUTRAL | CALYPSO | 23541.28 | pending | None | Krillion | 15207.25 | pending | None |  |
+| 20261213T084652 | NEUTRAL | zk256 | 21327.90 | pending | None |  |  |  | None | comparators used twice |
