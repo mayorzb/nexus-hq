@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 746 |
-| sightings | 60587 |
-| liquid sightings | 32813 |
-| first liquid sightings = unique tokens with an outcome row | 3266 |
-|   young | 2092 |
-|   mature | 1074 |
+| eval-2 scans | 747 |
+| sightings | 60728 |
+| liquid sightings | 32908 |
+| first liquid sightings = unique tokens with an outcome row | 3272 |
+|   young | 2093 |
+|   mature | 1079 |
 |   other | 100 |
 | young with a comparator (cap 2) | 311 |
-| young without a comparator | 1781 |
+| young without a comparator | 1782 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 191 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1612/2092, no_valid_entry 68/2092, pending 6/2092, unknown 288/2092, unreliable 118/2092
-- mature: labelled 986/1074, pending 15/1074, unknown 72/1074, unreliable 1/1074
-- no valid entry: young 68/2092, mature 0/1074
+- young: labelled 1615/2093, no_valid_entry 68/2093, pending 3/2093, unknown 289/2093, unreliable 118/2093
+- mature: labelled 991/1079, pending 15/1079, unknown 72/1079, unreliable 1/1079
+- no valid entry: young 68/2093, mature 0/1079
 
 ## Effect (after costs; unit = scan)
 
@@ -2238,10 +2238,11 @@
 | 20261213T084652 | NEUTRAL | PULSE | 27311.83 | labelled | -28.19 | Krillion | 15207.25 | labelled | -18.64 |  |
 | 20261213T084652 | NEUTRAL | CALYPSO | 23541.28 | labelled | -100.0 | Krillion | 15207.25 | labelled | -18.64 |  |
 | 20261213T084652 | NEUTRAL | zk256 | 21327.90 | labelled | -31.61 |  |  |  | None | comparators used twice |
-| 20261213T091652 | NEUTRAL | CONCENTRIC | 25424.77 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T091652 | NEUTRAL | CONCENTRIC | 25424.77 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261213T091652 | NEUTRAL | NEX Ai | 24398.61 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261213T094738 | NEUTRAL | Uni | 19026.96 | pending | None |  |  |  | None | no eligible comparator |
-| 20261213T094738 | NEUTRAL | QCAT | 17958.35 | pending | None |  |  |  | None | no eligible comparator |
-| 20261213T094738 | NEUTRAL | ZK256 | 15433.94 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T094738 | NEUTRAL | Uni | 19026.96 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261213T094738 | NEUTRAL | QCAT | 17958.35 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261213T094738 | NEUTRAL | ZK256 | 15433.94 | labelled | 36.51 |  |  |  | None | no eligible comparator |
 | 20261213T104737 | NEUTRAL | 梁杰财 | 30809.14 | pending | None |  |  |  | None | no eligible comparator |
 | 20261213T104737 | NEUTRAL | Reindeer | 24988.01 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T111737 | NEUTRAL | PRINTER | 23993.97 | pending | None |  |  |  | None | no eligible comparator |
