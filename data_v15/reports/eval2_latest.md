@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 724 |
-| sightings | 57646 |
-| liquid sightings | 30729 |
-| first liquid sightings = unique tokens with an outcome row | 3166 |
-|   young | 2056 |
-|   mature | 1011 |
+| eval-2 scans | 725 |
+| sightings | 57783 |
+| liquid sightings | 30823 |
+| first liquid sightings = unique tokens with an outcome row | 3169 |
+|   young | 2057 |
+|   mature | 1013 |
 |   other | 99 |
 | young with a comparator (cap 2) | 308 |
-| young without a comparator | 1748 |
+| young without a comparator | 1749 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 111 |
 | complete pairs (both 60m outcomes labelled) | 188 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1580/2056, no_valid_entry 68/2056, pending 9/2056, unknown 285/2056, unreliable 114/2056
-- mature: labelled 933/1011, pending 6/1011, unknown 71/1011, unreliable 1/1011
-- no valid entry: young 68/2056, mature 0/1011
+- young: labelled 1582/2057, no_valid_entry 68/2057, pending 8/2057, unknown 285/2057, unreliable 114/2057
+- mature: labelled 935/1013, pending 6/1013, unknown 71/1013, unreliable 1/1013
+- no valid entry: young 68/2057, mature 0/1013
 
 ## Effect (after costs; unit = scan)
 
@@ -2201,10 +2201,11 @@
 | 20261212T214706 | GREEN | GAS | 22585.84 | labelled | -40.52 |  |  |  | None | no eligible comparator |
 | 20261212T221705 | GREEN | PENG | 19925.13 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261212T221705 | GREEN | SMH | 19210.78 | labelled | -33.17 |  |  |  | None | no eligible comparator |
-| 20261212T224704 | NEUTRAL | PUMPBEAT | 31752.13 | pending | None |  |  |  | None | no eligible comparator |
-| 20261212T224704 | NEUTRAL | BOOM | 23774.96 | pending | None |  |  |  | None | no eligible comparator |
+| 20261212T224704 | NEUTRAL | PUMPBEAT | 31752.13 | labelled | -31.54 |  |  |  | None | no eligible comparator |
+| 20261212T224704 | NEUTRAL | BOOM | 23774.96 | labelled | -29.93 |  |  |  | None | no eligible comparator |
 | 20261212T231703 | NEUTRAL | CONCENTRIC | 44472.97 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T231703 | NEUTRAL | PUMPMAS | 18153.18 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T234703 | NEUTRAL | BEATCAT | 64743.47 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T234703 | NEUTRAL | BOOM | 28872.36 | pending | None |  |  |  | None | no eligible comparator |
 | 20261212T234703 | NEUTRAL | DECINTERN | 19792.93 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T001703 | NEUTRAL | BEATMAS | 21885.20 | pending | None |  |  |  | None | no eligible comparator |

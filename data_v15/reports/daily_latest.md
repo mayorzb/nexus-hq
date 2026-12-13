@@ -1,19 +1,19 @@
-DAILY HEALTH 2026-12-12 23:55 UTC (review-1.4) - overall: ALERT
+DAILY HEALTH 2026-12-13 00:26 UTC (review-1.4) - overall: ALERT
 
 | Check | Value | Status |
 | --- | --- | --- |
-| Scan coverage (hours with a scan, last 24h) | 21/24 (88%) | WARN |
+| Scan coverage (hours with a scan, last 24h) | 22/24 (92%) | WARN |
 | Longest gap between scans | 724 min | ALERT |
 | Shortest gap between scans (last 24h) | 30 min (at 03:47 UTC) | ALERT |
-| Scans tagged with a data-only or missing code commit | 0 of 41 | OK |
-| Scans with errors | 0 of 41 | OK |
+| Scans tagged with a data-only or missing code commit | 0 of 42 | OK |
+| Scans with errors | 0 of 42 | OK |
 | Tokens seen / liquid (median per scan) | 132 / 95 | OK |
-| Deep-checked coins left UNVERIFIED | 125 of 328 (38%) | ALERT |
+| Deep-checked coins left UNVERIFIED | 127 of 336 (38%) | ALERT |
 | Safety canary (deep checks run when no coin reached them) | 0 checked, 0 unverified, 0 on-chain errors | INFO |
-| Gate-passers skipped by check budget | 3393 of 3724 | WARN |
-| Paper candidates (last 24h) | 84 | INFO |
-| Labels finished / unknown or unreliable (last 24h) | 685 / 112 | ALERT |
+| Gate-passers skipped by check budget | 3473 of 3812 | WARN |
+| Paper candidates (last 24h) | 86 | INFO |
+| Labels finished / unknown or unreliable (last 24h) | 707 / 116 | ALERT |
 | Labels overdue (> 6h past due) | 0 | OK |
-| Rules versions in use | 1.5.3-e42f07 (41) | OK |
+| Rules versions in use | 1.5.3-e42f07 (42) | OK |
 
-Candidates: PENGUIN (03:47), mihao (03:47), CATE (03:47), PENGUIN (04:17), mihao (04:17), CATE (04:17), PENGUIN (04:47), mihao (04:47), CATE (04:47), PENGUIN (05:17), mihao (05:17), CATE (05:17), mihao (05:47), CATE (05:47), mihao (06:17), CATE (06:17), mihao (06:47), CATE (06:47), mihao (07:17), CATE (07:17), mihao (07:47), CATE (07:47), mihao (08:17), JOB (08:17), mihao (08:47), JOB (08:47), mihao (09:17), JOB (09:17), swordcat (09:17), mihao (09:47), AgenC (09:47), JOB (09:47), mihao (10:17), AgenC (10:17), JOB (10:17), mihao (10:47), AgenC (10:47), AgenC (11:17), Jimothy (11:17), mihao (11:47), AgenC (11:47), AgenC (12:17), mihao (12:47), AgenC (12:47), Jimothy (12:47), mihao (13:17), AgenC (13:17), Jimothy (13:17), mihao (13:47), JOB (13:47), mihao (14:17), AgenC (14:17), AgenC (14:47), AgenC (15:17), AgenC (16:17), AgenC (16:47), AgenC (17:17), TripleT (17:17), AgenC (17:47), TripleT (17:47), AgenC (18:17), TripleT (18:17), AgenC (18:47), TripleT (18:47), AgenC (19:17), TripleT (19:17), AgenC (19:47), TripleT (19:47), AgenC (20:17), TripleT (20:17), AgenC (20:47), TripleT (20:47), AgenC (21:17), TripleT (21:17), AgenC (21:47), TripleT (21:47), AgenC (22:17), TripleT (22:17), AgenC (22:47), TripleT (22:47), AgenC (23:17), TripleT (23:17), AgenC (23:47), TripleT (23:47)
+Candidates: PENGUIN (03:47), mihao (03:47), CATE (03:47), PENGUIN (04:17), mihao (04:17), CATE (04:17), PENGUIN (04:47), mihao (04:47), CATE (04:47), PENGUIN (05:17), mihao (05:17), CATE (05:17), mihao (05:47), CATE (05:47), mihao (06:17), CATE (06:17), mihao (06:47), CATE (06:47), mihao (07:17), CATE (07:17), mihao (07:47), CATE (07:47), mihao (08:17), JOB (08:17), mihao (08:47), JOB (08:47), mihao (09:17), JOB (09:17), swordcat (09:17), mihao (09:47), AgenC (09:47), JOB (09:47), mihao (10:17), AgenC (10:17), JOB (10:17), mihao (10:47), AgenC (10:47), AgenC (11:17), Jimothy (11:17), mihao (11:47), AgenC (11:47), AgenC (12:17), mihao (12:47), AgenC (12:47), Jimothy (12:47), mihao (13:17), AgenC (13:17), Jimothy (13:17), mihao (13:47), JOB (13:47), mihao (14:17), AgenC (14:17), AgenC (14:47), AgenC (15:17), AgenC (16:17), AgenC (16:47), AgenC (17:17), TripleT (17:17), AgenC (17:47), TripleT (17:47), AgenC (18:17), TripleT (18:17), AgenC (18:47), TripleT (18:47), AgenC (19:17), TripleT (19:17), AgenC (19:47), TripleT (19:47), AgenC (20:17), TripleT (20:17), AgenC (20:47), TripleT (20:47), AgenC (21:17), TripleT (21:17), AgenC (21:47), TripleT (21:47), AgenC (22:17), TripleT (22:17), AgenC (22:47), TripleT (22:47), AgenC (23:17), TripleT (23:17), AgenC (23:47), TripleT (23:47), AgenC (00:17), TripleT (00:17)
