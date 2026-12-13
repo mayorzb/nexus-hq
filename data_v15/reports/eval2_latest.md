@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 748 |
-| sightings | 60859 |
-| liquid sightings | 32992 |
+| eval-2 scans | 749 |
+| sightings | 60998 |
+| liquid sightings | 33083 |
 | first liquid sightings = unique tokens with an outcome row | 3274 |
 |   young | 2093 |
 |   mature | 1081 |
@@ -22,8 +22,8 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1615/2093, no_valid_entry 68/2093, pending 3/2093, unknown 289/2093, unreliable 118/2093
-- mature: labelled 996/1081, pending 12/1081, unknown 72/1081, unreliable 1/1081
+- young: labelled 1616/2093, no_valid_entry 68/2093, pending 1/2093, unknown 289/2093, unreliable 119/2093
+- mature: labelled 1001/1081, pending 7/1081, unknown 72/1081, unreliable 1/1081
 - no valid entry: young 68/2093, mature 0/1081
 
 ## Effect (after costs; unit = scan)
@@ -2243,6 +2243,6 @@
 | 20261213T094738 | NEUTRAL | Uni | 19026.96 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261213T094738 | NEUTRAL | QCAT | 17958.35 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261213T094738 | NEUTRAL | ZK256 | 15433.94 | labelled | 36.51 |  |  |  | None | no eligible comparator |
-| 20261213T104737 | NEUTRAL | 梁杰财 | 30809.14 | pending | None |  |  |  | None | no eligible comparator |
-| 20261213T104737 | NEUTRAL | Reindeer | 24988.01 | pending | None |  |  |  | None | no eligible comparator |
+| 20261213T104737 | NEUTRAL | 梁杰财 | 30809.14 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261213T104737 | NEUTRAL | Reindeer | 24988.01 | labelled | 14.82 |  |  |  | None | no eligible comparator |
 | 20261213T111737 | NEUTRAL | PRINTER | 23993.97 | pending | None |  |  |  | None | no eligible comparator |
