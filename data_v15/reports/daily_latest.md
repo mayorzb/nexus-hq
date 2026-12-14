@@ -1,19 +1,19 @@
-DAILY HEALTH 2026-12-14 02:31 UTC (review-1.4) - overall: ALERT
+DAILY HEALTH 2026-12-14 03:02 UTC (review-1.4) - overall: ALERT
 
 | Check | Value | Status |
 | --- | --- | --- |
-| Scan coverage (hours with a scan, last 24h) | 18/24 (75%) | ALERT |
+| Scan coverage (hours with a scan, last 24h) | 17/24 (71%) | ALERT |
 | Longest gap between scans | 515 min | ALERT |
-| Shortest gap between scans (last 24h) | 30 min (at 02:17 UTC) | ALERT |
+| Shortest gap between scans (last 24h) | 30 min (at 03:16 UTC) | ALERT |
 | Scans tagged with a data-only or missing code commit | 0 of 32 | OK |
 | Scans with errors | 0 of 32 | OK |
 | Tokens seen / liquid (median per scan) | 132 / 92 | OK |
-| Deep-checked coins left UNVERIFIED | 90 of 256 (35%) | ALERT |
+| Deep-checked coins left UNVERIFIED | 91 of 256 (36%) | ALERT |
 | Safety canary (deep checks run when no coin reached them) | 0 checked, 0 unverified, 0 on-chain errors | INFO |
-| Gate-passers skipped by check budget | 2558 of 2815 | WARN |
-| Paper candidates (last 24h) | 83 | INFO |
-| Labels finished / unknown or unreliable (last 24h) | 639 / 47 | OK |
+| Gate-passers skipped by check budget | 2568 of 2824 | WARN |
+| Paper candidates (last 24h) | 85 | INFO |
+| Labels finished / unknown or unreliable (last 24h) | 645 / 47 | OK |
 | Labels overdue (> 6h past due) | 0 | OK |
 | Rules versions in use | 1.5.3-e42f07 (32) | OK |
 
-Candidates: AgenC (02:46), TripleT (02:46), AgenC (03:16), TripleT (03:16), AgenC (03:46), TripleT (03:46), AgenC (04:16), TripleT (04:16), AgenC (04:46), TripleT (04:46), PENGUIN (05:16), AgenC (05:16), TripleT (05:16), PENGUIN (05:46), AgenC (05:46), TripleT (05:46), PENGUIN (06:16), AgenC (06:16), TripleT (06:16), PENGUIN (06:46), AgenC (06:46), TripleT (06:46), PENGUIN (07:16), mihao (07:16), AgenC (07:16), TripleT (07:16), PENGUIN (07:46), mihao (07:46), AgenC (07:46), TripleT (07:46), PENGUIN (08:16), AgenC (08:16), TripleT (08:16), PENGUIN (08:46), mihao (08:46), AgenC (08:46), TripleT (08:46), GIGA (09:16), PENGUIN (09:47), mihao (09:47), TripleT (09:47), JOB (09:47), AgenC (09:47), PENGUIN (10:17), mihao (10:17), TripleT (10:17), JOB (10:17), AgenC (10:17), PENGUIN (10:47), mihao (10:47), TripleT (10:47), JOB (10:47), AgenC (10:47), mihao (11:17), PENGUIN (11:17), TripleT (11:17), AgenC (11:17), JOB (11:17), PENGUIN (11:47), JOB (11:47), JOB (12:47), JOB (13:17), AgenC (13:17), AgenC (13:47), JOB (14:17), mihao (15:17), Punch (00:52), PENGUIN (00:52), JOB (00:52), mihao (00:52), Punch (01:22), PENGUIN (01:22), AgenC (01:22), JOB (01:22), mihao (01:22), Punch (01:52), PENGUIN (01:52), JOB (01:52), mihao (01:52), Punch (02:22), PENGUIN (02:22), JOB (02:22), mihao (02:22)
+Candidates: AgenC (03:16), TripleT (03:16), AgenC (03:46), TripleT (03:46), AgenC (04:16), TripleT (04:16), AgenC (04:46), TripleT (04:46), PENGUIN (05:16), AgenC (05:16), TripleT (05:16), PENGUIN (05:46), AgenC (05:46), TripleT (05:46), PENGUIN (06:16), AgenC (06:16), TripleT (06:16), PENGUIN (06:46), AgenC (06:46), TripleT (06:46), PENGUIN (07:16), mihao (07:16), AgenC (07:16), TripleT (07:16), PENGUIN (07:46), mihao (07:46), AgenC (07:46), TripleT (07:46), PENGUIN (08:16), AgenC (08:16), TripleT (08:16), PENGUIN (08:46), mihao (08:46), AgenC (08:46), TripleT (08:46), GIGA (09:16), PENGUIN (09:47), mihao (09:47), TripleT (09:47), JOB (09:47), AgenC (09:47), PENGUIN (10:17), mihao (10:17), TripleT (10:17), JOB (10:17), AgenC (10:17), PENGUIN (10:47), mihao (10:47), TripleT (10:47), JOB (10:47), AgenC (10:47), mihao (11:17), PENGUIN (11:17), TripleT (11:17), AgenC (11:17), JOB (11:17), PENGUIN (11:47), JOB (11:47), JOB (12:47), JOB (13:17), AgenC (13:17), AgenC (13:47), JOB (14:17), mihao (15:17), Punch (00:52), PENGUIN (00:52), JOB (00:52), mihao (00:52), Punch (01:22), PENGUIN (01:22), AgenC (01:22), JOB (01:22), mihao (01:22), Punch (01:52), PENGUIN (01:52), JOB (01:52), mihao (01:52), Punch (02:22), PENGUIN (02:22), JOB (02:22), mihao (02:22), Punch (02:52), PENGUIN (02:52), JOB (02:52), mihao (02:52)

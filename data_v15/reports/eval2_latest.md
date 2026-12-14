@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 761 |
-| sightings | 62587 |
-| liquid sightings | 34161 |
-| first liquid sightings = unique tokens with an outcome row | 3318 |
-|   young | 2109 |
-|   mature | 1109 |
+| eval-2 scans | 762 |
+| sightings | 62725 |
+| liquid sightings | 34260 |
+| first liquid sightings = unique tokens with an outcome row | 3324 |
+|   young | 2110 |
+|   mature | 1114 |
 |   other | 100 |
 | young with a comparator (cap 2) | 313 |
-| young without a comparator | 1796 |
+| young without a comparator | 1797 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 112 |
 | complete pairs (both 60m outcomes labelled) | 192 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1625/2109, no_valid_entry 68/2109, pending 7/2109, unknown 289/2109, unreliable 120/2109
-- mature: labelled 1022/1109, pending 14/1109, unknown 72/1109, unreliable 1/1109
-- no valid entry: young 68/2109, mature 0/1109
+- young: labelled 1626/2110, no_valid_entry 68/2110, pending 7/2110, unknown 289/2110, unreliable 120/2110
+- mature: labelled 1027/1114, pending 14/1114, unknown 72/1114, unreliable 1/1114
+- no valid entry: young 68/2110, mature 0/1114
 
 ## Effect (after costs; unit = scan)
 
@@ -2255,10 +2255,11 @@
 | 20261214T002213 | NEUTRAL | Reindeer | 23884.40 | labelled | 36.97 |  |  |  | None | no eligible comparator |
 | 20261214T002213 | NEUTRAL | XMAS | 21161.59 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261214T005213 | NEUTRAL | Cyber Miam | 87386.46 | unreliable | None | JOB | 153899.76 | labelled | -8.05 |  |
-| 20261214T012213 | NEUTRAL | Snowloop | 17639.06 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T012213 | NEUTRAL | Snowloop | 17639.06 | labelled | 36.67 |  |  |  | None | no eligible comparator |
 | 20261214T015212 | NEUTRAL | XMAS PEPE | 26056.32 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T015212 | NEUTRAL | CYBERCAT | 22235.17 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T022211 | NEUTRAL | Dogeball | 38989.33 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T022211 | NEUTRAL | RUNEX | 19841.45 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T022211 | NEUTRAL | WCR | 18142.98 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T022211 | NEUTRAL | vVAULT | 16911.03 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T025210 | NEUTRAL | Win | 18384.47 | pending | None |  |  |  | None | no eligible comparator |
