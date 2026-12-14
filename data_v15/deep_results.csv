@@ -1535,3 +1535,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261214T133121-Dz9mQ9Nz,REJECT,3,1,only 21 wallets made the last 300 trades (a few wallets dominate); one wallet drives 63% of recent volume; bot-like round-tripping wallets drive 63% of volume,holder concentration unreadable
 20261214T133121-Gbu7JAKh,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
 20261214T133121-NV2RYH95,WATCH,0,0,,
+20261214T140120-4CxjZyMN,WATCH,0,0,,
+20261214T140120-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261214T140120-6p6xgHyF,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; one wallet drives 59% of recent volume; bot-like round-tripping wallets drive 59% of volume",holder concentration unreadable
+20261214T140120-85cQsFgb,WATCH,0,0,,
+20261214T140120-8Jx8AAHj,WATCH,0,0,,
+20261214T140120-Dz9mQ9Nz,REJECT,2,1,only 37 wallets made the last 300 trades (a few wallets dominate); one wallet drives 45% of recent volume,holder concentration unreadable
+20261214T140120-Gbu7JAKh,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261214T140120-NV2RYH95,WATCH,0,0,,

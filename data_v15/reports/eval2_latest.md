@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 783 |
-| sightings | 65550 |
-| liquid sightings | 36265 |
-| first liquid sightings = unique tokens with an outcome row | 3409 |
-|   young | 2145 |
-|   mature | 1164 |
+| eval-2 scans | 784 |
+| sightings | 65678 |
+| liquid sightings | 36359 |
+| first liquid sightings = unique tokens with an outcome row | 3413 |
+|   young | 2148 |
+|   mature | 1165 |
 |   other | 100 |
 | young with a comparator (cap 2) | 316 |
-| young without a comparator | 1829 |
+| young without a comparator | 1832 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 113 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1654/2145, no_valid_entry 69/2145, pending 4/2145, unknown 291/2145, unreliable 127/2145
-- mature: labelled 1090/1164, unknown 73/1164, unreliable 1/1164
-- no valid entry: young 69/2145, mature 0/1164
+- young: labelled 1656/2148, no_valid_entry 69/2148, pending 5/2148, unknown 291/2148, unreliable 127/2148
+- mature: labelled 1090/1165, pending 1/1165, unknown 73/1165, unreliable 1/1165
+- no valid entry: young 69/2148, mature 0/1165
 
 ## Effect (after costs; unit = scan)
 
@@ -2295,7 +2295,10 @@
 | 20261214T110020 | NEUTRAL | GALAXYCOIN | 17023.83 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261214T110020 | NEUTRAL | JEPA | 16901.12 | labelled | -30.1 |  |  |  | None | no eligible comparator |
 | 20261214T120018 | NEUTRAL | q-proof | 16306.41 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261214T123122 | NEUTRAL | Inscribe | 24763.20 | pending | None |  |  |  | None | no eligible comparator |
-| 20261214T123122 | NEUTRAL | q-proof | 17983.73 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T123122 | NEUTRAL | Inscribe | 24763.20 | labelled | -29.45 |  |  |  | None | no eligible comparator |
+| 20261214T123122 | NEUTRAL | q-proof | 17983.73 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261214T130121 | NEUTRAL | GTFS | 82591.32 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T130121 | NEUTRAL | Q-Proof | 16937.42 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T140120 | NEUTRAL | Inscribe | 23506.21 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T140120 | NEUTRAL | q-proof | 22058.01 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T140120 | NEUTRAL | ORDYNALS | 15367.70 | pending | None |  |  |  | None | no eligible comparator |
