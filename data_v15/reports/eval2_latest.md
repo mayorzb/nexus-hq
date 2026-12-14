@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 785 |
-| sightings | 65812 |
-| liquid sightings | 36455 |
-| first liquid sightings = unique tokens with an outcome row | 3415 |
-|   young | 2150 |
+| eval-2 scans | 786 |
+| sightings | 65937 |
+| liquid sightings | 36542 |
+| first liquid sightings = unique tokens with an outcome row | 3416 |
+|   young | 2151 |
 |   mature | 1165 |
 |   other | 100 |
 | young with a comparator (cap 2) | 316 |
-| young without a comparator | 1834 |
+| young without a comparator | 1835 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 113 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1657/2150, no_valid_entry 69/2150, pending 5/2150, unknown 291/2150, unreliable 128/2150
+- young: labelled 1657/2151, no_valid_entry 69/2151, pending 6/2151, unknown 291/2151, unreliable 128/2151
 - mature: labelled 1090/1165, pending 1/1165, unknown 73/1165, unreliable 1/1165
-- no valid entry: young 69/2150, mature 0/1165
+- no valid entry: young 69/2151, mature 0/1165
 
 ## Effect (after costs; unit = scan)
 
@@ -2304,3 +2304,4 @@
 | 20261214T140120 | NEUTRAL | ORDYNALS | 15367.70 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T143120 | NEUTRAL | BROK | 23861.69 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T143120 | NEUTRAL | SOLANA | 17923.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T150120 | NEUTRAL | ZERGING | 69648.33 | pending | None |  |  |  | None | no eligible comparator |
