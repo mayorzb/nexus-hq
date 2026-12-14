@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 791 |
-| sightings | 66603 |
-| liquid sightings | 37016 |
-| first liquid sightings = unique tokens with an outcome row | 3427 |
-|   young | 2162 |
+| eval-2 scans | 792 |
+| sightings | 66736 |
+| liquid sightings | 37109 |
+| first liquid sightings = unique tokens with an outcome row | 3428 |
+|   young | 2163 |
 |   mature | 1165 |
 |   other | 100 |
 | young with a comparator (cap 2) | 316 |
-| young without a comparator | 1846 |
+| young without a comparator | 1847 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 113 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1667/2162, no_valid_entry 69/2162, pending 5/2162, unknown 291/2162, unreliable 130/2162
+- young: labelled 1667/2163, no_valid_entry 69/2163, pending 5/2163, unknown 291/2163, unreliable 131/2163
 - mature: labelled 1091/1165, unknown 73/1165, unreliable 1/1165
-- no valid entry: young 69/2162, mature 0/1165
+- no valid entry: young 69/2163, mature 0/1165
 
 ## Effect (after costs; unit = scan)
 
@@ -2311,8 +2311,9 @@
 | 20261214T160205 | NEUTRAL | Chiikawa | 32049.04 | labelled | -4.38 |  |  |  | None | no eligible comparator |
 | 20261214T160205 | NEUTRAL | STEVE | 24787.95 | labelled | -32.72 |  |  |  | None | no eligible comparator |
 | 20261214T160205 | NEUTRAL | Steve | 21248.80 | labelled | -70.96 |  |  |  | None | no eligible comparator |
-| 20261214T163204 | NEUTRAL | FMUSK | 22914.34 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T163204 | NEUTRAL | FMUSK | 22914.34 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261214T170203 | NEUTRAL | CLANKER | 24977.14 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T170203 | NEUTRAL | 2FRENS | 23850.79 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T173203 | RED | BEIGHTS | 30042.61 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T173203 | RED | Solchy | 20912.89 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T180202 | RED | CALLING | 20221.91 | pending | None |  |  |  | None | no eligible comparator |
