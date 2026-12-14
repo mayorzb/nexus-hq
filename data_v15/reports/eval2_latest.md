@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 772 |
-| sightings | 64096 |
-| liquid sightings | 35205 |
-| first liquid sightings = unique tokens with an outcome row | 3384 |
-|   young | 2129 |
-|   mature | 1155 |
+| eval-2 scans | 773 |
+| sightings | 64222 |
+| liquid sightings | 35298 |
+| first liquid sightings = unique tokens with an outcome row | 3389 |
+|   young | 2130 |
+|   mature | 1159 |
 |   other | 100 |
 | young with a comparator (cap 2) | 316 |
-| young without a comparator | 1813 |
+| young without a comparator | 1814 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 115 |
 | complete pairs (both 60m outcomes labelled) | 192 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1637/2129, no_valid_entry 69/2129, pending 10/2129, unknown 290/2129, unreliable 123/2129
-- mature: labelled 1068/1155, pending 13/1155, unknown 73/1155, unreliable 1/1155
-- no valid entry: young 69/2129, mature 0/1155
+- young: labelled 1641/2130, no_valid_entry 69/2130, pending 6/2130, unknown 290/2130, unreliable 124/2130
+- mature: labelled 1072/1159, pending 13/1159, unknown 73/1159, unreliable 1/1159
+- no valid entry: young 69/2130, mature 0/1159
 
 ## Effect (after costs; unit = scan)
 
@@ -2273,13 +2273,14 @@
 | 20261214T052205 | NEUTRAL | ELON | 15626.45 | labelled | -45.89 |  |  |  | None | no eligible comparator |
 | 20261214T055205 | NEUTRAL | Qtree | 33882.63 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261214T062204 | NEUTRAL | BROKCAT | 18676.39 | labelled | -31.28 |  |  |  | None | no eligible comparator |
-| 20261214T065203 | NEUTRAL | 牡丹币 | 35031.54 | pending | None |  |  |  | None | no eligible comparator |
-| 20261214T065203 | NEUTRAL | SPCX6900 | 34543.37 | pending | None |  |  |  | None | no eligible comparator |
-| 20261214T065203 | NEUTRAL | SPCX6900 | 24956.46 | pending | None |  |  |  | None | no eligible comparator |
-| 20261214T065203 | NEUTRAL | OSCAR | 24875.17 | pending | None |  |  |  | None | no eligible comparator |
-| 20261214T065203 | NEUTRAL | ETCHY | 19900.97 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T065203 | NEUTRAL | 牡丹币 | 35031.54 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261214T065203 | NEUTRAL | SPCX6900 | 34543.37 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261214T065203 | NEUTRAL | SPCX6900 | 24956.46 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261214T065203 | NEUTRAL | OSCAR | 24875.17 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261214T065203 | NEUTRAL | ETCHY | 19900.97 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261214T072202 | NEUTRAL | ROADBUG | 79984.15 | pending | None | JOB | 150162.66 | pending | None |  |
 | 20261214T072202 | NEUTRAL | NEX Ai | 24844.23 | pending | None | WEIGHTS | 39388.35 | pending | None |  |
 | 20261214T072202 | NEUTRAL | RUNE | 24728.69 | pending | None | WEIGHTS | 39388.35 | pending | None |  |
 | 20261214T075201 | NEUTRAL | Nihao | 26721.01 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T075201 | NEUTRAL | Nihao | 16523.81 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T082200 | NEUTRAL | Nihao | 26200.99 | pending | None |  |  |  | None | no eligible comparator |
