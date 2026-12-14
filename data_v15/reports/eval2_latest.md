@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 780 |
-| sightings | 65159 |
-| liquid sightings | 35978 |
-| first liquid sightings = unique tokens with an outcome row | 3405 |
-|   young | 2141 |
+| eval-2 scans | 781 |
+| sightings | 65291 |
+| liquid sightings | 36074 |
+| first liquid sightings = unique tokens with an outcome row | 3407 |
+|   young | 2143 |
 |   mature | 1164 |
 |   other | 100 |
 | young with a comparator (cap 2) | 316 |
-| young without a comparator | 1825 |
+| young without a comparator | 1827 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 113 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1651/2141, no_valid_entry 69/2141, pending 5/2141, unknown 290/2141, unreliable 126/2141
+- young: labelled 1653/2143, no_valid_entry 69/2143, pending 3/2143, unknown 291/2143, unreliable 127/2143
 - mature: labelled 1090/1164, unknown 73/1164, unreliable 1/1164
-- no valid entry: young 69/2141, mature 0/1164
+- no valid entry: young 69/2143, mature 0/1164
 
 ## Effect (after costs; unit = scan)
 
@@ -2280,7 +2280,7 @@
 | 20261214T065203 | NEUTRAL | ETCHY | 19900.97 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261214T072202 | NEUTRAL | ROADBUG | 79984.15 | labelled | -100.0 | JOB | 150162.66 | labelled | 4.14 |  |
 | 20261214T072202 | NEUTRAL | NEX Ai | 24844.23 | labelled | 37.0 | WEIGHTS | 39388.35 | labelled | 20.31 |  |
-| 20261214T072202 | NEUTRAL | RUNE | 24728.69 | pending | None | WEIGHTS | 39388.35 | labelled | 20.31 |  |
+| 20261214T072202 | NEUTRAL | RUNE | 24728.69 | unknown | None | WEIGHTS | 39388.35 | labelled | 20.31 |  |
 | 20261214T075201 | NEUTRAL | Nihao | 26721.01 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261214T075201 | NEUTRAL | Nihao | 16523.81 | labelled | -74.48 |  |  |  | None | no eligible comparator |
 | 20261214T082200 | NEUTRAL | Nihao | 26200.99 | labelled | 37.04 |  |  |  | None | no eligible comparator |
@@ -2291,7 +2291,9 @@
 | 20261214T100020 | RED | BELLMAN | 23793.96 | labelled | 36.96 |  |  |  | None | no eligible comparator |
 | 20261214T100020 | RED | snowball | 17430.23 | labelled | -34.04 |  |  |  | None | no eligible comparator |
 | 20261214T103020 | NEUTRAL | QRL | 23746.24 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261214T110020 | NEUTRAL | NBR | 85846.19 | pending | None |  |  |  | None | no eligible comparator |
-| 20261214T110020 | NEUTRAL | GALAXYCOIN | 17023.83 | pending | None |  |  |  | None | no eligible comparator |
-| 20261214T110020 | NEUTRAL | JEPA | 16901.12 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T110020 | NEUTRAL | NBR | 85846.19 | labelled | 21.07 |  |  |  | None | no eligible comparator |
+| 20261214T110020 | NEUTRAL | GALAXYCOIN | 17023.83 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261214T110020 | NEUTRAL | JEPA | 16901.12 | labelled | -30.1 |  |  |  | None | no eligible comparator |
 | 20261214T120018 | NEUTRAL | q-proof | 16306.41 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T123122 | NEUTRAL | Inscribe | 24763.20 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T123122 | NEUTRAL | q-proof | 17983.73 | pending | None |  |  |  | None | no eligible comparator |
