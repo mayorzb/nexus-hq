@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 769 |
-| sightings | 63688 |
-| liquid sightings | 34909 |
-| first liquid sightings = unique tokens with an outcome row | 3361 |
-|   young | 2119 |
-|   mature | 1142 |
+| eval-2 scans | 770 |
+| sightings | 63827 |
+| liquid sightings | 35008 |
+| first liquid sightings = unique tokens with an outcome row | 3370 |
+|   young | 2124 |
+|   mature | 1146 |
 |   other | 100 |
 | young with a comparator (cap 2) | 313 |
-| young without a comparator | 1806 |
+| young without a comparator | 1811 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 112 |
 | complete pairs (both 60m outcomes labelled) | 192 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1633/2119, no_valid_entry 69/2119, pending 5/2119, unknown 289/2119, unreliable 123/2119
-- mature: labelled 1056/1142, pending 12/1142, unknown 73/1142, unreliable 1/1142
-- no valid entry: young 69/2119, mature 0/1142
+- young: labelled 1635/2124, no_valid_entry 69/2124, pending 8/2124, unknown 289/2124, unreliable 123/2124
+- mature: labelled 1060/1146, pending 12/1146, unknown 73/1146, unreliable 1/1146
+- no valid entry: young 69/2124, mature 0/1146
 
 ## Effect (after costs; unit = scan)
 
@@ -2268,7 +2268,12 @@
 | 20261214T042207 | NEUTRAL | BCAT | 42443.06 | labelled | -3.38 |  |  |  | None | no eligible comparator |
 | 20261214T042207 | NEUTRAL | WEIGHTS | 15567.97 | labelled | -53.44 |  |  |  | None | no eligible comparator |
 | 20261214T045206 | NEUTRAL | BOB | 33879.29 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261214T052205 | NEUTRAL | GLOOSH | 27142.60 | pending | None |  |  |  | None | no eligible comparator |
-| 20261214T052205 | NEUTRAL | ELON | 15626.45 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T052205 | NEUTRAL | GLOOSH | 27142.60 | labelled | 37.07 |  |  |  | None | no eligible comparator |
+| 20261214T052205 | NEUTRAL | ELON | 15626.45 | labelled | -45.89 |  |  |  | None | no eligible comparator |
 | 20261214T055205 | NEUTRAL | Qtree | 33882.63 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T062204 | NEUTRAL | BROKCAT | 18676.39 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T065203 | NEUTRAL | 牡丹币 | 35031.54 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T065203 | NEUTRAL | SPCX6900 | 34543.37 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T065203 | NEUTRAL | SPCX6900 | 24956.46 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T065203 | NEUTRAL | OSCAR | 24875.17 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T065203 | NEUTRAL | ETCHY | 19900.97 | pending | None |  |  |  | None | no eligible comparator |
