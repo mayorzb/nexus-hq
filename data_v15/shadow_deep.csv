@@ -1,1 +1,9 @@
 sighting_id,verdict,n_fails,n_unknown,fails,unknowns
+20261214T100020-4CxjZyMN,WATCH,0,0,,
+20261214T100020-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261214T100020-8Jx8AAHj,WATCH,0,0,,
+20261214T100020-9Pq7aLAb,WATCH,0,0,,
+20261214T100020-Bv1a7cEj,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261214T100020-Dz9mQ9Nz,REJECT,2,1,only 42 wallets made the last 300 trades (a few wallets dominate); one wallet drives 60% of recent volume,holder concentration unreadable
+20261214T100020-Gbu7JAKh,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261214T100020-NV2RYH95,WATCH,0,0,,
