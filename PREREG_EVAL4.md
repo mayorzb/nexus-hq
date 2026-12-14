@@ -102,3 +102,11 @@ section 5, 300 complete outcomes, trail-15% 24h) is unchanged and is not moved b
   protocol entry candle (first >= t0+2 min); plus VWAP of the quote minute from GeckoTerminal trades for the next 20
   signals (live change). Primary statistic: median (candle HIGH - quote)/quote in the quote minute.
 Variants added by this addendum: 1 (arm M) + 1 (chase) = 2. Running total 27.
+
+## eval-5 addendum 4 (14 Dec 2026, ~12:30 UTC), registered BEFORE computing: wide fixed stop, EXPLORATORY
+Owner brief of 14 Dec 12:24. The one untested cell of the exit grid: fixed stop -80% and -90%, no take-profit, hold to
+the 24h window end (same entry, cost, rug and end-tolerance rules as arm T). Population: eval-5 GREEN+NEUTRAL,
+EXISTING feeds only (n ~ 60-72), the same data snapshot as eval5_interim_2026-12-14.md. Reported with the scan CI and
+labelled exploratory. Decision fixed now: if the -80% arm's scan-weighted mean does not beat arm T on that feed
+(-10.93), the stop question is closed. Note: the protocol rug rule scores any LOW <= 10% of entry as -100, so the -90%
+stop coincides with the rug rule. Variants: +2. Running total 29.
