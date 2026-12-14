@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 795 |
-| sightings | 67139 |
-| liquid sightings | 37399 |
-| first liquid sightings = unique tokens with an outcome row | 3435 |
-|   young | 2169 |
+| eval-2 scans | 796 |
+| sightings | 67271 |
+| liquid sightings | 37497 |
+| first liquid sightings = unique tokens with an outcome row | 3437 |
+|   young | 2171 |
 |   mature | 1166 |
 |   other | 100 |
 | young with a comparator (cap 2) | 318 |
-| young without a comparator | 1851 |
+| young without a comparator | 1853 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 115 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1672/2169, no_valid_entry 69/2169, pending 6/2169, unknown 291/2169, unreliable 131/2169
+- young: labelled 1674/2171, no_valid_entry 69/2171, pending 5/2171, unknown 291/2171, unreliable 132/2171
 - mature: labelled 1091/1166, pending 1/1166, unknown 73/1166, unreliable 1/1166
-- no valid entry: young 69/2169, mature 0/1166
+- no valid entry: young 69/2171, mature 0/1166
 
 ## Effect (after costs; unit = scan)
 
@@ -2318,9 +2318,11 @@
 | 20261214T173203 | RED | BEIGHTS | 30042.61 | labelled | 37.14 |  |  |  | None | no eligible comparator |
 | 20261214T173203 | RED | Solchy | 20912.89 | labelled | -33.15 |  |  |  | None | no eligible comparator |
 | 20261214T180202 | RED | CALLING | 20221.91 | labelled | -31.99 |  |  |  | None | no eligible comparator |
-| 20261214T183201 | RED | CIPHER | 83719.08 | pending | None |  |  |  | None | no eligible comparator |
-| 20261214T183201 | RED | PSTR | 35557.34 | pending | None | XBT | 20038.91 | pending | None |  |
-| 20261214T183201 | RED | UPDUCK | 20660.95 | pending | None | XBT | 20038.91 | pending | None |  |
+| 20261214T183201 | RED | CIPHER | 83719.08 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261214T183201 | RED | PSTR | 35557.34 | labelled | -29.79 | XBT | 20038.91 | pending | None |  |
+| 20261214T183201 | RED | UPDUCK | 20660.95 | labelled | 36.84 | XBT | 20038.91 | pending | None |  |
 | 20261214T190200 | NEUTRAL | BOX | 28889.34 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T190200 | NEUTRAL | ABTC | 22531.22 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T190200 | NEUTRAL | Hamunigiri | 20433.02 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T200158 | NEUTRAL | SI | 24055.93 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T200158 | NEUTRAL | SUPERBOWL | 21130.03 | pending | None |  |  |  | None | no eligible comparator |
