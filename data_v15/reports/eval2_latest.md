@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 797 |
-| sightings | 67403 |
-| liquid sightings | 37595 |
-| first liquid sightings = unique tokens with an outcome row | 3438 |
-|   young | 2172 |
+| eval-2 scans | 798 |
+| sightings | 67544 |
+| liquid sightings | 37696 |
+| first liquid sightings = unique tokens with an outcome row | 3439 |
+|   young | 2173 |
 |   mature | 1166 |
 |   other | 100 |
 | young with a comparator (cap 2) | 318 |
-| young without a comparator | 1854 |
+| young without a comparator | 1855 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 115 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1676/2172, no_valid_entry 69/2172, pending 4/2172, unknown 291/2172, unreliable 132/2172
+- young: labelled 1676/2173, no_valid_entry 69/2173, pending 5/2173, unknown 291/2173, unreliable 132/2173
 - mature: labelled 1091/1166, unknown 74/1166, unreliable 1/1166
-- no valid entry: young 69/2172, mature 0/1166
+- no valid entry: young 69/2173, mature 0/1166
 
 ## Effect (after costs; unit = scan)
 
@@ -2327,3 +2327,4 @@
 | 20261214T200158 | NEUTRAL | SI | 24055.93 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T200158 | NEUTRAL | SUPERBOWL | 21130.03 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T203157 | RED | DRKT | 15652.01 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T210156 | RED | SI | 20169.41 | pending | None |  |  |  | None | no eligible comparator |
