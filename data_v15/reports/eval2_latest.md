@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 781 |
-| sightings | 65291 |
-| liquid sightings | 36074 |
-| first liquid sightings = unique tokens with an outcome row | 3407 |
-|   young | 2143 |
+| eval-2 scans | 782 |
+| sightings | 65420 |
+| liquid sightings | 36170 |
+| first liquid sightings = unique tokens with an outcome row | 3409 |
+|   young | 2145 |
 |   mature | 1164 |
 |   other | 100 |
 | young with a comparator (cap 2) | 316 |
-| young without a comparator | 1827 |
+| young without a comparator | 1829 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 113 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1653/2143, no_valid_entry 69/2143, pending 3/2143, unknown 291/2143, unreliable 127/2143
+- young: labelled 1653/2145, no_valid_entry 69/2145, pending 5/2145, unknown 291/2145, unreliable 127/2145
 - mature: labelled 1090/1164, unknown 73/1164, unreliable 1/1164
-- no valid entry: young 69/2143, mature 0/1164
+- no valid entry: young 69/2145, mature 0/1164
 
 ## Effect (after costs; unit = scan)
 
@@ -2297,3 +2297,5 @@
 | 20261214T120018 | NEUTRAL | q-proof | 16306.41 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T123122 | NEUTRAL | Inscribe | 24763.20 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T123122 | NEUTRAL | q-proof | 17983.73 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T130121 | NEUTRAL | GTFS | 82591.32 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T130121 | NEUTRAL | Q-Proof | 16937.42 | pending | None |  |  |  | None | no eligible comparator |
