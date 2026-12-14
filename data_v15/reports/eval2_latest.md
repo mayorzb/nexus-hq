@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 768 |
-| sightings | 63548 |
-| liquid sightings | 34818 |
-| first liquid sightings = unique tokens with an outcome row | 3356 |
-|   young | 2118 |
-|   mature | 1138 |
+| eval-2 scans | 769 |
+| sightings | 63688 |
+| liquid sightings | 34909 |
+| first liquid sightings = unique tokens with an outcome row | 3361 |
+|   young | 2119 |
+|   mature | 1142 |
 |   other | 100 |
 | young with a comparator (cap 2) | 313 |
-| young without a comparator | 1805 |
+| young without a comparator | 1806 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 112 |
 | complete pairs (both 60m outcomes labelled) | 192 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1632/2118, no_valid_entry 69/2118, pending 5/2118, unknown 289/2118, unreliable 123/2118
-- mature: labelled 1052/1138, pending 12/1138, unknown 73/1138, unreliable 1/1138
-- no valid entry: young 69/2118, mature 0/1138
+- young: labelled 1633/2119, no_valid_entry 69/2119, pending 5/2119, unknown 289/2119, unreliable 123/2119
+- mature: labelled 1056/1142, pending 12/1142, unknown 73/1142, unreliable 1/1142
+- no valid entry: young 69/2119, mature 0/1142
 
 ## Effect (after costs; unit = scan)
 
@@ -2267,7 +2267,8 @@
 | 20261214T035208 | NEUTRAL | Democat | 24106.89 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261214T042207 | NEUTRAL | BCAT | 42443.06 | labelled | -3.38 |  |  |  | None | no eligible comparator |
 | 20261214T042207 | NEUTRAL | WEIGHTS | 15567.97 | labelled | -53.44 |  |  |  | None | no eligible comparator |
-| 20261214T045206 | NEUTRAL | BOB | 33879.29 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T045206 | NEUTRAL | BOB | 33879.29 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261214T052205 | NEUTRAL | GLOOSH | 27142.60 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T052205 | NEUTRAL | ELON | 15626.45 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T055205 | NEUTRAL | Qtree | 33882.63 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T062204 | NEUTRAL | BROKCAT | 18676.39 | pending | None |  |  |  | None | no eligible comparator |
