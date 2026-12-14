@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 789 |
-| sightings | 66336 |
-| liquid sightings | 36825 |
-| first liquid sightings = unique tokens with an outcome row | 3423 |
-|   young | 2158 |
+| eval-2 scans | 790 |
+| sightings | 66471 |
+| liquid sightings | 36922 |
+| first liquid sightings = unique tokens with an outcome row | 3425 |
+|   young | 2160 |
 |   mature | 1165 |
 |   other | 100 |
 | young with a comparator (cap 2) | 316 |
-| young without a comparator | 1842 |
+| young without a comparator | 1844 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 113 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1661/2158, no_valid_entry 69/2158, pending 7/2158, unknown 291/2158, unreliable 130/2158
+- young: labelled 1663/2160, no_valid_entry 69/2160, pending 7/2160, unknown 291/2160, unreliable 130/2160
 - mature: labelled 1091/1165, unknown 73/1165, unreliable 1/1165
-- no valid entry: young 69/2158, mature 0/1165
+- no valid entry: young 69/2160, mature 0/1165
 
 ## Effect (after costs; unit = scan)
 
@@ -2305,10 +2305,12 @@
 | 20261214T143120 | NEUTRAL | BROK | 23861.69 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261214T143120 | NEUTRAL | SOLANA | 17923.40 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261214T150120 | NEUTRAL | ZERGING | 69648.33 | labelled | -59.05 |  |  |  | None | no eligible comparator |
-| 20261214T153206 | NEUTRAL | BDOG | 38012.57 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T153206 | NEUTRAL | BDOG | 38012.57 | labelled | -32.16 |  |  |  | None | no eligible comparator |
 | 20261214T153206 | NEUTRAL | BDOG | 25352.50 | pending | None |  |  |  | None | no eligible comparator |
-| 20261214T153206 | NEUTRAL | ALHULUD | 15494.82 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T153206 | NEUTRAL | ALHULUD | 15494.82 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261214T160205 | NEUTRAL | Chiikawa | 32049.04 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T160205 | NEUTRAL | STEVE | 24787.95 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T160205 | NEUTRAL | Steve | 21248.80 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T163204 | NEUTRAL | FMUSK | 22914.34 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T170203 | NEUTRAL | CLANKER | 24977.14 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T170203 | NEUTRAL | 2FRENS | 23850.79 | pending | None |  |  |  | None | no eligible comparator |
