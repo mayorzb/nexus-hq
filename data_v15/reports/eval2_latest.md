@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 782 |
-| sightings | 65420 |
-| liquid sightings | 36170 |
+| eval-2 scans | 783 |
+| sightings | 65550 |
+| liquid sightings | 36265 |
 | first liquid sightings = unique tokens with an outcome row | 3409 |
 |   young | 2145 |
 |   mature | 1164 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1653/2145, no_valid_entry 69/2145, pending 5/2145, unknown 291/2145, unreliable 127/2145
+- young: labelled 1654/2145, no_valid_entry 69/2145, pending 4/2145, unknown 291/2145, unreliable 127/2145
 - mature: labelled 1090/1164, unknown 73/1164, unreliable 1/1164
 - no valid entry: young 69/2145, mature 0/1164
 
@@ -2294,7 +2294,7 @@
 | 20261214T110020 | NEUTRAL | NBR | 85846.19 | labelled | 21.07 |  |  |  | None | no eligible comparator |
 | 20261214T110020 | NEUTRAL | GALAXYCOIN | 17023.83 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261214T110020 | NEUTRAL | JEPA | 16901.12 | labelled | -30.1 |  |  |  | None | no eligible comparator |
-| 20261214T120018 | NEUTRAL | q-proof | 16306.41 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T120018 | NEUTRAL | q-proof | 16306.41 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261214T123122 | NEUTRAL | Inscribe | 24763.20 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T123122 | NEUTRAL | q-proof | 17983.73 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T130121 | NEUTRAL | GTFS | 82591.32 | pending | None |  |  |  | None | no eligible comparator |
