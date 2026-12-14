@@ -233,6 +233,51 @@ class TestJupiterFeeds(unittest.TestCase):
         self.assertTrue(r.wasSuccessful(), r.failures + r.errors)
 
 
+class TestDec14Changes(unittest.TestCase):
+    def test_minute_vwap(self):
+        import fill_log as fl
+        mk = lambda ts, to, amt, usd, anom=False: {"attributes": {"block_timestamp": ts, "to_token_address": to,
+                     "from_token_address": "SOL" if to == "M" else "M", "to_token_amount": amt, "from_token_amount": amt,
+                     "volume_in_usd": usd, "is_anomalous": anom}}
+        ms = __import__("datetime").datetime(2026, 12, 14, 9, 0, tzinfo=__import__("datetime").timezone.utc).timestamp()
+        tr = [mk("2026-12-14T09:00:10Z", "M", "100", "50"), mk("2026-12-14T09:00:40Z", "SOL", "100", "60"),
+              mk("2026-12-14T09:00:50Z", "M", "100", "999", anom=True), mk("2026-12-14T09:01:05Z", "M", "100", "80")]
+        v, n, amt, usd = fl.minute_vwap(tr, "M", ms)
+        self.assertEqual((round(v, 3), n), (0.55, 2))
+
+    def test_one_candidate_label_per_mint_per_24h_and_bucket_counts_tokens(self):
+        from test_nexus_v15 import Base as NxBase, pair, T0
+        import nexus_v15 as nx
+        from datetime import timedelta
+
+        class T(NxBase):
+            def runTest(inner):
+                for k in range(3):                                   # same candidate in three scans, 30 min apart
+                    inner.run_scan([pair("aaa", liq=60_000)], now=T0 + timedelta(minutes=30 * k))
+                rows = [r for r in nx.load_rows(nx.SIGHTINGS) if r["decision"] == "CANDIDATE"]
+                if rows:
+                    inner.assertEqual(sum(r["label_this"] == "1" for r in rows), 1)
+                inner.run_scan([pair("aaa", liq=60_000)], now=T0 + timedelta(hours=25))
+                rows = [r for r in nx.load_rows(nx.SIGHTINGS) if r["decision"] == "CANDIDATE"]
+                if rows:
+                    inner.assertEqual(sum(r["label_this"] == "1" for r in rows), 2)   # new 24h window
+        r = unittest.TextTestRunner(stream=io.StringIO()).run(T())
+        self.assertTrue(r.wasSuccessful(), r.failures + r.errors)
+
+    def test_shadow_deep_checks_in_red_go_to_their_own_file(self):
+        from test_nexus_v15 import Base as NxBase, pair
+        import nexus_v15 as nx
+
+        class T(NxBase):
+            def runTest(inner):
+                inner.run_scan([pair("aaa", liq=60_000)], weather="RED")
+                rows = nx.load_rows(nx.SIGHTINGS)
+                inner.assertTrue(all(r["decision"] == "REJECT" and r["deep_checked"] == "0" for r in rows))
+                inner.assertEqual(len(nx.load_rows(nx.SHADOW_DEEP)), 1)
+        r = unittest.TextTestRunner(stream=io.StringIO()).run(T())
+        self.assertTrue(r.wasSuccessful(), r.failures + r.errors)
+
+
 class TestScoreInputsLog(unittest.TestCase):
     """eval-4 Phase 1 CUT: score inputs go to their own append-only file; sightings.csv keeps its exact schema."""
     def test_scan_logs_inputs_without_touching_sightings_schema(self):

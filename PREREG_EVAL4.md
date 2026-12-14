@@ -73,3 +73,32 @@
 - Ops for the one-off stock intake: 24h queue capacity raised from 60 to 90 sightings per session; heartbeat gap from 75
   to 90 min to match the longer queue step. The stop rule (queue grows across two sessions in a row -> pause and report)
   is NOT changed; if the intake trips it, collection pauses and the report says so.
+
+## eval-5 addendum 3 (14 Dec 2026, ~09:00 UTC), registered BEFORE any of these numbers is computed
+Owner brief of 14 Dec. All results below are INTERIM and DESCRIPTIVE on eval-5 records; the eval-5 verdict (protocol
+section 5, 300 complete outcomes, trail-15% 24h) is unchanged and is not moved by anything here.
+- Data: candles24 manifest joined to the release blobs (`eval5_score.py`). Unit = one MINT (first liquid aged sighting,
+  `candles24.aged_first`); scan-clustered bootstrap (2,000 draws, seed 7). Split: eval-5 records (code containing
+  PROTOCOL_EVAL5.md, first scan 2026-12-04 23:00) are the primary set; pre-eval-5 windows are context only.
+  Feed views per addendum 2: existing feeds / all / Jupiter only.
+- Path metrics per mint (24h from entry = HIGH of first candle >= t0+2 min): peak/entry (max HIGH), time to 2x/3x/5x
+  (first candle HIGH >= k x entry; also first CLOSE >= 2x), max adverse excursion (min LOW/entry - 1), max drawdown from
+  the running peak. Reported as distributions (quantiles, share reaching 2x/3x/5x/10x), not only means.
+- Exit arms (3, fixed now): (S) scalp control TP40/SL25 60m; (T) trail-15% 24h (settled primary); (M) multiple arm:
+  sell 1/3 at +100%, 1/3 at +200%, 1/3 at +400% (barriers hit by candle HIGH, filled at the barrier), stop -50% on the
+  remaining position (candle LOW, filled at LOW), remainder closed at the 24h close; same rug and cost rules.
+- jump_up and other price_problem codes: a FLAG, not a reject. Every arm reported on all mints and with flagged mints
+  excluded.
+- Chase filter (1 threshold, fixed now): exclude mints with ch_h1 > +100% at the sighting. Reported: excluded vs kept,
+  per arm.
+- Power: sigma of mint-level net (arm T) measured; required n for a +5-point mean at 80% power (two-sided 5%) published;
+  and for the paired design (Tier A/B candidate minus mean of matched same-scan aged controls) from the measured sigma
+  of differences.
+- Regime block (population level): the same metrics and arms for RED+DEEP_RED aged mints vs GREEN+NEUTRAL. Candidate
+  level needs shadow deep checks in RED/DEEP_RED (live change below): tokens whose ONLY cheap fail is the regime abstain
+  get deep-checked (within the existing 8-per-scan budget, after non-regime tokens) and logged as would-be Tier A/B;
+  their decision stays REJECT.
+- Fill test (kill-list 1): from fill_log.csv x candles24, quote vs the quote-minute candle's open/high/close and vs the
+  protocol entry candle (first >= t0+2 min); plus VWAP of the quote minute from GeckoTerminal trades for the next 20
+  signals (live change). Primary statistic: median (candle HIGH - quote)/quote in the quote minute.
+Variants added by this addendum: 1 (arm M) + 1 (chase) = 2. Running total 27.

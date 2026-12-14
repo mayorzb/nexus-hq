@@ -183,7 +183,14 @@ def aged_first(S):
 def queue(data, now, only=None):
     """only=None -> eval-5 population (aged_first). only=set of sighting_ids -> exactly those rows (backfill)."""
     S = read_csv(os.path.join(data, "sightings.csv"))
-    rows = aged_first(S) if only is None else [s for s in S if s["sighting_id"] in only and s.get("pool")]
+    if only is None:
+        rows, fc = aged_first(S), set()
+        for s in sorted(S, key=lambda s: (s["seen_at"], s["sighting_id"])):     # + each mint's FIRST candidate
+            if s.get("decision") == "CANDIDATE" and s.get("pool") and s["mint"] not in fc:   # sighting (paired test)
+                fc.add(s["mint"])
+                rows.append(s)
+    else:
+        rows = [s for s in S if s["sighting_id"] in only and s.get("pool")]
     seen, q = set(), []
     for s in rows:
         if s["sighting_id"] in seen:
