@@ -1335,3 +1335,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261214T002213-DEW9dSN6,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
 20261214T002213-Gbu7JAKh,UNVERIFIED,0,3,,RugCheck failed (HTTP Error 400: Bad Request); holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
 20261214T002213-NV2RYH95,WATCH,0,1,,RugCheck failed (HTTP Error 400: Bad Request)
+20261214T005213-4CxjZyMN,WATCH,0,0,,
+20261214T005213-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261214T005213-8Jx8AAHj,WATCH,0,0,,
+20261214T005213-9Pq7aLAb,WATCH,0,0,,
+20261214T005213-DEW9dSN6,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261214T005213-GJAFwWjJ,REJECT,5,0,"top-10 wallets own 76% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 33 wallets made the last 300 trades (a few wallets dominate); one wallet drives 44% of recent volume; bot-like round-tripping wallets drive 84% of ",
+20261214T005213-Gbu7JAKh,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261214T005213-NV2RYH95,WATCH,0,0,,

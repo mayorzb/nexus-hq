@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 757 |
-| sightings | 62053 |
-| liquid sightings | 33800 |
-| first liquid sightings = unique tokens with an outcome row | 3293 |
-|   young | 2101 |
-|   mature | 1092 |
+| eval-2 scans | 758 |
+| sightings | 62191 |
+| liquid sightings | 33894 |
+| first liquid sightings = unique tokens with an outcome row | 3298 |
+|   young | 2102 |
+|   mature | 1096 |
 |   other | 100 |
-| young with a comparator (cap 2) | 312 |
+| young with a comparator (cap 2) | 313 |
 | young without a comparator | 1789 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 112 |
+|   pairs: young or mature outcome not yet usable | 113 |
 | complete pairs (both 60m outcomes labelled) | 191 |
 | scans contributing a complete pair | 124 |
 
 ## 60m outcome status by group
 
-- young: labelled 1620/2101, no_valid_entry 68/2101, pending 5/2101, unknown 289/2101, unreliable 119/2101
-- mature: labelled 1015/1092, pending 4/1092, unknown 72/1092, unreliable 1/1092
-- no valid entry: young 68/2101, mature 0/1092
+- young: labelled 1620/2102, no_valid_entry 68/2102, pending 6/2102, unknown 289/2102, unreliable 119/2102
+- mature: labelled 1015/1096, pending 8/1096, unknown 72/1096, unreliable 1/1096
+- no valid entry: young 68/2102, mature 0/1096
 
 ## Effect (after costs; unit = scan)
 
@@ -2254,3 +2254,4 @@
 | 20261214T002213 | NEUTRAL | BitDog | 31174.68 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T002213 | NEUTRAL | Reindeer | 23884.40 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T002213 | NEUTRAL | XMAS | 21161.59 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T005213 | NEUTRAL | Cyber Miam | 87386.46 | pending | None | JOB | 153899.76 | pending | None |  |
