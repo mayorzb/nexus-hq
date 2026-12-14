@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 773 |
-| sightings | 64222 |
-| liquid sightings | 35298 |
-| first liquid sightings = unique tokens with an outcome row | 3389 |
-|   young | 2130 |
-|   mature | 1159 |
+| eval-2 scans | 774 |
+| sightings | 64355 |
+| liquid sightings | 35395 |
+| first liquid sightings = unique tokens with an outcome row | 3395 |
+|   young | 2132 |
+|   mature | 1163 |
 |   other | 100 |
 | young with a comparator (cap 2) | 316 |
-| young without a comparator | 1814 |
+| young without a comparator | 1816 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 115 |
-| complete pairs (both 60m outcomes labelled) | 192 |
-| scans contributing a complete pair | 125 |
+|   pairs: young or mature outcome not yet usable | 113 |
+| complete pairs (both 60m outcomes labelled) | 194 |
+| scans contributing a complete pair | 126 |
 
 ## 60m outcome status by group
 
-- young: labelled 1641/2130, no_valid_entry 69/2130, pending 6/2130, unknown 290/2130, unreliable 124/2130
-- mature: labelled 1072/1159, pending 13/1159, unknown 73/1159, unreliable 1/1159
-- no valid entry: young 69/2130, mature 0/1159
+- young: labelled 1643/2132, no_valid_entry 69/2132, pending 6/2132, unknown 290/2132, unreliable 124/2132
+- mature: labelled 1077/1163, pending 12/1163, unknown 73/1163, unreliable 1/1163
+- no valid entry: young 69/2132, mature 0/1163
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -29.02 points, 95% interval (-38.33, -19.72); scans with young worse 88/125
-- Pairs with young worse: 139/192 (72.4%); pair mean -26.66, median -27.11
-- Big loss (<= -20%): young 137/192, mature 45/192
+- Scan-level mean difference (young - mature): -29.14 points, 95% interval (-38.0, -20.13); scans with young worse 89/126
+- Pairs with young worse: 140/194 (72.2%); pair mean -26.84, median -27.11
+- Big loss (<= -20%): young 138/194, mature 45/194
 
 ## Comparator reuse (cap 2)
 
@@ -2278,9 +2278,11 @@
 | 20261214T065203 | NEUTRAL | SPCX6900 | 24956.46 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261214T065203 | NEUTRAL | OSCAR | 24875.17 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261214T065203 | NEUTRAL | ETCHY | 19900.97 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261214T072202 | NEUTRAL | ROADBUG | 79984.15 | pending | None | JOB | 150162.66 | pending | None |  |
-| 20261214T072202 | NEUTRAL | NEX Ai | 24844.23 | pending | None | WEIGHTS | 39388.35 | pending | None |  |
-| 20261214T072202 | NEUTRAL | RUNE | 24728.69 | pending | None | WEIGHTS | 39388.35 | pending | None |  |
+| 20261214T072202 | NEUTRAL | ROADBUG | 79984.15 | labelled | -100.0 | JOB | 150162.66 | labelled | 4.14 |  |
+| 20261214T072202 | NEUTRAL | NEX Ai | 24844.23 | labelled | 37.0 | WEIGHTS | 39388.35 | labelled | 20.31 |  |
+| 20261214T072202 | NEUTRAL | RUNE | 24728.69 | pending | None | WEIGHTS | 39388.35 | labelled | 20.31 |  |
 | 20261214T075201 | NEUTRAL | Nihao | 26721.01 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T075201 | NEUTRAL | Nihao | 16523.81 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T082200 | NEUTRAL | Nihao | 26200.99 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T085159 | NEUTRAL | GCAT | 26814.58 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T085159 | NEUTRAL | TWENIGHT | 23700.23 | pending | None |  |  |  | None | no eligible comparator |
