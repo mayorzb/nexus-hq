@@ -18,6 +18,7 @@ import nexus_v15 as nx
 EVAL5_START = "2026-12-04T23:00"
 GN, RR = ("GREEN", "NEUTRAL"), ("RED", "DEEP_RED")
 CHASE_CH_H1 = 100.0
+ARMS = ("S", "T", "M", "F80", "F90")
 
 
 def ts(s):
@@ -66,7 +67,9 @@ def path(d):
 
 
 def exit_sim(p, arm, cost, cost_mult=1.0):
-    """arm in S (TP40/SL25 60m), T (trail 15% 24h), M (thirds at 2x/3x/5x, stop -50%, 24h). -> net % or None."""
+    """arm in S (TP40/SL25 60m), T (trail 15% 24h), M (thirds at 2x/3x/5x, stop -50%, 24h), F80/F90 (fixed stop -80% /
+       -90%, no take-profit, 24h; addendum 4, exploratory). The rug rule (LOW <= 10% of entry -> -100) runs first, so
+       F90 coincides with it. -> net % or None."""
     e, cs = p["entry"], p["candles"]
     if arm == "S":
         horizon_end = p["t_entry"] + 60 * 60
@@ -82,6 +85,8 @@ def exit_sim(p, arm, cost, cost_mult=1.0):
         if arm == "S" and lo <= e * 0.75:
             gross += left * (lo / e - 1); left = 0; break
         if arm == "T" and lo <= peak * 0.85:
+            gross += left * (lo / e - 1); left = 0; break
+        if arm in ("F80", "F90") and lo <= e * (0.2 if arm == "F80" else 0.1):
             gross += left * (lo / e - 1); left = 0; break
         if arm == "M" and lo <= e * 0.5:
             gross += left * (lo / e - 1); left = 0; break
@@ -113,8 +118,10 @@ def stats(rows):
     sm = [st.mean(v) for _, v in sorted(bs.items())]
     v = sorted(b for _, b in rows)
     q = lambda f: round(v[min(len(v) - 1, int(f * len(v)))], 1)
-    return {"n": len(v), "scans": len(sm), "mean": round(st.mean(sm), 2), "ci95": E2.boot_ci(sm),
+    return {"n": len(v), "scans": len(sm), "mean": round(st.mean(sm), 2), "mean_n": round(st.mean(v), 2),
+            "ci95": E2.boot_ci(sm),
             "median": round(st.median(v), 2), "p10": q(.1), "p25": q(.25), "p75": q(.75), "p90": q(.9), "p99": q(.99),
+            "max": round(v[-1], 1),
             "hit_pct": round(100 * sum(x > 0 for x in v) / len(v), 1),
             "big_loss_pct": round(100 * sum(x <= -20 for x in v) / len(v), 1), "sd": round(st.pstdev(v), 1)}
 
@@ -136,7 +143,7 @@ def build(data, blobs):
         m = {"s": s, "p": p, "scan": s["scan_id"], "eval5": s["seen_at"] >= EVAL5_START, "weather": s["weather"],
              "feed": "jupiter" if src.startswith("jup_") else "existing", "chase": ch is not None and ch > CHASE_CH_H1,
              "flag": p["flag"]}
-        for arm in ("S", "T", "M"):
+        for arm in ARMS:
             m[arm] = exit_sim(p, arm, cost)
             m[arm + "2x"] = exit_sim(p, arm, cost, 2.0)
         mints.append(m)
@@ -151,7 +158,9 @@ def multiples(ms):
     px = sorted(m["p"]["peak_x"] for m in ms)
     q = lambda f: round(px[min(n - 1, int(f * n))], 2)
     t2 = sorted(m["p"]["t2x_h"] for m in ms if m["p"]["t2x_h"] is not None)
+    nf = [m["p"]["peak_x"] for m in ms if not m["flag"]]
     return {"n": n, "peak_x_median": q(.5), "p75": q(.75), "p90": q(.9), "p99": q(.99), "max": round(px[-1], 1),
+            "max_excl_flag": round(max(nf), 1) if nf else None,
             **{f"reach_{k}x_pct": round(100 * sum(x >= k for x in px) / n, 1) for k in (2, 3, 5, 10)},
             "t2x_h_median": round(st.median(t2), 1) if t2 else None,
             "t2x_close_pct": round(100 * sum(1 for m in ms if m["p"]["t2x_close_h"] is not None) / n, 1),
@@ -160,9 +169,14 @@ def multiples(ms):
 
 
 def view(ms, name):
-    return {"view": name, "multiples": multiples(ms),
-            **{arm: stats([(m["scan"], m[arm]) for m in ms]) for arm in ("S", "T", "M")},
-            "T_2xcost": stats([(m["scan"], m["T2x"]) for m in ms]), "M_2xcost": stats([(m["scan"], m["M2x"]) for m in ms])}
+    out = {"view": name, "multiples": multiples(ms),
+           **{arm: stats([(m["scan"], m[arm]) for m in ms]) for arm in ARMS},
+            **{a + "_2xcost": stats([(m["scan"], m[a + "2x"]) for m in ms]) for a in ARMS if a != "S"}}
+    for arm in ARMS:                                     # flags-excluded max beside every arm's p99 and max
+        v = [m[arm] for m in ms if m[arm] is not None and not m["flag"]]
+        if out[arm].get("n", 0) >= 2:
+            out[arm]["max_excl_flag"] = round(max(v), 1) if v else None
+    return out
 
 
 def power(ms):
@@ -242,31 +256,47 @@ def run(data, blobs):
              view([m for m in e5 if m["weather"] in RR], "eval-5 RED+DEEP_RED (regime block test)"),
              view([m for m in mints if not m["eval5"]], "context: pre-eval-5 windows (all regimes)")]
     gn = [m for m in e5 if m["weather"] in GN]
-    return {"mints_scored": len(mints), "eval5_mints": len(e5), "flagged_eval5": sum(1 for m in e5 if m["flag"]),
+    comp = {"multiples_n": sum(1 for m in gn if m["p"]["covered_to_h"] >= 23.5 or m["p"]["peak_x"] >= 2),
+            "multiples_jupiter": sum(1 for m in gn if m["feed"] == "jupiter" and (m["p"]["covered_to_h"] >= 23.5 or m["p"]["peak_x"] >= 2)),
+            "arms_n": sum(1 for m in gn if m["T"] is not None),
+            "arms_jupiter": sum(1 for m in gn if m["feed"] == "jupiter" and m["T"] is not None)}
+    cl = [s for s in S if s["decision"] == "CANDIDATE" and s["label_this"] == "1"]
+    boundary = {"since": nx.CAND_PER_MINT_SINCE, "pre_fix_rows": sum(1 for s in cl if s["seen_at"] < nx.CAND_PER_MINT_SINCE),
+                "post_fix_rows": sum(1 for s in cl if s["seen_at"] >= nx.CAND_PER_MINT_SINCE)}
+    return {"composition": comp, "candidate_label_boundary": boundary, "mints_scored": len(mints), "eval5_mints": len(e5), "flagged_eval5": sum(1 for m in e5 if m["flag"]),
             "views": views, "power": power(gn), "paired": paired(S, gn), "fill_test": fill_test(data, W)}
 
 
 def render(r):
     L = [f"# eval-5 interim scorer (descriptive; verdict rule unchanged)", "",
-         f"mints scored {r['mints_scored']}, eval-5 {r['eval5_mints']} (price-problem flagged {r['flagged_eval5']})", ""]
+         f"mints scored {r['mints_scored']}, eval-5 {r['eval5_mints']} (price-problem flagged {r['flagged_eval5']})", "",
+         f"**Pooled GREEN+NEUTRAL is mostly Jupiter-sourced:** {r['composition']['multiples_jupiter']}/{r['composition']['multiples_n']} "
+         f"= {100*r['composition']['multiples_jupiter']/max(1,r['composition']['multiples_n']):.0f}% of the multiples rows and "
+         f"{r['composition']['arms_jupiter']}/{r['composition']['arms_n']} = {100*r['composition']['arms_jupiter']/max(1,r['composition']['arms_n']):.0f}% "
+         f"of the exit-arm rows. Read every arm by feed; pooled figures alone can invert a conclusion.", "",
+         f"Candidate-label compliance boundary (CAND_PER_MINT_SINCE = {r['candidate_label_boundary']['since']}): "
+         f"{r['candidate_label_boundary']['pre_fix_rows']} pre-fix rows, {r['candidate_label_boundary']['post_fix_rows']} post-fix rows. "
+         f"The primary arm (aged_first) is not affected by this fix.", ""]
     L += ["## Multiples (24h, from entry)", "",
-          "| view | n | median peak x | p75 | p90 | p99 | max | reach 2x | 3x | 5x | 10x | median h to 2x | close>=2x | median MAE | median DD from peak |",
-          "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+          "| view | n | median peak x | p75 | p90 | p99 \\| max \\| excl-flag max | reach 2x | 3x | 5x | 10x | median h to 2x | close>=2x | median MAE | median DD from peak |",
+          "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for v in r["views"]:
         x = v["multiples"]
         if x.get("n"):
-            L.append(f"| {v['view']} | {x['n']} | {x['peak_x_median']} | {x['p75']} | {x['p90']} | {x['p99']} | {x['max']} | "
+            L.append(f"| {v['view']} | {x['n']} | {x['peak_x_median']} | {x['p75']} | {x['p90']} | p99 {x['p99']} \\| max {x['max']} \\| excl-flag max {x['max_excl_flag']} | "
                      f"{x['reach_2x_pct']}% | {x['reach_3x_pct']}% | {x['reach_5x_pct']}% | {x['reach_10x_pct']}% | "
                      f"{x['t2x_h_median']} | {x['t2x_close_pct']}% | {x['mae_median_pct']}% | {x['mdd_median_pct']}% |")
-    L += ["", "## Exit arms (net % per mint after costs; S scalp TP40/SL25 60m, T trail-15% 24h, M thirds at 2x/3x/5x stop -50% 24h)", "",
-          "| view | arm | n | mean [scan CI] | median | p10 | p90 | p99 | hit % | big-loss % | 2x cost mean |", "|---|---|---|---|---|---|---|---|---|---|---|"]
+    L += ["", "## Exit arms (net % per mint after costs; S scalp TP40/SL25 60m, T trail-15% 24h, M thirds at 2x/3x/5x stop -50% 24h, "
+          "F80/F90 fixed stop -80%/-90% no take-profit 24h: EXPLORATORY, addendum 4)", "",
+          "| view | arm | n | mean (scan-weighted) [scan CI] | mean (n-weighted) | median | p10 | p90 | p99 \\| max \\| excl-flag max | hit % | big-loss % | 2x cost mean (scan-weighted) |",
+          "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for v in r["views"]:
-        for arm in ("S", "T", "M"):
+        for arm in ARMS:
             x = v[arm]
             if x.get("n", 0) >= 2:
                 c2 = v.get(arm + "_2xcost", {}).get("mean", "") if arm != "S" else ""
-                L.append(f"| {v['view']} | {arm} | {x['n']} | {x['mean']} {x['ci95']} | {x['median']} | {x['p10']} | {x['p90']} | "
-                         f"{x['p99']} | {x['hit_pct']} | {x['big_loss_pct']} | {c2} |")
+                L.append(f"| {v['view']} | {arm} | {x['n']} | {x['mean']} {x['ci95']} | {x['mean_n']} | {x['median']} | {x['p10']} | {x['p90']} | "
+                         f"p99 {x['p99']} \\| max {x['max']} \\| excl-flag max {x.get('max_excl_flag')} | {x['hit_pct']} | {x['big_loss_pct']} | {c2} |")
     L += ["", "## Power", "", f"- unpaired (arm T, eval-5 G+N): {r['power']}", f"- paired (Tier A vs 2 matched same-scan controls, arm T): {r['paired']}",
           "", "## Fill test (positive = candle price ABOVE the Jupiter quote)", ""]
     for k, x in r["fill_test"].items():

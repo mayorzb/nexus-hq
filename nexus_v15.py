@@ -193,6 +193,9 @@ STATE_FILE = "state.json"
 DEAD_FILE = "dead_checks.json"
 SCORE_INPUTS = "score_inputs.csv"   # eval-4: append-only; the concept score itself was CUT (PREREG_EVAL4.md, Phase 1)
 DEEP_RESULTS = "deep_results.csv"   # eval-4: append-only; every deep check's full outcome (Tier A/B need it even when
+CAND_PER_MINT_SINCE = "2026-12-14T09:30:00+00:00"   # compliance boundary: first scan on code with one CANDIDATE
+                                                    # label per mint per 24h (merge fafa17b, 09:01 UTC). Candidate label
+                                                    # rows with seen_at before this are pre-fix (replicated per scan).
 SHADOW_DEEP = "shadow_deep.csv"     # eval-5: deep checks on tokens blocked ONLY by the regime abstain (would-be Tier A/B)
 DEEP_RESULT_COLS = ["sighting_id", "verdict", "n_fails", "n_unknown", "fails", "unknowns"]  # a regime abstain hides it)
 JUP_TOKENS = "https://lite-api.jup.ag/tokens/v2"
