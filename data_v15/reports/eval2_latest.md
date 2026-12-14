@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 792 |
-| sightings | 66736 |
-| liquid sightings | 37109 |
-| first liquid sightings = unique tokens with an outcome row | 3428 |
-|   young | 2163 |
-|   mature | 1165 |
+| eval-2 scans | 793 |
+| sightings | 66870 |
+| liquid sightings | 37204 |
+| first liquid sightings = unique tokens with an outcome row | 3432 |
+|   young | 2166 |
+|   mature | 1166 |
 |   other | 100 |
-| young with a comparator (cap 2) | 316 |
-| young without a comparator | 1847 |
+| young with a comparator (cap 2) | 318 |
+| young without a comparator | 1848 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 113 |
+|   pairs: young or mature outcome not yet usable | 115 |
 | complete pairs (both 60m outcomes labelled) | 194 |
 | scans contributing a complete pair | 126 |
 
 ## 60m outcome status by group
 
-- young: labelled 1667/2163, no_valid_entry 69/2163, pending 5/2163, unknown 291/2163, unreliable 131/2163
-- mature: labelled 1091/1165, unknown 73/1165, unreliable 1/1165
-- no valid entry: young 69/2163, mature 0/1165
+- young: labelled 1669/2166, no_valid_entry 69/2166, pending 6/2166, unknown 291/2166, unreliable 131/2166
+- mature: labelled 1091/1166, pending 1/1166, unknown 73/1166, unreliable 1/1166
+- no valid entry: young 69/2166, mature 0/1166
 
 ## Effect (after costs; unit = scan)
 
@@ -149,6 +149,7 @@
 - 20261212T064727-GHwx87cF: BEAT (20261212T064727), DUBS (20261212T064727)
 - 20261213T084652-8V62jmYa: PULSE (20261213T084652), CALYPSO (20261213T084652)
 - 20261214T072202-9vv3fTog: NEX Ai (20261214T072202), RUNE (20261214T072202)
+- 20261214T183201-8zZ48bNi: PSTR (20261214T183201), UPDUCK (20261214T183201)
 
 ## Every pair
 
@@ -2312,8 +2313,11 @@
 | 20261214T160205 | NEUTRAL | STEVE | 24787.95 | labelled | -32.72 |  |  |  | None | no eligible comparator |
 | 20261214T160205 | NEUTRAL | Steve | 21248.80 | labelled | -70.96 |  |  |  | None | no eligible comparator |
 | 20261214T163204 | NEUTRAL | FMUSK | 22914.34 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261214T170203 | NEUTRAL | CLANKER | 24977.14 | pending | None |  |  |  | None | no eligible comparator |
-| 20261214T170203 | NEUTRAL | 2FRENS | 23850.79 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T170203 | NEUTRAL | CLANKER | 24977.14 | labelled | 37.0 |  |  |  | None | no eligible comparator |
+| 20261214T170203 | NEUTRAL | 2FRENS | 23850.79 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261214T173203 | RED | BEIGHTS | 30042.61 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T173203 | RED | Solchy | 20912.89 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T180202 | RED | CALLING | 20221.91 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T183201 | RED | CIPHER | 83719.08 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T183201 | RED | PSTR | 35557.34 | pending | None | XBT | 20038.91 | pending | None |  |
+| 20261214T183201 | RED | UPDUCK | 20660.95 | pending | None | XBT | 20038.91 | pending | None |  |
