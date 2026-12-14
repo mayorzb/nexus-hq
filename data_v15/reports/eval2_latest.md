@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 763 |
-| sightings | 62866 |
-| liquid sightings | 34356 |
-| first liquid sightings = unique tokens with an outcome row | 3329 |
-|   young | 2111 |
-|   mature | 1118 |
+| eval-2 scans | 764 |
+| sightings | 63003 |
+| liquid sightings | 34452 |
+| first liquid sightings = unique tokens with an outcome row | 3334 |
+|   young | 2112 |
+|   mature | 1122 |
 |   other | 100 |
 | young with a comparator (cap 2) | 313 |
-| young without a comparator | 1798 |
+| young without a comparator | 1799 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 112 |
 | complete pairs (both 60m outcomes labelled) | 192 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1627/2111, no_valid_entry 69/2111, pending 6/2111, unknown 289/2111, unreliable 120/2111
-- mature: labelled 1031/1118, pending 14/1118, unknown 72/1118, unreliable 1/1118
-- no valid entry: young 69/2111, mature 0/1118
+- young: labelled 1629/2112, no_valid_entry 69/2112, pending 4/2112, unknown 289/2112, unreliable 121/2112
+- mature: labelled 1035/1122, pending 14/1122, unknown 72/1122, unreliable 1/1122
+- no valid entry: young 69/2112, mature 0/1122
 
 ## Effect (after costs; unit = scan)
 
@@ -2258,9 +2258,10 @@
 | 20261214T012213 | NEUTRAL | Snowloop | 17639.06 | labelled | 36.67 |  |  |  | None | no eligible comparator |
 | 20261214T015212 | NEUTRAL | XMAS PEPE | 26056.32 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261214T015212 | NEUTRAL | CYBERCAT | 22235.17 | no_valid_entry | None |  |  |  | None | no eligible comparator |
-| 20261214T022211 | NEUTRAL | Dogeball | 38989.33 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T022211 | NEUTRAL | Dogeball | 38989.33 | labelled | -29.2 |  |  |  | None | no eligible comparator |
 | 20261214T022211 | NEUTRAL | RUNEX | 19841.45 | pending | None |  |  |  | None | no eligible comparator |
-| 20261214T022211 | NEUTRAL | WCR | 18142.98 | pending | None |  |  |  | None | no eligible comparator |
-| 20261214T022211 | NEUTRAL | vVAULT | 16911.03 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T022211 | NEUTRAL | WCR | 18142.98 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261214T022211 | NEUTRAL | vVAULT | 16911.03 | labelled | -30.37 |  |  |  | None | no eligible comparator |
 | 20261214T025210 | NEUTRAL | Win | 18384.47 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T032209 | NEUTRAL | ADELIE | 38474.65 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T035208 | NEUTRAL | Democat | 24106.89 | pending | None |  |  |  | None | no eligible comparator |
