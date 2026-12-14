@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 767 |
-| sightings | 63412 |
-| liquid sightings | 34727 |
-| first liquid sightings = unique tokens with an outcome row | 3351 |
-|   young | 2117 |
-|   mature | 1134 |
+| eval-2 scans | 768 |
+| sightings | 63548 |
+| liquid sightings | 34818 |
+| first liquid sightings = unique tokens with an outcome row | 3356 |
+|   young | 2118 |
+|   mature | 1138 |
 |   other | 100 |
 | young with a comparator (cap 2) | 313 |
-| young without a comparator | 1804 |
+| young without a comparator | 1805 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 112 |
 | complete pairs (both 60m outcomes labelled) | 192 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1630/2117, no_valid_entry 69/2117, pending 6/2117, unknown 289/2117, unreliable 123/2117
-- mature: labelled 1048/1134, pending 12/1134, unknown 73/1134, unreliable 1/1134
-- no valid entry: young 69/2117, mature 0/1134
+- young: labelled 1632/2118, no_valid_entry 69/2118, pending 5/2118, unknown 289/2118, unreliable 123/2118
+- mature: labelled 1052/1138, pending 12/1138, unknown 73/1138, unreliable 1/1138
+- no valid entry: young 69/2118, mature 0/1138
 
 ## Effect (after costs; unit = scan)
 
@@ -2265,8 +2265,9 @@
 | 20261214T025210 | NEUTRAL | Win | 18384.47 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261214T032209 | NEUTRAL | ADELIE | 38474.65 | labelled | -39.17 |  |  |  | None | no eligible comparator |
 | 20261214T035208 | NEUTRAL | Democat | 24106.89 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261214T042207 | NEUTRAL | BCAT | 42443.06 | pending | None |  |  |  | None | no eligible comparator |
-| 20261214T042207 | NEUTRAL | WEIGHTS | 15567.97 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T042207 | NEUTRAL | BCAT | 42443.06 | labelled | -3.38 |  |  |  | None | no eligible comparator |
+| 20261214T042207 | NEUTRAL | WEIGHTS | 15567.97 | labelled | -53.44 |  |  |  | None | no eligible comparator |
 | 20261214T045206 | NEUTRAL | BOB | 33879.29 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T052205 | NEUTRAL | GLOOSH | 27142.60 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T052205 | NEUTRAL | ELON | 15626.45 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T055205 | NEUTRAL | Qtree | 33882.63 | pending | None |  |  |  | None | no eligible comparator |
