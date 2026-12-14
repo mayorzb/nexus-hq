@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 765 |
-| sightings | 63141 |
-| liquid sightings | 34549 |
-| first liquid sightings = unique tokens with an outcome row | 3340 |
-|   young | 2114 |
-|   mature | 1126 |
+| eval-2 scans | 766 |
+| sightings | 63278 |
+| liquid sightings | 34641 |
+| first liquid sightings = unique tokens with an outcome row | 3345 |
+|   young | 2115 |
+|   mature | 1130 |
 |   other | 100 |
 | young with a comparator (cap 2) | 313 |
-| young without a comparator | 1801 |
+| young without a comparator | 1802 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 112 |
 | complete pairs (both 60m outcomes labelled) | 192 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1629/2114, no_valid_entry 69/2114, pending 5/2114, unknown 289/2114, unreliable 122/2114
-- mature: labelled 1040/1126, pending 13/1126, unknown 72/1126, unreliable 1/1126
-- no valid entry: young 69/2114, mature 0/1126
+- young: labelled 1630/2115, no_valid_entry 69/2115, pending 5/2115, unknown 289/2115, unreliable 122/2115
+- mature: labelled 1044/1130, pending 13/1130, unknown 72/1130, unreliable 1/1130
+- no valid entry: young 69/2115, mature 0/1130
 
 ## Effect (after costs; unit = scan)
 
@@ -2263,7 +2263,8 @@
 | 20261214T022211 | NEUTRAL | WCR | 18142.98 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261214T022211 | NEUTRAL | vVAULT | 16911.03 | labelled | -30.37 |  |  |  | None | no eligible comparator |
 | 20261214T025210 | NEUTRAL | Win | 18384.47 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261214T032209 | NEUTRAL | ADELIE | 38474.65 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T032209 | NEUTRAL | ADELIE | 38474.65 | labelled | -39.17 |  |  |  | None | no eligible comparator |
 | 20261214T035208 | NEUTRAL | Democat | 24106.89 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T042207 | NEUTRAL | BCAT | 42443.06 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T042207 | NEUTRAL | WEIGHTS | 15567.97 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T045206 | NEUTRAL | BOB | 33879.29 | pending | None |  |  |  | None | no eligible comparator |
