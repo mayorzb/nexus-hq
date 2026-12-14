@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 771 |
-| sightings | 63965 |
-| liquid sightings | 35111 |
-| first liquid sightings = unique tokens with an outcome row | 3378 |
-|   young | 2127 |
-|   mature | 1151 |
+| eval-2 scans | 772 |
+| sightings | 64096 |
+| liquid sightings | 35205 |
+| first liquid sightings = unique tokens with an outcome row | 3384 |
+|   young | 2129 |
+|   mature | 1155 |
 |   other | 100 |
 | young with a comparator (cap 2) | 316 |
-| young without a comparator | 1811 |
+| young without a comparator | 1813 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 115 |
 | complete pairs (both 60m outcomes labelled) | 192 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1636/2127, no_valid_entry 69/2127, pending 10/2127, unknown 289/2127, unreliable 123/2127
-- mature: labelled 1064/1151, pending 13/1151, unknown 73/1151, unreliable 1/1151
-- no valid entry: young 69/2127, mature 0/1151
+- young: labelled 1637/2129, no_valid_entry 69/2129, pending 10/2129, unknown 290/2129, unreliable 123/2129
+- mature: labelled 1068/1155, pending 13/1155, unknown 73/1155, unreliable 1/1155
+- no valid entry: young 69/2129, mature 0/1155
 
 ## Effect (after costs; unit = scan)
 
@@ -2260,7 +2260,7 @@
 | 20261214T015212 | NEUTRAL | XMAS PEPE | 26056.32 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261214T015212 | NEUTRAL | CYBERCAT | 22235.17 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261214T022211 | NEUTRAL | Dogeball | 38989.33 | labelled | -29.2 |  |  |  | None | no eligible comparator |
-| 20261214T022211 | NEUTRAL | RUNEX | 19841.45 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T022211 | NEUTRAL | RUNEX | 19841.45 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261214T022211 | NEUTRAL | WCR | 18142.98 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261214T022211 | NEUTRAL | vVAULT | 16911.03 | labelled | -30.37 |  |  |  | None | no eligible comparator |
 | 20261214T025210 | NEUTRAL | Win | 18384.47 | unreliable | None |  |  |  | None | no eligible comparator |
@@ -2272,7 +2272,7 @@
 | 20261214T052205 | NEUTRAL | GLOOSH | 27142.60 | labelled | 37.07 |  |  |  | None | no eligible comparator |
 | 20261214T052205 | NEUTRAL | ELON | 15626.45 | labelled | -45.89 |  |  |  | None | no eligible comparator |
 | 20261214T055205 | NEUTRAL | Qtree | 33882.63 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261214T062204 | NEUTRAL | BROKCAT | 18676.39 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T062204 | NEUTRAL | BROKCAT | 18676.39 | labelled | -31.28 |  |  |  | None | no eligible comparator |
 | 20261214T065203 | NEUTRAL | 牡丹币 | 35031.54 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T065203 | NEUTRAL | SPCX6900 | 34543.37 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T065203 | NEUTRAL | SPCX6900 | 24956.46 | pending | None |  |  |  | None | no eligible comparator |
@@ -2281,3 +2281,5 @@
 | 20261214T072202 | NEUTRAL | ROADBUG | 79984.15 | pending | None | JOB | 150162.66 | pending | None |  |
 | 20261214T072202 | NEUTRAL | NEX Ai | 24844.23 | pending | None | WEIGHTS | 39388.35 | pending | None |  |
 | 20261214T072202 | NEUTRAL | RUNE | 24728.69 | pending | None | WEIGHTS | 39388.35 | pending | None |  |
+| 20261214T075201 | NEUTRAL | Nihao | 26721.01 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T075201 | NEUTRAL | Nihao | 16523.81 | pending | None |  |  |  | None | no eligible comparator |
