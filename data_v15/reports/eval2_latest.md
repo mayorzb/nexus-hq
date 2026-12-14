@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 802 |
-| sightings | 68103 |
-| liquid sightings | 38091 |
-| first liquid sightings = unique tokens with an outcome row | 3442 |
-|   young | 2176 |
+| eval-2 scans | 803 |
+| sightings | 68244 |
+| liquid sightings | 38194 |
+| first liquid sightings = unique tokens with an outcome row | 3444 |
+|   young | 2178 |
 |   mature | 1166 |
 |   other | 100 |
 | young with a comparator (cap 2) | 318 |
-| young without a comparator | 1858 |
+| young without a comparator | 1860 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 115 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1680/2176, no_valid_entry 69/2176, pending 4/2176, unknown 291/2176, unreliable 132/2176
+- young: labelled 1680/2178, no_valid_entry 69/2178, pending 6/2178, unknown 291/2178, unreliable 132/2178
 - mature: labelled 1091/1166, unknown 74/1166, unreliable 1/1166
-- no valid entry: young 69/2176, mature 0/1166
+- no valid entry: young 69/2178, mature 0/1166
 
 ## Effect (after costs; unit = scan)
 
@@ -2331,3 +2331,5 @@
 | 20261214T223154 | RED | HAMX | 41088.87 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T223154 | RED | HamX | 26861.66 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T230154 | DEEP_RED | Hamsey | 20194.25 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T233154 | RED | maxmayhem | 37100.52 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T233154 | RED | ◎ | 18683.37 | pending | None |  |  |  | None | no eligible comparator |
