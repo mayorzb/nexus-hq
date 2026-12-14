@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 778 |
-| sightings | 64884 |
-| liquid sightings | 35785 |
+| eval-2 scans | 779 |
+| sightings | 65025 |
+| liquid sightings | 35885 |
 | first liquid sightings = unique tokens with an outcome row | 3404 |
 |   young | 2140 |
 |   mature | 1164 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1649/2140, no_valid_entry 69/2140, pending 7/2140, unknown 290/2140, unreliable 125/2140
+- young: labelled 1651/2140, no_valid_entry 69/2140, pending 5/2140, unknown 290/2140, unreliable 125/2140
 - mature: labelled 1089/1164, pending 1/1164, unknown 73/1164, unreliable 1/1164
 - no valid entry: young 69/2140, mature 0/1164
 
@@ -2288,8 +2288,8 @@
 | 20261214T085159 | NEUTRAL | TWENIGHT | 23700.23 | labelled | 36.96 |  |  |  | None | no eligible comparator |
 | 20261214T093020 | NEUTRAL | XMAS PEPE | 22124.51 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261214T093020 | NEUTRAL | ESHRINCS | 17719.44 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261214T100020 | RED | BELLMAN | 23793.96 | pending | None |  |  |  | None | no eligible comparator |
-| 20261214T100020 | RED | snowball | 17430.23 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T100020 | RED | BELLMAN | 23793.96 | labelled | 36.96 |  |  |  | None | no eligible comparator |
+| 20261214T100020 | RED | snowball | 17430.23 | labelled | -34.04 |  |  |  | None | no eligible comparator |
 | 20261214T103020 | NEUTRAL | QRL | 23746.24 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T110020 | NEUTRAL | NBR | 85846.19 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T110020 | NEUTRAL | GALAXYCOIN | 17023.83 | pending | None |  |  |  | None | no eligible comparator |

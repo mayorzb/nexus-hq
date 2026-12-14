@@ -1495,3 +1495,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261214T110020-Dz9mQ9Nz,REJECT,2,1,only 39 wallets made the last 300 trades (a few wallets dominate); one wallet drives 51% of recent volume,holder concentration unreadable
 20261214T110020-Gbu7JAKh,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
 20261214T110020-NV2RYH95,WATCH,0,0,,
+20261214T113019-4CxjZyMN,WATCH,0,0,,
+20261214T113019-5yC9BM8K,REJECT,1,1,one wallet drives 37% of recent volume,holder concentration unreadable
+20261214T113019-8Jx8AAHj,WATCH,0,0,,
+20261214T113019-9Pq7aLAb,WATCH,0,0,,
+20261214T113019-Bv1a7cEj,REJECT,1,1,RugCheck danger flags: Missing metadata,holder concentration unreadable
+20261214T113019-Dz9mQ9Nz,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261214T113019-Gbu7JAKh,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261214T113019-NV2RYH95,WATCH,0,0,,
