@@ -1,3 +1,4 @@
 sighting_id,pool,mint,quote_at,minute_start,n_trades,token_amount,usd_volume,vwap_usd,jup_buy_px,vwap_minus_quote_pct,status,detail
 20261214T093020-Pre8AREm,5fdWxxkv63NdU7t2CspjyCQrvmMvfe3mQwSgYpHam1Gs,Pre8AREmFPtoJFT8mQSXQLh56cwJmM7CFDRuoGBZiUP,1797241237,1797241200,1,4.2727e-05,0.00,101.382234668,104.242399421,-2.744,ok,
 20261214T103020-CbcyNo7m,4JAnKFddd5fFTk5PxDj3PpTWJuTEfSWQEjZJcgKQ9KwW,CbcyNo7m1amFWqEQm2m4PLv1UNvpcL3C1Ujm6AkzpKoU,1797244732,1797244680,0,,,,0.000196066085403,,no_trades,no trades of this mint in the quote minute
+20261214T110020-storenSb,59sXBgSUgGttLbvSQqY1ZzFChtdrHQGMk7mvJ19oVavA,storenSbvkfzircixnaosc5CbzNZVrHJ6S3EKrS1yqR,1797246457,1797246420,0,,,,82.3026388226,,no_trades,no trades of this mint in the quote minute
