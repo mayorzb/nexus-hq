@@ -56,6 +56,20 @@ class TestFetch(Base):
         self.assertEqual(len(cs), 15 + 1452 + 1)
         self.assertEqual(calls[1], calls[0] - 999 * 60 - 1)   # page 2 starts at page 1's oldest candle minus 1 s
 
+    def test_first_candidate_sighting_is_queued_too(self):
+        import csv as _csv
+        p = os.path.join(self.data, "sightings.csv")
+        rows = list(_csv.DictReader(open(p)))
+        rows.append({"sighting_id": "C1", "seen_at": (T0 + timedelta(hours=2)).isoformat(), "mint": "M1", "pool": "P1",
+                     "label_this": "1", "protocol": "eval-2", "age_h": "7", "b0_liquid": "1", "decision": "CANDIDATE"})
+        with open(p, "w", newline="") as f:
+            w = _csv.DictWriter(f, fieldnames=list(rows[-1]))
+            w.writeheader()
+            w.writerows([dict({"decision": ""}, **r) for r in rows])
+        q = [sid for _, sid, _ in c24.queue(self.data, NOW)]
+        self.assertIn("C1", q)
+        self.assertIn("S1", q)
+
     def test_only_due_labelled_sightings_are_queued(self):
         s, rows = c24.run(self.data, now=NOW, get=fake_gt())
         self.assertEqual([r["sighting_id"] for r in rows], ["S1"])

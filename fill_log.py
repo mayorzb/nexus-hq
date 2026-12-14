@@ -19,6 +19,10 @@ COLS = ["logged_at", "sighting_id", "scan_id", "mint", "pool", "t0", "weather", 
         "decimals", "usdc_in", "tokens_out", "usdc_back", "jup_buy_px", "quoted_rt_loss_pct", "model_rt_cost_pct",
         "impact_buy_pct", "impact_sell_pct", "status", "detail"]
 REGIMES = ("GREEN", "NEUTRAL")
+VWAP_TARGET = 20                  # kill-list 1: VWAP of the quote minute from real trades, for the first 20 signals
+VWAP_COLS = ["sighting_id", "pool", "mint", "quote_at", "minute_start", "n_trades", "token_amount", "usd_volume",
+             "vwap_usd", "jup_buy_px", "vwap_minus_quote_pct", "status", "detail"]
+GT = "https://api.geckoterminal.com/api/v2"
 MAX_PER_SCAN = 20                 # cap (eval-5 feeds add many signals); a seeded random sample keeps it unbiased
 DECIMALS_URLS = ("https://lite-api.jup.ag/tokens/v2/search?query={q}", "https://api.jup.ag/tokens/v2/search?query={q}")
 
@@ -35,6 +39,72 @@ def decimals(get, mints):
             continue
         err = "empty result"
     return {}, err
+
+
+def minute_vwap(trades, mint, minute_start):
+    """VWAP (USD per token) of the mint's trades inside [minute_start, minute_start + 60), from GeckoTerminal pool trades
+       (fields per the trades endpoint: to/from_token_address, to/from_token_amount, volume_in_usd, block_timestamp,
+       is_anomalous). -> (vwap or None, n_trades, token_amount, usd_volume)."""
+    amt = usd = 0.0
+    n = 0
+    for t in trades:
+        a = t.get("attributes") or {}
+        if a.get("is_anomalous"):
+            continue
+        try:
+            tt = datetime.fromisoformat(a["block_timestamp"].replace("Z", "+00:00")).timestamp()
+        except (KeyError, ValueError, AttributeError):
+            continue
+        if not minute_start <= tt < minute_start + 60:
+            continue
+        if a.get("to_token_address") == mint:
+            q = float(a.get("to_token_amount") or 0)
+        elif a.get("from_token_address") == mint:
+            q = float(a.get("from_token_amount") or 0)
+        else:
+            continue
+        v = float(a.get("volume_in_usd") or 0)
+        if q > 0 and v > 0:
+            amt += q; usd += v; n += 1
+    return (usd / amt if amt else None), n, amt, usd
+
+
+def log_vwap(data, rows, get, sleep, clock):
+    """For ok quotes, until VWAP_TARGET rows exist in fill_vwap.csv: wait for the quote minute to close, fetch the pool's
+       recent trades once, write the minute's VWAP beside the quote. One GeckoTerminal call per signal (20 in total)."""
+    path = os.path.join(data, "fill_vwap.csv")
+    done = len(c24.read_csv(path))
+    out = []
+    for r in rows:
+        if done + len(out) >= VWAP_TARGET or r.get("status") != "ok":
+            continue
+        qa = int(r["quote_at"]); ms = qa - qa % 60
+        wait = ms + 75 - clock()
+        if wait > 0:
+            sleep(wait)
+        row = {k: "" for k in VWAP_COLS}
+        row.update(sighting_id=r["sighting_id"], pool=r["pool"], mint=r["mint"], quote_at=qa, minute_start=ms,
+                   jup_buy_px=r["jup_buy_px"])
+        try:
+            d = get(f"{GT}/networks/solana/pools/{r['pool']}/trades")
+            v, n, amt, usd = minute_vwap((d or {}).get("data") or [], r["mint"], ms)
+        except (urllib.error.URLError, TimeoutError, ValueError, KeyError, TypeError) as e:
+            out.append(dict(row, status="error", detail=f"{type(e).__name__}: {str(e)[:80]}"))
+            continue
+        if v is None:
+            out.append(dict(row, n_trades=n, status="no_trades", detail="no trades of this mint in the quote minute"))
+            continue
+        q = float(r["jup_buy_px"])
+        out.append(dict(row, n_trades=n, token_amount=f"{amt:.6g}", usd_volume=f"{usd:.2f}", vwap_usd=f"{v:.12g}",
+                        vwap_minus_quote_pct=round(100 * (v - q) / q, 3), status="ok"))
+    if out:
+        new = not os.path.exists(path)
+        with open(path, "a", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=VWAP_COLS, lineterminator="\n")
+            if new:
+                w.writeheader()
+            w.writerows(out)
+    return out
 
 
 def latest_signals(data):
@@ -84,6 +154,7 @@ def run(data, get=ft.http_json, sleep=time.sleep, clock=time.time):
                          model_rt_cost_pct=ft.est_rt_cost(liq) if liq else "", impact_buy_pct=round(imp, 3),
                          impact_sell_pct=round(imp2, 3), status="ok"))
         sleep(0.6)
+    rows_vwap = log_vwap(data, rows, get, sleep, clock)
     path = os.path.join(data, "fill_log.csv")
     new = not os.path.exists(path)
     with open(path, "a", newline="") as f:

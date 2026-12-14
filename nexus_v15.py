@@ -193,6 +193,7 @@ STATE_FILE = "state.json"
 DEAD_FILE = "dead_checks.json"
 SCORE_INPUTS = "score_inputs.csv"   # eval-4: append-only; the concept score itself was CUT (PREREG_EVAL4.md, Phase 1)
 DEEP_RESULTS = "deep_results.csv"   # eval-4: append-only; every deep check's full outcome (Tier A/B need it even when
+SHADOW_DEEP = "shadow_deep.csv"     # eval-5: deep checks on tokens blocked ONLY by the regime abstain (would-be Tier A/B)
 DEEP_RESULT_COLS = ["sighting_id", "verdict", "n_fails", "n_unknown", "fails", "unknowns"]  # a regime abstain hides it)
 JUP_TOKENS = "https://lite-api.jup.ag/tokens/v2"
 JUP_FEEDS = {"jup_toptraded": f"{JUP_TOKENS}/toptraded/1h?limit=100",          # eval-5 feeds admitted 7 Dec 2026 on
@@ -225,7 +226,7 @@ def path(name):
 
 def ensure_files():
     os.makedirs(DATA_DIR, exist_ok=True)
-    for name, cols in ((SCANS, SCAN_COLS), (SIGHTINGS, SIGHT_COLS), (LABELS, LABEL_COLS), (SCORE_INPUTS, SCORE_INPUT_COLS), (DEEP_RESULTS, DEEP_RESULT_COLS), (POOL_STATE, POOL_STATE_COLS), (FEED_STATUS, FEED_STATUS_COLS)):
+    for name, cols in ((SCANS, SCAN_COLS), (SIGHTINGS, SIGHT_COLS), (LABELS, LABEL_COLS), (SCORE_INPUTS, SCORE_INPUT_COLS), (DEEP_RESULTS, DEEP_RESULT_COLS), (SHADOW_DEEP, DEEP_RESULT_COLS), (POOL_STATE, POOL_STATE_COLS), (FEED_STATUS, FEED_STATUS_COLS)):
         if not os.path.exists(path(name)):
             with open(path(name), "w", newline="") as f:
                 csv.writer(f).writerow(cols)
@@ -814,18 +815,21 @@ def tg(text, sender=None):
 def bucket_history(bucket, horizon=60):
     rows = [r for r in load_rows(LABELS) if r["bucket"] == bucket and r["horizon_min"] == str(horizon)
             and r["status"] == "labelled"]
-    wins = sum(1 for r in rows if (f2(r["net_pct"]) or 0) > 0)
-    return wins, len(rows)
+    first = {}
+    for r in sorted(rows, key=lambda r: (r["t0"], r["sighting_id"])):
+        first.setdefault(r["mint"], r)            # one outcome per token: repeated rows of a mint are not new trades
+    wins = sum(1 for r in first.values() if (f2(r["net_pct"]) or 0) > 0)
+    return wins, len(first)
 
 
 def signal_message(s, deep_warns):
     wins, n = bucket_history(s["bucket"])
     if PROB_VALIDATED and n >= MIN_BUCKET_N:
-        prob = f"{wins}/{n} paper wins at 60m in this bucket (validated)"
+        prob = f"{wins}/{n} tokens net positive at 60m in this bucket (validated)"
     elif n >= MIN_BUCKET_N:
-        prob = f"not validated. Bucket history at 60m: {wins} of {n} paper trades were net positive"
+        prob = f"not validated. Bucket history at 60m: {wins} of {n} tokens were net positive"
     else:
-        prob = f"not validated (this bucket has {n} labelled outcomes; {MIN_BUCKET_N} needed to show history)"
+        prob = f"not validated (this bucket has {n} labelled tokens; {MIN_BUCKET_N} needed to show history)"
     lines = [f"NEXUS v{VERSION} PAPER CANDIDATE: {s['symbol']}",
              f"Time: {s['seen_at']} UTC",
              f"Risk: all hard checks passed. Liquidity ${f2(s['liq_usd']):,.0f}, age {f2(s['age_h']):.1f}h, "
@@ -938,8 +942,12 @@ def run(now=None, deps=None, sender=None):
     if not pairs and not any(x.startswith("feeds failed") for x in errors):
         errors.append("no tokens from any feed (all feeds failed or returned nothing)")
 
-    firsts = {r["mint"] for r in load_rows(SIGHTINGS) if r["b0_liquid"] == "1"}
-    sightings, order = [], []
+    _prior = load_rows(SIGHTINGS)
+    firsts = {r["mint"] for r in _prior if r["b0_liquid"] == "1"}
+    _cutoff = now - timedelta(hours=24)
+    cand_labelled_24h = {r["mint"] for r in _prior if r["decision"] == "CANDIDATE" and r["label_this"] == "1"
+                         and r["seen_at"] and datetime.fromisoformat(r["seen_at"]) >= _cutoff}   # replication fix
+    sightings, order, shadow = [], [], []
     for p in pairs:
         mint = p["baseToken"]["address"]
         liq = liquidity_known(p)
@@ -969,9 +977,12 @@ def run(now=None, deps=None, sender=None):
         sightings.append(s)
         if not fails:
             order.append(s)
+        elif all(f.startswith("market regime") for f in fails):
+            shadow.append(s)        # eval-5 regime test: deep-checked AFTER real candidates, decision stays REJECT
 
     order.sort(key=lambda s: (s["source"].startswith("jup_"),            # eval-5: existing feeds keep their deep slots
                               -(f2(s["age_h"]) or 0), -(f2(s["liq_usd"]) or 0)))   # most mature, most liquid first
+    shadow.sort(key=lambda s: (s["source"].startswith("jup_"), -(f2(s["age_h"]) or 0), -(f2(s["liq_usd"]) or 0)))
     deep_fn = deps.get("deep_checks")
     deep_results = {}
     for s in order[:DEEP_CHECKS_PER_RUN]:
@@ -979,6 +990,12 @@ def run(now=None, deps=None, sender=None):
             deep_results[s["sighting_id"]] = deep_check(s["_p"], deep_fn(s["_p"]) if deep_fn else None)
         except Exception as e:
             errors.append(f"deep check crashed for {s['symbol']}: {redact(e)}")
+    shadow_results = {}                       # eval-5 regime test: budget the real candidates left over; written to
+    for s in shadow[:max(0, DEEP_CHECKS_PER_RUN - len(deep_results))]:   # shadow_deep.csv only, never to the sighting
+        try:
+            shadow_results[s["sighting_id"]] = deep_check(s["_p"], deep_fn(s["_p"]) if deep_fn else None)
+        except Exception as e:
+            errors.append(f"shadow deep check crashed for {s['symbol']}: {redact(e)}")
     canary = []
     if not deep_results:                                   # safety-layer self-test; decisions untouched
         liquid = sorted((s for s in sightings if s["b0_liquid"] == "1"), key=lambda s: -(f2(s["liq_usd"]) or 0))
@@ -999,7 +1016,10 @@ def run(now=None, deps=None, sender=None):
         if first_liquid:
             firsts.add(s["mint"])
         jup = s["source"].startswith("jup_")     # eval-5 feeds: scored from the 24h archive; no short-horizon labels
-        s["label_this"] = "1" if ((first_liquid and not jup) or decision == "CANDIDATE") and s["pool"] else "0"
+        new_cand = decision == "CANDIDATE" and s["mint"] not in cand_labelled_24h   # one candidate label per mint/24h
+        s["label_this"] = "1" if ((first_liquid and not jup) or new_cand) and s["pool"] else "0"
+        if new_cand and s["pool"]:
+            cand_labelled_24h.add(s["mint"])
         (candidates if decision == "CANDIDATE" else rejected).append(s)
 
     append_rows(SIGHTINGS, SIGHT_COLS, sightings)
@@ -1014,6 +1034,9 @@ def run(now=None, deps=None, sender=None):
     rerr = enrich_reserves(sightings, deps.get("reserves_getter", legacy.get_json))
     if rerr:
         errors.append(rerr)
+    append_rows(SHADOW_DEEP, DEEP_RESULT_COLS, [
+        {"sighting_id": sid, "verdict": d[0], "n_fails": len(d[1]), "n_unknown": len(d[2]),
+         "fails": "; ".join(d[1])[:300], "unknowns": "; ".join(d[2])[:300]} for sid, d in sorted(shadow_results.items())])
     append_rows(POOL_STATE, POOL_STATE_COLS, [dict(s["_pool_state"], sighting_id=s["sighting_id"])
                                               for s in sightings if s.get("_pool_state")])
     append_rows(SCORE_INPUTS, SCORE_INPUT_COLS, [dict(s["_score_inputs"], sighting_id=s["sighting_id"])
