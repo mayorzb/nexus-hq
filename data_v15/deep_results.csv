@@ -1327,3 +1327,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261213T235214-GM8EysYT,UNVERIFIED,0,3,,RugCheck failed (HTTP Error 400: Bad Request); holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
 20261213T235214-Gbu7JAKh,UNVERIFIED,0,3,,RugCheck failed (The read operation timed out); holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
 20261213T235214-NV2RYH95,WATCH,0,1,,RugCheck failed (HTTP Error 400: Bad Request)
+20261214T002213-4CxjZyMN,WATCH,0,1,,RugCheck failed (HTTP Error 400: Bad Request)
+20261214T002213-5yC9BM8K,WATCH,0,1,,RugCheck failed (The read operation timed out)
+20261214T002213-8Jx8AAHj,WATCH,0,1,,RugCheck failed (HTTP Error 400: Bad Request)
+20261214T002213-9Pq7aLAb,WATCH,0,1,,RugCheck failed (HTTP Error 400: Bad Request)
+20261214T002213-Bv1a7cEj,UNVERIFIED,0,3,,RugCheck failed (HTTP Error 400: Bad Request); holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261214T002213-DEW9dSN6,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261214T002213-Gbu7JAKh,UNVERIFIED,0,3,,RugCheck failed (HTTP Error 400: Bad Request); holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261214T002213-NV2RYH95,WATCH,0,1,,RugCheck failed (HTTP Error 400: Bad Request)

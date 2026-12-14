@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 756 |
-| sightings | 61926 |
-| liquid sightings | 33712 |
-| first liquid sightings = unique tokens with an outcome row | 3289 |
-|   young | 2097 |
+| eval-2 scans | 757 |
+| sightings | 62053 |
+| liquid sightings | 33800 |
+| first liquid sightings = unique tokens with an outcome row | 3293 |
+|   young | 2101 |
 |   mature | 1092 |
 |   other | 100 |
 | young with a comparator (cap 2) | 312 |
-| young without a comparator | 1785 |
+| young without a comparator | 1789 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 112 |
 | complete pairs (both 60m outcomes labelled) | 191 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1620/2097, no_valid_entry 68/2097, pending 1/2097, unknown 289/2097, unreliable 119/2097
+- young: labelled 1620/2101, no_valid_entry 68/2101, pending 5/2101, unknown 289/2101, unreliable 119/2101
 - mature: labelled 1015/1092, pending 4/1092, unknown 72/1092, unreliable 1/1092
-- no valid entry: young 68/2097, mature 0/1092
+- no valid entry: young 68/2101, mature 0/1092
 
 ## Effect (after costs; unit = scan)
 
@@ -2250,3 +2250,7 @@
 | 20261213T131734 | NEUTRAL | FUCKOFF | 15531.85 | labelled | -40.09 |  |  |  | None | no eligible comparator |
 | 20261213T151731 | NEUTRAL | Vibed | 17901.68 | labelled | -43.7 |  |  |  | None | no eligible comparator |
 | 20261213T235214 | NEUTRAL | SI | 25445.83 | pending | None | BITCAT | 15497.80 | pending | None |  |
+| 20261214T002213 | NEUTRAL | SI-01 | 52805.22 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T002213 | NEUTRAL | BitDog | 31174.68 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T002213 | NEUTRAL | Reindeer | 23884.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T002213 | NEUTRAL | XMAS | 21161.59 | pending | None |  |  |  | None | no eligible comparator |
