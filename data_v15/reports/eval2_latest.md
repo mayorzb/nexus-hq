@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 770 |
-| sightings | 63827 |
-| liquid sightings | 35008 |
-| first liquid sightings = unique tokens with an outcome row | 3370 |
-|   young | 2124 |
-|   mature | 1146 |
+| eval-2 scans | 771 |
+| sightings | 63965 |
+| liquid sightings | 35111 |
+| first liquid sightings = unique tokens with an outcome row | 3378 |
+|   young | 2127 |
+|   mature | 1151 |
 |   other | 100 |
-| young with a comparator (cap 2) | 313 |
+| young with a comparator (cap 2) | 316 |
 | young without a comparator | 1811 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 112 |
+|   pairs: young or mature outcome not yet usable | 115 |
 | complete pairs (both 60m outcomes labelled) | 192 |
 | scans contributing a complete pair | 125 |
 
 ## 60m outcome status by group
 
-- young: labelled 1635/2124, no_valid_entry 69/2124, pending 8/2124, unknown 289/2124, unreliable 123/2124
-- mature: labelled 1060/1146, pending 12/1146, unknown 73/1146, unreliable 1/1146
-- no valid entry: young 69/2124, mature 0/1146
+- young: labelled 1636/2127, no_valid_entry 69/2127, pending 10/2127, unknown 289/2127, unreliable 123/2127
+- mature: labelled 1064/1151, pending 13/1151, unknown 73/1151, unreliable 1/1151
+- no valid entry: young 69/2127, mature 0/1151
 
 ## Effect (after costs; unit = scan)
 
@@ -148,6 +148,7 @@
 - 20261212T041731-GAV5a9WJ: HORSE (20261212T041731), TRUMPMAS (20261212T041731)
 - 20261212T064727-GHwx87cF: BEAT (20261212T064727), DUBS (20261212T064727)
 - 20261213T084652-8V62jmYa: PULSE (20261213T084652), CALYPSO (20261213T084652)
+- 20261214T072202-9vv3fTog: NEX Ai (20261214T072202), RUNE (20261214T072202)
 
 ## Every pair
 
@@ -2270,10 +2271,13 @@
 | 20261214T045206 | NEUTRAL | BOB | 33879.29 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261214T052205 | NEUTRAL | GLOOSH | 27142.60 | labelled | 37.07 |  |  |  | None | no eligible comparator |
 | 20261214T052205 | NEUTRAL | ELON | 15626.45 | labelled | -45.89 |  |  |  | None | no eligible comparator |
-| 20261214T055205 | NEUTRAL | Qtree | 33882.63 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T055205 | NEUTRAL | Qtree | 33882.63 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261214T062204 | NEUTRAL | BROKCAT | 18676.39 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T065203 | NEUTRAL | 牡丹币 | 35031.54 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T065203 | NEUTRAL | SPCX6900 | 34543.37 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T065203 | NEUTRAL | SPCX6900 | 24956.46 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T065203 | NEUTRAL | OSCAR | 24875.17 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T065203 | NEUTRAL | ETCHY | 19900.97 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T072202 | NEUTRAL | ROADBUG | 79984.15 | pending | None | JOB | 150162.66 | pending | None |  |
+| 20261214T072202 | NEUTRAL | NEX Ai | 24844.23 | pending | None | WEIGHTS | 39388.35 | pending | None |  |
+| 20261214T072202 | NEUTRAL | RUNE | 24728.69 | pending | None | WEIGHTS | 39388.35 | pending | None |  |
