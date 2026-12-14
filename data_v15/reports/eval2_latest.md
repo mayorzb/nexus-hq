@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 774 |
-| sightings | 64355 |
-| liquid sightings | 35395 |
-| first liquid sightings = unique tokens with an outcome row | 3395 |
-|   young | 2132 |
+| eval-2 scans | 775 |
+| sightings | 64481 |
+| liquid sightings | 35492 |
+| first liquid sightings = unique tokens with an outcome row | 3397 |
+|   young | 2134 |
 |   mature | 1163 |
 |   other | 100 |
 | young with a comparator (cap 2) | 316 |
-| young without a comparator | 1816 |
+| young without a comparator | 1818 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 113 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1643/2132, no_valid_entry 69/2132, pending 6/2132, unknown 290/2132, unreliable 124/2132
-- mature: labelled 1077/1163, pending 12/1163, unknown 73/1163, unreliable 1/1163
-- no valid entry: young 69/2132, mature 0/1163
+- young: labelled 1645/2134, no_valid_entry 69/2134, pending 6/2134, unknown 290/2134, unreliable 124/2134
+- mature: labelled 1081/1163, pending 8/1163, unknown 73/1163, unreliable 1/1163
+- no valid entry: young 69/2134, mature 0/1163
 
 ## Effect (after costs; unit = scan)
 
@@ -2281,8 +2281,10 @@
 | 20261214T072202 | NEUTRAL | ROADBUG | 79984.15 | labelled | -100.0 | JOB | 150162.66 | labelled | 4.14 |  |
 | 20261214T072202 | NEUTRAL | NEX Ai | 24844.23 | labelled | 37.0 | WEIGHTS | 39388.35 | labelled | 20.31 |  |
 | 20261214T072202 | NEUTRAL | RUNE | 24728.69 | pending | None | WEIGHTS | 39388.35 | labelled | 20.31 |  |
-| 20261214T075201 | NEUTRAL | Nihao | 26721.01 | pending | None |  |  |  | None | no eligible comparator |
-| 20261214T075201 | NEUTRAL | Nihao | 16523.81 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T075201 | NEUTRAL | Nihao | 26721.01 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261214T075201 | NEUTRAL | Nihao | 16523.81 | labelled | -74.48 |  |  |  | None | no eligible comparator |
 | 20261214T082200 | NEUTRAL | Nihao | 26200.99 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T085159 | NEUTRAL | GCAT | 26814.58 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T085159 | NEUTRAL | TWENIGHT | 23700.23 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T093020 | NEUTRAL | XMAS PEPE | 22124.51 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T093020 | NEUTRAL | ESHRINCS | 17719.44 | pending | None |  |  |  | None | no eligible comparator |

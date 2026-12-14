@@ -1,0 +1,2 @@
+sighting_id,pool,mint,quote_at,minute_start,n_trades,token_amount,usd_volume,vwap_usd,jup_buy_px,vwap_minus_quote_pct,status,detail
+20261214T093020-Pre8AREm,5fdWxxkv63NdU7t2CspjyCQrvmMvfe3mQwSgYpHam1Gs,Pre8AREmFPtoJFT8mQSXQLh56cwJmM7CFDRuoGBZiUP,1797241237,1797241200,1,4.2727e-05,0.00,101.382234668,104.242399421,-2.744,ok,
