@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 760 |
-| sightings | 62455 |
-| liquid sightings | 34068 |
-| first liquid sightings = unique tokens with an outcome row | 3310 |
-|   young | 2105 |
-|   mature | 1105 |
+| eval-2 scans | 761 |
+| sightings | 62587 |
+| liquid sightings | 34161 |
+| first liquid sightings = unique tokens with an outcome row | 3318 |
+|   young | 2109 |
+|   mature | 1109 |
 |   other | 100 |
 | young with a comparator (cap 2) | 313 |
-| young without a comparator | 1792 |
+| young without a comparator | 1796 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 112 |
 | complete pairs (both 60m outcomes labelled) | 192 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1625/2105, no_valid_entry 68/2105, pending 4/2105, unknown 289/2105, unreliable 119/2105
-- mature: labelled 1018/1105, pending 14/1105, unknown 72/1105, unreliable 1/1105
-- no valid entry: young 68/2105, mature 0/1105
+- young: labelled 1625/2109, no_valid_entry 68/2109, pending 7/2109, unknown 289/2109, unreliable 120/2109
+- mature: labelled 1022/1109, pending 14/1109, unknown 72/1109, unreliable 1/1109
+- no valid entry: young 68/2109, mature 0/1109
 
 ## Effect (after costs; unit = scan)
 
@@ -2254,7 +2254,11 @@
 | 20261214T002213 | NEUTRAL | BitDog | 31174.68 | labelled | -29.27 |  |  |  | None | no eligible comparator |
 | 20261214T002213 | NEUTRAL | Reindeer | 23884.40 | labelled | 36.97 |  |  |  | None | no eligible comparator |
 | 20261214T002213 | NEUTRAL | XMAS | 21161.59 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261214T005213 | NEUTRAL | Cyber Miam | 87386.46 | pending | None | JOB | 153899.76 | pending | None |  |
+| 20261214T005213 | NEUTRAL | Cyber Miam | 87386.46 | unreliable | None | JOB | 153899.76 | labelled | -8.05 |  |
 | 20261214T012213 | NEUTRAL | Snowloop | 17639.06 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T015212 | NEUTRAL | XMAS PEPE | 26056.32 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T015212 | NEUTRAL | CYBERCAT | 22235.17 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T022211 | NEUTRAL | Dogeball | 38989.33 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T022211 | NEUTRAL | RUNEX | 19841.45 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T022211 | NEUTRAL | WCR | 18142.98 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T022211 | NEUTRAL | vVAULT | 16911.03 | pending | None |  |  |  | None | no eligible comparator |
