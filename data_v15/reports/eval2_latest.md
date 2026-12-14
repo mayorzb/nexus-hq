@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 766 |
-| sightings | 63278 |
-| liquid sightings | 34641 |
-| first liquid sightings = unique tokens with an outcome row | 3345 |
-|   young | 2115 |
-|   mature | 1130 |
+| eval-2 scans | 767 |
+| sightings | 63412 |
+| liquid sightings | 34727 |
+| first liquid sightings = unique tokens with an outcome row | 3351 |
+|   young | 2117 |
+|   mature | 1134 |
 |   other | 100 |
 | young with a comparator (cap 2) | 313 |
-| young without a comparator | 1802 |
+| young without a comparator | 1804 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 112 |
 | complete pairs (both 60m outcomes labelled) | 192 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1630/2115, no_valid_entry 69/2115, pending 5/2115, unknown 289/2115, unreliable 122/2115
-- mature: labelled 1044/1130, pending 13/1130, unknown 72/1130, unreliable 1/1130
-- no valid entry: young 69/2115, mature 0/1130
+- young: labelled 1630/2117, no_valid_entry 69/2117, pending 6/2117, unknown 289/2117, unreliable 123/2117
+- mature: labelled 1048/1134, pending 12/1134, unknown 73/1134, unreliable 1/1134
+- no valid entry: young 69/2117, mature 0/1134
 
 ## Effect (after costs; unit = scan)
 
@@ -2264,7 +2264,9 @@
 | 20261214T022211 | NEUTRAL | vVAULT | 16911.03 | labelled | -30.37 |  |  |  | None | no eligible comparator |
 | 20261214T025210 | NEUTRAL | Win | 18384.47 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261214T032209 | NEUTRAL | ADELIE | 38474.65 | labelled | -39.17 |  |  |  | None | no eligible comparator |
-| 20261214T035208 | NEUTRAL | Democat | 24106.89 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T035208 | NEUTRAL | Democat | 24106.89 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261214T042207 | NEUTRAL | BCAT | 42443.06 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T042207 | NEUTRAL | WEIGHTS | 15567.97 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T045206 | NEUTRAL | BOB | 33879.29 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T052205 | NEUTRAL | GLOOSH | 27142.60 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T052205 | NEUTRAL | ELON | 15626.45 | pending | None |  |  |  | None | no eligible comparator |
