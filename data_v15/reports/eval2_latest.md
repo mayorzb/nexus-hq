@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 758 |
-| sightings | 62191 |
-| liquid sightings | 33894 |
-| first liquid sightings = unique tokens with an outcome row | 3298 |
-|   young | 2102 |
-|   mature | 1096 |
+| eval-2 scans | 759 |
+| sightings | 62322 |
+| liquid sightings | 33978 |
+| first liquid sightings = unique tokens with an outcome row | 3304 |
+|   young | 2103 |
+|   mature | 1101 |
 |   other | 100 |
 | young with a comparator (cap 2) | 313 |
-| young without a comparator | 1789 |
+| young without a comparator | 1790 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 113 |
-| complete pairs (both 60m outcomes labelled) | 191 |
-| scans contributing a complete pair | 124 |
+|   pairs: young or mature outcome not yet usable | 112 |
+| complete pairs (both 60m outcomes labelled) | 192 |
+| scans contributing a complete pair | 125 |
 
 ## 60m outcome status by group
 
-- young: labelled 1620/2102, no_valid_entry 68/2102, pending 6/2102, unknown 289/2102, unreliable 119/2102
-- mature: labelled 1015/1096, pending 8/1096, unknown 72/1096, unreliable 1/1096
-- no valid entry: young 68/2102, mature 0/1096
+- young: labelled 1621/2103, no_valid_entry 68/2103, pending 6/2103, unknown 289/2103, unreliable 119/2103
+- mature: labelled 1018/1101, pending 10/1101, unknown 72/1101, unreliable 1/1101
+- no valid entry: young 68/2103, mature 0/1101
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.74 points, 95% interval (-38.03, -19.38); scans with young worse 87/124
-- Pairs with young worse: 138/191 (72.3%); pair mean -26.46, median -26.93
-- Big loss (<= -20%): young 136/191, mature 45/191
+- Scan-level mean difference (young - mature): -29.02 points, 95% interval (-38.33, -19.72); scans with young worse 88/125
+- Pairs with young worse: 139/192 (72.4%); pair mean -26.66, median -27.11
+- Big loss (<= -20%): young 137/192, mature 45/192
 
 ## Comparator reuse (cap 2)
 
@@ -2249,9 +2249,10 @@
 | 20261213T131734 | NEUTRAL | 羊贵妃 | 25494.04 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261213T131734 | NEUTRAL | FUCKOFF | 15531.85 | labelled | -40.09 |  |  |  | None | no eligible comparator |
 | 20261213T151731 | NEUTRAL | Vibed | 17901.68 | labelled | -43.7 |  |  |  | None | no eligible comparator |
-| 20261213T235214 | NEUTRAL | SI | 25445.83 | pending | None | BITCAT | 15497.80 | pending | None |  |
+| 20261213T235214 | NEUTRAL | SI | 25445.83 | labelled | -28.05 | BITCAT | 15497.80 | labelled | 36.52 |  |
 | 20261214T002213 | NEUTRAL | SI-01 | 52805.22 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T002213 | NEUTRAL | BitDog | 31174.68 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T002213 | NEUTRAL | Reindeer | 23884.40 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T002213 | NEUTRAL | XMAS | 21161.59 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T005213 | NEUTRAL | Cyber Miam | 87386.46 | pending | None | JOB | 153899.76 | pending | None |  |
+| 20261214T012213 | NEUTRAL | Snowloop | 17639.06 | pending | None |  |  |  | None | no eligible comparator |
