@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 776 |
-| sightings | 64613 |
-| liquid sightings | 35588 |
-| first liquid sightings = unique tokens with an outcome row | 3399 |
-|   young | 2136 |
-|   mature | 1163 |
+| eval-2 scans | 777 |
+| sightings | 64746 |
+| liquid sightings | 35685 |
+| first liquid sightings = unique tokens with an outcome row | 3401 |
+|   young | 2137 |
+|   mature | 1164 |
 |   other | 100 |
 | young with a comparator (cap 2) | 316 |
-| young without a comparator | 1820 |
+| young without a comparator | 1821 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 113 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1646/2136, no_valid_entry 69/2136, pending 7/2136, unknown 290/2136, unreliable 124/2136
-- mature: labelled 1085/1163, pending 4/1163, unknown 73/1163, unreliable 1/1163
-- no valid entry: young 69/2136, mature 0/1163
+- young: labelled 1648/2137, no_valid_entry 69/2137, pending 6/2137, unknown 290/2137, unreliable 124/2137
+- mature: labelled 1089/1164, pending 1/1164, unknown 73/1164, unreliable 1/1164
+- no valid entry: young 69/2137, mature 0/1164
 
 ## Effect (after costs; unit = scan)
 
@@ -2284,9 +2284,10 @@
 | 20261214T075201 | NEUTRAL | Nihao | 26721.01 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261214T075201 | NEUTRAL | Nihao | 16523.81 | labelled | -74.48 |  |  |  | None | no eligible comparator |
 | 20261214T082200 | NEUTRAL | Nihao | 26200.99 | labelled | 37.04 |  |  |  | None | no eligible comparator |
-| 20261214T085159 | NEUTRAL | GCAT | 26814.58 | pending | None |  |  |  | None | no eligible comparator |
-| 20261214T085159 | NEUTRAL | TWENIGHT | 23700.23 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T085159 | NEUTRAL | GCAT | 26814.58 | labelled | 37.06 |  |  |  | None | no eligible comparator |
+| 20261214T085159 | NEUTRAL | TWENIGHT | 23700.23 | labelled | 36.96 |  |  |  | None | no eligible comparator |
 | 20261214T093020 | NEUTRAL | XMAS PEPE | 22124.51 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T093020 | NEUTRAL | ESHRINCS | 17719.44 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T100020 | RED | BELLMAN | 23793.96 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T100020 | RED | snowball | 17430.23 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T103020 | NEUTRAL | QRL | 23746.24 | pending | None |  |  |  | None | no eligible comparator |
