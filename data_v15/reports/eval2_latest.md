@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 828 |
-| sightings | 71754 |
-| liquid sightings | 40704 |
-| first liquid sightings = unique tokens with an outcome row | 3478 |
-|   young | 2206 |
+| eval-2 scans | 829 |
+| sightings | 71885 |
+| liquid sightings | 40799 |
+| first liquid sightings = unique tokens with an outcome row | 3479 |
+|   young | 2207 |
 |   mature | 1172 |
 |   other | 100 |
 | young with a comparator (cap 2) | 324 |
-| young without a comparator | 1882 |
+| young without a comparator | 1883 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 118 |
 | complete pairs (both 60m outcomes labelled) | 197 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1701/2206, no_valid_entry 70/2206, pending 4/2206, unknown 295/2206, unreliable 136/2206
+- young: labelled 1701/2207, no_valid_entry 70/2207, pending 5/2207, unknown 295/2207, unreliable 136/2207
 - mature: labelled 1096/1172, pending 1/1172, unknown 74/1172, unreliable 1/1172
-- no valid entry: young 70/2206, mature 0/1172
+- no valid entry: young 70/2207, mature 0/1172
 
 ## Effect (after costs; unit = scan)
 
@@ -2363,3 +2363,4 @@
 | 20261215T141451 | RED | LONELY | 23376.94 | pending | None | UEI | 42466.10 | pending | None |  |
 | 20261215T141451 | RED | BASILISK | 22159.63 | pending | None | UEI | 42466.10 | pending | None |  |
 | 20261215T141451 | RED | THR | 17790.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T144451 | RED | Rung | 24567.86 | pending | None |  |  |  | None | no eligible comparator |
