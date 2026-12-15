@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 822 |
-| sightings | 70905 |
-| liquid sightings | 40101 |
-| first liquid sightings = unique tokens with an outcome row | 3469 |
-|   young | 2199 |
-|   mature | 1170 |
+| eval-2 scans | 823 |
+| sightings | 71045 |
+| liquid sightings | 40201 |
+| first liquid sightings = unique tokens with an outcome row | 3472 |
+|   young | 2201 |
+|   mature | 1171 |
 |   other | 100 |
-| young with a comparator (cap 2) | 321 |
-| young without a comparator | 1878 |
+| young with a comparator (cap 2) | 322 |
+| young without a comparator | 1879 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 118 |
-| complete pairs (both 60m outcomes labelled) | 194 |
-| scans contributing a complete pair | 126 |
+|   pairs: young or mature outcome not yet usable | 117 |
+| complete pairs (both 60m outcomes labelled) | 196 |
+| scans contributing a complete pair | 128 |
 
 ## 60m outcome status by group
 
-- young: labelled 1696/2199, no_valid_entry 70/2199, pending 4/2199, unknown 295/2199, unreliable 134/2199
-- mature: labelled 1093/1170, pending 2/1170, unknown 74/1170, unreliable 1/1170
-- no valid entry: young 70/2199, mature 0/1170
+- young: labelled 1699/2201, no_valid_entry 70/2201, pending 2/2201, unknown 295/2201, unreliable 135/2201
+- mature: labelled 1095/1171, pending 1/1171, unknown 74/1171, unreliable 1/1171
+- no valid entry: young 70/2201, mature 0/1171
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -29.14 points, 95% interval (-38.0, -20.13); scans with young worse 89/126
-- Pairs with young worse: 140/194 (72.2%); pair mean -26.84, median -27.11
-- Big loss (<= -20%): young 138/194, mature 45/194
+- Scan-level mean difference (young - mature): -28.75 points, 95% interval (-37.86, -19.56); scans with young worse 90/128
+- Pairs with young worse: 141/196 (71.9%); pair mean -26.6, median -27.11
+- Big loss (<= -20%): young 139/196, mature 46/196
 
 ## Comparator reuse (cap 2)
 
@@ -2351,7 +2351,9 @@
 | 20261215T063144 | DEEP_RED | STEVE | 86178.60 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261215T063144 | DEEP_RED | claude | 15220.92 | labelled | -32.27 |  |  |  | None | no eligible comparator |
 | 20261215T073142 | DEEP_RED | QRL | 24179.10 | no_valid_entry | None |  |  |  | None | no eligible comparator |
-| 20261215T083140 | DEEP_RED | GEMBOT | 71086.71 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T083140 | DEEP_RED | POCKET | 24348.61 | pending | None | LUCI | 20546.72 | pending | None |  |
-| 20261215T090139 | DEEP_RED | STEVE | 21694.02 | pending | None | tetsuo | 24094.49 | pending | None |  |
-| 20261215T090139 | DEEP_RED | amoeba | 20212.40 | pending | None | tetsuo | 24094.49 | pending | None |  |
+| 20261215T083140 | DEEP_RED | GEMBOT | 71086.71 | labelled | 37.52 |  |  |  | None | no eligible comparator |
+| 20261215T083140 | DEEP_RED | POCKET | 24348.61 | labelled | -100.0 | LUCI | 20546.72 | labelled | -38.91 |  |
+| 20261215T090139 | DEEP_RED | STEVE | 21694.02 | unreliable | None | tetsuo | 24094.49 | labelled | -16.55 |  |
+| 20261215T090139 | DEEP_RED | amoeba | 20212.40 | labelled | 36.82 | tetsuo | 24094.49 | labelled | -16.55 |  |
+| 20261215T114453 | RED | BRIEFED | 33001.42 | pending | None | GTR | 44224.06 | pending | None |  |
+| 20261215T114453 | RED | K线人生 | 15365.23 | pending | None |  |  |  | None | no eligible comparator |
