@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 829 |
-| sightings | 71885 |
-| liquid sightings | 40799 |
-| first liquid sightings = unique tokens with an outcome row | 3479 |
-|   young | 2207 |
+| eval-2 scans | 830 |
+| sightings | 72014 |
+| liquid sightings | 40890 |
+| first liquid sightings = unique tokens with an outcome row | 3480 |
+|   young | 2208 |
 |   mature | 1172 |
 |   other | 100 |
 | young with a comparator (cap 2) | 324 |
-| young without a comparator | 1883 |
+| young without a comparator | 1884 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 118 |
 | complete pairs (both 60m outcomes labelled) | 197 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1701/2207, no_valid_entry 70/2207, pending 5/2207, unknown 295/2207, unreliable 136/2207
+- young: labelled 1702/2208, no_valid_entry 70/2208, pending 5/2208, unknown 295/2208, unreliable 136/2208
 - mature: labelled 1096/1172, pending 1/1172, unknown 74/1172, unreliable 1/1172
-- no valid entry: young 70/2207, mature 0/1172
+- no valid entry: young 70/2208, mature 0/1172
 
 ## Effect (after costs; unit = scan)
 
@@ -2359,8 +2359,9 @@
 | 20261215T114453 | RED | BRIEFED | 33001.42 | labelled | -100.0 | GTR | 44224.06 | labelled | 13.62 |  |
 | 20261215T114453 | RED | K线人生 | 15365.23 | labelled | -45.58 |  |  |  | None | no eligible comparator |
 | 20261215T124452 | RED | STEVE | 21608.99 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261215T134451 | RED | G20 | 69846.51 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T134451 | RED | G20 | 69846.51 | labelled | 34.84 |  |  |  | None | no eligible comparator |
 | 20261215T141451 | RED | LONELY | 23376.94 | pending | None | UEI | 42466.10 | pending | None |  |
 | 20261215T141451 | RED | BASILISK | 22159.63 | pending | None | UEI | 42466.10 | pending | None |  |
 | 20261215T141451 | RED | THR | 17790.40 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T144451 | RED | Rung | 24567.86 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T151450 | RED | Dogimus | 21077.43 | pending | None |  |  |  | None | no eligible comparator |

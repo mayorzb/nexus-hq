@@ -303,3 +303,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261215T144451-GJAFwWjJ,REJECT,3,0,"top-10 wallets own 75% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 30 wallets made the last 300 trades (a few wallets dominate)",
 20261215T144451-Gbu7JAKh,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
 20261215T144451-NV2RYH95,REJECT,1,0,already 68% below its 48h peak (spike-then-bleed pattern),
+20261215T151450-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261215T151450-8Jx8AAHj,WATCH,0,0,,
+20261215T151450-CatEvkKV,REJECT,1,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership",holder concentration unreadable
+20261215T151450-Dz9mQ9Nz,REJECT,1,1,only 42 wallets made the last 300 trades (a few wallets dominate),holder concentration unreadable
+20261215T151450-GJAFwWjJ,REJECT,5,0,"top-10 wallets own 75% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 18 wallets made the last 300 trades (a few wallets dominate); one wallet drives 52% of recent volume; bot-like round-tripping wallets drive 35% of ",
+20261215T151450-Gbu7JAKh,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261215T151450-NV2RYH95,REJECT,1,0,already 69% below its 48h peak (spike-then-bleed pattern),
+20261215T151450-SPCXxcqX,REJECT,7,1,mint authority NOT revoked (dev can print more supply); freeze authority NOT revoked (dev can freeze your tokens); Token-2022 trap: a permanent delegate can move or burn tokens out of ANY wallet; Token-2022 trap: an authority can pause all transfers; RugCheck danger flags: Mint Authority still enabl,holder concentration unreadable
