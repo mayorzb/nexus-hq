@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 819 |
-| sightings | 70481 |
-| liquid sightings | 39801 |
+| eval-2 scans | 820 |
+| sightings | 70622 |
+| liquid sightings | 39900 |
 | first liquid sightings = unique tokens with an outcome row | 3463 |
 |   young | 2195 |
 |   mature | 1168 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1695/2195, no_valid_entry 69/2195, pending 3/2195, unknown 295/2195, unreliable 133/2195
+- young: labelled 1696/2195, no_valid_entry 69/2195, pending 1/2195, unknown 295/2195, unreliable 134/2195
 - mature: labelled 1092/1168, pending 1/1168, unknown 74/1168, unreliable 1/1168
 - no valid entry: young 69/2195, mature 0/1168
 
@@ -2347,6 +2347,6 @@
 | 20261215T043147 | DEEP_RED | 2HEARTS | 46711.55 | labelled | -30.78 |  |  |  | None | no eligible comparator |
 | 20261215T050146 | DEEP_RED | BEAR | 20851.44 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261215T053145 | DEEP_RED | 모두아이 | 20959.08 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261215T063144 | DEEP_RED | STEVE | 86178.60 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T063144 | DEEP_RED | claude | 15220.92 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T063144 | DEEP_RED | STEVE | 86178.60 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261215T063144 | DEEP_RED | claude | 15220.92 | labelled | -32.27 |  |  |  | None | no eligible comparator |
 | 20261215T073142 | DEEP_RED | QRL | 24179.10 | pending | None |  |  |  | None | no eligible comparator |
