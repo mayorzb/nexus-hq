@@ -375,3 +375,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s
 20261215T194534-CatEvkKV,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; one wallet drives 50% of recent volume; 44% of recent trades are the same size (bot fingerprint)",holder concentration unreadable,old,1.456,27.59
 20261215T194534-GJAFwWjJ,REJECT,4,0,"top-10 wallets own 75% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 28 wallets made the last 300 trades (a few wallets dominate); one wallet drives 36% of recent volume",,old,1.548,22.284
 20261215T194534-NV2RYH95,WATCH,0,0,,,old,1.64,29.888
+20261215T201534-2j5SaS7x,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,2.011,28.02
+20261215T201534-2s9ycNwM,REJECT,1,1,bot-like round-tripping wallets drive 32% of volume,holder concentration unreadable,old,2.152,27.813
+20261215T201534-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,0.994,29.002
+20261215T201534-8Jx8AAHj,REJECT,1,0,already 66% below its 48h peak (spike-then-bleed pattern),,old,2.713,27.291
+20261215T201534-A7bdiYdS,REJECT,3,1,mint authority NOT revoked (dev can print more supply); RugCheck danger flags: Mint Authority still enabled; bot-like round-tripping wallets drive 33% of volume,holder concentration unreadable,old,4.594,25.411
+20261215T201534-CatEvkKV,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; one wallet drives 47% of recent volume; 42% of recent trades are the same size (bot fingerprint)",holder concentration unreadable,old,1.487,28.55
+20261215T201534-GJAFwWjJ,REJECT,4,0,"top-10 wallets own 75% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 28 wallets made the last 300 trades (a few wallets dominate); one wallet drives 45% of recent volume",,old,4.715,18.661
+20261215T201534-NV2RYH95,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,5.356,24.643

@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 839 |
-| sightings | 73253 |
-| liquid sightings | 41806 |
-| first liquid sightings = unique tokens with an outcome row | 3503 |
-|   young | 2226 |
+| eval-2 scans | 840 |
+| sightings | 73393 |
+| liquid sightings | 41907 |
+| first liquid sightings = unique tokens with an outcome row | 3504 |
+|   young | 2227 |
 |   mature | 1177 |
 |   other | 100 |
 | young with a comparator (cap 2) | 327 |
-| young without a comparator | 1899 |
+| young without a comparator | 1900 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 119 |
-| complete pairs (both 60m outcomes labelled) | 199 |
-| scans contributing a complete pair | 130 |
+|   pairs: young or mature outcome not yet usable | 118 |
+| complete pairs (both 60m outcomes labelled) | 200 |
+| scans contributing a complete pair | 131 |
 
 ## 60m outcome status by group
 
-- young: labelled 1718/2226, no_valid_entry 71/2226, pending 4/2226, unknown 297/2226, unreliable 136/2226
-- mature: labelled 1100/1177, pending 2/1177, unknown 74/1177, unreliable 1/1177
-- no valid entry: young 71/2226, mature 0/1177
+- young: labelled 1719/2227, no_valid_entry 71/2227, pending 4/2227, unknown 297/2227, unreliable 136/2227
+- mature: labelled 1101/1177, pending 1/1177, unknown 74/1177, unreliable 1/1177
+- no valid entry: young 71/2227, mature 0/1177
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -29.21 points, 95% interval (-38.27, -19.87); scans with young worse 92/130
-- Pairs with young worse: 143/199 (71.9%); pair mean -26.81, median -27.29
-- Big loss (<= -20%): young 141/199, mature 48/199
+- Scan-level mean difference (young - mature): -28.99 points, 95% interval (-38.06, -19.96); scans with young worse 93/131
+- Pairs with young worse: 144/200 (72.0%); pair mean -26.68, median -27.11
+- Big loss (<= -20%): young 142/200, mature 49/200
 
 ## Comparator reuse (cap 2)
 
@@ -2381,6 +2381,7 @@
 | 20261215T181448 | NEUTRAL | FINU | 21071.62 | labelled | -29.32 |  |  |  | None | no eligible comparator |
 | 20261215T181448 | NEUTRAL | Squirrel | 19684.12 | labelled | 36.79 |  |  |  | None | no eligible comparator |
 | 20261215T181448 | NEUTRAL | TWO | 17304.74 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261215T184536 | RED | TWOX | 19267.48 | pending | None | F2F | 17379.46 | pending | None |  |
+| 20261215T184536 | RED | TWOX | 19267.48 | labelled | -29.91 | F2F | 17379.46 | labelled | -29.29 |  |
 | 20261215T191535 | RED | ZAZU | 22350.21 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T194534 | RED | NEURON | 15881.31 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T201534 | RED | ULTIMA | 25567.34 | pending | None |  |  |  | None | no eligible comparator |
