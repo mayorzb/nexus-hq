@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 820 |
-| sightings | 70622 |
-| liquid sightings | 39900 |
-| first liquid sightings = unique tokens with an outcome row | 3463 |
-|   young | 2195 |
-|   mature | 1168 |
+| eval-2 scans | 821 |
+| sightings | 70759 |
+| liquid sightings | 39996 |
+| first liquid sightings = unique tokens with an outcome row | 3466 |
+|   young | 2197 |
+|   mature | 1169 |
 |   other | 100 |
-| young with a comparator (cap 2) | 318 |
-| young without a comparator | 1877 |
+| young with a comparator (cap 2) | 319 |
+| young without a comparator | 1878 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 115 |
+|   pairs: young or mature outcome not yet usable | 116 |
 | complete pairs (both 60m outcomes labelled) | 194 |
 | scans contributing a complete pair | 126 |
 
 ## 60m outcome status by group
 
-- young: labelled 1696/2195, no_valid_entry 69/2195, pending 1/2195, unknown 295/2195, unreliable 134/2195
-- mature: labelled 1092/1168, pending 1/1168, unknown 74/1168, unreliable 1/1168
-- no valid entry: young 69/2195, mature 0/1168
+- young: labelled 1696/2197, no_valid_entry 69/2197, pending 3/2197, unknown 295/2197, unreliable 134/2197
+- mature: labelled 1093/1169, pending 1/1169, unknown 74/1169, unreliable 1/1169
+- no valid entry: young 69/2197, mature 0/1169
 
 ## Effect (after costs; unit = scan)
 
@@ -2350,3 +2350,5 @@
 | 20261215T063144 | DEEP_RED | STEVE | 86178.60 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261215T063144 | DEEP_RED | claude | 15220.92 | labelled | -32.27 |  |  |  | None | no eligible comparator |
 | 20261215T073142 | DEEP_RED | QRL | 24179.10 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T083140 | DEEP_RED | GEMBOT | 71086.71 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T083140 | DEEP_RED | POCKET | 24348.61 | pending | None | LUCI | 20546.72 | pending | None |  |
