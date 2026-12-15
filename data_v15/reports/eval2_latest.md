@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 806 |
-| sightings | 68664 |
-| liquid sightings | 38497 |
-| first liquid sightings = unique tokens with an outcome row | 3450 |
-|   young | 2184 |
+| eval-2 scans | 807 |
+| sightings | 68808 |
+| liquid sightings | 38605 |
+| first liquid sightings = unique tokens with an outcome row | 3451 |
+|   young | 2185 |
 |   mature | 1166 |
 |   other | 100 |
 | young with a comparator (cap 2) | 318 |
-| young without a comparator | 1866 |
+| young without a comparator | 1867 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 115 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1683/2184, no_valid_entry 69/2184, pending 8/2184, unknown 292/2184, unreliable 132/2184
+- young: labelled 1685/2185, no_valid_entry 69/2185, pending 7/2185, unknown 292/2185, unreliable 132/2185
 - mature: labelled 1091/1166, unknown 74/1166, unreliable 1/1166
-- no valid entry: young 69/2184, mature 0/1166
+- no valid entry: young 69/2185, mature 0/1166
 
 ## Effect (after costs; unit = scan)
 
@@ -2333,9 +2333,10 @@
 | 20261214T230154 | DEEP_RED | Hamsey | 20194.25 | labelled | 36.81 |  |  |  | None | no eligible comparator |
 | 20261214T233154 | RED | maxmayhem | 37100.52 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T233154 | RED | ◎ | 18683.37 | labelled | -45.36 |  |  |  | None | no eligible comparator |
-| 20261215T000153 | RED | BI | 35760.08 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T000153 | RED | HAMX | 28564.55 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T000153 | RED | BI | 35760.08 | labelled | -28.7 |  |  |  | None | no eligible comparator |
+| 20261215T000153 | RED | HAMX | 28564.55 | labelled | 11.29 |  |  |  | None | no eligible comparator |
 | 20261215T003152 | RED | PUBLIC | 17553.59 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T010151 | RED | FRANK | 22714.11 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T010151 | RED | Pikku | 21804.29 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T010151 | RED | BELIEVE | 15530.46 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T013151 | RED | BROK | 16632.23 | pending | None |  |  |  | None | no eligible comparator |
