@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 803 |
-| sightings | 68244 |
-| liquid sightings | 38194 |
-| first liquid sightings = unique tokens with an outcome row | 3444 |
-|   young | 2178 |
+| eval-2 scans | 804 |
+| sightings | 68387 |
+| liquid sightings | 38297 |
+| first liquid sightings = unique tokens with an outcome row | 3446 |
+|   young | 2180 |
 |   mature | 1166 |
 |   other | 100 |
 | young with a comparator (cap 2) | 318 |
-| young without a comparator | 1860 |
+| young without a comparator | 1862 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 115 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1680/2178, no_valid_entry 69/2178, pending 6/2178, unknown 291/2178, unreliable 132/2178
+- young: labelled 1681/2180, no_valid_entry 69/2180, pending 7/2180, unknown 291/2180, unreliable 132/2180
 - mature: labelled 1091/1166, unknown 74/1166, unreliable 1/1166
-- no valid entry: young 69/2178, mature 0/1166
+- no valid entry: young 69/2180, mature 0/1166
 
 ## Effect (after costs; unit = scan)
 
@@ -2329,7 +2329,9 @@
 | 20261214T203157 | RED | DRKT | 15652.01 | labelled | -28.65 |  |  |  | None | no eligible comparator |
 | 20261214T210156 | RED | SI | 20169.41 | labelled | 36.81 |  |  |  | None | no eligible comparator |
 | 20261214T223154 | RED | HAMX | 41088.87 | pending | None |  |  |  | None | no eligible comparator |
-| 20261214T223154 | RED | HamX | 26861.66 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T223154 | RED | HamX | 26861.66 | labelled | 37.06 |  |  |  | None | no eligible comparator |
 | 20261214T230154 | DEEP_RED | Hamsey | 20194.25 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T233154 | RED | maxmayhem | 37100.52 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T233154 | RED | ◎ | 18683.37 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T000153 | RED | BI | 35760.08 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T000153 | RED | HAMX | 28564.55 | pending | None |  |  |  | None | no eligible comparator |

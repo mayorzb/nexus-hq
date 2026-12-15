@@ -2,14 +2,14 @@ RESULT BOUNDS (review-1.4) - net % after costs; pending labels excluded
 
 | Group | Horizon | Scored | Dead or unreliable | Other unknown | Mean as reported | Mean, dead as -100 | Mean, all unscored as -100 | Median as reported |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| B0 liquid baseline | 5 | 2853 | 231 | 449 | -10.5% | -17.2% | -27.7% | -3.4% |
-| B0 liquid baseline | 15 | 2796 | 356 | 381 | -9.9% | -20.0% | -28.7% | -3.6% |
-| B0 liquid baseline | 30 | 2808 | 370 | 353 | -11.9% | -22.1% | -29.9% | -4.2% |
-| B0 liquid baseline | 60 | 2975 | 206 | 349 | -19.6% | -24.8% | -32.3% | -6.9% |
+| B0 liquid baseline | 5 | 2854 | 231 | 449 | -10.5% | -17.2% | -27.7% | -3.4% |
+| B0 liquid baseline | 15 | 2797 | 356 | 381 | -9.9% | -20.1% | -28.7% | -3.6% |
+| B0 liquid baseline | 30 | 2809 | 370 | 354 | -11.9% | -22.1% | -29.9% | -4.2% |
+| B0 liquid baseline | 60 | 2976 | 206 | 349 | -19.6% | -24.8% | -32.3% | -6.9% |
 | B0 liquid baseline | 240 | 2912 | 243 | 370 | -23.9% | -29.8% | -37.1% | -15.7% |
 | Legacy v1.4.2 gate | 5 | 1699 | 3 | 261 | -8.5% | -8.7% | -20.8% | -3.1% |
 | Legacy v1.4.2 gate | 15 | 1766 | 5 | 192 | -8.3% | -8.6% | -17.5% | -3.3% |
-| Legacy v1.4.2 gate | 30 | 1777 | 5 | 180 | -8.3% | -8.6% | -17.0% | -3.6% |
+| Legacy v1.4.2 gate | 30 | 1777 | 5 | 181 | -8.3% | -8.6% | -17.0% | -3.6% |
 | Legacy v1.4.2 gate | 60 | 1788 | 2 | 172 | -9.2% | -9.3% | -17.2% | -3.9% |
 | Legacy v1.4.2 gate | 240 | 1774 | 1 | 183 | -12.6% | -12.6% | -20.8% | -6.2% |
 | H1 mature (>=3h) liquid | 5 | 1081 | 2 | 166 | -3.4% | -3.6% | -16.4% | -2.5% |
