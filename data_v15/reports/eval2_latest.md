@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 841 |
-| sightings | 73535 |
-| liquid sightings | 42005 |
-| first liquid sightings = unique tokens with an outcome row | 3505 |
-|   young | 2228 |
+| eval-2 scans | 842 |
+| sightings | 73666 |
+| liquid sightings | 42103 |
+| first liquid sightings = unique tokens with an outcome row | 3511 |
+|   young | 2234 |
 |   mature | 1177 |
 |   other | 100 |
 | young with a comparator (cap 2) | 327 |
-| young without a comparator | 1901 |
+| young without a comparator | 1907 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 118 |
 | complete pairs (both 60m outcomes labelled) | 200 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1720/2228, no_valid_entry 71/2228, pending 4/2228, unknown 297/2228, unreliable 136/2228
+- young: labelled 1721/2234, no_valid_entry 71/2234, pending 8/2234, unknown 298/2234, unreliable 136/2234
 - mature: labelled 1101/1177, pending 1/1177, unknown 74/1177, unreliable 1/1177
-- no valid entry: young 71/2228, mature 0/1177
+- no valid entry: young 71/2234, mature 0/1177
 
 ## Effect (after costs; unit = scan)
 
@@ -2368,7 +2368,7 @@
 | 20261215T151450 | RED | Dogimus | 21077.43 | labelled | 36.86 |  |  |  | None | no eligible comparator |
 | 20261215T154449 | RED | BITCAT | 38794.08 | labelled | -36.1 |  |  |  | None | no eligible comparator |
 | 20261215T154449 | RED | PUMPC | 24146.90 | labelled | 36.98 |  |  |  | None | no eligible comparator |
-| 20261215T154449 | RED | ORDISOL | 18670.96 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T154449 | RED | ORDISOL | 18670.96 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261215T161449 | RED | Indoct | 73538.26 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261215T161449 | RED | Up | 21940.73 | labelled | -51.9 |  |  |  | None | no eligible comparator |
 | 20261215T161449 | RED | 2BEATS | 20553.09 | labelled | 36.83 |  |  |  | None | no eligible comparator |
@@ -2383,6 +2383,12 @@
 | 20261215T181448 | NEUTRAL | TWO | 17304.74 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261215T184536 | RED | TWOX | 19267.48 | labelled | -29.91 | F2F | 17379.46 | labelled | -29.29 |  |
 | 20261215T191535 | RED | ZAZU | 22350.21 | labelled | -29.39 |  |  |  | None | no eligible comparator |
-| 20261215T194534 | RED | NEURON | 15881.31 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T194534 | RED | NEURON | 15881.31 | labelled | 36.55 |  |  |  | None | no eligible comparator |
 | 20261215T201534 | RED | ULTIMA | 25567.34 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T204534 | NEUTRAL | 2CATS | 32713.06 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T211533 | NEUTRAL | DMR | 78238.05 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T211533 | NEUTRAL | ODALL | 52388.72 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T211533 | NEUTRAL | YSELO | 24618.77 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T211533 | NEUTRAL | NEX Ai | 23968.51 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T211533 | NEUTRAL | PUMPGO | 22187.38 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T211533 | NEUTRAL | DMR | 15952.44 | pending | None |  |  |  | None | no eligible comparator |
