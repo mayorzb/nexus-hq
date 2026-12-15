@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 824 |
-| sightings | 71187 |
-| liquid sightings | 40301 |
-| first liquid sightings = unique tokens with an outcome row | 3472 |
-|   young | 2201 |
+| eval-2 scans | 825 |
+| sightings | 71334 |
+| liquid sightings | 40407 |
+| first liquid sightings = unique tokens with an outcome row | 3473 |
+|   young | 2202 |
 |   mature | 1171 |
 |   other | 100 |
 | young with a comparator (cap 2) | 322 |
-| young without a comparator | 1879 |
+| young without a comparator | 1880 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 117 |
 | complete pairs (both 60m outcomes labelled) | 196 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1699/2201, no_valid_entry 70/2201, pending 2/2201, unknown 295/2201, unreliable 135/2201
+- young: labelled 1699/2202, no_valid_entry 70/2202, pending 3/2202, unknown 295/2202, unreliable 135/2202
 - mature: labelled 1095/1171, pending 1/1171, unknown 74/1171, unreliable 1/1171
-- no valid entry: young 70/2201, mature 0/1171
+- no valid entry: young 70/2202, mature 0/1171
 
 ## Effect (after costs; unit = scan)
 
@@ -2357,3 +2357,4 @@
 | 20261215T090139 | DEEP_RED | amoeba | 20212.40 | labelled | 36.82 | tetsuo | 24094.49 | labelled | -16.55 |  |
 | 20261215T114453 | RED | BRIEFED | 33001.42 | pending | None | GTR | 44224.06 | pending | None |  |
 | 20261215T114453 | RED | K线人生 | 15365.23 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T124452 | RED | STEVE | 21608.99 | pending | None |  |  |  | None | no eligible comparator |
