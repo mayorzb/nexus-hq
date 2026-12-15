@@ -175,3 +175,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261215T043147-GJAFwWjJ,REJECT,5,0,"top-10 wallets own 75% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 32 wallets made the last 300 trades (a few wallets dominate); one wallet drives 49% of recent volume; bot-like round-tripping wallets drive 49% of ",
 20261215T043147-Gbu7JAKh,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
 20261215T043147-NV2RYH95,REJECT,1,1,already 65% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable
+20261215T050146-2s9ycNwM,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261215T050146-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261215T050146-6p6xgHyF,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; one wallet drives 74% of recent volume; bot-like round-tripping wallets drive 81% of volume",holder concentration unreadable
+20261215T050146-8Jx8AAHj,WATCH,0,0,,
+20261215T050146-Dz9mQ9Nz,REJECT,2,1,only 24 wallets made the last 300 trades (a few wallets dominate); one wallet drives 46% of recent volume,holder concentration unreadable
+20261215T050146-GJAFwWjJ,REJECT,5,0,"top-10 wallets own 76% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 18 wallets made the last 300 trades (a few wallets dominate); one wallet drives 49% of recent volume; bot-like round-tripping wallets drive 49% of ",
+20261215T050146-Gbu7JAKh,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261215T050146-NV2RYH95,REJECT,1,0,already 64% below its 48h peak (spike-then-bleed pattern),

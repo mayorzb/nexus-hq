@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 813 |
-| sightings | 69649 |
-| liquid sightings | 39208 |
-| first liquid sightings = unique tokens with an outcome row | 3457 |
-|   young | 2190 |
+| eval-2 scans | 814 |
+| sightings | 69782 |
+| liquid sightings | 39301 |
+| first liquid sightings = unique tokens with an outcome row | 3458 |
+|   young | 2191 |
 |   mature | 1167 |
 |   other | 100 |
 | young with a comparator (cap 2) | 318 |
-| young without a comparator | 1872 |
+| young without a comparator | 1873 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 115 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1692/2190, no_valid_entry 69/2190, pending 4/2190, unknown 293/2190, unreliable 132/2190
-- mature: labelled 1091/1167, pending 1/1167, unknown 74/1167, unreliable 1/1167
-- no valid entry: young 69/2190, mature 0/1167
+- young: labelled 1692/2191, no_valid_entry 69/2191, pending 4/2191, unknown 294/2191, unreliable 132/2191
+- mature: labelled 1092/1167, unknown 74/1167, unreliable 1/1167
+- no valid entry: young 69/2191, mature 0/1167
 
 ## Effect (after costs; unit = scan)
 
@@ -2331,7 +2331,7 @@
 | 20261214T223154 | RED | HAMX | 41088.87 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261214T223154 | RED | HamX | 26861.66 | labelled | 37.06 |  |  |  | None | no eligible comparator |
 | 20261214T230154 | DEEP_RED | Hamsey | 20194.25 | labelled | 36.81 |  |  |  | None | no eligible comparator |
-| 20261214T233154 | RED | maxmayhem | 37100.52 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T233154 | RED | maxmayhem | 37100.52 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261214T233154 | RED | ◎ | 18683.37 | labelled | -45.36 |  |  |  | None | no eligible comparator |
 | 20261215T000153 | RED | BI | 35760.08 | labelled | -28.7 |  |  |  | None | no eligible comparator |
 | 20261215T000153 | RED | HAMX | 28564.55 | labelled | 11.29 |  |  |  | None | no eligible comparator |
@@ -2345,3 +2345,4 @@
 | 20261215T030149 | DEEP_RED | CSC | 17943.58 | labelled | -31.87 |  |  |  | None | no eligible comparator |
 | 20261215T040147 | DEEP_RED | BASILISK | 33869.62 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T043147 | DEEP_RED | 2HEARTS | 46711.55 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T050146 | DEEP_RED | BEAR | 20851.44 | pending | None |  |  |  | None | no eligible comparator |
