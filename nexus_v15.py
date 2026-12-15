@@ -197,7 +197,8 @@ CAND_PER_MINT_SINCE = "2026-12-14T09:30:00+00:00"   # compliance boundary: first
                                                     # label per mint per 24h (merge fafa17b, 09:01 UTC). Candidate label
                                                     # rows with seen_at before this are pre-fix (replicated per scan).
 SHADOW_DEEP = "shadow_deep.csv"     # eval-5: deep checks on tokens blocked ONLY by the regime abstain (would-be Tier A/B)
-DEEP_RESULT_COLS = ["sighting_id", "verdict", "n_fails", "n_unknown", "fails", "unknowns"]  # a regime abstain hides it)
+DEEP_RESULT_COLS = ["sighting_id", "verdict", "n_fails", "n_unknown", "fails", "unknowns",   # a regime abstain hides it)
+                    "age_band", "deep_a_s", "deep_b_s"]   # Front B phase 1 (15 Dec): stratum + per-part timing
 JUP_TOKENS = "https://lite-api.jup.ag/tokens/v2"
 JUP_FEEDS = {"jup_toptraded": f"{JUP_TOKENS}/toptraded/1h?limit=100",          # eval-5 feeds admitted 7 Dec 2026 on
              "jup_toporganic": f"{JUP_TOKENS}/toporganicscore/1h?limit=100"}   # the measured probe (PREREG_EVAL4.md)
@@ -212,7 +213,10 @@ SCORE_INPUT_COLS = ["sighting_id", "n_socials", "has_site", "buys_h1", "sells_h1
 
 SCAN_COLS = ["scan_id", "started_at", "finished_at", "version", "rules", "weather", "n_tokens", "n_liquid",
              "n_deep", "n_candidates", "n_unverified", "n_rejected", "errors", "gap_min_before",
-             "canary_n", "canary_unverified", "canary_onchain_err", "code_commit"]
+             "canary_n", "canary_unverified", "canary_onchain_err", "code_commit",
+             "deep_a_s", "deep_b_s"]   # Front B phase 1: total seconds in deep_a / deep_b over ALL deep checks this scan
+                                     # (real + shadow + canary), so RED scans are timed too; per-check times are in
+                                     # deep_results.csv / shadow_deep.csv
 SIGHT_COLS = ["sighting_id", "scan_id", "seen_at", "mint", "symbol", "pool", "source", "price_usd", "liq_usd",
               "liq_known", "mcap_usd", "age_h", "ch_h1", "weather", "rt_cost_pct", "b0_liquid",
               "legacy_gate", "legacy_score", "legacy_deep", "deep_checked", "decision", "reasons", "h1_mature",
@@ -233,7 +237,8 @@ def ensure_files():
         if not os.path.exists(path(name)):
             with open(path(name), "w", newline="") as f:
                 csv.writer(f).writerow(cols)
-    for name, cols in ((SCANS, SCAN_COLS), (SIGHTINGS, SIGHT_COLS), (LABELS, LABEL_COLS)):
+    for name, cols in ((SCANS, SCAN_COLS), (SIGHTINGS, SIGHT_COLS), (LABELS, LABEL_COLS), (DEEP_RESULTS, DEEP_RESULT_COLS),
+                       (SHADOW_DEEP, DEEP_RESULT_COLS)):
         upgrade_header(name, cols)
     for name in (POOLS, STATE_FILE, DEAD_FILE):
         if not os.path.exists(path(name)):
@@ -673,13 +678,31 @@ def cheap_gate(p, weather, now):
     return fails, unknown
 
 
-def deep_check(p, checks=None):
-    """Safety checks from v1.4.2 (RPC authorities + Token-2022 traps + holders, RugCheck, Jupiter sell quote,
-       pool trade patterns). Returns (legacy_verdict, fails, unknowns, warns)."""
+AGE_BANDS = ((3.0, "young"), (24.0, "mature"))   # Front B phase 1: young < 3h, mature 3-24h, old >= 24h
+
+
+def age_band(age_h):
+    """Age stratum for deep-check rows. Blank/unparseable age -> 'unknown'."""
+    a = f2(age_h)
+    if a is None:
+        return "unknown"
+    for upper, name in AGE_BANDS:
+        if a < upper:
+            return name
+    return "old"
+
+
+def _checks_for(p, checks):
+    return checks or {"rpc": lambda m: legacy.check_rpc(m, p.get("pairAddress")),
+                      "rug": legacy.check_rugcheck, "sell": legacy.check_sell, "pool": legacy.check_pool}
+
+
+def deep_a(p, checks=None):
+    """Front B part A: on-chain RPC (authorities, Token-2022 traps, holders) + RugCheck.
+       Returns (rpc_d, rug_d, unknowns). Never raises."""
     mint = p["baseToken"]["address"]
-    checks = checks or {"rpc": lambda m: legacy.check_rpc(m, p.get("pairAddress")),
-                        "rug": legacy.check_rugcheck, "sell": legacy.check_sell, "pool": legacy.check_pool}
-    rpc_d = rug_d = sell_d = pool_d = None
+    checks = _checks_for(p, checks)
+    rpc_d = rug_d = None
     unknown = []
     try:
         rpc_d = checks["rpc"](mint)
@@ -689,6 +712,16 @@ def deep_check(p, checks=None):
         rug_d = checks["rug"](mint)
     except Exception as e:
         unknown.append(f"RugCheck failed ({redact(e)[:50]})")
+    return rpc_d, rug_d, unknown
+
+
+def deep_b(p, rpc_d, checks=None):
+    """Front B part B: Jupiter sell quote (needs decimals from part A) + pool trade patterns.
+       Returns (sell_d, pool_d, unknowns). Never raises."""
+    mint = p["baseToken"]["address"]
+    checks = _checks_for(p, checks)
+    sell_d = pool_d = None
+    unknown = []
     if rpc_d is not None:
         try:
             sell_d = checks["sell"](mint, rpc_d.get("decimals"), p.get("priceUsd"))
@@ -701,6 +734,21 @@ def deep_check(p, checks=None):
             pool_d = checks["pool"](p["pairAddress"])
         except Exception as e:
             unknown.append(f"pool check failed ({redact(e)[:50]})")
+    return sell_d, pool_d, unknown
+
+
+def deep_check(p, checks=None, timing=None):
+    """Safety checks from v1.4.2, run as deep_a (RPC + RugCheck) then deep_b (sell quote + pool). Wrapper keeps the
+       combined verdict exactly as before. Returns (legacy_verdict, fails, unknowns, warns). If a dict is passed as
+       timing, it receives deep_a_s and deep_b_s (time.monotonic, seconds to ms precision)."""
+    t0 = time.monotonic()
+    rpc_d, rug_d, unknown = deep_a(p, checks)
+    t1 = time.monotonic()
+    sell_d, pool_d, unknown_b = deep_b(p, rpc_d, checks)
+    t2 = time.monotonic()
+    unknown += unknown_b
+    if timing is not None:
+        timing["deep_a_s"], timing["deep_b_s"] = round(t1 - t0, 3), round(t2 - t1, 3)
     verdict, fails, warns = legacy.judge(rpc_d, rug_d, pool_d, sell_d)
     if verdict == "UNVERIFIED":
         unknown += fails
@@ -987,24 +1035,27 @@ def run(now=None, deps=None, sender=None):
                               -(f2(s["age_h"]) or 0), -(f2(s["liq_usd"]) or 0)))   # most mature, most liquid first
     shadow.sort(key=lambda s: (s["source"].startswith("jup_"), -(f2(s["age_h"]) or 0), -(f2(s["liq_usd"]) or 0)))
     deep_fn = deps.get("deep_checks")
-    deep_results = {}
+    deep_results, deep_timing = {}, {}
     for s in order[:DEEP_CHECKS_PER_RUN]:
+        t = deep_timing.setdefault(s["sighting_id"], {})
         try:
-            deep_results[s["sighting_id"]] = deep_check(s["_p"], deep_fn(s["_p"]) if deep_fn else None)
+            deep_results[s["sighting_id"]] = deep_check(s["_p"], deep_fn(s["_p"]) if deep_fn else None, t)
         except Exception as e:
             errors.append(f"deep check crashed for {s['symbol']}: {redact(e)}")
     shadow_results = {}                       # eval-5 regime test: budget the real candidates left over; written to
     for s in shadow[:max(0, DEEP_CHECKS_PER_RUN - len(deep_results))]:   # shadow_deep.csv only, never to the sighting
+        t = deep_timing.setdefault(s["sighting_id"], {})
         try:
-            shadow_results[s["sighting_id"]] = deep_check(s["_p"], deep_fn(s["_p"]) if deep_fn else None)
+            shadow_results[s["sighting_id"]] = deep_check(s["_p"], deep_fn(s["_p"]) if deep_fn else None, t)
         except Exception as e:
             errors.append(f"shadow deep check crashed for {s['symbol']}: {redact(e)}")
     canary = []
     if not deep_results:                                   # safety-layer self-test; decisions untouched
         liquid = sorted((s for s in sightings if s["b0_liquid"] == "1"), key=lambda s: -(f2(s["liq_usd"]) or 0))
         for s in liquid[:CANARY_CHECKS]:
+            t = deep_timing.setdefault("canary:" + s["sighting_id"], {})
             try:
-                canary.append(deep_check(s["_p"], deep_fn(s["_p"]) if deep_fn else None))
+                canary.append(deep_check(s["_p"], deep_fn(s["_p"]) if deep_fn else None, t))
             except Exception as e:
                 errors.append(f"safety canary crashed for {s['symbol']}: {redact(e)}")
     candidates, rejected = [], []
@@ -1026,9 +1077,14 @@ def run(now=None, deps=None, sender=None):
         (candidates if decision == "CANDIDATE" else rejected).append(s)
 
     append_rows(SIGHTINGS, SIGHT_COLS, sightings)
-    append_rows(DEEP_RESULTS, DEEP_RESULT_COLS, [
-        {"sighting_id": sid, "verdict": d[0], "n_fails": len(d[1]), "n_unknown": len(d[2]),
-         "fails": "; ".join(d[1])[:300], "unknowns": "; ".join(d[2])[:300]} for sid, d in sorted(deep_results.items())])
+    band = {s["sighting_id"]: age_band(s["age_h"]) for s in sightings}
+
+    def deep_row(sid, d):
+        t = deep_timing.get(sid, {})
+        return {"sighting_id": sid, "verdict": d[0], "n_fails": len(d[1]), "n_unknown": len(d[2]),
+                "fails": "; ".join(d[1])[:300], "unknowns": "; ".join(d[2])[:300], "age_band": band.get(sid, "unknown"),
+                "deep_a_s": t.get("deep_a_s", ""), "deep_b_s": t.get("deep_b_s", "")}
+    append_rows(DEEP_RESULTS, DEEP_RESULT_COLS, [deep_row(sid, d) for sid, d in sorted(deep_results.items())])
     append_rows(FEED_STATUS, FEED_STATUS_COLS, [dict(r, scan_id=scan_id) for r in LAST_FEED_STATUS])
     bad = [r["feed"] for r in LAST_FEED_STATUS if r["status"] != "ok"]
     if bad:
@@ -1037,9 +1093,7 @@ def run(now=None, deps=None, sender=None):
     rerr = enrich_reserves(sightings, deps.get("reserves_getter", legacy.get_json))
     if rerr:
         errors.append(rerr)
-    append_rows(SHADOW_DEEP, DEEP_RESULT_COLS, [
-        {"sighting_id": sid, "verdict": d[0], "n_fails": len(d[1]), "n_unknown": len(d[2]),
-         "fails": "; ".join(d[1])[:300], "unknowns": "; ".join(d[2])[:300]} for sid, d in sorted(shadow_results.items())])
+    append_rows(SHADOW_DEEP, DEEP_RESULT_COLS, [deep_row(sid, d) for sid, d in sorted(shadow_results.items())])
     append_rows(POOL_STATE, POOL_STATE_COLS, [dict(s["_pool_state"], sighting_id=s["sighting_id"])
                                               for s in sightings if s.get("_pool_state")])
     append_rows(SCORE_INPUTS, SCORE_INPUT_COLS, [dict(s["_score_inputs"], sighting_id=s["sighting_id"])
@@ -1079,7 +1133,9 @@ def run(now=None, deps=None, sender=None):
             "errors": redact(" | ".join(errors))[:500], "gap_min_before": f"{gap:.0f}" if gap is not None else "",
             "canary_n": len(canary), "canary_unverified": sum(1 for c in canary if not c[1] and c[2]),
             "canary_onchain_err": sum(1 for c in canary if any("on-chain check failed" in u for u in c[2])),
-            "code_commit": os.environ.get("NEXUS_CODE_COMMIT", "")[:12]}
+            "code_commit": os.environ.get("NEXUS_CODE_COMMIT", "")[:12],
+            "deep_a_s": f"{sum(t.get('deep_a_s', 0) for t in deep_timing.values()):.3f}",   # every deep_check this
+            "deep_b_s": f"{sum(t.get('deep_b_s', 0) for t in deep_timing.values()):.3f}"}   # scan: real+shadow+canary
     append_rows(SCANS, SCAN_COLS, [scan])
     tg(summary_message(scan, [s for s in rejected if s["decision"] != "NOT_CHECKED"]), sender)
     for e in errors:
