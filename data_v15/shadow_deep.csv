@@ -159,3 +159,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns
 20261215T033148-GJAFwWjJ,REJECT,4,0,"top-10 wallets own 76% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 35 wallets made the last 300 trades (a few wallets dominate); bot-like round-tripping wallets drive 31% of volume",
 20261215T033148-Gbu7JAKh,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
 20261215T033148-NV2RYH95,REJECT,1,0,already 62% below its 48h peak (spike-then-bleed pattern),
+20261215T040147-2j5SaS7x,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261215T040147-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261215T040147-6p6xgHyF,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; one wallet drives 69% of recent volume; bot-like round-tripping wallets drive 69% of volume",holder concentration unreadable
+20261215T040147-8Jx8AAHj,WATCH,0,0,,
+20261215T040147-Dz9mQ9Nz,REJECT,2,1,only 19 wallets made the last 300 trades (a few wallets dominate); one wallet drives 42% of recent volume,holder concentration unreadable
+20261215T040147-GJAFwWjJ,REJECT,3,0,"top-10 wallets own 76% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; bot-like round-tripping wallets drive 33% of volume",
+20261215T040147-Gbu7JAKh,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable
+20261215T040147-NV2RYH95,REJECT,1,0,already 63% below its 48h peak (spike-then-bleed pattern),

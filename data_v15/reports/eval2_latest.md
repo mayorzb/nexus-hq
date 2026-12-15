@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 811 |
-| sightings | 69373 |
-| liquid sightings | 39011 |
-| first liquid sightings = unique tokens with an outcome row | 3455 |
-|   young | 2188 |
+| eval-2 scans | 812 |
+| sightings | 69513 |
+| liquid sightings | 39113 |
+| first liquid sightings = unique tokens with an outcome row | 3456 |
+|   young | 2189 |
 |   mature | 1167 |
 |   other | 100 |
 | young with a comparator (cap 2) | 318 |
-| young without a comparator | 1870 |
+| young without a comparator | 1871 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 115 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1690/2188, no_valid_entry 69/2188, pending 5/2188, unknown 292/2188, unreliable 132/2188
+- young: labelled 1690/2189, no_valid_entry 69/2189, pending 5/2189, unknown 293/2189, unreliable 132/2189
 - mature: labelled 1091/1167, pending 1/1167, unknown 74/1167, unreliable 1/1167
-- no valid entry: young 69/2188, mature 0/1167
+- no valid entry: young 69/2189, mature 0/1167
 
 ## Effect (after costs; unit = scan)
 
@@ -2328,7 +2328,7 @@
 | 20261214T200158 | NEUTRAL | SUPERBOWL | 21130.03 | labelled | -16.24 |  |  |  | None | no eligible comparator |
 | 20261214T203157 | RED | DRKT | 15652.01 | labelled | -28.65 |  |  |  | None | no eligible comparator |
 | 20261214T210156 | RED | SI | 20169.41 | labelled | 36.81 |  |  |  | None | no eligible comparator |
-| 20261214T223154 | RED | HAMX | 41088.87 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T223154 | RED | HAMX | 41088.87 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261214T223154 | RED | HamX | 26861.66 | labelled | 37.06 |  |  |  | None | no eligible comparator |
 | 20261214T230154 | DEEP_RED | Hamsey | 20194.25 | labelled | 36.81 |  |  |  | None | no eligible comparator |
 | 20261214T233154 | RED | maxmayhem | 37100.52 | pending | None |  |  |  | None | no eligible comparator |
@@ -2343,3 +2343,4 @@
 | 20261215T020150 | RED | XDOGE | 25133.25 | labelled | -29.04 |  |  |  | None | no eligible comparator |
 | 20261215T030149 | DEEP_RED | FRENS | 51462.78 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T030149 | DEEP_RED | CSC | 17943.58 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T040147 | DEEP_RED | BASILISK | 33869.62 | pending | None |  |  |  | None | no eligible comparator |
