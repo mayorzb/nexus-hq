@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 827 |
-| sightings | 71618 |
-| liquid sightings | 40604 |
-| first liquid sightings = unique tokens with an outcome row | 3474 |
-|   young | 2203 |
-|   mature | 1171 |
+| eval-2 scans | 828 |
+| sightings | 71754 |
+| liquid sightings | 40704 |
+| first liquid sightings = unique tokens with an outcome row | 3478 |
+|   young | 2206 |
+|   mature | 1172 |
 |   other | 100 |
-| young with a comparator (cap 2) | 322 |
-| young without a comparator | 1881 |
+| young with a comparator (cap 2) | 324 |
+| young without a comparator | 1882 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 116 |
+|   pairs: young or mature outcome not yet usable | 118 |
 | complete pairs (both 60m outcomes labelled) | 197 |
 | scans contributing a complete pair | 129 |
 
 ## 60m outcome status by group
 
-- young: labelled 1701/2203, no_valid_entry 70/2203, pending 2/2203, unknown 295/2203, unreliable 135/2203
-- mature: labelled 1096/1171, unknown 74/1171, unreliable 1/1171
-- no valid entry: young 70/2203, mature 0/1171
+- young: labelled 1701/2206, no_valid_entry 70/2206, pending 4/2206, unknown 295/2206, unreliable 136/2206
+- mature: labelled 1096/1172, pending 1/1172, unknown 74/1172, unreliable 1/1172
+- no valid entry: young 70/2206, mature 0/1172
 
 ## Effect (after costs; unit = scan)
 
@@ -151,6 +151,7 @@
 - 20261214T072202-9vv3fTog: NEX Ai (20261214T072202), RUNE (20261214T072202)
 - 20261214T183201-8zZ48bNi: PSTR (20261214T183201), UPDUCK (20261214T183201)
 - 20261215T090139-Bf8jtQqW: STEVE (20261215T090139), amoeba (20261215T090139)
+- 20261215T141451-KnJQ51d3: LONELY (20261215T141451), BASILISK (20261215T141451)
 
 ## Every pair
 
@@ -2357,5 +2358,8 @@
 | 20261215T090139 | DEEP_RED | amoeba | 20212.40 | labelled | 36.82 | tetsuo | 24094.49 | labelled | -16.55 |  |
 | 20261215T114453 | RED | BRIEFED | 33001.42 | labelled | -100.0 | GTR | 44224.06 | labelled | 13.62 |  |
 | 20261215T114453 | RED | K线人生 | 15365.23 | labelled | -45.58 |  |  |  | None | no eligible comparator |
-| 20261215T124452 | RED | STEVE | 21608.99 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T124452 | RED | STEVE | 21608.99 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261215T134451 | RED | G20 | 69846.51 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T141451 | RED | LONELY | 23376.94 | pending | None | UEI | 42466.10 | pending | None |  |
+| 20261215T141451 | RED | BASILISK | 22159.63 | pending | None | UEI | 42466.10 | pending | None |  |
+| 20261215T141451 | RED | THR | 17790.40 | pending | None |  |  |  | None | no eligible comparator |
