@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 843 |
-| sightings | 73805 |
-| liquid sightings | 42206 |
-| first liquid sightings = unique tokens with an outcome row | 3512 |
-|   young | 2235 |
+| eval-2 scans | 844 |
+| sightings | 73937 |
+| liquid sightings | 42306 |
+| first liquid sightings = unique tokens with an outcome row | 3515 |
+|   young | 2238 |
 |   mature | 1177 |
 |   other | 100 |
 | young with a comparator (cap 2) | 327 |
-| young without a comparator | 1908 |
+| young without a comparator | 1911 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 118 |
 | complete pairs (both 60m outcomes labelled) | 200 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1722/2235, no_valid_entry 71/2235, pending 8/2235, unknown 298/2235, unreliable 136/2235
+- young: labelled 1723/2238, no_valid_entry 71/2238, pending 10/2238, unknown 298/2238, unreliable 136/2238
 - mature: labelled 1101/1177, pending 1/1177, unknown 74/1177, unreliable 1/1177
-- no valid entry: young 71/2235, mature 0/1177
+- no valid entry: young 71/2238, mature 0/1177
 
 ## Effect (after costs; unit = scan)
 
@@ -2385,7 +2385,7 @@
 | 20261215T191535 | RED | ZAZU | 22350.21 | labelled | -29.39 |  |  |  | None | no eligible comparator |
 | 20261215T194534 | RED | NEURON | 15881.31 | labelled | 36.55 |  |  |  | None | no eligible comparator |
 | 20261215T201534 | RED | ULTIMA | 25567.34 | labelled | -40.96 |  |  |  | None | no eligible comparator |
-| 20261215T204534 | NEUTRAL | 2CATS | 32713.06 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T204534 | NEUTRAL | 2CATS | 32713.06 | labelled | -30.15 |  |  |  | None | no eligible comparator |
 | 20261215T211533 | NEUTRAL | DMR | 78238.05 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T211533 | NEUTRAL | ODALL | 52388.72 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T211533 | NEUTRAL | YSELO | 24618.77 | pending | None |  |  |  | None | no eligible comparator |
@@ -2393,3 +2393,6 @@
 | 20261215T211533 | NEUTRAL | PUMPGO | 22187.38 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T211533 | NEUTRAL | DMR | 15952.44 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T214533 | NEUTRAL | MM | 19715.34 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T221533 | NEUTRAL | DEADMANROLIN | 47923.31 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T221533 | NEUTRAL | Anthropig | 34949.86 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T221533 | NEUTRAL | VADER | 19256.02 | pending | None |  |  |  | None | no eligible comparator |
