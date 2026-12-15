@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 833 |
-| sightings | 72424 |
-| liquid sightings | 41197 |
-| first liquid sightings = unique tokens with an outcome row | 3488 |
-|   young | 2216 |
-|   mature | 1172 |
+| eval-2 scans | 834 |
+| sightings | 72565 |
+| liquid sightings | 41301 |
+| first liquid sightings = unique tokens with an outcome row | 3490 |
+|   young | 2217 |
+|   mature | 1173 |
 |   other | 100 |
 | young with a comparator (cap 2) | 324 |
-| young without a comparator | 1892 |
+| young without a comparator | 1893 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 118 |
 | complete pairs (both 60m outcomes labelled) | 197 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1705/2216, no_valid_entry 70/2216, pending 9/2216, unknown 296/2216, unreliable 136/2216
-- mature: labelled 1097/1172, unknown 74/1172, unreliable 1/1172
-- no valid entry: young 70/2216, mature 0/1172
+- young: labelled 1707/2217, no_valid_entry 70/2217, pending 8/2217, unknown 296/2217, unreliable 136/2217
+- mature: labelled 1097/1173, pending 1/1173, unknown 74/1173, unreliable 1/1173
+- no valid entry: young 70/2217, mature 0/1173
 
 ## Effect (after costs; unit = scan)
 
@@ -2365,11 +2365,12 @@
 | 20261215T141451 | RED | THR | 17790.40 | labelled | 36.68 |  |  |  | None | no eligible comparator |
 | 20261215T144451 | RED | Rung | 24567.86 | labelled | 36.99 |  |  |  | None | no eligible comparator |
 | 20261215T151450 | RED | Dogimus | 21077.43 | labelled | 36.86 |  |  |  | None | no eligible comparator |
-| 20261215T154449 | RED | BITCAT | 38794.08 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T154449 | RED | PUMPC | 24146.90 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T154449 | RED | BITCAT | 38794.08 | labelled | -36.1 |  |  |  | None | no eligible comparator |
+| 20261215T154449 | RED | PUMPC | 24146.90 | labelled | 36.98 |  |  |  | None | no eligible comparator |
 | 20261215T154449 | RED | ORDISOL | 18670.96 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T161449 | RED | Indoct | 73538.26 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T161449 | RED | Up | 21940.73 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T161449 | RED | 2BEATS | 20553.09 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T161449 | RED | HODL | 15136.57 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T164449 | RED | BROK | 24397.51 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T171448 | RED | Looksmaxing | 39585.45 | pending | None |  |  |  | None | no eligible comparator |
