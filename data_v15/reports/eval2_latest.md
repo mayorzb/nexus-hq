@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 804 |
-| sightings | 68387 |
-| liquid sightings | 38297 |
-| first liquid sightings = unique tokens with an outcome row | 3446 |
-|   young | 2180 |
+| eval-2 scans | 805 |
+| sightings | 68525 |
+| liquid sightings | 38396 |
+| first liquid sightings = unique tokens with an outcome row | 3447 |
+|   young | 2181 |
 |   mature | 1166 |
 |   other | 100 |
 | young with a comparator (cap 2) | 318 |
-| young without a comparator | 1862 |
+| young without a comparator | 1863 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 115 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1681/2180, no_valid_entry 69/2180, pending 7/2180, unknown 291/2180, unreliable 132/2180
+- young: labelled 1682/2181, no_valid_entry 69/2181, pending 6/2181, unknown 292/2181, unreliable 132/2181
 - mature: labelled 1091/1166, unknown 74/1166, unreliable 1/1166
-- no valid entry: young 69/2180, mature 0/1166
+- no valid entry: young 69/2181, mature 0/1166
 
 ## Effect (after costs; unit = scan)
 
@@ -2322,7 +2322,7 @@
 | 20261214T183201 | RED | PSTR | 35557.34 | labelled | -29.79 | XBT | 20038.91 | unknown | None |  |
 | 20261214T183201 | RED | UPDUCK | 20660.95 | labelled | 36.84 | XBT | 20038.91 | unknown | None |  |
 | 20261214T190200 | NEUTRAL | BOX | 28889.34 | labelled | 37.11 |  |  |  | None | no eligible comparator |
-| 20261214T190200 | NEUTRAL | ABTC | 22531.22 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T190200 | NEUTRAL | ABTC | 22531.22 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261214T190200 | NEUTRAL | Hamunigiri | 20433.02 | labelled | 36.83 |  |  |  | None | no eligible comparator |
 | 20261214T200158 | NEUTRAL | SI | 24055.93 | labelled | -28.81 |  |  |  | None | no eligible comparator |
 | 20261214T200158 | NEUTRAL | SUPERBOWL | 21130.03 | labelled | -16.24 |  |  |  | None | no eligible comparator |
@@ -2330,8 +2330,9 @@
 | 20261214T210156 | RED | SI | 20169.41 | labelled | 36.81 |  |  |  | None | no eligible comparator |
 | 20261214T223154 | RED | HAMX | 41088.87 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T223154 | RED | HamX | 26861.66 | labelled | 37.06 |  |  |  | None | no eligible comparator |
-| 20261214T230154 | DEEP_RED | Hamsey | 20194.25 | pending | None |  |  |  | None | no eligible comparator |
+| 20261214T230154 | DEEP_RED | Hamsey | 20194.25 | labelled | 36.81 |  |  |  | None | no eligible comparator |
 | 20261214T233154 | RED | maxmayhem | 37100.52 | pending | None |  |  |  | None | no eligible comparator |
 | 20261214T233154 | RED | ◎ | 18683.37 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T000153 | RED | BI | 35760.08 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T000153 | RED | HAMX | 28564.55 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T003152 | RED | PUBLIC | 17553.59 | pending | None |  |  |  | None | no eligible comparator |
