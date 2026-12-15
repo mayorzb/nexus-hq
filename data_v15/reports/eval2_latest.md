@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 815 |
-| sightings | 69923 |
-| liquid sightings | 39403 |
+| eval-2 scans | 816 |
+| sightings | 70061 |
+| liquid sightings | 39501 |
 | first liquid sightings = unique tokens with an outcome row | 3459 |
 |   young | 2192 |
 |   mature | 1167 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1693/2192, no_valid_entry 69/2192, pending 4/2192, unknown 294/2192, unreliable 132/2192
+- young: labelled 1694/2192, no_valid_entry 69/2192, pending 2/2192, unknown 295/2192, unreliable 132/2192
 - mature: labelled 1092/1167, unknown 74/1167, unreliable 1/1167
 - no valid entry: young 69/2192, mature 0/1167
 
@@ -2335,7 +2335,7 @@
 | 20261214T233154 | RED | ◎ | 18683.37 | labelled | -45.36 |  |  |  | None | no eligible comparator |
 | 20261215T000153 | RED | BI | 35760.08 | labelled | -28.7 |  |  |  | None | no eligible comparator |
 | 20261215T000153 | RED | HAMX | 28564.55 | labelled | 11.29 |  |  |  | None | no eligible comparator |
-| 20261215T003152 | RED | PUBLIC | 17553.59 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T003152 | RED | PUBLIC | 17553.59 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261215T010151 | RED | FRANK | 22714.11 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261215T010151 | RED | Pikku | 21804.29 | labelled | -34.83 |  |  |  | None | no eligible comparator |
 | 20261215T010151 | RED | BELIEVE | 15530.46 | labelled | -100.0 |  |  |  | None | no eligible comparator |
@@ -2344,6 +2344,6 @@
 | 20261215T030149 | DEEP_RED | FRENS | 51462.78 | labelled | -29.55 |  |  |  | None | no eligible comparator |
 | 20261215T030149 | DEEP_RED | CSC | 17943.58 | labelled | -31.87 |  |  |  | None | no eligible comparator |
 | 20261215T040147 | DEEP_RED | BASILISK | 33869.62 | labelled | -31.08 |  |  |  | None | no eligible comparator |
-| 20261215T043147 | DEEP_RED | 2HEARTS | 46711.55 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T043147 | DEEP_RED | 2HEARTS | 46711.55 | labelled | -30.78 |  |  |  | None | no eligible comparator |
 | 20261215T050146 | DEEP_RED | BEAR | 20851.44 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T053145 | DEEP_RED | 모두아이 | 20959.08 | pending | None |  |  |  | None | no eligible comparator |
