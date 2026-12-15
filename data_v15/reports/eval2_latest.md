@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 846 |
-| sightings | 74208 |
-| liquid sightings | 42508 |
-| first liquid sightings = unique tokens with an outcome row | 3520 |
-|   young | 2242 |
+| eval-2 scans | 847 |
+| sightings | 74344 |
+| liquid sightings | 42608 |
+| first liquid sightings = unique tokens with an outcome row | 3522 |
+|   young | 2244 |
 |   mature | 1178 |
 |   other | 100 |
 | young with a comparator (cap 2) | 327 |
-| young without a comparator | 1915 |
+| young without a comparator | 1917 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 118 |
 | complete pairs (both 60m outcomes labelled) | 200 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1728/2242, no_valid_entry 72/2242, pending 7/2242, unknown 298/2242, unreliable 137/2242
+- young: labelled 1731/2244, no_valid_entry 72/2244, pending 6/2244, unknown 298/2244, unreliable 137/2244
 - mature: labelled 1101/1178, pending 1/1178, unknown 75/1178, unreliable 1/1178
-- no valid entry: young 72/2242, mature 0/1178
+- no valid entry: young 72/2244, mature 0/1178
 
 ## Effect (after costs; unit = scan)
 
@@ -2393,10 +2393,12 @@
 | 20261215T211533 | NEUTRAL | PUMPGO | 22187.38 | labelled | 36.9 |  |  |  | None | no eligible comparator |
 | 20261215T211533 | NEUTRAL | DMR | 15952.44 | labelled | -31.44 |  |  |  | None | no eligible comparator |
 | 20261215T214533 | NEUTRAL | MM | 19715.34 | labelled | -31.69 |  |  |  | None | no eligible comparator |
-| 20261215T221533 | NEUTRAL | DEADMANROLIN | 47923.31 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T221533 | NEUTRAL | Anthropig | 34949.86 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T221533 | NEUTRAL | VADER | 19256.02 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T221533 | NEUTRAL | DEADMANROLIN | 47923.31 | labelled | -39.13 |  |  |  | None | no eligible comparator |
+| 20261215T221533 | NEUTRAL | Anthropig | 34949.86 | labelled | 37.23 |  |  |  | None | no eligible comparator |
+| 20261215T221533 | NEUTRAL | VADER | 19256.02 | labelled | -31.33 |  |  |  | None | no eligible comparator |
 | 20261215T224532 | NEUTRAL | TWO | 63850.29 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T224532 | NEUTRAL | BitBalls | 22530.53 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T224532 | NEUTRAL | wifmas | 21237.83 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T231531 | NEUTRAL | ∅ | 18512.83 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T234530 | NEUTRAL | Albert | 47474.60 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T234530 | NEUTRAL | CIA | 21269.29 | pending | None |  |  |  | None | no eligible comparator |

@@ -1663,3 +1663,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s
 20261215T231531-CatEvkKV,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; one wallet drives 37% of recent volume; 41% of recent trades are the same size (bot fingerprint)",holder concentration unreadable,old,1.763,28.195
 20261215T231531-GJAFwWjJ,REJECT,4,0,"top-10 wallets own 74% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 34 wallets made the last 300 trades (a few wallets dominate); bot-like round-tripping wallets drive 51% of volume",,old,2.021,21.634
 20261215T231531-NV2RYH95,WATCH,0,0,,,old,2.176,27.721
+20261215T234530-2j5SaS7x,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.733,28.31
+20261215T234530-2s9ycNwM,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.82,28.11
+20261215T234530-4CxjZyMN,WATCH,0,0,,,old,2.077,27.922
+20261215T234530-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.768,28.386
+20261215T234530-8Jx8AAHj,REJECT,1,0,already 68% below its 48h peak (spike-then-bleed pattern),,old,2.103,26.789
+20261215T234530-CatEvkKV,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; one wallet drives 38% of recent volume; 42% of recent trades are the same size (bot fingerprint)",holder concentration unreadable,old,1.791,28.144
+20261215T234530-GJAFwWjJ,REJECT,4,0,"top-10 wallets own 74% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 26 wallets made the last 300 trades (a few wallets dominate); one wallet drives 41% of recent volume",,old,1.882,22.904
+20261215T234530-NV2RYH95,WATCH,0,0,,,old,2.214,27.693
