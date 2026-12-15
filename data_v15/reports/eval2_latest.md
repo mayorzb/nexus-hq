@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 814 |
-| sightings | 69782 |
-| liquid sightings | 39301 |
-| first liquid sightings = unique tokens with an outcome row | 3458 |
-|   young | 2191 |
+| eval-2 scans | 815 |
+| sightings | 69923 |
+| liquid sightings | 39403 |
+| first liquid sightings = unique tokens with an outcome row | 3459 |
+|   young | 2192 |
 |   mature | 1167 |
 |   other | 100 |
 | young with a comparator (cap 2) | 318 |
-| young without a comparator | 1873 |
+| young without a comparator | 1874 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 115 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1692/2191, no_valid_entry 69/2191, pending 4/2191, unknown 294/2191, unreliable 132/2191
+- young: labelled 1693/2192, no_valid_entry 69/2192, pending 4/2192, unknown 294/2192, unreliable 132/2192
 - mature: labelled 1092/1167, unknown 74/1167, unreliable 1/1167
-- no valid entry: young 69/2191, mature 0/1167
+- no valid entry: young 69/2192, mature 0/1167
 
 ## Effect (after costs; unit = scan)
 
@@ -2343,6 +2343,7 @@
 | 20261215T020150 | RED | XDOGE | 25133.25 | labelled | -29.04 |  |  |  | None | no eligible comparator |
 | 20261215T030149 | DEEP_RED | FRENS | 51462.78 | labelled | -29.55 |  |  |  | None | no eligible comparator |
 | 20261215T030149 | DEEP_RED | CSC | 17943.58 | labelled | -31.87 |  |  |  | None | no eligible comparator |
-| 20261215T040147 | DEEP_RED | BASILISK | 33869.62 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T040147 | DEEP_RED | BASILISK | 33869.62 | labelled | -31.08 |  |  |  | None | no eligible comparator |
 | 20261215T043147 | DEEP_RED | 2HEARTS | 46711.55 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T050146 | DEEP_RED | BEAR | 20851.44 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T053145 | DEEP_RED | 모두아이 | 20959.08 | pending | None |  |  |  | None | no eligible comparator |
