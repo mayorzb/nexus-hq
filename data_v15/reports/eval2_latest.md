@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 834 |
-| sightings | 72565 |
-| liquid sightings | 41301 |
-| first liquid sightings = unique tokens with an outcome row | 3490 |
-|   young | 2217 |
-|   mature | 1173 |
+| eval-2 scans | 835 |
+| sightings | 72704 |
+| liquid sightings | 41405 |
+| first liquid sightings = unique tokens with an outcome row | 3494 |
+|   young | 2220 |
+|   mature | 1174 |
 |   other | 100 |
-| young with a comparator (cap 2) | 324 |
-| young without a comparator | 1893 |
+| young with a comparator (cap 2) | 326 |
+| young without a comparator | 1894 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 118 |
+|   pairs: young or mature outcome not yet usable | 120 |
 | complete pairs (both 60m outcomes labelled) | 197 |
 | scans contributing a complete pair | 129 |
 
 ## 60m outcome status by group
 
-- young: labelled 1707/2217, no_valid_entry 70/2217, pending 8/2217, unknown 296/2217, unreliable 136/2217
-- mature: labelled 1097/1173, pending 1/1173, unknown 74/1173, unreliable 1/1173
-- no valid entry: young 70/2217, mature 0/1173
+- young: labelled 1711/2220, no_valid_entry 70/2220, pending 7/2220, unknown 296/2220, unreliable 136/2220
+- mature: labelled 1097/1174, pending 2/1174, unknown 74/1174, unreliable 1/1174
+- no valid entry: young 70/2220, mature 0/1174
 
 ## Effect (after costs; unit = scan)
 
@@ -152,6 +152,7 @@
 - 20261214T183201-8zZ48bNi: PSTR (20261214T183201), UPDUCK (20261214T183201)
 - 20261215T090139-Bf8jtQqW: STEVE (20261215T090139), amoeba (20261215T090139)
 - 20261215T141451-KnJQ51d3: LONELY (20261215T141451), BASILISK (20261215T141451)
+- 20261215T174448-WCv2LGZ7: Web4 (20261215T174448), XCAT (20261215T174448)
 
 ## Every pair
 
@@ -2368,9 +2369,12 @@
 | 20261215T154449 | RED | BITCAT | 38794.08 | labelled | -36.1 |  |  |  | None | no eligible comparator |
 | 20261215T154449 | RED | PUMPC | 24146.90 | labelled | 36.98 |  |  |  | None | no eligible comparator |
 | 20261215T154449 | RED | ORDISOL | 18670.96 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T161449 | RED | Indoct | 73538.26 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T161449 | RED | Up | 21940.73 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T161449 | RED | 2BEATS | 20553.09 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T161449 | RED | HODL | 15136.57 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T161449 | RED | Indoct | 73538.26 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261215T161449 | RED | Up | 21940.73 | labelled | -51.9 |  |  |  | None | no eligible comparator |
+| 20261215T161449 | RED | 2BEATS | 20553.09 | labelled | 36.83 |  |  |  | None | no eligible comparator |
+| 20261215T161449 | RED | HODL | 15136.57 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261215T164449 | RED | BROK | 24397.51 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T171448 | RED | Looksmaxing | 39585.45 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T174448 | RED | ISO | 67500.19 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T174448 | RED | Web4 | 17105.46 | pending | None | HACK | 22918.08 | pending | None |  |
+| 20261215T174448 | RED | XCAT | 15260.57 | pending | None | HACK | 22918.08 | pending | None |  |
