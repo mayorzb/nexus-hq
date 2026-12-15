@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 838 |
-| sightings | 73113 |
-| liquid sightings | 41706 |
-| first liquid sightings = unique tokens with an outcome row | 3502 |
-|   young | 2225 |
+| eval-2 scans | 839 |
+| sightings | 73253 |
+| liquid sightings | 41806 |
+| first liquid sightings = unique tokens with an outcome row | 3503 |
+|   young | 2226 |
 |   mature | 1177 |
 |   other | 100 |
 | young with a comparator (cap 2) | 327 |
-| young without a comparator | 1898 |
+| young without a comparator | 1899 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 119 |
 | complete pairs (both 60m outcomes labelled) | 199 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1715/2225, no_valid_entry 71/2225, pending 7/2225, unknown 296/2225, unreliable 136/2225
-- mature: labelled 1098/1177, pending 4/1177, unknown 74/1177, unreliable 1/1177
-- no valid entry: young 71/2225, mature 0/1177
+- young: labelled 1718/2226, no_valid_entry 71/2226, pending 4/2226, unknown 297/2226, unreliable 136/2226
+- mature: labelled 1100/1177, pending 2/1177, unknown 74/1177, unreliable 1/1177
+- no valid entry: young 71/2226, mature 0/1177
 
 ## Effect (after costs; unit = scan)
 
@@ -2362,7 +2362,7 @@
 | 20261215T124452 | RED | STEVE | 21608.99 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261215T134451 | RED | G20 | 69846.51 | labelled | 34.84 |  |  |  | None | no eligible comparator |
 | 20261215T141451 | RED | LONELY | 23376.94 | unknown | None | UEI | 42466.10 | labelled | 37.33 |  |
-| 20261215T141451 | RED | BASILISK | 22159.63 | pending | None | UEI | 42466.10 | labelled | 37.33 |  |
+| 20261215T141451 | RED | BASILISK | 22159.63 | unknown | None | UEI | 42466.10 | labelled | 37.33 |  |
 | 20261215T141451 | RED | THR | 17790.40 | labelled | 36.68 |  |  |  | None | no eligible comparator |
 | 20261215T144451 | RED | Rung | 24567.86 | labelled | 36.99 |  |  |  | None | no eligible comparator |
 | 20261215T151450 | RED | Dogimus | 21077.43 | labelled | 36.86 |  |  |  | None | no eligible comparator |
@@ -2378,8 +2378,9 @@
 | 20261215T174448 | RED | ISO | 67500.19 | labelled | -27.86 |  |  |  | None | no eligible comparator |
 | 20261215T174448 | RED | Web4 | 17105.46 | labelled | -100.0 | HACK | 22918.08 | labelled | -28.09 |  |
 | 20261215T174448 | RED | XCAT | 15260.57 | labelled | 36.5 | HACK | 22918.08 | labelled | -28.09 |  |
-| 20261215T181448 | NEUTRAL | FINU | 21071.62 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T181448 | NEUTRAL | Squirrel | 19684.12 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T181448 | NEUTRAL | TWO | 17304.74 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T181448 | NEUTRAL | FINU | 21071.62 | labelled | -29.32 |  |  |  | None | no eligible comparator |
+| 20261215T181448 | NEUTRAL | Squirrel | 19684.12 | labelled | 36.79 |  |  |  | None | no eligible comparator |
+| 20261215T181448 | NEUTRAL | TWO | 17304.74 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261215T184536 | RED | TWOX | 19267.48 | pending | None | F2F | 17379.46 | pending | None |  |
 | 20261215T191535 | RED | ZAZU | 22350.21 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T194534 | RED | NEURON | 15881.31 | pending | None |  |  |  | None | no eligible comparator |
