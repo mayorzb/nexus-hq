@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 844 |
-| sightings | 73937 |
-| liquid sightings | 42306 |
-| first liquid sightings = unique tokens with an outcome row | 3515 |
-|   young | 2238 |
+| eval-2 scans | 845 |
+| sightings | 74066 |
+| liquid sightings | 42405 |
+| first liquid sightings = unique tokens with an outcome row | 3518 |
+|   young | 2241 |
 |   mature | 1177 |
 |   other | 100 |
 | young with a comparator (cap 2) | 327 |
-| young without a comparator | 1911 |
+| young without a comparator | 1914 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 118 |
 | complete pairs (both 60m outcomes labelled) | 200 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1723/2238, no_valid_entry 71/2238, pending 10/2238, unknown 298/2238, unreliable 136/2238
-- mature: labelled 1101/1177, pending 1/1177, unknown 74/1177, unreliable 1/1177
-- no valid entry: young 71/2238, mature 0/1177
+- young: labelled 1727/2241, no_valid_entry 72/2241, pending 7/2241, unknown 298/2241, unreliable 137/2241
+- mature: labelled 1101/1177, unknown 75/1177, unreliable 1/1177
+- no valid entry: young 72/2241, mature 0/1177
 
 ## Effect (after costs; unit = scan)
 
@@ -2386,13 +2386,16 @@
 | 20261215T194534 | RED | NEURON | 15881.31 | labelled | 36.55 |  |  |  | None | no eligible comparator |
 | 20261215T201534 | RED | ULTIMA | 25567.34 | labelled | -40.96 |  |  |  | None | no eligible comparator |
 | 20261215T204534 | NEUTRAL | 2CATS | 32713.06 | labelled | -30.15 |  |  |  | None | no eligible comparator |
-| 20261215T211533 | NEUTRAL | DMR | 78238.05 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T211533 | NEUTRAL | ODALL | 52388.72 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T211533 | NEUTRAL | YSELO | 24618.77 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T211533 | NEUTRAL | NEX Ai | 23968.51 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T211533 | NEUTRAL | PUMPGO | 22187.38 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T211533 | NEUTRAL | DMR | 15952.44 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T211533 | NEUTRAL | DMR | 78238.05 | labelled | -36.23 |  |  |  | None | no eligible comparator |
+| 20261215T211533 | NEUTRAL | ODALL | 52388.72 | labelled | -36.19 |  |  |  | None | no eligible comparator |
+| 20261215T211533 | NEUTRAL | YSELO | 24618.77 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261215T211533 | NEUTRAL | NEX Ai | 23968.51 | no_valid_entry | None |  |  |  | None | no eligible comparator |
+| 20261215T211533 | NEUTRAL | PUMPGO | 22187.38 | labelled | 36.9 |  |  |  | None | no eligible comparator |
+| 20261215T211533 | NEUTRAL | DMR | 15952.44 | labelled | -31.44 |  |  |  | None | no eligible comparator |
 | 20261215T214533 | NEUTRAL | MM | 19715.34 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T221533 | NEUTRAL | DEADMANROLIN | 47923.31 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T221533 | NEUTRAL | Anthropig | 34949.86 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T221533 | NEUTRAL | VADER | 19256.02 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T224532 | NEUTRAL | TWO | 63850.29 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T224532 | NEUTRAL | BitBalls | 22530.53 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T224532 | NEUTRAL | wifmas | 21237.83 | pending | None |  |  |  | None | no eligible comparator |
