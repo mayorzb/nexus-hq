@@ -359,3 +359,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s
 20261215T184536-CatEvkKV,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; one wallet drives 71% of recent volume; 43% of recent trades are the same size (bot fingerprint)",holder concentration unreadable,old,1.448,27.992
 20261215T184536-GJAFwWjJ,REJECT,4,0,"top-10 wallets own 75% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 20 wallets made the last 300 trades (a few wallets dominate); one wallet drives 46% of recent volume",,old,1.57,22.298
 20261215T184536-NV2RYH95,REJECT,1,0,already 62% below its 48h peak (spike-then-bleed pattern),,old,1.818,28.186
+20261215T191535-2j5SaS7x,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.475,27.933
+20261215T191535-2s9ycNwM,REJECT,1,1,one wallet drives 37% of recent volume,holder concentration unreadable,old,2.075,22.054
+20261215T191535-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.449,35.878
+20261215T191535-8Jx8AAHj,REJECT,1,0,already 63% below its 48h peak (spike-then-bleed pattern),,old,1.788,26.86
+20261215T191535-A7bdiYdS,REJECT,2,1,mint authority NOT revoked (dev can print more supply); RugCheck danger flags: Mint Authority still enabled,holder concentration unreadable,old,2.27,20.4
+20261215T191535-CatEvkKV,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; one wallet drives 54% of recent volume; 44% of recent trades are the same size (bot fingerprint)",holder concentration unreadable,old,1.457,35.005
+20261215T191535-GJAFwWjJ,REJECT,4,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 26 wallets made the last 300 trades (a few wallets dominate); one wallet drives 39% of recent volume; bot-like round-tripping wallets drive 39% of volume",holder concentration unreadable,old,1.185,24.065
+20261215T191535-NV2RYH95,WATCH,0,0,,,old,1.766,28.203

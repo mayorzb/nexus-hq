@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 837 |
-| sightings | 72980 |
-| liquid sightings | 41609 |
-| first liquid sightings = unique tokens with an outcome row | 3501 |
-|   young | 2224 |
+| eval-2 scans | 838 |
+| sightings | 73113 |
+| liquid sightings | 41706 |
+| first liquid sightings = unique tokens with an outcome row | 3502 |
+|   young | 2225 |
 |   mature | 1177 |
 |   other | 100 |
 | young with a comparator (cap 2) | 327 |
-| young without a comparator | 1897 |
+| young without a comparator | 1898 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 121 |
-| complete pairs (both 60m outcomes labelled) | 197 |
-| scans contributing a complete pair | 129 |
+|   pairs: young or mature outcome not yet usable | 119 |
+| complete pairs (both 60m outcomes labelled) | 199 |
+| scans contributing a complete pair | 130 |
 
 ## 60m outcome status by group
 
-- young: labelled 1712/2224, no_valid_entry 71/2224, pending 9/2224, unknown 296/2224, unreliable 136/2224
-- mature: labelled 1097/1177, pending 5/1177, unknown 74/1177, unreliable 1/1177
-- no valid entry: young 71/2224, mature 0/1177
+- young: labelled 1715/2225, no_valid_entry 71/2225, pending 7/2225, unknown 296/2225, unreliable 136/2225
+- mature: labelled 1098/1177, pending 4/1177, unknown 74/1177, unreliable 1/1177
+- no valid entry: young 71/2225, mature 0/1177
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -29.4 points, 95% interval (-38.75, -19.91); scans with young worse 91/129
-- Pairs with young worse: 142/197 (72.1%); pair mean -27.05, median -27.29
-- Big loss (<= -20%): young 140/197, mature 46/197
+- Scan-level mean difference (young - mature): -29.21 points, 95% interval (-38.27, -19.87); scans with young worse 92/130
+- Pairs with young worse: 143/199 (71.9%); pair mean -26.81, median -27.29
+- Big loss (<= -20%): young 141/199, mature 48/199
 
 ## Comparator reuse (cap 2)
 
@@ -2375,10 +2375,11 @@
 | 20261215T161449 | RED | HODL | 15136.57 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261215T164449 | RED | BROK | 24397.51 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261215T171448 | RED | Looksmaxing | 39585.45 | labelled | 37.3 |  |  |  | None | no eligible comparator |
-| 20261215T174448 | RED | ISO | 67500.19 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T174448 | RED | Web4 | 17105.46 | pending | None | HACK | 22918.08 | pending | None |  |
-| 20261215T174448 | RED | XCAT | 15260.57 | pending | None | HACK | 22918.08 | pending | None |  |
+| 20261215T174448 | RED | ISO | 67500.19 | labelled | -27.86 |  |  |  | None | no eligible comparator |
+| 20261215T174448 | RED | Web4 | 17105.46 | labelled | -100.0 | HACK | 22918.08 | labelled | -28.09 |  |
+| 20261215T174448 | RED | XCAT | 15260.57 | labelled | 36.5 | HACK | 22918.08 | labelled | -28.09 |  |
 | 20261215T181448 | NEUTRAL | FINU | 21071.62 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T181448 | NEUTRAL | Squirrel | 19684.12 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T181448 | NEUTRAL | TWO | 17304.74 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T184536 | RED | TWOX | 19267.48 | pending | None | F2F | 17379.46 | pending | None |  |
+| 20261215T191535 | RED | ZAZU | 22350.21 | pending | None |  |  |  | None | no eligible comparator |
