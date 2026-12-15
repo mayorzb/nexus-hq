@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 836 |
-| sightings | 72844 |
-| liquid sightings | 41509 |
-| first liquid sightings = unique tokens with an outcome row | 3499 |
-|   young | 2223 |
-|   mature | 1176 |
+| eval-2 scans | 837 |
+| sightings | 72980 |
+| liquid sightings | 41609 |
+| first liquid sightings = unique tokens with an outcome row | 3501 |
+|   young | 2224 |
+|   mature | 1177 |
 |   other | 100 |
-| young with a comparator (cap 2) | 326 |
+| young with a comparator (cap 2) | 327 |
 | young without a comparator | 1897 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 120 |
+|   pairs: young or mature outcome not yet usable | 121 |
 | complete pairs (both 60m outcomes labelled) | 197 |
 | scans contributing a complete pair | 129 |
 
 ## 60m outcome status by group
 
-- young: labelled 1711/2223, no_valid_entry 71/2223, pending 9/2223, unknown 296/2223, unreliable 136/2223
-- mature: labelled 1097/1176, pending 4/1176, unknown 74/1176, unreliable 1/1176
-- no valid entry: young 71/2223, mature 0/1176
+- young: labelled 1712/2224, no_valid_entry 71/2224, pending 9/2224, unknown 296/2224, unreliable 136/2224
+- mature: labelled 1097/1177, pending 5/1177, unknown 74/1177, unreliable 1/1177
+- no valid entry: young 71/2224, mature 0/1177
 
 ## Effect (after costs; unit = scan)
 
@@ -2374,10 +2374,11 @@
 | 20261215T161449 | RED | 2BEATS | 20553.09 | labelled | 36.83 |  |  |  | None | no eligible comparator |
 | 20261215T161449 | RED | HODL | 15136.57 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261215T164449 | RED | BROK | 24397.51 | no_valid_entry | None |  |  |  | None | no eligible comparator |
-| 20261215T171448 | RED | Looksmaxing | 39585.45 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T171448 | RED | Looksmaxing | 39585.45 | labelled | 37.3 |  |  |  | None | no eligible comparator |
 | 20261215T174448 | RED | ISO | 67500.19 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T174448 | RED | Web4 | 17105.46 | pending | None | HACK | 22918.08 | pending | None |  |
 | 20261215T174448 | RED | XCAT | 15260.57 | pending | None | HACK | 22918.08 | pending | None |  |
 | 20261215T181448 | NEUTRAL | FINU | 21071.62 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T181448 | NEUTRAL | Squirrel | 19684.12 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T181448 | NEUTRAL | TWO | 17304.74 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T184536 | RED | TWOX | 19267.48 | pending | None | F2F | 17379.46 | pending | None |  |
