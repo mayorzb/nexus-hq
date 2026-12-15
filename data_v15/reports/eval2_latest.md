@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 809 |
-| sightings | 69096 |
-| liquid sightings | 38812 |
-| first liquid sightings = unique tokens with an outcome row | 3452 |
-|   young | 2186 |
-|   mature | 1166 |
+| eval-2 scans | 810 |
+| sightings | 69230 |
+| liquid sightings | 38906 |
+| first liquid sightings = unique tokens with an outcome row | 3455 |
+|   young | 2188 |
+|   mature | 1167 |
 |   other | 100 |
 | young with a comparator (cap 2) | 318 |
-| young without a comparator | 1868 |
+| young without a comparator | 1870 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 115 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1688/2186, no_valid_entry 69/2186, pending 5/2186, unknown 292/2186, unreliable 132/2186
-- mature: labelled 1091/1166, unknown 74/1166, unreliable 1/1166
-- no valid entry: young 69/2186, mature 0/1166
+- young: labelled 1689/2188, no_valid_entry 69/2188, pending 6/2188, unknown 292/2188, unreliable 132/2188
+- mature: labelled 1091/1167, pending 1/1167, unknown 74/1167, unreliable 1/1167
+- no valid entry: young 69/2188, mature 0/1167
 
 ## Effect (after costs; unit = scan)
 
@@ -2339,5 +2339,7 @@
 | 20261215T010151 | RED | FRANK | 22714.11 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261215T010151 | RED | Pikku | 21804.29 | labelled | -34.83 |  |  |  | None | no eligible comparator |
 | 20261215T010151 | RED | BELIEVE | 15530.46 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261215T013151 | RED | BROK | 16632.23 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T013151 | RED | BROK | 16632.23 | labelled | 36.6 |  |  |  | None | no eligible comparator |
 | 20261215T020150 | RED | XDOGE | 25133.25 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T030149 | DEEP_RED | FRENS | 51462.78 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T030149 | DEEP_RED | CSC | 17943.58 | pending | None |  |  |  | None | no eligible comparator |
