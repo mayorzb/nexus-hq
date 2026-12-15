@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 812 |
-| sightings | 69513 |
-| liquid sightings | 39113 |
-| first liquid sightings = unique tokens with an outcome row | 3456 |
-|   young | 2189 |
+| eval-2 scans | 813 |
+| sightings | 69649 |
+| liquid sightings | 39208 |
+| first liquid sightings = unique tokens with an outcome row | 3457 |
+|   young | 2190 |
 |   mature | 1167 |
 |   other | 100 |
 | young with a comparator (cap 2) | 318 |
-| young without a comparator | 1871 |
+| young without a comparator | 1872 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 115 |
 | complete pairs (both 60m outcomes labelled) | 194 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1690/2189, no_valid_entry 69/2189, pending 5/2189, unknown 293/2189, unreliable 132/2189
+- young: labelled 1692/2190, no_valid_entry 69/2190, pending 4/2190, unknown 293/2190, unreliable 132/2190
 - mature: labelled 1091/1167, pending 1/1167, unknown 74/1167, unreliable 1/1167
-- no valid entry: young 69/2189, mature 0/1167
+- no valid entry: young 69/2190, mature 0/1167
 
 ## Effect (after costs; unit = scan)
 
@@ -2341,6 +2341,7 @@
 | 20261215T010151 | RED | BELIEVE | 15530.46 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261215T013151 | RED | BROK | 16632.23 | labelled | 36.6 |  |  |  | None | no eligible comparator |
 | 20261215T020150 | RED | XDOGE | 25133.25 | labelled | -29.04 |  |  |  | None | no eligible comparator |
-| 20261215T030149 | DEEP_RED | FRENS | 51462.78 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T030149 | DEEP_RED | CSC | 17943.58 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T030149 | DEEP_RED | FRENS | 51462.78 | labelled | -29.55 |  |  |  | None | no eligible comparator |
+| 20261215T030149 | DEEP_RED | CSC | 17943.58 | labelled | -31.87 |  |  |  | None | no eligible comparator |
 | 20261215T040147 | DEEP_RED | BASILISK | 33869.62 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T043147 | DEEP_RED | 2HEARTS | 46711.55 | pending | None |  |  |  | None | no eligible comparator |
