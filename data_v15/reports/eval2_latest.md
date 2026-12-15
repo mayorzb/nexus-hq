@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 825 |
-| sightings | 71334 |
-| liquid sightings | 40407 |
+| eval-2 scans | 826 |
+| sightings | 71480 |
+| liquid sightings | 40509 |
 | first liquid sightings = unique tokens with an outcome row | 3473 |
 |   young | 2202 |
 |   mature | 1171 |
@@ -16,21 +16,21 @@
 | young with a comparator (cap 2) | 322 |
 | young without a comparator | 1880 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 117 |
-| complete pairs (both 60m outcomes labelled) | 196 |
-| scans contributing a complete pair | 128 |
+|   pairs: young or mature outcome not yet usable | 116 |
+| complete pairs (both 60m outcomes labelled) | 197 |
+| scans contributing a complete pair | 129 |
 
 ## 60m outcome status by group
 
-- young: labelled 1699/2202, no_valid_entry 70/2202, pending 3/2202, unknown 295/2202, unreliable 135/2202
-- mature: labelled 1095/1171, pending 1/1171, unknown 74/1171, unreliable 1/1171
+- young: labelled 1701/2202, no_valid_entry 70/2202, pending 1/2202, unknown 295/2202, unreliable 135/2202
+- mature: labelled 1096/1171, unknown 74/1171, unreliable 1/1171
 - no valid entry: young 70/2202, mature 0/1171
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.75 points, 95% interval (-37.86, -19.56); scans with young worse 90/128
-- Pairs with young worse: 141/196 (71.9%); pair mean -26.6, median -27.11
-- Big loss (<= -20%): young 139/196, mature 46/196
+- Scan-level mean difference (young - mature): -29.4 points, 95% interval (-38.75, -19.91); scans with young worse 91/129
+- Pairs with young worse: 142/197 (72.1%); pair mean -27.05, median -27.29
+- Big loss (<= -20%): young 140/197, mature 46/197
 
 ## Comparator reuse (cap 2)
 
@@ -2355,6 +2355,6 @@
 | 20261215T083140 | DEEP_RED | POCKET | 24348.61 | labelled | -100.0 | LUCI | 20546.72 | labelled | -38.91 |  |
 | 20261215T090139 | DEEP_RED | STEVE | 21694.02 | unreliable | None | tetsuo | 24094.49 | labelled | -16.55 |  |
 | 20261215T090139 | DEEP_RED | amoeba | 20212.40 | labelled | 36.82 | tetsuo | 24094.49 | labelled | -16.55 |  |
-| 20261215T114453 | RED | BRIEFED | 33001.42 | pending | None | GTR | 44224.06 | pending | None |  |
-| 20261215T114453 | RED | K线人生 | 15365.23 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T114453 | RED | BRIEFED | 33001.42 | labelled | -100.0 | GTR | 44224.06 | labelled | 13.62 |  |
+| 20261215T114453 | RED | K线人生 | 15365.23 | labelled | -45.58 |  |  |  | None | no eligible comparator |
 | 20261215T124452 | RED | STEVE | 21608.99 | pending | None |  |  |  | None | no eligible comparator |
