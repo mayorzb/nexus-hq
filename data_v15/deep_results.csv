@@ -1631,3 +1631,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s
 20261215T211533-Dz9mQ9Nz,REJECT,2,1,only 34 wallets made the last 300 trades (a few wallets dominate); one wallet drives 42% of recent volume,holder concentration unreadable,old,1.928,30.181
 20261215T211533-GJAFwWjJ,REJECT,4,0,"top-10 wallets own 75% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 25 wallets made the last 300 trades (a few wallets dominate); one wallet drives 54% of recent volume",,old,1.544,22.177
 20261215T211533-NV2RYH95,WATCH,0,0,,,old,1.668,28.327
+20261215T214533-2s9ycNwM,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.734,27.183
+20261215T214533-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.749,28.619
+20261215T214533-8Jx8AAHj,REJECT,1,0,already 67% below its 48h peak (spike-then-bleed pattern),,old,2.032,30.009
+20261215T214533-A7bdiYdS,REJECT,2,1,mint authority NOT revoked (dev can print more supply); RugCheck danger flags: Mint Authority still enabled,holder concentration unreadable,old,2.684,26.844
+20261215T214533-CatEvkKV,REJECT,2,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; 41% of recent trades are the same size (bot fingerprint)",holder concentration unreadable,old,1.753,29.396
+20261215T214533-Dz9mQ9Nz,REJECT,2,1,only 36 wallets made the last 300 trades (a few wallets dominate); one wallet drives 42% of recent volume,holder concentration unreadable,old,2.494,27.552
+20261215T214533-GJAFwWjJ,REJECT,5,0,"top-10 wallets own 75% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 22 wallets made the last 300 trades (a few wallets dominate); one wallet drives 53% of recent volume; bot-like round-tripping wallets drive 36% of ",,old,1.912,21.4
+20261215T214533-NV2RYH95,WATCH,0,0,,,old,2.022,25.844

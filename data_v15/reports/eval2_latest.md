@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 842 |
-| sightings | 73666 |
-| liquid sightings | 42103 |
-| first liquid sightings = unique tokens with an outcome row | 3511 |
-|   young | 2234 |
+| eval-2 scans | 843 |
+| sightings | 73805 |
+| liquid sightings | 42206 |
+| first liquid sightings = unique tokens with an outcome row | 3512 |
+|   young | 2235 |
 |   mature | 1177 |
 |   other | 100 |
 | young with a comparator (cap 2) | 327 |
-| young without a comparator | 1907 |
+| young without a comparator | 1908 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 118 |
 | complete pairs (both 60m outcomes labelled) | 200 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1721/2234, no_valid_entry 71/2234, pending 8/2234, unknown 298/2234, unreliable 136/2234
+- young: labelled 1722/2235, no_valid_entry 71/2235, pending 8/2235, unknown 298/2235, unreliable 136/2235
 - mature: labelled 1101/1177, pending 1/1177, unknown 74/1177, unreliable 1/1177
-- no valid entry: young 71/2234, mature 0/1177
+- no valid entry: young 71/2235, mature 0/1177
 
 ## Effect (after costs; unit = scan)
 
@@ -2384,7 +2384,7 @@
 | 20261215T184536 | RED | TWOX | 19267.48 | labelled | -29.91 | F2F | 17379.46 | labelled | -29.29 |  |
 | 20261215T191535 | RED | ZAZU | 22350.21 | labelled | -29.39 |  |  |  | None | no eligible comparator |
 | 20261215T194534 | RED | NEURON | 15881.31 | labelled | 36.55 |  |  |  | None | no eligible comparator |
-| 20261215T201534 | RED | ULTIMA | 25567.34 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T201534 | RED | ULTIMA | 25567.34 | labelled | -40.96 |  |  |  | None | no eligible comparator |
 | 20261215T204534 | NEUTRAL | 2CATS | 32713.06 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T211533 | NEUTRAL | DMR | 78238.05 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T211533 | NEUTRAL | ODALL | 52388.72 | pending | None |  |  |  | None | no eligible comparator |
@@ -2392,3 +2392,4 @@
 | 20261215T211533 | NEUTRAL | NEX Ai | 23968.51 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T211533 | NEUTRAL | PUMPGO | 22187.38 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T211533 | NEUTRAL | DMR | 15952.44 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T214533 | NEUTRAL | MM | 19715.34 | pending | None |  |  |  | None | no eligible comparator |
