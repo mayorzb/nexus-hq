@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 826 |
-| sightings | 71480 |
-| liquid sightings | 40509 |
-| first liquid sightings = unique tokens with an outcome row | 3473 |
-|   young | 2202 |
+| eval-2 scans | 827 |
+| sightings | 71618 |
+| liquid sightings | 40604 |
+| first liquid sightings = unique tokens with an outcome row | 3474 |
+|   young | 2203 |
 |   mature | 1171 |
 |   other | 100 |
 | young with a comparator (cap 2) | 322 |
-| young without a comparator | 1880 |
+| young without a comparator | 1881 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 116 |
 | complete pairs (both 60m outcomes labelled) | 197 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1701/2202, no_valid_entry 70/2202, pending 1/2202, unknown 295/2202, unreliable 135/2202
+- young: labelled 1701/2203, no_valid_entry 70/2203, pending 2/2203, unknown 295/2203, unreliable 135/2203
 - mature: labelled 1096/1171, unknown 74/1171, unreliable 1/1171
-- no valid entry: young 70/2202, mature 0/1171
+- no valid entry: young 70/2203, mature 0/1171
 
 ## Effect (after costs; unit = scan)
 
@@ -2358,3 +2358,4 @@
 | 20261215T114453 | RED | BRIEFED | 33001.42 | labelled | -100.0 | GTR | 44224.06 | labelled | 13.62 |  |
 | 20261215T114453 | RED | K线人生 | 15365.23 | labelled | -45.58 |  |  |  | None | no eligible comparator |
 | 20261215T124452 | RED | STEVE | 21608.99 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T134451 | RED | G20 | 69846.51 | pending | None |  |  |  | None | no eligible comparator |
