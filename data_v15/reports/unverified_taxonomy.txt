@@ -1,0 +1,26 @@
+Front B phase 1 - UNVERIFIED taxonomy and pass rate by age band (read-only, offline)
+source: data_v15/deep_results.csv  rows=1608  fragments=1527  sum(n_unknown)=1527
+definitions: see scripts/unverified_taxonomy.py docstring. share = count / fragments in band.
+
+RECONCILIATION
+  rows by band: young=0  mature=0  old=1608  unknown=0  total=1608  deep_results rows=1608  OK
+  fragments by cause x band total=1527  parsed=1527  sum(n_unknown)=1527  OK
+
+STEP 2 - fragments by cause x age band   cell = count (share of band fragments) [rows_with] n=rows in band
+  cause                                       young                        mature                           old                       unknown                           all
+  onchain_rpc                         0 (-) [0] n=0                 0 (-) [0] n=0           0 (0.0%) [0] n=1608                 0 (-) [0] n=0           0 (0.0%) [0] n=1608
+  rugcheck                            0 (-) [0] n=0                 0 (-) [0] n=0         65 (4.3%) [65] n=1608                 0 (-) [0] n=0         65 (4.3%) [65] n=1608
+  sell_quote                          0 (-) [0] n=0                 0 (-) [0] n=0           0 (0.0%) [0] n=1608                 0 (-) [0] n=0           0 (0.0%) [0] n=1608
+  holders_unreadable                  0 (-) [0] n=0                 0 (-) [0] n=0     1462 (95.7%) [987] n=1608                 0 (-) [0] n=0     1462 (95.7%) [987] n=1608
+  pool_check                          0 (-) [0] n=0                 0 (-) [0] n=0           0 (0.0%) [0] n=1608                 0 (-) [0] n=0           0 (0.0%) [0] n=1608
+  other                               0 (-) [0] n=0                 0 (-) [0] n=0           0 (0.0%) [0] n=1608                 0 (-) [0] n=0           0 (0.0%) [0] n=1608
+
+  top cause: holders_unreadable  1462/1527 fragments (95.7%), in 987/1608 rows
+
+STEP 3 - pass and unverified rate by age band (flag: n < 30)
+  band          n   pass  pass rate  unverified  unverified rate  flag
+  young         0      0          -           0                -  n<30
+  mature        0      0          -           0                -  n<30
+  old        1608    445      27.7%         513            31.9%  
+  unknown       0      0          -           0                -  n<30
+  all        1608    445      27.7%         513            31.9%  
