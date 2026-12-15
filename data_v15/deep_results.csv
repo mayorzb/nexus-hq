@@ -1655,3 +1655,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s
 20261215T224532-CatEvkKV,REJECT,1,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership",holder concentration unreadable,old,1.819,28.147
 20261215T224532-GJAFwWjJ,REJECT,5,0,"top-10 wallets own 74% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 26 wallets made the last 300 trades (a few wallets dominate); one wallet drives 45% of recent volume; bot-like round-tripping wallets drive 33% of ",,old,2.038,21.666
 20261215T224532-NV2RYH95,WATCH,0,0,,,old,2.053,27.892
+20261215T231531-2j5SaS7x,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.755,28.245
+20261215T231531-4CxjZyMN,WATCH,0,0,,,old,2.027,29.42
+20261215T231531-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.789,29.338
+20261215T231531-8Jx8AAHj,REJECT,1,0,already 67% below its 48h peak (spike-then-bleed pattern),,old,2.06,27.961
+20261215T231531-A7bdiYdS,REJECT,3,1,mint authority NOT revoked (dev can print more supply); RugCheck danger flags: Mint Authority still enabled; bot-like round-tripping wallets drive 32% of volume,holder concentration unreadable,old,2.793,26.128
+20261215T231531-CatEvkKV,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; one wallet drives 37% of recent volume; 41% of recent trades are the same size (bot fingerprint)",holder concentration unreadable,old,1.763,28.195
+20261215T231531-GJAFwWjJ,REJECT,4,0,"top-10 wallets own 74% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 34 wallets made the last 300 trades (a few wallets dominate); bot-like round-tripping wallets drive 51% of volume",,old,2.021,21.634
+20261215T231531-NV2RYH95,WATCH,0,0,,,old,2.176,27.721
