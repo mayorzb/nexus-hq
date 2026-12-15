@@ -1615,3 +1615,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s
 20261215T181448-CatEvkKV,REJECT,1,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership",holder concentration unreadable,,,
 20261215T181448-GJAFwWjJ,REJECT,4,0,"top-10 wallets own 75% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 20 wallets made the last 300 trades (a few wallets dominate); one wallet drives 48% of recent volume",,,,
 20261215T181448-NV2RYH95,WATCH,0,0,,,,,
+20261215T204534-2j5SaS7x,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.968,28.974
+20261215T204534-2s9ycNwM,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.452,28.557
+20261215T204534-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.46,28.758
+20261215T204534-8Jx8AAHj,REJECT,1,0,already 67% below its 48h peak (spike-then-bleed pattern),,old,1.677,27.514
+20261215T204534-A7bdiYdS,REJECT,2,1,mint authority NOT revoked (dev can print more supply); RugCheck danger flags: Mint Authority still enabled,holder concentration unreadable,old,2.329,27.417
+20261215T204534-CatEvkKV,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; one wallet drives 43% of recent volume; 41% of recent trades are the same size (bot fingerprint)",holder concentration unreadable,old,1.46,28.536
+20261215T204534-GJAFwWjJ,REJECT,5,0,"top-10 wallets own 75% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; only 29 wallets made the last 300 trades (a few wallets dominate); one wallet drives 43% of recent volume; bot-like round-tripping wallets drive 71% of ",,old,1.635,23.058
+20261215T204534-NV2RYH95,WATCH,0,0,,,old,2.1,27.913
