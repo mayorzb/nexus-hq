@@ -1,19 +1,19 @@
-DAILY HEALTH 2026-12-15 08:37 UTC (review-1.4) - overall: ALERT
+DAILY HEALTH 2026-12-15 09:08 UTC (review-1.4) - overall: ALERT
 
 | Check | Value | Status |
 | --- | --- | --- |
 | Scan coverage (hours with a scan, last 24h) | 25/24 (104%) | OK |
 | Longest gap between scans | 38 min | OK |
-| Shortest gap between scans (last 24h) | 30 min (at 08:22 UTC) | ALERT |
+| Shortest gap between scans (last 24h) | 30 min (at 11:00 UTC) | ALERT |
 | Scans tagged with a data-only or missing code commit | 0 of 48 | OK |
 | Scans with errors | 0 of 48 | OK |
 | Tokens seen / liquid (median per scan) | 137 / 98 | OK |
-| Deep-checked coins left UNVERIFIED | 40 of 144 (28%) | OK |
-| Safety canary (deep checks run when no coin reached them) | 60 checked, 2 unverified, 0 on-chain errors | OK |
-| Gate-passers skipped by check budget | 1501 of 1645 | WARN |
-| Paper candidates (last 24h) | 66 | INFO |
-| Labels finished / unknown or unreliable (last 24h) | 462 / 98 | ALERT |
+| Deep-checked coins left UNVERIFIED | 38 of 136 (28%) | OK |
+| Safety canary (deep checks run when no coin reached them) | 62 checked, 2 unverified, 0 on-chain errors | OK |
+| Gate-passers skipped by check budget | 1415 of 1551 | WARN |
+| Paper candidates (last 24h) | 62 | INFO |
+| Labels finished / unknown or unreliable (last 24h) | 436 / 96 | ALERT |
 | Labels overdue (> 6h past due) | 0 | OK |
 | Rules versions in use | 1.5.3-e42f07 (48) | OK |
 
-Candidates: Punch (08:51), PENGUIN (08:51), JOB (08:51), mihao (08:51), Punch (09:30), PENGUIN (09:30), JOB (09:30), mihao (09:30), Punch (10:30), PENGUIN (10:30), JOB (10:30), mihao (10:30), Punch (11:00), PENGUIN (11:00), JOB (11:00), mihao (11:00), Punch (11:30), PENGUIN (11:30), JOB (11:30), mihao (11:30), Punch (12:00), PENGUIN (12:00), JOB (12:00), mihao (12:00), Punch (12:31), PENGUIN (12:31), JOB (12:31), mihao (12:31), Punch (13:01), PENGUIN (13:01), JOB (13:01), mihao (13:01), Punch (13:31), PENGUIN (13:31), JOB (13:31), mihao (13:31), PENGUIN (14:01), Punch (14:01), mihao (14:01), Rizzmas (14:01), PENGUIN (14:31), Punch (14:31), mihao (14:31), Rizzmas (14:31), PENGUIN (15:01), Punch (15:01), mihao (15:01), Rizzmas (15:01), PENGUIN (15:32), Punch (15:32), mihao (15:32), Rizzmas (15:32), PENGUIN (16:02), Punch (16:02), mihao (16:02), Rizzmas (16:02), PENGUIN (16:32), Punch (16:32), mihao (16:32), Rizzmas (16:32), Punch (17:02), PENGUIN (17:02), Rizzmas (17:02), Punch (19:02), Rizzmas (19:02), Rizzmas (20:01)
+Candidates: Punch (09:30), PENGUIN (09:30), JOB (09:30), mihao (09:30), Punch (10:30), PENGUIN (10:30), JOB (10:30), mihao (10:30), Punch (11:00), PENGUIN (11:00), JOB (11:00), mihao (11:00), Punch (11:30), PENGUIN (11:30), JOB (11:30), mihao (11:30), Punch (12:00), PENGUIN (12:00), JOB (12:00), mihao (12:00), Punch (12:31), PENGUIN (12:31), JOB (12:31), mihao (12:31), Punch (13:01), PENGUIN (13:01), JOB (13:01), mihao (13:01), Punch (13:31), PENGUIN (13:31), JOB (13:31), mihao (13:31), PENGUIN (14:01), Punch (14:01), mihao (14:01), Rizzmas (14:01), PENGUIN (14:31), Punch (14:31), mihao (14:31), Rizzmas (14:31), PENGUIN (15:01), Punch (15:01), mihao (15:01), Rizzmas (15:01), PENGUIN (15:32), Punch (15:32), mihao (15:32), Rizzmas (15:32), PENGUIN (16:02), Punch (16:02), mihao (16:02), Rizzmas (16:02), PENGUIN (16:32), Punch (16:32), mihao (16:32), Rizzmas (16:32), Punch (17:02), PENGUIN (17:02), Rizzmas (17:02), Punch (19:02), Rizzmas (19:02), Rizzmas (20:01)

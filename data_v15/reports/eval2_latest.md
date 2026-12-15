@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 821 |
-| sightings | 70759 |
-| liquid sightings | 39996 |
-| first liquid sightings = unique tokens with an outcome row | 3466 |
-|   young | 2197 |
-|   mature | 1169 |
+| eval-2 scans | 822 |
+| sightings | 70905 |
+| liquid sightings | 40101 |
+| first liquid sightings = unique tokens with an outcome row | 3469 |
+|   young | 2199 |
+|   mature | 1170 |
 |   other | 100 |
-| young with a comparator (cap 2) | 319 |
+| young with a comparator (cap 2) | 321 |
 | young without a comparator | 1878 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 116 |
+|   pairs: young or mature outcome not yet usable | 118 |
 | complete pairs (both 60m outcomes labelled) | 194 |
 | scans contributing a complete pair | 126 |
 
 ## 60m outcome status by group
 
-- young: labelled 1696/2197, no_valid_entry 69/2197, pending 3/2197, unknown 295/2197, unreliable 134/2197
-- mature: labelled 1093/1169, pending 1/1169, unknown 74/1169, unreliable 1/1169
-- no valid entry: young 69/2197, mature 0/1169
+- young: labelled 1696/2199, no_valid_entry 70/2199, pending 4/2199, unknown 295/2199, unreliable 134/2199
+- mature: labelled 1093/1170, pending 2/1170, unknown 74/1170, unreliable 1/1170
+- no valid entry: young 70/2199, mature 0/1170
 
 ## Effect (after costs; unit = scan)
 
@@ -150,6 +150,7 @@
 - 20261213T084652-8V62jmYa: PULSE (20261213T084652), CALYPSO (20261213T084652)
 - 20261214T072202-9vv3fTog: NEX Ai (20261214T072202), RUNE (20261214T072202)
 - 20261214T183201-8zZ48bNi: PSTR (20261214T183201), UPDUCK (20261214T183201)
+- 20261215T090139-Bf8jtQqW: STEVE (20261215T090139), amoeba (20261215T090139)
 
 ## Every pair
 
@@ -2349,6 +2350,8 @@
 | 20261215T053145 | DEEP_RED | 모두아이 | 20959.08 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261215T063144 | DEEP_RED | STEVE | 86178.60 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261215T063144 | DEEP_RED | claude | 15220.92 | labelled | -32.27 |  |  |  | None | no eligible comparator |
-| 20261215T073142 | DEEP_RED | QRL | 24179.10 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T073142 | DEEP_RED | QRL | 24179.10 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261215T083140 | DEEP_RED | GEMBOT | 71086.71 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T083140 | DEEP_RED | POCKET | 24348.61 | pending | None | LUCI | 20546.72 | pending | None |  |
+| 20261215T090139 | DEEP_RED | STEVE | 21694.02 | pending | None | tetsuo | 24094.49 | pending | None |  |
+| 20261215T090139 | DEEP_RED | amoeba | 20212.40 | pending | None | tetsuo | 24094.49 | pending | None |  |
