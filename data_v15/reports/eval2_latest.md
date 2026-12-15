@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 810 |
-| sightings | 69230 |
-| liquid sightings | 38906 |
+| eval-2 scans | 811 |
+| sightings | 69373 |
+| liquid sightings | 39011 |
 | first liquid sightings = unique tokens with an outcome row | 3455 |
 |   young | 2188 |
 |   mature | 1167 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1689/2188, no_valid_entry 69/2188, pending 6/2188, unknown 292/2188, unreliable 132/2188
+- young: labelled 1690/2188, no_valid_entry 69/2188, pending 5/2188, unknown 292/2188, unreliable 132/2188
 - mature: labelled 1091/1167, pending 1/1167, unknown 74/1167, unreliable 1/1167
 - no valid entry: young 69/2188, mature 0/1167
 
@@ -2340,6 +2340,6 @@
 | 20261215T010151 | RED | Pikku | 21804.29 | labelled | -34.83 |  |  |  | None | no eligible comparator |
 | 20261215T010151 | RED | BELIEVE | 15530.46 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261215T013151 | RED | BROK | 16632.23 | labelled | 36.6 |  |  |  | None | no eligible comparator |
-| 20261215T020150 | RED | XDOGE | 25133.25 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T020150 | RED | XDOGE | 25133.25 | labelled | -29.04 |  |  |  | None | no eligible comparator |
 | 20261215T030149 | DEEP_RED | FRENS | 51462.78 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T030149 | DEEP_RED | CSC | 17943.58 | pending | None |  |  |  | None | no eligible comparator |
