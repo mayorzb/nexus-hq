@@ -518,3 +518,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261216T174900-FeR8VBqN,REJECT,4,1,"RugCheck danger flags: Top 10 holders high ownership, High ownership; only 31 wallets made the last 300 trades (a few wallets dominate); one wallet drives 56% of recent volume; bot-like round-tripping wallets drive 71% of volume",holder concentration unreadable,old,1.961,28.051,owner program unreadable for 3 of 20 owners,regime
 20261216T174900-FyfKA8Vy,WATCH,0,0,,,young,1.53,21.525,,young_explore
 20261216T174900-NV2RYH95,WATCH,0,0,,,old,2.138,27.903,,regime
+20261216T182018-2s9ycNwM,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.435,28.564,owner program unreadable for 3 of 20 owners,regime
+20261216T182018-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.431,28.595,owner program unreadable for 1 of 20 owners,regime
+20261216T182018-6p6xgHyF,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; one wallet drives 59% of recent volume; bot-like round-tripping wallets drive 59% of volume",holder concentration unreadable,old,8.889,21.066,owner program unreadable for 3 of 20 owners,regime
+20261216T182018-7Z1rLv1H,REJECT,4,0,RugCheck danger flags: Creator history of rugged tokens; deployer has a rug / bad-history flag on RugCheck; one wallet drives 43% of recent volume; 47% of recent trades are the same size (bot fingerprint),,young,1.36,22.078,,young_explore
+20261216T182018-8Jx8AAHj,WATCH,0,0,,,old,2.23,27.8,,regime
+20261216T182018-FeR8VBqN,REJECT,4,1,"RugCheck danger flags: Top 10 holders high ownership, High ownership; only 42 wallets made the last 300 trades (a few wallets dominate); one wallet drives 41% of recent volume; bot-like round-tripping wallets drive 41% of volume",holder concentration unreadable,old,1.76,28.243,owner program unreadable for 3 of 20 owners,regime
+20261216T182018-FyfKA8Vy,WATCH,0,0,,,young,1.36,28.68,,young_explore
+20261216T182018-NV2RYH95,WATCH,0,0,,,old,2.594,27.374,,regime
