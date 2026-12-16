@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 893 |
-| sightings | 80631 |
-| liquid sightings | 47079 |
-| first liquid sightings = unique tokens with an outcome row | 3596 |
+| eval-2 scans | 894 |
+| sightings | 80770 |
+| liquid sightings | 47172 |
+| first liquid sightings = unique tokens with an outcome row | 3599 |
 |   young | 2305 |
-|   mature | 1188 |
+|   mature | 1191 |
 |   other | 103 |
 | young with a comparator (cap 2) | 337 |
 | young without a comparator | 1968 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1780/2305, no_valid_entry 74/2305, pending 5/2305, unknown 303/2305, unreliable 143/2305
-- mature: labelled 1111/1188, unknown 76/1188, unreliable 1/1188
-- no valid entry: young 74/2305, mature 0/1188
+- young: labelled 1781/2305, no_valid_entry 74/2305, pending 4/2305, unknown 303/2305, unreliable 143/2305
+- mature: labelled 1111/1191, pending 3/1191, unknown 76/1191, unreliable 1/1191
+- no valid entry: young 74/2305, mature 0/1191
 
 ## Effect (after costs; unit = scan)
 
@@ -2463,7 +2463,7 @@
 | 20261216T202015 | RED | IP | 15873.31 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261216T212013 | RED | SpaceChip | 19211.72 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261216T215012 | RED | SpaceChip | 29858.87 | pending | None |  |  |  | None | no eligible comparator |
-| 20261216T215012 | RED | BrokAgenC | 23739.89 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T215012 | RED | BrokAgenC | 23739.89 | labelled | 36.96 |  |  |  | None | no eligible comparator |
 | 20261216T222011 | RED | BROKBTC | 69598.81 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T222011 | RED | Memeland | 18221.06 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T225010 | RED | REVV | 16943.58 | pending | None |  |  |  | None | no eligible comparator |
