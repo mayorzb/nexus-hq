@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 849 |
-| sightings | 74625 |
-| liquid sightings | 42814 |
-| first liquid sightings = unique tokens with an outcome row | 3526 |
-|   young | 2248 |
+| eval-2 scans | 850 |
+| sightings | 74755 |
+| liquid sightings | 42909 |
+| first liquid sightings = unique tokens with an outcome row | 3529 |
+|   young | 2251 |
 |   mature | 1178 |
 |   other | 100 |
 | young with a comparator (cap 2) | 327 |
-| young without a comparator | 1921 |
+| young without a comparator | 1924 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 118 |
 | complete pairs (both 60m outcomes labelled) | 200 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1734/2248, no_valid_entry 72/2248, pending 7/2248, unknown 298/2248, unreliable 137/2248
+- young: labelled 1736/2251, no_valid_entry 72/2251, pending 8/2251, unknown 298/2251, unreliable 137/2251
 - mature: labelled 1102/1178, unknown 75/1178, unreliable 1/1178
-- no valid entry: young 72/2248, mature 0/1178
+- no valid entry: young 72/2251, mature 0/1178
 
 ## Effect (after costs; unit = scan)
 
@@ -2400,9 +2400,12 @@
 | 20261215T224532 | NEUTRAL | BitBalls | 22530.53 | labelled | 36.92 |  |  |  | None | no eligible comparator |
 | 20261215T224532 | NEUTRAL | wifmas | 21237.83 | labelled | 36.86 |  |  |  | None | no eligible comparator |
 | 20261215T231531 | NEUTRAL | ∅ | 18512.83 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T234530 | NEUTRAL | Albert | 47474.60 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T234530 | NEUTRAL | CIA | 21269.29 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T234530 | NEUTRAL | Albert | 47474.60 | labelled | -2.47 |  |  |  | None | no eligible comparator |
+| 20261215T234530 | NEUTRAL | CIA | 21269.29 | labelled | -29.58 |  |  |  | None | no eligible comparator |
 | 20261216T001837 | NEUTRAL | MIM | 23279.35 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T001837 | NEUTRAL | Chudstool | 15347.74 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T004836 | NEUTRAL | Zach | 33900.57 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T004836 | NEUTRAL | SEX | 24688.91 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T011835 | NEUTRAL | MoonCoin | 24078.45 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T011835 | NEUTRAL | GIVEMAS | 22377.67 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T011835 | NEUTRAL | ANIMAKER | 15772.17 | pending | None |  |  |  | None | no eligible comparator |
