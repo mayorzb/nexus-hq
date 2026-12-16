@@ -162,7 +162,7 @@ upper quartile 30,037 ms. N = 11 scans with timing. H (Helius plan tier) unknown
    Shipped: code merge 91bfb49 (PR #18, 16 Dec 2026), on top of this registration (merge 7e73b3d, PR #17).
 Variants added by this addendum: 1 (stratified deep-check allocation, secondary arm). Running total 30.
 
-## eval-5 addendum 6 (16 Dec 2026, ~18:40 UTC), registered BEFORE any trigger result is computed: entry triggers
+## eval-5 addendum 6 (16 Dec 2026, ~18:11 UTC; git time of merge 3a6d041 is authoritative), registered BEFORE any trigger result is computed: entry triggers
 Owner request of 16 Dec 18:06 / 18:09. Exploratory. Primary arm aged_first and the section-5 verdict are untouched.
 Motivation (descriptive, already seen): candidate trades close mostly at the window end (81 of 84 at 60 min); gross is
 about flat (60-min mean +0.06%, median -0.39%) and costs (median 2.26 points) make the net negative. The scanner has no
