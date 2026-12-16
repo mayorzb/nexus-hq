@@ -582,3 +582,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261216T215012-9XoRJNkm,WATCH,0,0,,,young,1.297,27.659,,young_explore
 20261216T215012-FeR8VBqN,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, High ownership; only 34 wallets made the last 300 trades (a few wallets dominate); bot-like round-tripping wallets drive 46% of volume",holder concentration unreadable,old,1.779,26.982,owner program unreadable for 3 of 20 owners,regime
 20261216T215012-NV2RYH95,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.768,28.716,owner program unreadable for 1 of 20 owners,regime
+20261216T222011-2qEHjDLD,REJECT,2,0,"top-10 wallets own 60% of supply (pools, curves and burns excluded); already 63% below its 48h peak (spike-then-bleed pattern)",,old,1.884,28.117,,regime
+20261216T222011-6p6xgHyF,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; one wallet drives 64% of recent volume; bot-like round-tripping wallets drive 65% of volume",holder concentration unreadable,old,4.198,25.807,owner program unreadable for 2 of 20 owners,regime
+20261216T222011-7nMmCqmt,WATCH,0,0,,,young,1.322,27.596,,young_explore
+20261216T222011-8Jx8AAHj,WATCH,0,0,,,old,1.666,28.335,,regime
+20261216T222011-8i51XNNp,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.56,28.438,owner program unreadable for 2 of 20 owners,regime
+20261216T222011-9XoRJNkm,WATCH,0,0,,,young,1.32,28.783,,young_explore
+20261216T222011-FeR8VBqN,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, High ownership; only 22 wallets made the last 300 trades (a few wallets dominate); bot-like round-tripping wallets drive 35% of volume",holder concentration unreadable,old,1.806,28.205,owner program unreadable for 3 of 20 owners,regime
+20261216T222011-NV2RYH95,WATCH,0,0,,,old,1.642,28.371,,regime
