@@ -1,19 +1,19 @@
-DAILY HEALTH 2026-12-16 06:26 UTC (review-1.4) - overall: ALERT
+DAILY HEALTH 2026-12-16 06:56 UTC (review-1.4) - overall: ALERT
 
 | Check | Value | Status |
 | --- | --- | --- |
-| Scan coverage (hours with a scan, last 24h) | 24/24 (100%) | OK |
+| Scan coverage (hours with a scan, last 24h) | 23/24 (96%) | OK |
 | Longest gap between scans | 163 min | ALERT |
-| Shortest gap between scans (last 24h) | 30 min (at 06:01 UTC) | ALERT |
+| Shortest gap between scans (last 24h) | 30 min (at 06:31 UTC) | ALERT |
 | Scans tagged with a data-only or missing code commit | 0 of 44 | OK |
 | Scans with errors | 0 of 44 | OK |
 | Tokens seen / liquid (median per scan) | 139 / 100 | OK |
-| Deep-checked coins left UNVERIFIED | 41 of 144 (28%) | OK |
-| Safety canary (deep checks run when no coin reached them) | 46 checked, 6 unverified, 0 on-chain errors | OK |
-| Gate-passers skipped by check budget | 1778 of 1922 | WARN |
-| Paper candidates (last 24h) | 22 | INFO |
-| Labels finished / unknown or unreliable (last 24h) | 406 / 61 | ALERT |
+| Deep-checked coins left UNVERIFIED | 43 of 150 (29%) | OK |
+| Safety canary (deep checks run when no coin reached them) | 44 checked, 6 unverified, 0 on-chain errors | OK |
+| Gate-passers skipped by check budget | 1864 of 2014 | WARN |
+| Paper candidates (last 24h) | 24 | INFO |
+| Labels finished / unknown or unreliable (last 24h) | 411 / 60 | ALERT |
 | Labels overdue (> 6h past due) | 0 | OK |
-| Rules versions in use | 1.5.3-e42f07 (31), 1.5.3-ae6803 (13) | ALERT |
+| Rules versions in use | 1.5.3-e42f07 (30), 1.5.3-ae6803 (14) | ALERT |
 
-Candidates: Punch (18:14), PENGUIN (18:14), Punch (20:45), Punch (21:15), Punch (21:45), Punch (22:15), Punch (22:45), Punch (23:15), mihao (23:15), Punch (23:45), mihao (23:45), Punch (01:18), Albert (01:48), ULTIMA (02:18), Punch (03:48), ULTIMA (03:48), ULTIMA (04:18), ULTIMA (04:48), ULTIMA (05:18), Punch (05:48), ULTIMA (05:48), ULTIMA (06:19)
+Candidates: Punch (18:14), PENGUIN (18:14), Punch (20:45), Punch (21:15), Punch (21:45), Punch (22:15), Punch (22:45), Punch (23:15), mihao (23:15), Punch (23:45), mihao (23:45), Punch (01:18), Albert (01:48), ULTIMA (02:18), Punch (03:48), ULTIMA (03:48), ULTIMA (04:18), ULTIMA (04:48), ULTIMA (05:18), Punch (05:48), ULTIMA (05:48), ULTIMA (06:19), Achi (06:49), ULTIMA (06:49)
