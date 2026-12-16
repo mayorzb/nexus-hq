@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 889 |
-| sightings | 80099 |
-| liquid sightings | 46710 |
-| first liquid sightings = unique tokens with an outcome row | 3590 |
-|   young | 2299 |
+| eval-2 scans | 890 |
+| sightings | 80234 |
+| liquid sightings | 46807 |
+| first liquid sightings = unique tokens with an outcome row | 3591 |
+|   young | 2300 |
 |   mature | 1188 |
 |   other | 103 |
 | young with a comparator (cap 2) | 337 |
-| young without a comparator | 1962 |
+| young without a comparator | 1963 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 122 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1775/2299, no_valid_entry 74/2299, pending 6/2299, unknown 302/2299, unreliable 142/2299
+- young: labelled 1776/2300, no_valid_entry 74/2300, pending 6/2300, unknown 302/2300, unreliable 142/2300
 - mature: labelled 1111/1188, pending 1/1188, unknown 75/1188, unreliable 1/1188
-- no valid entry: young 74/2299, mature 0/1188
+- no valid entry: young 74/2300, mature 0/1188
 
 ## Effect (after costs; unit = scan)
 
@@ -2456,8 +2456,9 @@
 | 20261216T192017 | RED | DOOMSDAY | 48988.88 | labelled | -6.44 |  |  |  | None | no eligible comparator |
 | 20261216T192017 | RED | AI | 28156.59 | labelled | 37.09 |  |  |  | None | no eligible comparator |
 | 20261216T192017 | RED | SANTA | 24936.15 | labelled | -0.37 |  |  |  | None | no eligible comparator |
-| 20261216T195016 | RED | BEANIE | 25358.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T195016 | RED | BEANIE | 25358.40 | labelled | 37.01 |  |  |  | None | no eligible comparator |
 | 20261216T202015 | RED | ASSTRA | 30782.78 | pending | None | SNIBBU | 35011.42 | pending | None |  |
 | 20261216T202015 | RED | PocketBrok | 28250.07 | pending | None | SNIBBU | 35011.42 | pending | None |  |
 | 20261216T202015 | RED | LOOT | 18218.13 | pending | None |  |  |  | None | comparators used twice |
 | 20261216T202015 | RED | IP | 15873.31 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T212013 | RED | SpaceChip | 19211.72 | pending | None |  |  |  | None | no eligible comparator |
