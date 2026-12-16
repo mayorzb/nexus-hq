@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 873 |
-| sightings | 77937 |
-| liquid sightings | 45139 |
-| first liquid sightings = unique tokens with an outcome row | 3562 |
-|   young | 2277 |
-|   mature | 1183 |
+| eval-2 scans | 874 |
+| sightings | 78082 |
+| liquid sightings | 45241 |
+| first liquid sightings = unique tokens with an outcome row | 3566 |
+|   young | 2279 |
+|   mature | 1185 |
 |   other | 102 |
-| young with a comparator (cap 2) | 333 |
+| young with a comparator (cap 2) | 335 |
 | young without a comparator | 1944 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 119 |
+|   pairs: young or mature outcome not yet usable | 121 |
 | complete pairs (both 60m outcomes labelled) | 205 |
 | scans contributing a complete pair | 135 |
 
 ## 60m outcome status by group
 
-- young: labelled 1760/2277, no_valid_entry 73/2277, pending 1/2277, unknown 301/2277, unreliable 142/2277
-- mature: labelled 1107/1183, unknown 75/1183, unreliable 1/1183
-- no valid entry: young 73/2277, mature 0/1183
+- young: labelled 1760/2279, no_valid_entry 73/2279, pending 3/2279, unknown 301/2279, unreliable 142/2279
+- mature: labelled 1107/1185, pending 2/1185, unknown 75/1185, unreliable 1/1185
+- no valid entry: young 73/2279, mature 0/1185
 
 ## Effect (after costs; unit = scan)
 
@@ -155,6 +155,7 @@
 - 20261215T174448-WCv2LGZ7: Web4 (20261215T174448), XCAT (20261215T174448)
 - 20261216T021834-F4gebe8e: MIMI (20261216T021834), Freefall (20261216T021834)
 - 20261216T051830-jE95BeKU: www (20261216T051830), ESLINT (20261216T051830)
+- 20261216T131904-CJUrENDA: TETSUO (20261216T131904), AGGIE (20261216T131904)
 
 ## Every pair
 
@@ -2437,3 +2438,5 @@
 | 20261216T091910 | NEUTRAL | DMR | 20981.50 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261216T091910 | NEUTRAL | Calla | 20924.00 | labelled | -37.35 |  |  |  | None | no eligible comparator |
 | 20261216T121905 | NEUTRAL | BDOG | 15823.99 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T131904 | RED | TETSUO | 29633.72 | pending | None | HENRY | 22507.84 | pending | None |  |
+| 20261216T131904 | RED | AGGIE | 21895.59 | pending | None | HENRY | 22507.84 | pending | None |  |
