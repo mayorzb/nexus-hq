@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 863 |
-| sightings | 76545 |
-| liquid sightings | 44164 |
-| first liquid sightings = unique tokens with an outcome row | 3554 |
-|   young | 2271 |
+| eval-2 scans | 864 |
+| sightings | 76677 |
+| liquid sightings | 44259 |
+| first liquid sightings = unique tokens with an outcome row | 3555 |
+|   young | 2272 |
 |   mature | 1182 |
 |   other | 101 |
 | young with a comparator (cap 2) | 333 |
-| young without a comparator | 1938 |
+| young without a comparator | 1939 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 120 |
-| complete pairs (both 60m outcomes labelled) | 204 |
-| scans contributing a complete pair | 134 |
+|   pairs: young or mature outcome not yet usable | 119 |
+| complete pairs (both 60m outcomes labelled) | 205 |
+| scans contributing a complete pair | 135 |
 
 ## 60m outcome status by group
 
-- young: labelled 1753/2271, no_valid_entry 73/2271, pending 7/2271, unknown 299/2271, unreliable 139/2271
-- mature: labelled 1105/1182, pending 1/1182, unknown 75/1182, unreliable 1/1182
-- no valid entry: young 73/2271, mature 0/1182
+- young: labelled 1754/2272, no_valid_entry 73/2272, pending 6/2272, unknown 300/2272, unreliable 139/2272
+- mature: labelled 1106/1182, unknown 75/1182, unreliable 1/1182
+- no valid entry: young 73/2272, mature 0/1182
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.36 points, 95% interval (-37.27, -19.59); scans with young worse 94/134
-- Pairs with young worse: 146/204 (71.6%); pair mean -26.34, median -26.87
-- Big loss (<= -20%): young 144/204, mature 51/204
+- Scan-level mean difference (young - mature): -28.15 points, 95% interval (-36.98, -19.42); scans with young worse 95/135
+- Pairs with young worse: 147/205 (71.7%); pair mean -26.21, median -26.8
+- Big loss (<= -20%): young 144/205, mature 51/205
 
 ## Comparator reuse (cap 2)
 
@@ -2421,13 +2421,14 @@
 | 20261216T041831 | NEUTRAL | OTTER | 27095.53 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261216T044831 | NEUTRAL | COMEBACK | 23271.56 | labelled | 36.94 |  |  |  | None | no eligible comparator |
 | 20261216T044831 | NEUTRAL | Achi | 21579.16 | labelled | 36.88 |  |  |  | None | no eligible comparator |
-| 20261216T051830 | NEUTRAL | www | 26404.59 | pending | None | UNCLEMILO | 42273.16 | labelled | 28.39 |  |
+| 20261216T051830 | NEUTRAL | www | 26404.59 | unknown | None | UNCLEMILO | 42273.16 | labelled | 28.39 |  |
 | 20261216T051830 | NEUTRAL | ESLINT | 21322.99 | labelled | 36.87 | UNCLEMILO | 42273.16 | labelled | 28.39 |  |
 | 20261216T061915 | NEUTRAL | SKYNET | 22534.85 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261216T061915 | NEUTRAL | 2AGENTS | 15743.87 | labelled | -32.54 |  |  |  | None | no eligible comparator |
-| 20261216T064915 | NEUTRAL | SONNY | 20063.57 | pending | None | Achi | 32264.01 | pending | None |  |
+| 20261216T064915 | NEUTRAL | SONNY | 20063.57 | labelled | 36.81 | Achi | 32264.01 | labelled | 37.18 |  |
 | 20261216T071914 | NEUTRAL | BABYACHI | 19867.61 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T074913 | NEUTRAL | LIBRARY | 22734.59 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T074913 | NEUTRAL | Freefall | 22359.50 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T074913 | NEUTRAL | Achi | 19359.39 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T074913 | NEUTRAL | nobody | 15144.16 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T081912 | NEUTRAL | ZERO | 19035.87 | pending | None |  |  |  | None | no eligible comparator |
