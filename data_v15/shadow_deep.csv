@@ -428,3 +428,4 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261216T104907-Dz9mQ9Nz,REJECT,1,1,only 38 wallets made the last 300 trades (a few wallets dominate),holder concentration unreadable,old,2.521,27.586,owner program unreadable for 3 of 20 owners,regime
 20261216T104907-HHRXiwQY,WATCH,0,0,,,young,1.572,28.459,,young_explore
 20261216T104907-NV2RYH95,WATCH,0,0,,,old,2.199,27.749,,regime
+20261216T114906-AiaELyNG,REJECT,5,0,"top-10 wallets own 100% of supply (pools, curves and burns excluded); sell test: selling $50 loses 100% (impact or hidden tax); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, Low Liquidity; already 100% below its 48h peak (spike-then-bleed pattern); selling $50 loses ",,young,1.509,28.112,,young_explore
