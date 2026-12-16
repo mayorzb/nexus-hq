@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 894 |
-| sightings | 80770 |
-| liquid sightings | 47172 |
-| first liquid sightings = unique tokens with an outcome row | 3599 |
-|   young | 2305 |
+| eval-2 scans | 895 |
+| sightings | 80909 |
+| liquid sightings | 47268 |
+| first liquid sightings = unique tokens with an outcome row | 3601 |
+|   young | 2307 |
 |   mature | 1191 |
 |   other | 103 |
 | young with a comparator (cap 2) | 337 |
-| young without a comparator | 1968 |
+| young without a comparator | 1970 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 122 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1781/2305, no_valid_entry 74/2305, pending 4/2305, unknown 303/2305, unreliable 143/2305
+- young: labelled 1784/2307, no_valid_entry 74/2307, pending 3/2307, unknown 303/2307, unreliable 143/2307
 - mature: labelled 1111/1191, pending 3/1191, unknown 76/1191, unreliable 1/1191
-- no valid entry: young 74/2305, mature 0/1191
+- no valid entry: young 74/2307, mature 0/1191
 
 ## Effect (after costs; unit = scan)
 
@@ -2462,8 +2462,10 @@
 | 20261216T202015 | RED | LOOT | 18218.13 | labelled | -28.32 |  |  |  | None | comparators used twice |
 | 20261216T202015 | RED | IP | 15873.31 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261216T212013 | RED | SpaceChip | 19211.72 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261216T215012 | RED | SpaceChip | 29858.87 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T215012 | RED | SpaceChip | 29858.87 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261216T215012 | RED | BrokAgenC | 23739.89 | labelled | 36.96 |  |  |  | None | no eligible comparator |
-| 20261216T222011 | RED | BROKBTC | 69598.81 | pending | None |  |  |  | None | no eligible comparator |
-| 20261216T222011 | RED | Memeland | 18221.06 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T222011 | RED | BROKBTC | 69598.81 | labelled | -46.79 |  |  |  | None | no eligible comparator |
+| 20261216T222011 | RED | Memeland | 18221.06 | labelled | -29.42 |  |  |  | None | no eligible comparator |
 | 20261216T225010 | RED | REVV | 16943.58 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T235008 | NEUTRAL | stonks | 22662.66 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T235008 | NEUTRAL | SHIBU | 18681.56 | pending | None |  |  |  | None | no eligible comparator |
