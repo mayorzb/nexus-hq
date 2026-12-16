@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 884 |
-| sightings | 79435 |
-| liquid sightings | 46222 |
-| first liquid sightings = unique tokens with an outcome row | 3579 |
-|   young | 2290 |
+| eval-2 scans | 885 |
+| sightings | 79578 |
+| liquid sightings | 46327 |
+| first liquid sightings = unique tokens with an outcome row | 3580 |
+|   young | 2291 |
 |   mature | 1187 |
 |   other | 102 |
 | young with a comparator (cap 2) | 335 |
-| young without a comparator | 1955 |
+| young without a comparator | 1956 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 120 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1770/2290, no_valid_entry 74/2290, pending 3/2290, unknown 301/2290, unreliable 142/2290
+- young: labelled 1770/2291, no_valid_entry 74/2291, pending 3/2291, unknown 302/2291, unreliable 142/2291
 - mature: labelled 1110/1187, pending 1/1187, unknown 75/1187, unreliable 1/1187
-- no valid entry: young 74/2290, mature 0/1187
+- no valid entry: young 74/2291, mature 0/1187
 
 ## Effect (after costs; unit = scan)
 
@@ -2438,7 +2438,7 @@
 | 20261216T091910 | NEUTRAL | DMR | 20981.50 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261216T091910 | NEUTRAL | Calla | 20924.00 | labelled | -37.35 |  |  |  | None | no eligible comparator |
 | 20261216T121905 | NEUTRAL | BDOG | 15823.99 | labelled | -39.39 |  |  |  | None | no eligible comparator |
-| 20261216T131904 | RED | TETSUO | 29633.72 | pending | None | HENRY | 22507.84 | labelled | 36.92 |  |
+| 20261216T131904 | RED | TETSUO | 29633.72 | unknown | None | HENRY | 22507.84 | labelled | 36.92 |  |
 | 20261216T131904 | RED | AGGIE | 21895.59 | labelled | -100.0 | HENRY | 22507.84 | labelled | 36.92 |  |
 | 20261216T134903 | RED | EUVLT | 78945.65 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261216T141903 | RED | ONE | 21341.06 | labelled | 36.87 |  |  |  | None | no eligible comparator |
@@ -2451,3 +2451,4 @@
 | 20261216T164901 | RED | NEX Ai | 23752.46 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261216T171900 | RED | LOOK80 | 15820.83 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T182018 | DEEP_RED | ASSTRA | 38137.87 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T185017 | RED | RESET | 23119.11 | pending | None |  |  |  | None | no eligible comparator |

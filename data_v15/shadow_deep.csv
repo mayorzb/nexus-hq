@@ -526,3 +526,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261216T182018-FeR8VBqN,REJECT,4,1,"RugCheck danger flags: Top 10 holders high ownership, High ownership; only 42 wallets made the last 300 trades (a few wallets dominate); one wallet drives 41% of recent volume; bot-like round-tripping wallets drive 41% of volume",holder concentration unreadable,old,1.76,28.243,owner program unreadable for 3 of 20 owners,regime
 20261216T182018-FyfKA8Vy,WATCH,0,0,,,young,1.36,28.68,,young_explore
 20261216T182018-NV2RYH95,WATCH,0,0,,,old,2.594,27.374,,regime
+20261216T185017-2s9ycNwM,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.433,29.321,owner program unreadable for 3 of 20 owners,regime
+20261216T185017-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.445,28.563,owner program unreadable for 1 of 20 owners,regime
+20261216T185017-6p6xgHyF,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; one wallet drives 64% of recent volume; bot-like round-tripping wallets drive 64% of volume",holder concentration unreadable,old,4.503,25.526,owner program unreadable for 2 of 20 owners,regime
+20261216T185017-8Jx8AAHj,WATCH,0,0,,,old,1.605,28.371,,regime
+20261216T185017-8bLaiA15,REJECT,2,0,"top-10 wallets own 93% of supply (pools, curves and burns excluded); RugCheck danger flags: Large Amount of LP Unlocked",,young,1.272,22.279,,young_explore
+20261216T185017-9Pq7aLAb,WATCH,0,0,,,old,1.35,27.903,,regime
+20261216T185017-FeR8VBqN,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, High ownership; only 28 wallets made the last 300 trades (a few wallets dominate); one wallet drives 47% of recent volume",holder concentration unreadable,old,1.746,28.25,owner program unreadable for 3 of 20 owners,regime
+20261216T185017-NV2RYH95,WATCH,0,0,,,old,1.682,28.318,,regime
