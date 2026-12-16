@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 871 |
-| sightings | 77649 |
-| liquid sightings | 44941 |
-| first liquid sightings = unique tokens with an outcome row | 3560 |
-|   young | 2276 |
+| eval-2 scans | 872 |
+| sightings | 77787 |
+| liquid sightings | 45036 |
+| first liquid sightings = unique tokens with an outcome row | 3562 |
+|   young | 2277 |
 |   mature | 1183 |
-|   other | 101 |
+|   other | 102 |
 | young with a comparator (cap 2) | 333 |
-| young without a comparator | 1943 |
+| young without a comparator | 1944 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 119 |
 | complete pairs (both 60m outcomes labelled) | 205 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1760/2276, no_valid_entry 73/2276, unknown 301/2276, unreliable 142/2276
-- mature: labelled 1106/1183, pending 1/1183, unknown 75/1183, unreliable 1/1183
-- no valid entry: young 73/2276, mature 0/1183
+- young: labelled 1760/2277, no_valid_entry 73/2277, pending 1/2277, unknown 301/2277, unreliable 142/2277
+- mature: labelled 1107/1183, unknown 75/1183, unreliable 1/1183
+- no valid entry: young 73/2277, mature 0/1183
 
 ## Effect (after costs; unit = scan)
 
@@ -2436,3 +2436,4 @@
 | 20261216T091910 | NEUTRAL | fwog | 22450.04 | labelled | 36.91 |  |  |  | None | no eligible comparator |
 | 20261216T091910 | NEUTRAL | DMR | 20981.50 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261216T091910 | NEUTRAL | Calla | 20924.00 | labelled | -37.35 |  |  |  | None | no eligible comparator |
+| 20261216T121905 | NEUTRAL | BDOG | 15823.99 | pending | None |  |  |  | None | no eligible comparator |
