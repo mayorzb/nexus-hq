@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 872 |
-| sightings | 77787 |
-| liquid sightings | 45036 |
+| eval-2 scans | 873 |
+| sightings | 77937 |
+| liquid sightings | 45139 |
 | first liquid sightings = unique tokens with an outcome row | 3562 |
 |   young | 2277 |
 |   mature | 1183 |
