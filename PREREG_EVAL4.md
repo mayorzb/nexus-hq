@@ -110,3 +110,53 @@ EXISTING feeds only (n ~ 60-72), the same data snapshot as eval5_interim_2026-12
 labelled exploratory. Decision fixed now: if the -80% arm's scan-weighted mean does not beat arm T on that feed
 (-10.93), the stop question is closed. Note: the protocol rug rule scores any LOW <= 10% of entry as -100, so the -90%
 stop coincides with the rug rule. Variants: +2. Running total 29.
+
+## eval-5 addendum 5 (16 Dec 2026, ~00:45 UTC), registered BEFORE the budget change ships
+Secondary arm (Tier A/B) only. Primary arm aged_first and the section-5 verdict arithmetic are untouched.
+DEEP_CHECKS_PER_RUN is in RULE_KEYS; rules_version changes with this commit and the new hash is recorded below.
+Owner brief of 16 Dec 00:04 (Front B phase 2) with the 00:08 fixes. Written after the Front B phase 1 results were
+reported (15 Dec 18:55); the inputs below were known when the rule was written.
+
+Inputs at registration: T = holders_unreadable, S = 95.7% (1,462 / 1,527 unknown fragments). Pass / unverified by
+band: old 27.7% / 31.9% (n = 1,608); young n = 0; mature n = 0. Per-coin deep time: 88 timed checks, median 29,979 ms,
+upper quartile 30,037 ms. N = 11 scans with timing. H (Helius plan tier) unknown: treated as free tier.
+
+1. Cause gate (before budget): T = sell_quote and S > 60% -> ship the two-stage split, then set B; T = onchain_rpc and
+   S > 60% -> B stays 8 until RPC error rate < 20%; T = rugcheck and S > 60% -> B stays 8 until RugCheck 429 rate < 5%.
+   At registration T = holders_unreadable, which matches no gate: no gate fires.
+2. Budget: P = upper quartile of per-coin (deep_a_s + deep_b_s) x 1.2 (retry allowance). B = clamp(floor(300,000 / P),
+   8, 32); free tier -> B <= 20; N < 20 -> P from the whole sample and B <= 12; re-evaluate B and the allocation at
+   N = 50. At registration P = 36,045 ms -> B = 8. DEEP_CHECKS_PER_RUN stays 8.
+3. Stratum allocation of B (largest remainder; ties mature, old, young): young n < 30 -> forced exploration young 25% /
+   mature 50% / old 25% (2 / 4 / 2 at B = 8). Once young n >= 30 (re-evaluation): young pass < 1% -> mature + old 50 / 50;
+   young pass >= mature pass -> 60 / 30 / 10; otherwise even. Mature and old slots are decision-affecting deep checks in
+   the standard sort order within band. Young slots are EXPLORATION: coins whose only cheap fails are the 3h age rule
+   (H1) and/or the regime abstain. H1 still rejects them (decision REJECT, never a candidate); results go to
+   shadow_deep.csv with shadow_reason = young_explore. Unfilled slots go to the remaining standard order; the regime
+   shadow checks get whatever budget is left, as before.
+4. Governor: deep-check seconds in one scan (real + shadow + canary) > 600 -> B halved for the rest of the session
+   (session = one workflow run, GITHUB_RUN_ID), budget_degraded = 1 in scans.csv.
+5. Pass conditions, judged on the first 3 finished sessions on the new rules hash (scripts/front_b_check.py).
+   Pre-change baselines (GREEN/NEUTRAL scans, 7-15 Dec):
+   a. candidates per 100 gate-passers > 1.0 (pre-change 2.58, n = 17,658 gate-passers);
+   b. mature-band candidates per 100 mature gate-passers >= pre-change value (0.00, n = 882; no mature coin was ever
+      deep-checked before this addendum, so this condition cannot fail; recorded as is);
+   c. median scan duration < 18 min (pre-change 7.52 min, n = 327 scans);
+   d. deep_a unverified rate < 45%: deep_results rows with n_fails = 0 and at least one onchain_rpc / rugcheck /
+      holders_unreadable fragment (pre-change 31.9%, n = 1,672). deep_b (sell_quote, pool_check) unverified is expected
+      and excluded. This replaces the global "unverified < 50%" condition.
+   A condition with no data in the 3 sessions is reported NOT JUDGEABLE; the owner decides (no automatic kill).
+6. Kill: any pass condition failing at 3 sessions -> revert to the pre-addendum order (FRONT_B = False) and close
+   Front B (a commit, owner approval).
+7. API-failure kill (automatic): HTTP non-200 responses from Helius (the RPC host) plus RugCheck (api.rugcheck.xyz),
+   summed over one session, >= 5 -> state.json front_b_closed, deep budget 8 in the pre-addendum order from the next
+   scan, Telegram alert. Counted: every HTTP error status, including a 429 that is then retried. Not counted: JSON-RPC
+   errors returned inside an HTTP 200 and timeouts (no status). On 7-15 Dec data this would have fired in 2 of 43
+   six-scan blocks, both RugCheck outages (21 and 25 errors); the other 41 had 0 or 1.
+8. Logging that ships alongside: deep_results.csv / shadow_deep.csv gain holder_reason (the holder-read failure reason
+   string, redacted, 120 chars) and shadow_reason (regime | young_explore); scans.csv gains run_id, deep_budget,
+   budget_degraded, front_b, non200_helius, non200_rugcheck.
+9. Boundary: rules_version 1.5.3-e42f07 -> 1.5.3-ae6803 (FRONT_B, FRONT_B_SPLIT, FRONT_B_GOVERNOR_S, FRONT_B_API_KILL
+   added to RULE_KEYS; with B unchanged at 8, DEEP_CHECKS_PER_RUN alone would not have moved the hash). Candidate rows
+   with rules = 1.5.3-ae6803 are post-boundary. Code commit: recorded below when merged.
+Variants added by this addendum: 1 (stratified deep-check allocation, secondary arm). Running total 30.
