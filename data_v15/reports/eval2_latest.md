@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 892 |
-| sightings | 80497 |
-| liquid sightings | 46988 |
-| first liquid sightings = unique tokens with an outcome row | 3595 |
-|   young | 2304 |
+| eval-2 scans | 893 |
+| sightings | 80631 |
+| liquid sightings | 47079 |
+| first liquid sightings = unique tokens with an outcome row | 3596 |
+|   young | 2305 |
 |   mature | 1188 |
 |   other | 103 |
 | young with a comparator (cap 2) | 337 |
-| young without a comparator | 1967 |
+| young without a comparator | 1968 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 122 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1780/2304, no_valid_entry 74/2304, pending 6/2304, unknown 302/2304, unreliable 142/2304
+- young: labelled 1780/2305, no_valid_entry 74/2305, pending 5/2305, unknown 303/2305, unreliable 143/2305
 - mature: labelled 1111/1188, unknown 76/1188, unreliable 1/1188
-- no valid entry: young 74/2304, mature 0/1188
+- no valid entry: young 74/2305, mature 0/1188
 
 ## Effect (after costs; unit = scan)
 
@@ -2450,7 +2450,7 @@
 | 20261216T161901 | RED | MUSK | 16265.13 | labelled | -29.36 |  |  |  | None | no eligible comparator |
 | 20261216T164901 | RED | DOOMSDAY | 45191.49 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261216T164901 | RED | NEX Ai | 23752.46 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261216T171900 | RED | LOOK80 | 15820.83 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T171900 | RED | LOOK80 | 15820.83 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261216T182018 | DEEP_RED | ASSTRA | 38137.87 | labelled | 37.28 |  |  |  | None | no eligible comparator |
 | 20261216T185017 | RED | RESET | 23119.11 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261216T192017 | RED | DOOMSDAY | 48988.88 | labelled | -6.44 |  |  |  | None | no eligible comparator |
@@ -2461,8 +2461,9 @@
 | 20261216T202015 | RED | PocketBrok | 28250.07 | labelled | -31.75 | SNIBBU | 35011.42 | unknown | None |  |
 | 20261216T202015 | RED | LOOT | 18218.13 | labelled | -28.32 |  |  |  | None | comparators used twice |
 | 20261216T202015 | RED | IP | 15873.31 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261216T212013 | RED | SpaceChip | 19211.72 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T212013 | RED | SpaceChip | 19211.72 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261216T215012 | RED | SpaceChip | 29858.87 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T215012 | RED | BrokAgenC | 23739.89 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T222011 | RED | BROKBTC | 69598.81 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T222011 | RED | Memeland | 18221.06 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T225010 | RED | REVV | 16943.58 | pending | None |  |  |  | None | no eligible comparator |
