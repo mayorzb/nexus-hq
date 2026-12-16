@@ -18,16 +18,19 @@ No probability is shown until a bucket has been validated (it is not, in this ve
 The v1.4.2 file (concept_scorer_v1_4.py) is NOT changed: it is the frozen baseline. This file only
 borrows its data fetchers and safety checks, and records the old verdict for comparison.
 """
+import contextlib
 import csv
 import hashlib
 import io
 import json
 import math
 import os
+import re
 import sys
 import time
 import urllib.error
 from datetime import datetime, timedelta, timezone
+from urllib.parse import urlparse
 
 import concept_scorer_v1_4 as legacy
 
@@ -78,9 +81,16 @@ REPORT_HOUR_UTC = 8             # daily performance report at the first scan aft
 MIN_BUCKET_N = 30               # a bucket's history is shown only from this many labels
 PROB_VALIDATED = False          # stays False until the CEO signs off a held-out validation
 
+# ---- eval-5 addendum 5 (Front B phase 2): secondary arm (Tier A/B) only; primary arm aged_first untouched
+FRONT_B = True                  # stratified deep-check allocation; False (or state front_b_closed) = pre-addendum order
+FRONT_B_SPLIT = (("young", 0.25), ("mature", 0.50), ("old", 0.25))   # young n < 30 -> forced exploration split
+FRONT_B_GOVERNOR_S = 600        # deep-check seconds in one scan above this -> B halved for the rest of the session
+FRONT_B_API_KILL = 5            # Helius + RugCheck HTTP non-200 in one session at/above this -> B=8, Front B closed
+
 RULE_KEYS = ["MIN_LIQ_USD", "MIN_AGE_H", "MAX_ONE_WAY_IMPACT_PCT", "MAX_SELL_LOSS_PCT", "BLOCKED_REGIMES",
              "DEEP_CHECKS_PER_RUN", "PAPER_SIZE_USD", "COST_BUFFER_PCT", "ENTRY_DELAY_MIN", "RUG_DROP",
-             "HORIZONS", "DEAD_LIQ_USD", "DEAD_CONFIRM_GAP_MIN"]
+             "HORIZONS", "DEAD_LIQ_USD", "DEAD_CONFIRM_GAP_MIN",
+             "FRONT_B", "FRONT_B_SPLIT", "FRONT_B_GOVERNOR_S", "FRONT_B_API_KILL"]
 
 
 # ---------------------------------------------------------------- secrets hygiene
@@ -198,7 +208,8 @@ CAND_PER_MINT_SINCE = "2026-12-14T09:30:00+00:00"   # compliance boundary: first
                                                     # rows with seen_at before this are pre-fix (replicated per scan).
 SHADOW_DEEP = "shadow_deep.csv"     # eval-5: deep checks on tokens blocked ONLY by the regime abstain (would-be Tier A/B)
 DEEP_RESULT_COLS = ["sighting_id", "verdict", "n_fails", "n_unknown", "fails", "unknowns",   # a regime abstain hides it)
-                    "age_band", "deep_a_s", "deep_b_s"]   # Front B phase 1 (15 Dec): stratum + per-part timing
+                    "age_band", "deep_a_s", "deep_b_s",   # Front B phase 1 (15 Dec): stratum + per-part timing
+                    "holder_reason", "shadow_reason"]     # phase 2: why holders were unreadable; regime|young_explore
 JUP_TOKENS = "https://lite-api.jup.ag/tokens/v2"
 JUP_FEEDS = {"jup_toptraded": f"{JUP_TOKENS}/toptraded/1h?limit=100",          # eval-5 feeds admitted 7 Dec 2026 on
              "jup_toporganic": f"{JUP_TOKENS}/toporganicscore/1h?limit=100"}   # the measured probe (PREREG_EVAL4.md)
@@ -214,7 +225,8 @@ SCORE_INPUT_COLS = ["sighting_id", "n_socials", "has_site", "buys_h1", "sells_h1
 SCAN_COLS = ["scan_id", "started_at", "finished_at", "version", "rules", "weather", "n_tokens", "n_liquid",
              "n_deep", "n_candidates", "n_unverified", "n_rejected", "errors", "gap_min_before",
              "canary_n", "canary_unverified", "canary_onchain_err", "code_commit",
-             "deep_a_s", "deep_b_s"]   # Front B phase 1: total seconds in deep_a / deep_b over ALL deep checks this scan
+             "deep_a_s", "deep_b_s",
+             "run_id", "deep_budget", "budget_degraded", "front_b", "non200_helius", "non200_rugcheck"]   # Front B phase 1: total seconds in deep_a / deep_b over ALL deep checks this scan
                                      # (real + shadow + canary), so RED scans are timed too; per-check times are in
                                      # deep_results.csv / shadow_deep.csv
 SIGHT_COLS = ["sighting_id", "scan_id", "seen_at", "mint", "symbol", "pool", "source", "price_usd", "liq_usd",
@@ -704,10 +716,17 @@ def deep_a(p, checks=None):
     checks = _checks_for(p, checks)
     rpc_d = rug_d = None
     unknown = []
+    buf = io.StringIO()
     try:
-        rpc_d = checks["rpc"](mint)
+        with contextlib.redirect_stdout(buf):      # legacy check_rpc prints the holder-read failure reason; keep it
+            rpc_d = checks["rpc"](mint)
     except Exception as e:
         unknown.append(f"on-chain check failed ({redact(e)[:50]})")
+    finally:
+        sys.stdout.write(buf.getvalue())           # the log still shows exactly what it showed before
+    m = re.search(r"holder read failed for [^:]*: (.*)\)\s*$", buf.getvalue(), re.M)
+    if rpc_d is not None and m:
+        rpc_d = dict(rpc_d, _holder_reason=redact(m.group(1))[:120])
     try:
         rug_d = checks["rug"](mint)
     except Exception as e:
@@ -744,6 +763,8 @@ def deep_check(p, checks=None, timing=None):
     t0 = time.monotonic()
     rpc_d, rug_d, unknown = deep_a(p, checks)
     t1 = time.monotonic()
+    if timing is not None:
+        timing["holder_reason"] = (rpc_d or {}).get("_holder_reason", "") if rpc_d is not None else ""
     sell_d, pool_d, unknown_b = deep_b(p, rpc_d, checks)
     t2 = time.monotonic()
     unknown += unknown_b
@@ -963,6 +984,51 @@ def performance_report(now):
 
 
 # ---------------------------------------------------------------- one scan
+API_NON200 = {}                    # host -> HTTP non-200 count in this process (one scan)
+_URLOPEN = urllib.request.urlopen
+
+
+def _counting_urlopen(req, *a, **k):
+    """Front B API kill: count HTTP non-200 per host; behaviour unchanged (passes everything through)."""
+    try:
+        r = _URLOPEN(req, *a, **k)
+    except urllib.error.HTTPError as e:
+        host = urlparse(getattr(req, "full_url", req)).netloc
+        API_NON200[host] = API_NON200.get(host, 0) + 1
+        raise
+    code = getattr(r, "status", 200)
+    if code != 200:
+        host = urlparse(getattr(req, "full_url", req)).netloc
+        API_NON200[host] = API_NON200.get(host, 0) + 1
+    return r
+
+
+def split_slots(budget, split=None):
+    """Largest-remainder split of the deep-check budget across age bands (ties: mature, old, young)."""
+    split = split or FRONT_B_SPLIT
+    raw = {b: budget * w for b, w in split}
+    out = {b: int(v) for b, v in raw.items()}
+    order = sorted(raw, key=lambda b: (-(raw[b] - out[b]), ("mature", "old", "young").index(b)))
+    for b in order[:budget - sum(out.values())]:
+        out[b] += 1
+    return out
+
+
+def front_b_select(order, young_pool, budget):
+    """Addendum 5 allocation. Returns (real, young): real = decision-affecting deep checks (mature/old quotas, then
+       unfilled slots in the standard sort order); young = exploration checks (age-rule rejects; decision stays
+       REJECT, results go to shadow_deep.csv). Unfilled young slots go to real checks."""
+    q = split_slots(budget)
+    real = [s for s in order if age_band(s["age_h"]) == "mature"][:q["mature"]]
+    real += [s for s in order if age_band(s["age_h"]) == "old"][:q["old"]]
+    young = young_pool[:q["young"]]
+    taken = {s["sighting_id"] for s in real}
+    rest = [s for s in order if s["sighting_id"] not in taken]
+    real += rest[:max(0, budget - len(real) - len(young))]
+    real.sort(key=lambda s: order.index(s))
+    return real, young
+
+
 def run(now=None, deps=None, sender=None):
     """deps (for tests): {'gather', 'weather', 'deep_checks', 'candles_getter', 'dead_lookup', 'reserves_getter'}"""
     deps = deps or {}
@@ -972,6 +1038,15 @@ def run(now=None, deps=None, sender=None):
     scan_id = now.strftime("%Y%m%dT%H%M%S")
     errors = []
     fix_rpc_url()
+    run_id = os.environ.get("GITHUB_RUN_ID", "") or scan_id       # session = one workflow run
+    API_NON200.clear()
+    if urllib.request.urlopen is not _counting_urlopen:
+        urllib.request.urlopen = _counting_urlopen
+    fb_on = FRONT_B and not state.get("front_b_closed")
+    budget = DEEP_CHECKS_PER_RUN
+    degraded = fb_on and state.get("fb_degraded_run") == run_id
+    if degraded:
+        budget = max(1, budget // 2)
 
     prev = state.get("last_scan_finished")
     gap = (now - parse(prev)).total_seconds() / 60 if prev else None
@@ -998,7 +1073,7 @@ def run(now=None, deps=None, sender=None):
     _cutoff = now - timedelta(hours=24)
     cand_labelled_24h = {r["mint"] for r in _prior if r["decision"] == "CANDIDATE" and r["label_this"] == "1"
                          and r["seen_at"] and datetime.fromisoformat(r["seen_at"]) >= _cutoff}   # replication fix
-    sightings, order, shadow = [], [], []
+    sightings, order, shadow, young_pool = [], [], [], []
     for p in pairs:
         mint = p["baseToken"]["address"]
         liq = liquidity_known(p)
@@ -1030,23 +1105,38 @@ def run(now=None, deps=None, sender=None):
             order.append(s)
         elif all(f.startswith("market regime") for f in fails):
             shadow.append(s)        # eval-5 regime test: deep-checked AFTER real candidates, decision stays REJECT
+        if fails and age_band(s["age_h"]) == "young" and all(f.startswith(("market regime", "younger than"))
+                                                               for f in fails):
+            young_pool.append(s)    # addendum 5 young exploration: H1 still rejects these; never a candidate
 
+    young_pool.sort(key=lambda s: (s["source"].startswith("jup_"), -(f2(s["age_h"]) or 0), -(f2(s["liq_usd"]) or 0)))
     order.sort(key=lambda s: (s["source"].startswith("jup_"),            # eval-5: existing feeds keep their deep slots
                               -(f2(s["age_h"]) or 0), -(f2(s["liq_usd"]) or 0)))   # most mature, most liquid first
     shadow.sort(key=lambda s: (s["source"].startswith("jup_"), -(f2(s["age_h"]) or 0), -(f2(s["liq_usd"]) or 0)))
     deep_fn = deps.get("deep_checks")
     deep_results, deep_timing = {}, {}
-    for s in order[:DEEP_CHECKS_PER_RUN]:
+    real, young = front_b_select(order, young_pool, budget) if fb_on else (order[:budget], [])
+    for s in real:
         t = deep_timing.setdefault(s["sighting_id"], {})
         try:
             deep_results[s["sighting_id"]] = deep_check(s["_p"], deep_fn(s["_p"]) if deep_fn else None, t)
         except Exception as e:
             errors.append(f"deep check crashed for {s['symbol']}: {redact(e)}")
-    shadow_results = {}                       # eval-5 regime test: budget the real candidates left over; written to
-    for s in shadow[:max(0, DEEP_CHECKS_PER_RUN - len(deep_results))]:   # shadow_deep.csv only, never to the sighting
+    shadow_results, shadow_why = {}, {}
+    for s in young:                           # addendum 5 young exploration (shadow_deep.csv only)
         t = deep_timing.setdefault(s["sighting_id"], {})
         try:
             shadow_results[s["sighting_id"]] = deep_check(s["_p"], deep_fn(s["_p"]) if deep_fn else None, t)
+            shadow_why[s["sighting_id"]] = "young_explore"
+        except Exception as e:
+            errors.append(f"young exploration deep check crashed for {s['symbol']}: {redact(e)}")
+                                              # eval-5 regime test: budget the real candidates left over; written to
+    for s in [x for x in shadow if x["sighting_id"] not in shadow_results][
+            :max(0, budget - len(deep_results) - len(young))]:             # shadow_deep.csv only, never to the sighting
+        t = deep_timing.setdefault(s["sighting_id"], {})
+        try:
+            shadow_results[s["sighting_id"]] = deep_check(s["_p"], deep_fn(s["_p"]) if deep_fn else None, t)
+            shadow_why[s["sighting_id"]] = "regime"
         except Exception as e:
             errors.append(f"shadow deep check crashed for {s['symbol']}: {redact(e)}")
     canary = []
@@ -1083,7 +1173,8 @@ def run(now=None, deps=None, sender=None):
         t = deep_timing.get(sid, {})
         return {"sighting_id": sid, "verdict": d[0], "n_fails": len(d[1]), "n_unknown": len(d[2]),
                 "fails": "; ".join(d[1])[:300], "unknowns": "; ".join(d[2])[:300], "age_band": band.get(sid, "unknown"),
-                "deep_a_s": t.get("deep_a_s", ""), "deep_b_s": t.get("deep_b_s", "")}
+                "deep_a_s": t.get("deep_a_s", ""), "deep_b_s": t.get("deep_b_s", ""),
+                "holder_reason": t.get("holder_reason", ""), "shadow_reason": shadow_why.get(sid, "")}
     append_rows(DEEP_RESULTS, DEEP_RESULT_COLS, [deep_row(sid, d) for sid, d in sorted(deep_results.items())])
     append_rows(FEED_STATUS, FEED_STATUS_COLS, [dict(r, scan_id=scan_id) for r in LAST_FEED_STATUS])
     bad = [r["feed"] for r in LAST_FEED_STATUS if r["status"] != "ok"]
@@ -1135,7 +1226,24 @@ def run(now=None, deps=None, sender=None):
             "canary_onchain_err": sum(1 for c in canary if any("on-chain check failed" in u for u in c[2])),
             "code_commit": os.environ.get("NEXUS_CODE_COMMIT", "")[:12],
             "deep_a_s": f"{sum(t.get('deep_a_s', 0) for t in deep_timing.values()):.3f}",   # every deep_check this
-            "deep_b_s": f"{sum(t.get('deep_b_s', 0) for t in deep_timing.values()):.3f}"}   # scan: real+shadow+canary
+            "deep_b_s": f"{sum(t.get('deep_b_s', 0) for t in deep_timing.values()):.3f}",   # scan: real+shadow+canary
+            "run_id": run_id, "deep_budget": budget if fb_on else DEEP_CHECKS_PER_RUN}
+    deep_s = sum(t.get("deep_a_s", 0) + t.get("deep_b_s", 0) for t in deep_timing.values())
+    if fb_on and not degraded and deep_s > FRONT_B_GOVERNOR_S:         # governor: halve B for the rest of the session
+        state["fb_degraded_run"] = run_id
+        degraded = True
+    helius = urlparse(legacy.RPC_URL or "").netloc or "mainnet.helius-rpc.com"
+    n_hel, n_rug = API_NON200.get(helius, 0), API_NON200.get("api.rugcheck.xyz", 0)
+    fb_api = state.get("fb_api") if (state.get("fb_api") or {}).get("run") == run_id else {"run": run_id, "n": 0}
+    fb_api["n"] += n_hel + n_rug
+    state["fb_api"] = fb_api
+    if fb_on and fb_api["n"] >= FRONT_B_API_KILL:                         # API-failure kill: permanent until reset
+        state["front_b_closed"] = {"at": iso(now), "run": run_id, "non200": fb_api["n"]}
+        error_alert(state, f"Front B closed: {fb_api['n']} Helius/RugCheck non-200 this session; deep budget back "
+                           f"to {DEEP_CHECKS_PER_RUN}, standard order (paper only)", now, sender)   # alert, not a scan error
+    scan.update({"budget_degraded": "1" if degraded else "0",
+                 "front_b": "closed" if state.get("front_b_closed") else ("on" if FRONT_B else "off"),
+                 "non200_helius": n_hel, "non200_rugcheck": n_rug})
     append_rows(SCANS, SCAN_COLS, [scan])
     tg(summary_message(scan, [s for s in rejected if s["decision"] != "NOT_CHECKED"]), sender)
     for e in errors:
