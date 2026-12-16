@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 886 |
-| sightings | 79711 |
-| liquid sightings | 46425 |
-| first liquid sightings = unique tokens with an outcome row | 3583 |
-|   young | 2294 |
+| eval-2 scans | 887 |
+| sightings | 79850 |
+| liquid sightings | 46528 |
+| first liquid sightings = unique tokens with an outcome row | 3585 |
+|   young | 2295 |
 |   mature | 1187 |
-|   other | 102 |
+|   other | 103 |
 | young with a comparator (cap 2) | 335 |
-| young without a comparator | 1959 |
+| young without a comparator | 1960 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 120 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1770/2294, no_valid_entry 74/2294, pending 6/2294, unknown 302/2294, unreliable 142/2294
+- young: labelled 1771/2295, no_valid_entry 74/2295, pending 6/2295, unknown 302/2295, unreliable 142/2295
 - mature: labelled 1111/1187, unknown 75/1187, unreliable 1/1187
-- no valid entry: young 74/2294, mature 0/1187
+- no valid entry: young 74/2295, mature 0/1187
 
 ## Effect (after costs; unit = scan)
 
@@ -2450,8 +2450,9 @@
 | 20261216T164901 | RED | DOOMSDAY | 45191.49 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261216T164901 | RED | NEX Ai | 23752.46 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261216T171900 | RED | LOOK80 | 15820.83 | pending | None |  |  |  | None | no eligible comparator |
-| 20261216T182018 | DEEP_RED | ASSTRA | 38137.87 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T182018 | DEEP_RED | ASSTRA | 38137.87 | labelled | 37.28 |  |  |  | None | no eligible comparator |
 | 20261216T185017 | RED | RESET | 23119.11 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T192017 | RED | DOOMSDAY | 48988.88 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T192017 | RED | AI | 28156.59 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T192017 | RED | SANTA | 24936.15 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T195016 | RED | BEANIE | 25358.40 | pending | None |  |  |  | None | no eligible comparator |
