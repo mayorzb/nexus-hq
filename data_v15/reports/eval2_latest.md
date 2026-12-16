@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 879 |
-| sightings | 78760 |
-| liquid sightings | 45719 |
-| first liquid sightings = unique tokens with an outcome row | 3571 |
-|   young | 2283 |
+| eval-2 scans | 880 |
+| sightings | 78897 |
+| liquid sightings | 45823 |
+| first liquid sightings = unique tokens with an outcome row | 3574 |
+|   young | 2286 |
 |   mature | 1186 |
 |   other | 102 |
 | young with a comparator (cap 2) | 335 |
-| young without a comparator | 1948 |
+| young without a comparator | 1951 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 120 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1764/2283, no_valid_entry 73/2283, pending 3/2283, unknown 301/2283, unreliable 142/2283
+- young: labelled 1766/2286, no_valid_entry 73/2286, pending 4/2286, unknown 301/2286, unreliable 142/2286
 - mature: labelled 1109/1186, pending 1/1186, unknown 75/1186, unreliable 1/1186
-- no valid entry: young 73/2283, mature 0/1186
+- no valid entry: young 73/2286, mature 0/1186
 
 ## Effect (after costs; unit = scan)
 
@@ -2442,5 +2442,8 @@
 | 20261216T131904 | RED | AGGIE | 21895.59 | labelled | -100.0 | HENRY | 22507.84 | labelled | 36.92 |  |
 | 20261216T134903 | RED | EUVLT | 78945.65 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261216T141903 | RED | ONE | 21341.06 | labelled | 36.87 |  |  |  | None | no eligible comparator |
-| 20261216T144903 | RED | Pixel | 21609.52 | pending | None |  |  |  | None | no eligible comparator |
-| 20261216T144903 | RED | Achi | 19171.16 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T144903 | RED | Pixel | 21609.52 | labelled | -30.02 |  |  |  | None | no eligible comparator |
+| 20261216T144903 | RED | Achi | 19171.16 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261216T161901 | RED | RiskOn | 22219.08 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T161901 | RED | ONPAPER | 21723.20 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T161901 | RED | MUSK | 16265.13 | pending | None |  |  |  | None | no eligible comparator |
