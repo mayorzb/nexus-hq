@@ -159,4 +159,5 @@ upper quartile 30,037 ms. N = 11 scans with timing. H (Helius plan tier) unknown
 9. Boundary: rules_version 1.5.3-e42f07 -> 1.5.3-ae6803 (FRONT_B, FRONT_B_SPLIT, FRONT_B_GOVERNOR_S, FRONT_B_API_KILL
    added to RULE_KEYS; with B unchanged at 8, DEEP_CHECKS_PER_RUN alone would not have moved the hash). Candidate rows
    with rules = 1.5.3-ae6803 are post-boundary. Code commit: recorded below when merged.
+   Shipped: code merge 91bfb49 (PR #18, 16 Dec 2026), on top of this registration (merge 7e73b3d, PR #17).
 Variants added by this addendum: 1 (stratified deep-check allocation, secondary arm). Running total 30.
