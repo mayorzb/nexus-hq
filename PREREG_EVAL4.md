@@ -161,3 +161,38 @@ upper quartile 30,037 ms. N = 11 scans with timing. H (Helius plan tier) unknown
    with rules = 1.5.3-ae6803 are post-boundary. Code commit: recorded below when merged.
    Shipped: code merge 91bfb49 (PR #18, 16 Dec 2026), on top of this registration (merge 7e73b3d, PR #17).
 Variants added by this addendum: 1 (stratified deep-check allocation, secondary arm). Running total 30.
+
+## eval-5 addendum 6 (16 Dec 2026, ~18:40 UTC), registered BEFORE any trigger result is computed: entry triggers
+Owner request of 16 Dec 18:06 / 18:09. Exploratory. Primary arm aged_first and the section-5 verdict are untouched.
+Motivation (descriptive, already seen): candidate trades close mostly at the window end (81 of 84 at 60 min); gross is
+about flat (60-min mean +0.06%, median -0.39%) and costs (median 2.26 points) make the net negative. The scanner has no
+entry trigger: a token fires when it is on a feed and passes the gates. These arms test whether an entry trigger adds
+gross edge above costs. Code: entry_trigger.py (tests: test_entry_trigger.py), committed before the run.
+
+Archive limits, stated before computing: candles24 blobs hold [ts, open, high, low, close] per minute with NO volume,
+from t0 - 15 min to t0 + 24h12m. GeckoTerminal writes a minute candle only when trades happened, so active minutes
+(candles present) are the activity proxy. Every baseline trails from t0 - 15 min; a fixed pre-sighting lookback does not
+exist in the archive.
+
+1. Population: the eval5_score primary population (aged_first, eval-5 period, GREEN+NEUTRAL, blob present, entry
+   exists), archive as of the run. One row per mint. Scan-clustered bootstrap, 2,000 draws, seed 7 (as eval-5).
+2. Watch window: t0 + 60 min to t0 + 20 h (a 240-min hold fits inside the archive).
+3. Arm BO (breakout): first minute in the window whose close is above the highest high of all candles from t0 - 15 min
+   to the minute before.
+4. Arm AS (activity surge, VOLUME PROXY, not volume): first minute m in the window with >= 12 active minutes in the last
+   15, at least 2x the trailing average active minutes per 15 min over [t0 - 15 min, m - 15 min], and close(m) above
+   the close at or before m - 15 min.
+5. Entry: HIGH of the first candle at >= trigger + 2 min, within 5 min; else no trade. Exit: trailing 15% from the
+   running high (candle LOW), rug rule (LOW <= 10% of entry -> -100), else the close at entry + 240 min (end tolerance
+   16 min, else unscored). Cost: the sighting's rt_cost_pct. Net = max(-100, gross - cost).
+6. Comparators (not variants): the same exit from the sighting entry (t0 + 2 min) on every mint, and on each arm's
+   triggered mints only (separates timing from selection).
+7. Decision per arm: EDGE CANDIDATE only if triggered n >= 60, scan-weighted mean net > 0 AND the 95% CI lower bound
+   > 0; otherwise NO EDGE. An edge candidate goes to a forward paper test under a new addendum, never to capital.
+8. Weekly cap (owner, 18:09): cannot be scored on the archive, which holds at most one aged window and one first
+   candidate window per mint (no repeats). Registered FORWARD instead: candidate trades with t0 after this addendum's
+   merge, one per mint per 7 days, 60-min label net as recorded by the scanner, judged at n >= 40 trades: EDGE
+   CANDIDATE only if mean > 0 and the 95% bootstrap CI (by trade, 2,000 draws, seed 7) lower bound > 0, else NO EDGE.
+   At the observed rate (43 such trades in about 40 days) this takes weeks. The -1.24% seen on 16 Dec is in-sample and
+   is not evidence for or against this arm.
+Variants added by this addendum: 2 (BO, AS) + 1 (weekly cap) = 3. Running total 33.
