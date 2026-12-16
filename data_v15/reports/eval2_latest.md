@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 888 |
-| sightings | 79980 |
-| liquid sightings | 46626 |
+| eval-2 scans | 889 |
+| sightings | 80099 |
+| liquid sightings | 46710 |
 | first liquid sightings = unique tokens with an outcome row | 3590 |
 |   young | 2299 |
 |   mature | 1188 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1772/2299, no_valid_entry 74/2299, pending 9/2299, unknown 302/2299, unreliable 142/2299
+- young: labelled 1775/2299, no_valid_entry 74/2299, pending 6/2299, unknown 302/2299, unreliable 142/2299
 - mature: labelled 1111/1188, pending 1/1188, unknown 75/1188, unreliable 1/1188
 - no valid entry: young 74/2299, mature 0/1188
 
@@ -2453,9 +2453,9 @@
 | 20261216T171900 | RED | LOOK80 | 15820.83 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T182018 | DEEP_RED | ASSTRA | 38137.87 | labelled | 37.28 |  |  |  | None | no eligible comparator |
 | 20261216T185017 | RED | RESET | 23119.11 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261216T192017 | RED | DOOMSDAY | 48988.88 | pending | None |  |  |  | None | no eligible comparator |
-| 20261216T192017 | RED | AI | 28156.59 | pending | None |  |  |  | None | no eligible comparator |
-| 20261216T192017 | RED | SANTA | 24936.15 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T192017 | RED | DOOMSDAY | 48988.88 | labelled | -6.44 |  |  |  | None | no eligible comparator |
+| 20261216T192017 | RED | AI | 28156.59 | labelled | 37.09 |  |  |  | None | no eligible comparator |
+| 20261216T192017 | RED | SANTA | 24936.15 | labelled | -0.37 |  |  |  | None | no eligible comparator |
 | 20261216T195016 | RED | BEANIE | 25358.40 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T202015 | RED | ASSTRA | 30782.78 | pending | None | SNIBBU | 35011.42 | pending | None |  |
 | 20261216T202015 | RED | PocketBrok | 28250.07 | pending | None | SNIBBU | 35011.42 | pending | None |  |
