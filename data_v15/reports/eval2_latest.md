@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 851 |
-| sightings | 74886 |
-| liquid sightings | 43004 |
-| first liquid sightings = unique tokens with an outcome row | 3532 |
-|   young | 2253 |
-|   mature | 1179 |
+| eval-2 scans | 852 |
+| sightings | 75028 |
+| liquid sightings | 43104 |
+| first liquid sightings = unique tokens with an outcome row | 3535 |
+|   young | 2255 |
+|   mature | 1180 |
 |   other | 100 |
-| young with a comparator (cap 2) | 328 |
+| young with a comparator (cap 2) | 330 |
 | young without a comparator | 1925 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 119 |
+|   pairs: young or mature outcome not yet usable | 121 |
 | complete pairs (both 60m outcomes labelled) | 200 |
 | scans contributing a complete pair | 131 |
 
 ## 60m outcome status by group
 
-- young: labelled 1738/2253, no_valid_entry 72/2253, pending 8/2253, unknown 298/2253, unreliable 137/2253
-- mature: labelled 1102/1179, pending 1/1179, unknown 75/1179, unreliable 1/1179
-- no valid entry: young 72/2253, mature 0/1179
+- young: labelled 1740/2255, no_valid_entry 72/2255, pending 8/2255, unknown 298/2255, unreliable 137/2255
+- mature: labelled 1102/1180, pending 2/1180, unknown 75/1180, unreliable 1/1180
+- no valid entry: young 72/2255, mature 0/1180
 
 ## Effect (after costs; unit = scan)
 
@@ -153,6 +153,7 @@
 - 20261215T090139-Bf8jtQqW: STEVE (20261215T090139), amoeba (20261215T090139)
 - 20261215T141451-KnJQ51d3: LONELY (20261215T141451), BASILISK (20261215T141451)
 - 20261215T174448-WCv2LGZ7: Web4 (20261215T174448), XCAT (20261215T174448)
+- 20261216T021834-F4gebe8e: MIMI (20261216T021834), Freefall (20261216T021834)
 
 ## Every pair
 
@@ -2404,10 +2405,12 @@
 | 20261215T234530 | NEUTRAL | CIA | 21269.29 | labelled | -29.58 |  |  |  | None | no eligible comparator |
 | 20261216T001837 | NEUTRAL | MIM | 23279.35 | labelled | 36.94 |  |  |  | None | no eligible comparator |
 | 20261216T001837 | NEUTRAL | Chudstool | 15347.74 | labelled | -29.33 |  |  |  | None | no eligible comparator |
-| 20261216T004836 | NEUTRAL | Zach | 33900.57 | pending | None |  |  |  | None | no eligible comparator |
-| 20261216T004836 | NEUTRAL | SEX | 24688.91 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T004836 | NEUTRAL | Zach | 33900.57 | labelled | -34.8 |  |  |  | None | no eligible comparator |
+| 20261216T004836 | NEUTRAL | SEX | 24688.91 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261216T011835 | NEUTRAL | MoonCoin | 24078.45 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T011835 | NEUTRAL | GIVEMAS | 22377.67 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T011835 | NEUTRAL | ANIMAKER | 15772.17 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T014834 | NEUTRAL | SKYNET | 39851.42 | pending | None | Albert | 52136.86 | pending | None |  |
 | 20261216T014834 | NEUTRAL | RANKD | 22623.71 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T021834 | NEUTRAL | MIMI | 31340.63 | pending | None | ULTIMA | 30946.13 | pending | None |  |
+| 20261216T021834 | NEUTRAL | Freefall | 18857.27 | pending | None | ULTIMA | 30946.13 | pending | None |  |
