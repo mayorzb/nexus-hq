@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 852 |
-| sightings | 75028 |
-| liquid sightings | 43104 |
-| first liquid sightings = unique tokens with an outcome row | 3535 |
-|   young | 2255 |
+| eval-2 scans | 853 |
+| sightings | 75167 |
+| liquid sightings | 43199 |
+| first liquid sightings = unique tokens with an outcome row | 3537 |
+|   young | 2256 |
 |   mature | 1180 |
-|   other | 100 |
+|   other | 101 |
 | young with a comparator (cap 2) | 330 |
-| young without a comparator | 1925 |
+| young without a comparator | 1926 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 121 |
 | complete pairs (both 60m outcomes labelled) | 200 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1740/2255, no_valid_entry 72/2255, pending 8/2255, unknown 298/2255, unreliable 137/2255
+- young: labelled 1742/2256, no_valid_entry 72/2256, pending 6/2256, unknown 298/2256, unreliable 138/2256
 - mature: labelled 1102/1180, pending 2/1180, unknown 75/1180, unreliable 1/1180
-- no valid entry: young 72/2255, mature 0/1180
+- no valid entry: young 72/2256, mature 0/1180
 
 ## Effect (after costs; unit = scan)
 
@@ -2407,10 +2407,11 @@
 | 20261216T001837 | NEUTRAL | Chudstool | 15347.74 | labelled | -29.33 |  |  |  | None | no eligible comparator |
 | 20261216T004836 | NEUTRAL | Zach | 33900.57 | labelled | -34.8 |  |  |  | None | no eligible comparator |
 | 20261216T004836 | NEUTRAL | SEX | 24688.91 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261216T011835 | NEUTRAL | MoonCoin | 24078.45 | pending | None |  |  |  | None | no eligible comparator |
-| 20261216T011835 | NEUTRAL | GIVEMAS | 22377.67 | pending | None |  |  |  | None | no eligible comparator |
-| 20261216T011835 | NEUTRAL | ANIMAKER | 15772.17 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T011835 | NEUTRAL | MoonCoin | 24078.45 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261216T011835 | NEUTRAL | GIVEMAS | 22377.67 | labelled | -33.09 |  |  |  | None | no eligible comparator |
+| 20261216T011835 | NEUTRAL | ANIMAKER | 15772.17 | labelled | -48.15 |  |  |  | None | no eligible comparator |
 | 20261216T014834 | NEUTRAL | SKYNET | 39851.42 | pending | None | Albert | 52136.86 | pending | None |  |
 | 20261216T014834 | NEUTRAL | RANKD | 22623.71 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T021834 | NEUTRAL | MIMI | 31340.63 | pending | None | ULTIMA | 30946.13 | pending | None |  |
 | 20261216T021834 | NEUTRAL | Freefall | 18857.27 | pending | None | ULTIMA | 30946.13 | pending | None |  |
+| 20261216T024833 | NEUTRAL | MIMI | 15258.11 | pending | None |  |  |  | None | no eligible comparator |
