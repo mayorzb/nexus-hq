@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 848 |
-| sightings | 74486 |
-| liquid sightings | 42710 |
-| first liquid sightings = unique tokens with an outcome row | 3524 |
-|   young | 2246 |
+| eval-2 scans | 849 |
+| sightings | 74625 |
+| liquid sightings | 42814 |
+| first liquid sightings = unique tokens with an outcome row | 3526 |
+|   young | 2248 |
 |   mature | 1178 |
 |   other | 100 |
 | young with a comparator (cap 2) | 327 |
-| young without a comparator | 1919 |
+| young without a comparator | 1921 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 118 |
 | complete pairs (both 60m outcomes labelled) | 200 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1734/2246, no_valid_entry 72/2246, pending 5/2246, unknown 298/2246, unreliable 137/2246
-- mature: labelled 1101/1178, pending 1/1178, unknown 75/1178, unreliable 1/1178
-- no valid entry: young 72/2246, mature 0/1178
+- young: labelled 1734/2248, no_valid_entry 72/2248, pending 7/2248, unknown 298/2248, unreliable 137/2248
+- mature: labelled 1102/1178, unknown 75/1178, unreliable 1/1178
+- no valid entry: young 72/2248, mature 0/1178
 
 ## Effect (after costs; unit = scan)
 
@@ -2404,3 +2404,5 @@
 | 20261215T234530 | NEUTRAL | CIA | 21269.29 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T001837 | NEUTRAL | MIM | 23279.35 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T001837 | NEUTRAL | Chudstool | 15347.74 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T004836 | NEUTRAL | Zach | 33900.57 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T004836 | NEUTRAL | SEX | 24688.91 | pending | None |  |  |  | None | no eligible comparator |
