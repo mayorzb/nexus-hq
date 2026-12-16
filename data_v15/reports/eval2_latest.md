@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 862 |
-| sightings | 76408 |
-| liquid sightings | 44064 |
-| first liquid sightings = unique tokens with an outcome row | 3550 |
-|   young | 2267 |
+| eval-2 scans | 863 |
+| sightings | 76545 |
+| liquid sightings | 44164 |
+| first liquid sightings = unique tokens with an outcome row | 3554 |
+|   young | 2271 |
 |   mature | 1182 |
 |   other | 101 |
 | young with a comparator (cap 2) | 333 |
-| young without a comparator | 1934 |
+| young without a comparator | 1938 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 120 |
 | complete pairs (both 60m outcomes labelled) | 204 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1752/2267, no_valid_entry 73/2267, pending 5/2267, unknown 299/2267, unreliable 138/2267
+- young: labelled 1753/2271, no_valid_entry 73/2271, pending 7/2271, unknown 299/2271, unreliable 139/2271
 - mature: labelled 1105/1182, pending 1/1182, unknown 75/1182, unreliable 1/1182
-- no valid entry: young 73/2267, mature 0/1182
+- no valid entry: young 73/2271, mature 0/1182
 
 ## Effect (after costs; unit = scan)
 
@@ -2423,7 +2423,11 @@
 | 20261216T044831 | NEUTRAL | Achi | 21579.16 | labelled | 36.88 |  |  |  | None | no eligible comparator |
 | 20261216T051830 | NEUTRAL | www | 26404.59 | pending | None | UNCLEMILO | 42273.16 | labelled | 28.39 |  |
 | 20261216T051830 | NEUTRAL | ESLINT | 21322.99 | labelled | 36.87 | UNCLEMILO | 42273.16 | labelled | 28.39 |  |
-| 20261216T061915 | NEUTRAL | SKYNET | 22534.85 | pending | None |  |  |  | None | no eligible comparator |
-| 20261216T061915 | NEUTRAL | 2AGENTS | 15743.87 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T061915 | NEUTRAL | SKYNET | 22534.85 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261216T061915 | NEUTRAL | 2AGENTS | 15743.87 | labelled | -32.54 |  |  |  | None | no eligible comparator |
 | 20261216T064915 | NEUTRAL | SONNY | 20063.57 | pending | None | Achi | 32264.01 | pending | None |  |
 | 20261216T071914 | NEUTRAL | BABYACHI | 19867.61 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T074913 | NEUTRAL | LIBRARY | 22734.59 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T074913 | NEUTRAL | Freefall | 22359.50 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T074913 | NEUTRAL | Achi | 19359.39 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T074913 | NEUTRAL | nobody | 15144.16 | pending | None |  |  |  | None | no eligible comparator |

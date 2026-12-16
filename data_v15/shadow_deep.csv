@@ -411,3 +411,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261216T064915-5Lb4LYNj,WATCH,0,0,,,young,1.276,27.854,,young_explore
 20261216T071914-5Lb4LYNj,WATCH,0,0,,,young,1.286,28.679,,young_explore
 20261216T071914-682iEdjT,REJECT,3,1,sell test: selling $50 loses 100% (impact or hidden tax); RugCheck danger flags: Low Liquidity; selling $50 loses 100%,holder concentration unreadable,young,1.288,28.719,owner program unreadable for 1 of 20 owners,young_explore
+20261216T074913-5Lb4LYNj,WATCH,0,0,,,young,1.293,28.706,,young_explore
+20261216T074913-8Yj3i4QX,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.289,28.724,owner program unreadable for 2 of 20 owners,young_explore
