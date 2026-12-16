@@ -574,3 +574,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261216T212013-FeR8VBqN,REJECT,4,1,"RugCheck danger flags: Top 10 holders high ownership, High ownership; only 36 wallets made the last 300 trades (a few wallets dominate); one wallet drives 37% of recent volume; bot-like round-tripping wallets drive 48% of volume",holder concentration unreadable,old,1.697,29.418,owner program unreadable for 3 of 20 owners,regime
 20261216T212013-NV2RYH95,WATCH,0,0,,,old,1.672,27.069,,regime
 20261216T212013-jHT5o1s9,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.398,27.663,owner program unreadable for 1 of 20 owners,young_explore
+20261216T215012-2qEHjDLD,REJECT,2,0,"top-10 wallets own 60% of supply (pools, curves and burns excluded); already 63% below its 48h peak (spike-then-bleed pattern)",,old,1.926,28.073,,regime
+20261216T215012-6p6xgHyF,REJECT,2,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; one wallet drives 66% of recent volume",holder concentration unreadable,old,4.37,25.6,owner program unreadable for 2 of 20 owners,regime
+20261216T215012-7nMmCqmt,WATCH,0,0,,,young,1.443,28.533,,young_explore
+20261216T215012-8Jx8AAHj,WATCH,0,0,,,old,1.646,29.108,,regime
+20261216T215012-8i51XNNp,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.568,28.463,owner program unreadable for 2 of 20 owners,regime
+20261216T215012-9XoRJNkm,WATCH,0,0,,,young,1.297,27.659,,young_explore
+20261216T215012-FeR8VBqN,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, High ownership; only 34 wallets made the last 300 trades (a few wallets dominate); bot-like round-tripping wallets drive 46% of volume",holder concentration unreadable,old,1.779,26.982,owner program unreadable for 3 of 20 owners,regime
+20261216T215012-NV2RYH95,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.768,28.716,owner program unreadable for 1 of 20 owners,regime
