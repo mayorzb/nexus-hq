@@ -395,3 +395,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261216T021834-9ACJivEr,WATCH,0,0,,,young,1.425,28.571,,young_explore
 20261216T024833-3QX2tBDR,WATCH,0,0,,,young,1.54,28.461,,young_explore
 20261216T024833-8rSfvR7p,WATCH,0,0,,,young,1.637,28.335,,young_explore
+20261216T031832-4f7zwn4d,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.566,28.518,owner program unreadable for 1 of 20 owners,young_explore
+20261216T031832-8rSfvR7p,WATCH,0,0,,,young,1.563,28.345,,young_explore
