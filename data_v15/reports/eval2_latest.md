@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 864 |
-| sightings | 76677 |
-| liquid sightings | 44259 |
-| first liquid sightings = unique tokens with an outcome row | 3555 |
-|   young | 2272 |
+| eval-2 scans | 865 |
+| sightings | 76819 |
+| liquid sightings | 44360 |
+| first liquid sightings = unique tokens with an outcome row | 3556 |
+|   young | 2273 |
 |   mature | 1182 |
 |   other | 101 |
 | young with a comparator (cap 2) | 333 |
-| young without a comparator | 1939 |
+| young without a comparator | 1940 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 119 |
 | complete pairs (both 60m outcomes labelled) | 205 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1754/2272, no_valid_entry 73/2272, pending 6/2272, unknown 300/2272, unreliable 139/2272
+- young: labelled 1755/2273, no_valid_entry 73/2273, pending 6/2273, unknown 300/2273, unreliable 139/2273
 - mature: labelled 1106/1182, unknown 75/1182, unreliable 1/1182
-- no valid entry: young 73/2272, mature 0/1182
+- no valid entry: young 73/2273, mature 0/1182
 
 ## Effect (after costs; unit = scan)
 
@@ -2426,9 +2426,10 @@
 | 20261216T061915 | NEUTRAL | SKYNET | 22534.85 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261216T061915 | NEUTRAL | 2AGENTS | 15743.87 | labelled | -32.54 |  |  |  | None | no eligible comparator |
 | 20261216T064915 | NEUTRAL | SONNY | 20063.57 | labelled | 36.81 | Achi | 32264.01 | labelled | 37.18 |  |
-| 20261216T071914 | NEUTRAL | BABYACHI | 19867.61 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T071914 | NEUTRAL | BABYACHI | 19867.61 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261216T074913 | NEUTRAL | LIBRARY | 22734.59 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T074913 | NEUTRAL | Freefall | 22359.50 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T074913 | NEUTRAL | Achi | 19359.39 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T074913 | NEUTRAL | nobody | 15144.16 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T081912 | NEUTRAL | ZERO | 19035.87 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T084911 | NEUTRAL | Calla | 32199.63 | pending | None |  |  |  | None | no eligible comparator |
