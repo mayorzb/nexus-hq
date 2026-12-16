@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 881 |
-| sightings | 79031 |
-| liquid sightings | 45926 |
-| first liquid sightings = unique tokens with an outcome row | 3576 |
-|   young | 2288 |
+| eval-2 scans | 882 |
+| sightings | 79162 |
+| liquid sightings | 46023 |
+| first liquid sightings = unique tokens with an outcome row | 3577 |
+|   young | 2289 |
 |   mature | 1186 |
 |   other | 102 |
 | young with a comparator (cap 2) | 335 |
-| young without a comparator | 1953 |
+| young without a comparator | 1954 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 120 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1766/2288, no_valid_entry 73/2288, pending 6/2288, unknown 301/2288, unreliable 142/2288
-- mature: labelled 1109/1186, pending 1/1186, unknown 75/1186, unreliable 1/1186
-- no valid entry: young 73/2288, mature 0/1186
+- young: labelled 1766/2289, no_valid_entry 73/2289, pending 7/2289, unknown 301/2289, unreliable 142/2289
+- mature: labelled 1110/1186, unknown 75/1186, unreliable 1/1186
+- no valid entry: young 73/2289, mature 0/1186
 
 ## Effect (after costs; unit = scan)
 
@@ -2449,3 +2449,4 @@
 | 20261216T161901 | RED | MUSK | 16265.13 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T164901 | RED | DOOMSDAY | 45191.49 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T164901 | RED | NEX Ai | 23752.46 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T171900 | RED | LOOK80 | 15820.83 | pending | None |  |  |  | None | no eligible comparator |
