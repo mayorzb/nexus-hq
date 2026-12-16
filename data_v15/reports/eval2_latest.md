@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 854 |
-| sightings | 75312 |
-| liquid sightings | 43298 |
-| first liquid sightings = unique tokens with an outcome row | 3537 |
-|   young | 2256 |
+| eval-2 scans | 855 |
+| sightings | 75456 |
+| liquid sightings | 43396 |
+| first liquid sightings = unique tokens with an outcome row | 3538 |
+|   young | 2257 |
 |   mature | 1180 |
 |   other | 101 |
 | young with a comparator (cap 2) | 330 |
-| young without a comparator | 1926 |
+| young without a comparator | 1927 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 120 |
-| complete pairs (both 60m outcomes labelled) | 201 |
-| scans contributing a complete pair | 132 |
+|   pairs: young or mature outcome not yet usable | 118 |
+| complete pairs (both 60m outcomes labelled) | 203 |
+| scans contributing a complete pair | 133 |
 
 ## 60m outcome status by group
 
-- young: labelled 1744/2256, no_valid_entry 72/2256, pending 4/2256, unknown 298/2256, unreliable 138/2256
-- mature: labelled 1103/1180, pending 1/1180, unknown 75/1180, unreliable 1/1180
-- no valid entry: young 72/2256, mature 0/1180
+- young: labelled 1746/2257, no_valid_entry 72/2257, pending 3/2257, unknown 298/2257, unreliable 138/2257
+- mature: labelled 1104/1180, unknown 75/1180, unreliable 1/1180
+- no valid entry: young 72/2257, mature 0/1180
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.59 points, 95% interval (-37.67, -19.75); scans with young worse 93/132
-- Pairs with young worse: 144/201 (71.6%); pair mean -26.43, median -26.93
-- Big loss (<= -20%): young 142/201, mature 49/201
+- Scan-level mean difference (young - mature): -28.63 points, 95% interval (-37.41, -19.94); scans with young worse 94/133
+- Pairs with young worse: 146/203 (71.9%); pair mean -26.51, median -26.93
+- Big loss (<= -20%): young 144/203, mature 51/203
 
 ## Comparator reuse (cap 2)
 
@@ -2412,6 +2412,7 @@
 | 20261216T011835 | NEUTRAL | ANIMAKER | 15772.17 | labelled | -48.15 |  |  |  | None | no eligible comparator |
 | 20261216T014834 | NEUTRAL | SKYNET | 39851.42 | labelled | 12.07 | Albert | 52136.86 | labelled | -11.66 |  |
 | 20261216T014834 | NEUTRAL | RANKD | 22623.71 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261216T021834 | NEUTRAL | MIMI | 31340.63 | pending | None | ULTIMA | 30946.13 | pending | None |  |
-| 20261216T021834 | NEUTRAL | Freefall | 18857.27 | pending | None | ULTIMA | 30946.13 | pending | None |  |
+| 20261216T021834 | NEUTRAL | MIMI | 31340.63 | labelled | -100.0 | ULTIMA | 30946.13 | labelled | -33.07 |  |
+| 20261216T021834 | NEUTRAL | Freefall | 18857.27 | labelled | -35.61 | ULTIMA | 30946.13 | labelled | -33.07 |  |
 | 20261216T024833 | NEUTRAL | MIMI | 15258.11 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T034832 | NEUTRAL | MIMI | 25944.40 | pending | None |  |  |  | None | no eligible comparator |
