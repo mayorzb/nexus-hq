@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 861 |
-| sightings | 76267 |
-| liquid sightings | 43962 |
-| first liquid sightings = unique tokens with an outcome row | 3549 |
-|   young | 2266 |
+| eval-2 scans | 862 |
+| sightings | 76408 |
+| liquid sightings | 44064 |
+| first liquid sightings = unique tokens with an outcome row | 3550 |
+|   young | 2267 |
 |   mature | 1182 |
 |   other | 101 |
 | young with a comparator (cap 2) | 333 |
-| young without a comparator | 1933 |
+| young without a comparator | 1934 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 120 |
 | complete pairs (both 60m outcomes labelled) | 204 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1752/2266, no_valid_entry 73/2266, pending 4/2266, unknown 299/2266, unreliable 138/2266
+- young: labelled 1752/2267, no_valid_entry 73/2267, pending 5/2267, unknown 299/2267, unreliable 138/2267
 - mature: labelled 1105/1182, pending 1/1182, unknown 75/1182, unreliable 1/1182
-- no valid entry: young 73/2266, mature 0/1182
+- no valid entry: young 73/2267, mature 0/1182
 
 ## Effect (after costs; unit = scan)
 
@@ -2426,3 +2426,4 @@
 | 20261216T061915 | NEUTRAL | SKYNET | 22534.85 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T061915 | NEUTRAL | 2AGENTS | 15743.87 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T064915 | NEUTRAL | SONNY | 20063.57 | pending | None | Achi | 32264.01 | pending | None |  |
+| 20261216T071914 | NEUTRAL | BABYACHI | 19867.61 | pending | None |  |  |  | None | no eligible comparator |
