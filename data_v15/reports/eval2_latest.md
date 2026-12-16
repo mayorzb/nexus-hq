@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 876 |
-| sightings | 78355 |
-| liquid sightings | 45433 |
-| first liquid sightings = unique tokens with an outcome row | 3568 |
-|   young | 2281 |
+| eval-2 scans | 877 |
+| sightings | 78490 |
+| liquid sightings | 45529 |
+| first liquid sightings = unique tokens with an outcome row | 3570 |
+|   young | 2283 |
 |   mature | 1185 |
 |   other | 102 |
 | young with a comparator (cap 2) | 335 |
-| young without a comparator | 1946 |
+| young without a comparator | 1948 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 121 |
-| complete pairs (both 60m outcomes labelled) | 205 |
-| scans contributing a complete pair | 135 |
+|   pairs: young or mature outcome not yet usable | 120 |
+| complete pairs (both 60m outcomes labelled) | 206 |
+| scans contributing a complete pair | 136 |
 
 ## 60m outcome status by group
 
-- young: labelled 1761/2281, no_valid_entry 73/2281, pending 4/2281, unknown 301/2281, unreliable 142/2281
-- mature: labelled 1107/1185, pending 2/1185, unknown 75/1185, unreliable 1/1185
-- no valid entry: young 73/2281, mature 0/1185
+- young: labelled 1762/2283, no_valid_entry 73/2283, pending 5/2283, unknown 301/2283, unreliable 142/2283
+- mature: labelled 1109/1185, unknown 75/1185, unreliable 1/1185
+- no valid entry: young 73/2283, mature 0/1185
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.15 points, 95% interval (-36.98, -19.42); scans with young worse 95/135
-- Pairs with young worse: 147/205 (71.7%); pair mean -26.21, median -26.8
-- Big loss (<= -20%): young 144/205, mature 51/205
+- Scan-level mean difference (young - mature): -28.95 points, 95% interval (-37.99, -20.29); scans with young worse 96/136
+- Pairs with young worse: 148/206 (71.8%); pair mean -26.75, median -26.87
+- Big loss (<= -20%): young 145/206, mature 51/206
 
 ## Comparator reuse (cap 2)
 
@@ -2438,7 +2438,9 @@
 | 20261216T091910 | NEUTRAL | DMR | 20981.50 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261216T091910 | NEUTRAL | Calla | 20924.00 | labelled | -37.35 |  |  |  | None | no eligible comparator |
 | 20261216T121905 | NEUTRAL | BDOG | 15823.99 | labelled | -39.39 |  |  |  | None | no eligible comparator |
-| 20261216T131904 | RED | TETSUO | 29633.72 | pending | None | HENRY | 22507.84 | pending | None |  |
-| 20261216T131904 | RED | AGGIE | 21895.59 | pending | None | HENRY | 22507.84 | pending | None |  |
+| 20261216T131904 | RED | TETSUO | 29633.72 | pending | None | HENRY | 22507.84 | labelled | 36.92 |  |
+| 20261216T131904 | RED | AGGIE | 21895.59 | labelled | -100.0 | HENRY | 22507.84 | labelled | 36.92 |  |
 | 20261216T134903 | RED | EUVLT | 78945.65 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T141903 | RED | ONE | 21341.06 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T144903 | RED | Pixel | 21609.52 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T144903 | RED | Achi | 19171.16 | pending | None |  |  |  | None | no eligible comparator |
