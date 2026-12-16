@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 878 |
-| sightings | 78625 |
-| liquid sightings | 45621 |
-| first liquid sightings = unique tokens with an outcome row | 3570 |
+| eval-2 scans | 879 |
+| sightings | 78760 |
+| liquid sightings | 45719 |
+| first liquid sightings = unique tokens with an outcome row | 3571 |
 |   young | 2283 |
-|   mature | 1185 |
+|   mature | 1186 |
 |   other | 102 |
 | young with a comparator (cap 2) | 335 |
 | young without a comparator | 1948 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1763/2283, no_valid_entry 73/2283, pending 4/2283, unknown 301/2283, unreliable 142/2283
-- mature: labelled 1109/1185, unknown 75/1185, unreliable 1/1185
-- no valid entry: young 73/2283, mature 0/1185
+- young: labelled 1764/2283, no_valid_entry 73/2283, pending 3/2283, unknown 301/2283, unreliable 142/2283
+- mature: labelled 1109/1186, pending 1/1186, unknown 75/1186, unreliable 1/1186
+- no valid entry: young 73/2283, mature 0/1186
 
 ## Effect (after costs; unit = scan)
 
@@ -2441,6 +2441,6 @@
 | 20261216T131904 | RED | TETSUO | 29633.72 | pending | None | HENRY | 22507.84 | labelled | 36.92 |  |
 | 20261216T131904 | RED | AGGIE | 21895.59 | labelled | -100.0 | HENRY | 22507.84 | labelled | 36.92 |  |
 | 20261216T134903 | RED | EUVLT | 78945.65 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261216T141903 | RED | ONE | 21341.06 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T141903 | RED | ONE | 21341.06 | labelled | 36.87 |  |  |  | None | no eligible comparator |
 | 20261216T144903 | RED | Pixel | 21609.52 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T144903 | RED | Achi | 19171.16 | pending | None |  |  |  | None | no eligible comparator |

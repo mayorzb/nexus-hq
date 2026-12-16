@@ -478,3 +478,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261216T151902-DXwEdtLD,REJECT,3,0,"top-10 wallets own 100% of supply (pools, curves and burns excluded); sell test failed: no sell route (NO_ROUTES_FOUND) (possible honeypot); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, Low Liquidity",,young,1.475,28.041,,young_explore
 20261216T151902-FeR8VBqN,REJECT,2,1,"RugCheck danger flags: Top 10 holders high ownership, High ownership; only 38 wallets made the last 300 trades (a few wallets dominate)",holder concentration unreadable,old,2.078,27.899,owner program unreadable for 3 of 20 owners,regime
 20261216T151902-NV2RYH95,WATCH,0,0,,,old,1.997,28.006,,regime
+20261216T154901-2qEHjDLD,REJECT,1,0,"top-10 wallets own 58% of supply (pools, curves and burns excluded)",,old,2.371,20.736,,regime
+20261216T154901-2s9ycNwM,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.668,28.355,owner program unreadable for 3 of 20 owners,regime
+20261216T154901-4CxjZyMN,WATCH,0,0,,,old,1.95,28.106,,regime
+20261216T154901-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.706,28.217,owner program unreadable for 1 of 20 owners,regime
+20261216T154901-8Jx8AAHj,REJECT,1,0,already 62% below its 48h peak (spike-then-bleed pattern),,old,1.942,28.078,,regime
+20261216T154901-DGNHqQS2,WATCH,0,0,,,old,1.467,28.561,,regime
+20261216T154901-FeR8VBqN,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, High ownership; only 39 wallets made the last 300 trades (a few wallets dominate); one wallet drives 47% of recent volume",holder concentration unreadable,old,1.997,27.973,owner program unreadable for 3 of 20 owners,regime
+20261216T154901-NV2RYH95,WATCH,0,0,,,old,1.963,28.136,,regime
