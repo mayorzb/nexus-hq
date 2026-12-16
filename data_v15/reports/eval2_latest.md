@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 866 |
-| sightings | 76953 |
-| liquid sightings | 44459 |
+| eval-2 scans | 867 |
+| sightings | 77090 |
+| liquid sightings | 44555 |
 | first liquid sightings = unique tokens with an outcome row | 3559 |
 |   young | 2276 |
 |   mature | 1182 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1757/2276, no_valid_entry 73/2276, pending 5/2276, unknown 300/2276, unreliable 141/2276
+- young: labelled 1758/2276, no_valid_entry 73/2276, pending 4/2276, unknown 300/2276, unreliable 141/2276
 - mature: labelled 1106/1182, unknown 75/1182, unreliable 1/1182
 - no valid entry: young 73/2276, mature 0/1182
 
@@ -2431,7 +2431,7 @@
 | 20261216T074913 | NEUTRAL | Freefall | 22359.50 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261216T074913 | NEUTRAL | Achi | 19359.39 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261216T074913 | NEUTRAL | nobody | 15144.16 | labelled | -35.73 |  |  |  | None | no eligible comparator |
-| 20261216T081912 | NEUTRAL | ZERO | 19035.87 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T081912 | NEUTRAL | ZERO | 19035.87 | labelled | -34.4 |  |  |  | None | no eligible comparator |
 | 20261216T084911 | NEUTRAL | Calla | 32199.63 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T091910 | NEUTRAL | fwog | 22450.04 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T091910 | NEUTRAL | DMR | 20981.50 | pending | None |  |  |  | None | no eligible comparator |
