@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 847 |
-| sightings | 74344 |
-| liquid sightings | 42608 |
-| first liquid sightings = unique tokens with an outcome row | 3522 |
-|   young | 2244 |
+| eval-2 scans | 848 |
+| sightings | 74486 |
+| liquid sightings | 42710 |
+| first liquid sightings = unique tokens with an outcome row | 3524 |
+|   young | 2246 |
 |   mature | 1178 |
 |   other | 100 |
 | young with a comparator (cap 2) | 327 |
-| young without a comparator | 1917 |
+| young without a comparator | 1919 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 118 |
 | complete pairs (both 60m outcomes labelled) | 200 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1731/2244, no_valid_entry 72/2244, pending 6/2244, unknown 298/2244, unreliable 137/2244
+- young: labelled 1734/2246, no_valid_entry 72/2246, pending 5/2246, unknown 298/2246, unreliable 137/2246
 - mature: labelled 1101/1178, pending 1/1178, unknown 75/1178, unreliable 1/1178
-- no valid entry: young 72/2244, mature 0/1178
+- no valid entry: young 72/2246, mature 0/1178
 
 ## Effect (after costs; unit = scan)
 
@@ -2396,9 +2396,11 @@
 | 20261215T221533 | NEUTRAL | DEADMANROLIN | 47923.31 | labelled | -39.13 |  |  |  | None | no eligible comparator |
 | 20261215T221533 | NEUTRAL | Anthropig | 34949.86 | labelled | 37.23 |  |  |  | None | no eligible comparator |
 | 20261215T221533 | NEUTRAL | VADER | 19256.02 | labelled | -31.33 |  |  |  | None | no eligible comparator |
-| 20261215T224532 | NEUTRAL | TWO | 63850.29 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T224532 | NEUTRAL | BitBalls | 22530.53 | pending | None |  |  |  | None | no eligible comparator |
-| 20261215T224532 | NEUTRAL | wifmas | 21237.83 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T224532 | NEUTRAL | TWO | 63850.29 | labelled | 13.98 |  |  |  | None | no eligible comparator |
+| 20261215T224532 | NEUTRAL | BitBalls | 22530.53 | labelled | 36.92 |  |  |  | None | no eligible comparator |
+| 20261215T224532 | NEUTRAL | wifmas | 21237.83 | labelled | 36.86 |  |  |  | None | no eligible comparator |
 | 20261215T231531 | NEUTRAL | ∅ | 18512.83 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T234530 | NEUTRAL | Albert | 47474.60 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T234530 | NEUTRAL | CIA | 21269.29 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T001837 | NEUTRAL | MIM | 23279.35 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T001837 | NEUTRAL | Chudstool | 15347.74 | pending | None |  |  |  | None | no eligible comparator |
