@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 875 |
-| sightings | 78220 |
-| liquid sightings | 45338 |
-| first liquid sightings = unique tokens with an outcome row | 3567 |
-|   young | 2280 |
+| eval-2 scans | 876 |
+| sightings | 78355 |
+| liquid sightings | 45433 |
+| first liquid sightings = unique tokens with an outcome row | 3568 |
+|   young | 2281 |
 |   mature | 1185 |
 |   other | 102 |
 | young with a comparator (cap 2) | 335 |
-| young without a comparator | 1945 |
+| young without a comparator | 1946 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 121 |
 | complete pairs (both 60m outcomes labelled) | 205 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1761/2280, no_valid_entry 73/2280, pending 3/2280, unknown 301/2280, unreliable 142/2280
+- young: labelled 1761/2281, no_valid_entry 73/2281, pending 4/2281, unknown 301/2281, unreliable 142/2281
 - mature: labelled 1107/1185, pending 2/1185, unknown 75/1185, unreliable 1/1185
-- no valid entry: young 73/2280, mature 0/1185
+- no valid entry: young 73/2281, mature 0/1185
 
 ## Effect (after costs; unit = scan)
 
@@ -2441,3 +2441,4 @@
 | 20261216T131904 | RED | TETSUO | 29633.72 | pending | None | HENRY | 22507.84 | pending | None |  |
 | 20261216T131904 | RED | AGGIE | 21895.59 | pending | None | HENRY | 22507.84 | pending | None |  |
 | 20261216T134903 | RED | EUVLT | 78945.65 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T141903 | RED | ONE | 21341.06 | pending | None |  |  |  | None | no eligible comparator |

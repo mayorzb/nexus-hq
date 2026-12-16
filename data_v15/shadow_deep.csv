@@ -454,3 +454,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261216T134903-8rKiSyuA,REJECT,2,0,"top-10 wallets own 80% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership",,young,1.544,21.897,,young_explore
 20261216T134903-FeR8VBqN,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, High ownership; only 32 wallets made the last 300 trades (a few wallets dominate); one wallet drives 44% of recent volume",holder concentration unreadable,old,2.203,27.8,owner program unreadable for 3 of 20 owners,regime
 20261216T134903-NV2RYH95,WATCH,0,0,,,old,2.231,27.703,,regime
+20261216T141903-2qEHjDLD,REJECT,1,0,"top-10 wallets own 57% of supply (pools, curves and burns excluded)",,old,2.417,27.646,,regime
+20261216T141903-2s9ycNwM,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.799,28.663,owner program unreadable for 3 of 20 owners,regime
+20261216T141903-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.809,28.268,owner program unreadable for 1 of 20 owners,regime
+20261216T141903-8Jx8AAHj,WATCH,0,0,,,old,2.165,27.829,,regime
+20261216T141903-8rKiSyuA,REJECT,2,0,"top-10 wallets own 82% of supply (pools, curves and burns excluded); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership",,young,1.731,21.915,,young_explore
+20261216T141903-Dd7st5tM,REJECT,3,0,"top-10 wallets own 99% of supply (pools, curves and burns excluded); RugCheck danger flags: Large Amount of LP Unlocked, Top 10 holders high ownership, Single holder ownership; 70% of recent trades are the same size (bot fingerprint)",,young,1.58,28.201,,young_explore
+20261216T141903-FeR8VBqN,REJECT,4,1,"RugCheck danger flags: Top 10 holders high ownership, High ownership; only 36 wallets made the last 300 trades (a few wallets dominate); one wallet drives 46% of recent volume; bot-like round-tripping wallets drive 46% of volume",holder concentration unreadable,old,2.249,27.815,owner program unreadable for 3 of 20 owners,regime
+20261216T141903-NV2RYH95,WATCH,0,0,,,old,2.323,27.66,,regime
