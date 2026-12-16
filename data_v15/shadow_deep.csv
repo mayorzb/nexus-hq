@@ -402,3 +402,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261216T041831-GJLKtW15,REJECT,3,0,sell test: selling $50 loses 20% (impact or hidden tax); one wallet drives 54% of recent volume; selling $50 loses 20%,,young,1.57,28.343,,young_explore
 20261216T044831-7vyEg5W8,WATCH,0,0,,,young,1.733,27.603,,young_explore
 20261216T044831-GJLKtW15,WATCH,0,0,,,young,1.559,28.429,,young_explore
+20261216T051830-7vyEg5W8,WATCH,0,0,,,young,1.734,28.241,,young_explore
+20261216T051830-GJLKtW15,REJECT,6,1,sell test: selling $50 loses 100% (impact or hidden tax); RugCheck danger flags: Low Liquidity; already 100% below its 48h peak (spike-then-bleed pattern); one wallet drives 80% of recent volume; 98% of recent trades are the same size (bot fingerprint); selling $50 loses 100%,holder concentration unreadable,young,1.557,28.359,owner program unreadable for 3 of 20 owners,young_explore
