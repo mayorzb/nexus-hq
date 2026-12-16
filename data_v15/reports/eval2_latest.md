@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 855 |
-| sightings | 75456 |
-| liquid sightings | 43396 |
-| first liquid sightings = unique tokens with an outcome row | 3538 |
-|   young | 2257 |
+| eval-2 scans | 856 |
+| sightings | 75594 |
+| liquid sightings | 43492 |
+| first liquid sightings = unique tokens with an outcome row | 3540 |
+|   young | 2259 |
 |   mature | 1180 |
 |   other | 101 |
 | young with a comparator (cap 2) | 330 |
-| young without a comparator | 1927 |
+| young without a comparator | 1929 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 118 |
 | complete pairs (both 60m outcomes labelled) | 203 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1746/2257, no_valid_entry 72/2257, pending 3/2257, unknown 298/2257, unreliable 138/2257
+- young: labelled 1747/2259, no_valid_entry 72/2259, pending 3/2259, unknown 299/2259, unreliable 138/2259
 - mature: labelled 1104/1180, unknown 75/1180, unreliable 1/1180
-- no valid entry: young 72/2257, mature 0/1180
+- no valid entry: young 72/2259, mature 0/1180
 
 ## Effect (after costs; unit = scan)
 
@@ -2400,7 +2400,7 @@
 | 20261215T224532 | NEUTRAL | TWO | 63850.29 | labelled | 13.98 |  |  |  | None | no eligible comparator |
 | 20261215T224532 | NEUTRAL | BitBalls | 22530.53 | labelled | 36.92 |  |  |  | None | no eligible comparator |
 | 20261215T224532 | NEUTRAL | wifmas | 21237.83 | labelled | 36.86 |  |  |  | None | no eligible comparator |
-| 20261215T231531 | NEUTRAL | ∅ | 18512.83 | pending | None |  |  |  | None | no eligible comparator |
+| 20261215T231531 | NEUTRAL | ∅ | 18512.83 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261215T234530 | NEUTRAL | Albert | 47474.60 | labelled | -2.47 |  |  |  | None | no eligible comparator |
 | 20261215T234530 | NEUTRAL | CIA | 21269.29 | labelled | -29.58 |  |  |  | None | no eligible comparator |
 | 20261216T001837 | NEUTRAL | MIM | 23279.35 | labelled | 36.94 |  |  |  | None | no eligible comparator |
@@ -2414,5 +2414,7 @@
 | 20261216T014834 | NEUTRAL | RANKD | 22623.71 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261216T021834 | NEUTRAL | MIMI | 31340.63 | labelled | -100.0 | ULTIMA | 30946.13 | labelled | -33.07 |  |
 | 20261216T021834 | NEUTRAL | Freefall | 18857.27 | labelled | -35.61 | ULTIMA | 30946.13 | labelled | -33.07 |  |
-| 20261216T024833 | NEUTRAL | MIMI | 15258.11 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T024833 | NEUTRAL | MIMI | 15258.11 | labelled | -51.75 |  |  |  | None | no eligible comparator |
 | 20261216T034832 | NEUTRAL | MIMI | 25944.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T041831 | NEUTRAL | NEURALINK | 33115.09 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T041831 | NEUTRAL | OTTER | 27095.53 | pending | None |  |  |  | None | no eligible comparator |
