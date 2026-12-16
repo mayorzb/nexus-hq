@@ -416,3 +416,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261216T081912-FEB24gXF,WATCH,0,0,,,young,1.294,28.281,,young_explore
 20261216T084911-2Vd2T4xA,WATCH,0,2,,sell quote failed (no price or decimals to size the sell test); no sell quote,young,1.342,28.84,,young_explore
 20261216T084911-AyANwNib,REJECT,3,0,"top-10 wallets own 86% of supply (pools, curves and burns excluded); RugCheck danger flags: Large Amount of LP Unlocked; bot-like round-tripping wallets drive 42% of volume",,young,1.289,28.532,,young_explore
+20261216T091910-2mQGg1PA,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.506,28.479,owner program unreadable for 2 of 20 owners,young_explore
+20261216T091910-AsMpLLoq,REJECT,3,0,"top-10 wallets own 72% of supply (pools, curves and burns excluded); RugCheck danger flags: Large Amount of LP Unlocked; 59% of recent trades are the same size (bot fingerprint)",,young,1.487,29.286,,young_explore
