@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 850 |
-| sightings | 74755 |
-| liquid sightings | 42909 |
-| first liquid sightings = unique tokens with an outcome row | 3529 |
-|   young | 2251 |
-|   mature | 1178 |
+| eval-2 scans | 851 |
+| sightings | 74886 |
+| liquid sightings | 43004 |
+| first liquid sightings = unique tokens with an outcome row | 3532 |
+|   young | 2253 |
+|   mature | 1179 |
 |   other | 100 |
-| young with a comparator (cap 2) | 327 |
-| young without a comparator | 1924 |
+| young with a comparator (cap 2) | 328 |
+| young without a comparator | 1925 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 118 |
+|   pairs: young or mature outcome not yet usable | 119 |
 | complete pairs (both 60m outcomes labelled) | 200 |
 | scans contributing a complete pair | 131 |
 
 ## 60m outcome status by group
 
-- young: labelled 1736/2251, no_valid_entry 72/2251, pending 8/2251, unknown 298/2251, unreliable 137/2251
-- mature: labelled 1102/1178, unknown 75/1178, unreliable 1/1178
-- no valid entry: young 72/2251, mature 0/1178
+- young: labelled 1738/2253, no_valid_entry 72/2253, pending 8/2253, unknown 298/2253, unreliable 137/2253
+- mature: labelled 1102/1179, pending 1/1179, unknown 75/1179, unreliable 1/1179
+- no valid entry: young 72/2253, mature 0/1179
 
 ## Effect (after costs; unit = scan)
 
@@ -2402,10 +2402,12 @@
 | 20261215T231531 | NEUTRAL | ∅ | 18512.83 | pending | None |  |  |  | None | no eligible comparator |
 | 20261215T234530 | NEUTRAL | Albert | 47474.60 | labelled | -2.47 |  |  |  | None | no eligible comparator |
 | 20261215T234530 | NEUTRAL | CIA | 21269.29 | labelled | -29.58 |  |  |  | None | no eligible comparator |
-| 20261216T001837 | NEUTRAL | MIM | 23279.35 | pending | None |  |  |  | None | no eligible comparator |
-| 20261216T001837 | NEUTRAL | Chudstool | 15347.74 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T001837 | NEUTRAL | MIM | 23279.35 | labelled | 36.94 |  |  |  | None | no eligible comparator |
+| 20261216T001837 | NEUTRAL | Chudstool | 15347.74 | labelled | -29.33 |  |  |  | None | no eligible comparator |
 | 20261216T004836 | NEUTRAL | Zach | 33900.57 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T004836 | NEUTRAL | SEX | 24688.91 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T011835 | NEUTRAL | MoonCoin | 24078.45 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T011835 | NEUTRAL | GIVEMAS | 22377.67 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T011835 | NEUTRAL | ANIMAKER | 15772.17 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T014834 | NEUTRAL | SKYNET | 39851.42 | pending | None | Albert | 52136.86 | pending | None |  |
+| 20261216T014834 | NEUTRAL | RANKD | 22623.71 | pending | None |  |  |  | None | no eligible comparator |

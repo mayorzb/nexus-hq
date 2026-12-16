@@ -389,3 +389,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261216T004836-HkkuEcYR,WATCH,0,0,,,young,1.455,28.558,,young_explore
 20261216T011835-DhtquuK4,WATCH,0,0,,,young,1.493,28.534,,young_explore
 20261216T011835-HkkuEcYR,WATCH,0,0,,,young,1.485,28.488,,young_explore
+20261216T014834-9ACJivEr,WATCH,0,0,,,young,1.497,28.505,,young_explore
+20261216T014834-HkkuEcYR,REJECT,2,0,sell test: selling $50 loses 18% (impact or hidden tax); selling $50 loses 18%,,young,1.453,27.665,,young_explore
