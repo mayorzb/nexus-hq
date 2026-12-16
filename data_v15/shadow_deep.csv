@@ -550,3 +550,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261216T195016-ANX6HY9p,REJECT,1,1,one wallet drives 37% of recent volume,holder concentration unreadable,young,1.274,22.17,owner program unreadable for 15 of 20 owners,young_explore
 20261216T195016-FeR8VBqN,REJECT,4,1,"RugCheck danger flags: Top 10 holders high ownership, High ownership; only 32 wallets made the last 300 trades (a few wallets dominate); one wallet drives 50% of recent volume; bot-like round-tripping wallets drive 57% of volume",holder concentration unreadable,old,1.892,28.074,owner program unreadable for 3 of 20 owners,regime
 20261216T195016-NV2RYH95,WATCH,0,0,,,old,1.835,26.895,,regime
+20261216T202015-2qEHjDLD,REJECT,2,0,"top-10 wallets own 60% of supply (pools, curves and burns excluded); already 63% below its 48h peak (spike-then-bleed pattern)",,old,2.01,27.997,,regime
+20261216T202015-5ncjxroY,REJECT,3,0,sell test: selling $50 loses 53% (impact or hidden tax); already 61% below its 48h peak (spike-then-bleed pattern); selling $50 loses 53%,,young,1.278,22.441,,young_explore
+20261216T202015-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.484,28.511,owner program unreadable for 1 of 20 owners,regime
+20261216T202015-6p6xgHyF,REJECT,2,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; one wallet drives 59% of recent volume",holder concentration unreadable,old,5.076,24.919,owner program unreadable for 2 of 20 owners,regime
+20261216T202015-8Jx8AAHj,WATCH,0,0,,,old,1.704,28.3,,regime
+20261216T202015-A5uMwz77,WATCH,0,0,,,young,1.274,28.535,,young_explore
+20261216T202015-FeR8VBqN,REJECT,4,1,"RugCheck danger flags: Top 10 holders high ownership, High ownership; only 24 wallets made the last 300 trades (a few wallets dominate); one wallet drives 37% of recent volume; bot-like round-tripping wallets drive 77% of volume",holder concentration unreadable,old,1.727,28.252,owner program unreadable for 3 of 20 owners,regime
+20261216T202015-NV2RYH95,WATCH,0,0,,,old,1.685,28.333,,regime

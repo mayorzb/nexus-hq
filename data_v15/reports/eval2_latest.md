@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 887 |
-| sightings | 79850 |
-| liquid sightings | 46528 |
-| first liquid sightings = unique tokens with an outcome row | 3585 |
-|   young | 2295 |
-|   mature | 1187 |
+| eval-2 scans | 888 |
+| sightings | 79980 |
+| liquid sightings | 46626 |
+| first liquid sightings = unique tokens with an outcome row | 3590 |
+|   young | 2299 |
+|   mature | 1188 |
 |   other | 103 |
-| young with a comparator (cap 2) | 335 |
-| young without a comparator | 1960 |
+| young with a comparator (cap 2) | 337 |
+| young without a comparator | 1962 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 120 |
+|   pairs: young or mature outcome not yet usable | 122 |
 | complete pairs (both 60m outcomes labelled) | 206 |
 | scans contributing a complete pair | 136 |
 
 ## 60m outcome status by group
 
-- young: labelled 1771/2295, no_valid_entry 74/2295, pending 6/2295, unknown 302/2295, unreliable 142/2295
-- mature: labelled 1111/1187, unknown 75/1187, unreliable 1/1187
-- no valid entry: young 74/2295, mature 0/1187
+- young: labelled 1772/2299, no_valid_entry 74/2299, pending 9/2299, unknown 302/2299, unreliable 142/2299
+- mature: labelled 1111/1188, pending 1/1188, unknown 75/1188, unreliable 1/1188
+- no valid entry: young 74/2299, mature 0/1188
 
 ## Effect (after costs; unit = scan)
 
@@ -156,6 +156,7 @@
 - 20261216T021834-F4gebe8e: MIMI (20261216T021834), Freefall (20261216T021834)
 - 20261216T051830-jE95BeKU: www (20261216T051830), ESLINT (20261216T051830)
 - 20261216T131904-CJUrENDA: TETSUO (20261216T131904), AGGIE (20261216T131904)
+- 20261216T202015-F6DxCAvk: ASSTRA (20261216T202015), PocketBrok (20261216T202015)
 
 ## Every pair
 
@@ -2451,8 +2452,12 @@
 | 20261216T164901 | RED | NEX Ai | 23752.46 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261216T171900 | RED | LOOK80 | 15820.83 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T182018 | DEEP_RED | ASSTRA | 38137.87 | labelled | 37.28 |  |  |  | None | no eligible comparator |
-| 20261216T185017 | RED | RESET | 23119.11 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T185017 | RED | RESET | 23119.11 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261216T192017 | RED | DOOMSDAY | 48988.88 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T192017 | RED | AI | 28156.59 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T192017 | RED | SANTA | 24936.15 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T195016 | RED | BEANIE | 25358.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T202015 | RED | ASSTRA | 30782.78 | pending | None | SNIBBU | 35011.42 | pending | None |  |
+| 20261216T202015 | RED | PocketBrok | 28250.07 | pending | None | SNIBBU | 35011.42 | pending | None |  |
+| 20261216T202015 | RED | LOOT | 18218.13 | pending | None |  |  |  | None | comparators used twice |
+| 20261216T202015 | RED | IP | 15873.31 | pending | None |  |  |  | None | no eligible comparator |
