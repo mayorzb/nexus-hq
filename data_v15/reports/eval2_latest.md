@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 868 |
-| sightings | 77228 |
-| liquid sightings | 44652 |
-| first liquid sightings = unique tokens with an outcome row | 3559 |
+| eval-2 scans | 869 |
+| sightings | 77366 |
+| liquid sightings | 44747 |
+| first liquid sightings = unique tokens with an outcome row | 3560 |
 |   young | 2276 |
-|   mature | 1182 |
+|   mature | 1183 |
 |   other | 101 |
 | young with a comparator (cap 2) | 333 |
 | young without a comparator | 1943 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1758/2276, no_valid_entry 73/2276, pending 4/2276, unknown 300/2276, unreliable 141/2276
-- mature: labelled 1106/1182, unknown 75/1182, unreliable 1/1182
-- no valid entry: young 73/2276, mature 0/1182
+- young: labelled 1760/2276, no_valid_entry 73/2276, pending 1/2276, unknown 300/2276, unreliable 142/2276
+- mature: labelled 1106/1183, pending 1/1183, unknown 75/1183, unreliable 1/1183
+- no valid entry: young 73/2276, mature 0/1183
 
 ## Effect (after costs; unit = scan)
 
@@ -2433,6 +2433,6 @@
 | 20261216T074913 | NEUTRAL | nobody | 15144.16 | labelled | -35.73 |  |  |  | None | no eligible comparator |
 | 20261216T081912 | NEUTRAL | ZERO | 19035.87 | labelled | -34.4 |  |  |  | None | no eligible comparator |
 | 20261216T084911 | NEUTRAL | Calla | 32199.63 | pending | None |  |  |  | None | no eligible comparator |
-| 20261216T091910 | NEUTRAL | fwog | 22450.04 | pending | None |  |  |  | None | no eligible comparator |
-| 20261216T091910 | NEUTRAL | DMR | 20981.50 | pending | None |  |  |  | None | no eligible comparator |
-| 20261216T091910 | NEUTRAL | Calla | 20924.00 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T091910 | NEUTRAL | fwog | 22450.04 | labelled | 36.91 |  |  |  | None | no eligible comparator |
+| 20261216T091910 | NEUTRAL | DMR | 20981.50 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261216T091910 | NEUTRAL | Calla | 20924.00 | labelled | -37.35 |  |  |  | None | no eligible comparator |

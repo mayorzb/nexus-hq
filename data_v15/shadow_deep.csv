@@ -420,3 +420,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261216T091910-AsMpLLoq,REJECT,3,0,"top-10 wallets own 72% of supply (pools, curves and burns excluded); RugCheck danger flags: Large Amount of LP Unlocked; 59% of recent trades are the same size (bot fingerprint)",,young,1.487,29.286,,young_explore
 20261216T101908-3NgaWDh1,REJECT,3,1,sell test: selling $50 loses 57% (impact or hidden tax); already 61% below its 48h peak (spike-then-bleed pattern); selling $50 loses 57%,holder concentration unreadable,young,1.52,28.365,owner program unreadable for 1 of 20 owners,young_explore
 20261216T101908-A5eTbVRD,REJECT,4,0,"top-10 wallets own 50% of supply (pools, curves and burns excluded); sell test failed: no sell route (NO_ROUTES_FOUND) (possible honeypot); RugCheck danger flags: Creator history of rugged tokens, Single holder ownership; deployer has a rug / bad-history flag on RugCheck",,young,1.498,28.609,,young_explore
+20261216T104907-2qEHjDLD,REJECT,2,0,"top-10 wallets own 59% of supply (pools, curves and burns excluded); one wallet drives 46% of recent volume",,old,2.358,27.491,,regime
+20261216T104907-5fkKbCp4,WATCH,0,0,,,young,1.566,27.424,,young_explore
+20261216T104907-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.75,28.146,owner program unreadable for 1 of 20 owners,regime
+20261216T104907-8Jx8AAHj,REJECT,1,0,already 67% below its 48h peak (spike-then-bleed pattern),,old,2.07,28.014,,regime
+20261216T104907-CatEvkKV,REJECT,2,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; 41% of recent trades are the same size (bot fingerprint)",holder concentration unreadable,old,1.776,28.22,owner program unreadable for 9 of 20 owners,regime
+20261216T104907-Dz9mQ9Nz,REJECT,1,1,only 38 wallets made the last 300 trades (a few wallets dominate),holder concentration unreadable,old,2.521,27.586,owner program unreadable for 3 of 20 owners,regime
+20261216T104907-HHRXiwQY,WATCH,0,0,,,young,1.572,28.459,,young_explore
+20261216T104907-NV2RYH95,WATCH,0,0,,,old,2.199,27.749,,regime
