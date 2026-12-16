@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 885 |
-| sightings | 79578 |
-| liquid sightings | 46327 |
-| first liquid sightings = unique tokens with an outcome row | 3580 |
-|   young | 2291 |
+| eval-2 scans | 886 |
+| sightings | 79711 |
+| liquid sightings | 46425 |
+| first liquid sightings = unique tokens with an outcome row | 3583 |
+|   young | 2294 |
 |   mature | 1187 |
 |   other | 102 |
 | young with a comparator (cap 2) | 335 |
-| young without a comparator | 1956 |
+| young without a comparator | 1959 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 120 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1770/2291, no_valid_entry 74/2291, pending 3/2291, unknown 302/2291, unreliable 142/2291
-- mature: labelled 1110/1187, pending 1/1187, unknown 75/1187, unreliable 1/1187
-- no valid entry: young 74/2291, mature 0/1187
+- young: labelled 1770/2294, no_valid_entry 74/2294, pending 6/2294, unknown 302/2294, unreliable 142/2294
+- mature: labelled 1111/1187, unknown 75/1187, unreliable 1/1187
+- no valid entry: young 74/2294, mature 0/1187
 
 ## Effect (after costs; unit = scan)
 
@@ -2452,3 +2452,6 @@
 | 20261216T171900 | RED | LOOK80 | 15820.83 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T182018 | DEEP_RED | ASSTRA | 38137.87 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T185017 | RED | RESET | 23119.11 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T192017 | RED | DOOMSDAY | 48988.88 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T192017 | RED | AI | 28156.59 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T192017 | RED | SANTA | 24936.15 | pending | None |  |  |  | None | no eligible comparator |
