@@ -510,3 +510,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261216T171900-FeR8VBqN,REJECT,3,1,"RugCheck danger flags: Top 10 holders high ownership, High ownership; only 33 wallets made the last 300 trades (a few wallets dominate); bot-like round-tripping wallets drive 53% of volume",holder concentration unreadable,old,2.914,27.789,owner program unreadable for 3 of 20 owners,regime
 20261216T171900-FyfKA8Vy,WATCH,0,0,,,young,1.482,27.585,,young_explore
 20261216T171900-NV2RYH95,WATCH,0,0,,,old,1.968,28.046,,regime
+20261216T174900-2qEHjDLD,REJECT,1,0,"top-10 wallets own 58% of supply (pools, curves and burns excluded)",,old,2.27,27.691,,regime
+20261216T174900-2s9ycNwM,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.716,28.813,owner program unreadable for 3 of 20 owners,regime
+20261216T174900-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.671,28.272,owner program unreadable for 1 of 20 owners,regime
+20261216T174900-6p6xgHyF,REJECT,2,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership; one wallet drives 72% of recent volume",holder concentration unreadable,old,4.553,25.636,owner program unreadable for 3 of 20 owners,regime
+20261216T174900-8Jx8AAHj,WATCH,0,0,,,old,1.925,27.903,,regime
+20261216T174900-FeR8VBqN,REJECT,4,1,"RugCheck danger flags: Top 10 holders high ownership, High ownership; only 31 wallets made the last 300 trades (a few wallets dominate); one wallet drives 56% of recent volume; bot-like round-tripping wallets drive 71% of volume",holder concentration unreadable,old,1.961,28.051,owner program unreadable for 3 of 20 owners,regime
+20261216T174900-FyfKA8Vy,WATCH,0,0,,,young,1.53,21.525,,young_explore
+20261216T174900-NV2RYH95,WATCH,0,0,,,old,2.138,27.903,,regime

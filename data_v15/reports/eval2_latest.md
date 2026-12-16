@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 882 |
-| sightings | 79162 |
-| liquid sightings | 46023 |
-| first liquid sightings = unique tokens with an outcome row | 3577 |
+| eval-2 scans | 883 |
+| sightings | 79297 |
+| liquid sightings | 46121 |
+| first liquid sightings = unique tokens with an outcome row | 3578 |
 |   young | 2289 |
-|   mature | 1186 |
+|   mature | 1187 |
 |   other | 102 |
 | young with a comparator (cap 2) | 335 |
 | young without a comparator | 1954 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1766/2289, no_valid_entry 73/2289, pending 7/2289, unknown 301/2289, unreliable 142/2289
-- mature: labelled 1110/1186, unknown 75/1186, unreliable 1/1186
-- no valid entry: young 73/2289, mature 0/1186
+- young: labelled 1769/2289, no_valid_entry 73/2289, pending 4/2289, unknown 301/2289, unreliable 142/2289
+- mature: labelled 1110/1187, pending 1/1187, unknown 75/1187, unreliable 1/1187
+- no valid entry: young 73/2289, mature 0/1187
 
 ## Effect (after costs; unit = scan)
 
@@ -2444,9 +2444,9 @@
 | 20261216T141903 | RED | ONE | 21341.06 | labelled | 36.87 |  |  |  | None | no eligible comparator |
 | 20261216T144903 | RED | Pixel | 21609.52 | labelled | -30.02 |  |  |  | None | no eligible comparator |
 | 20261216T144903 | RED | Achi | 19171.16 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261216T161901 | RED | RiskOn | 22219.08 | pending | None |  |  |  | None | no eligible comparator |
-| 20261216T161901 | RED | ONPAPER | 21723.20 | pending | None |  |  |  | None | no eligible comparator |
-| 20261216T161901 | RED | MUSK | 16265.13 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T161901 | RED | RiskOn | 22219.08 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261216T161901 | RED | ONPAPER | 21723.20 | labelled | -29.39 |  |  |  | None | no eligible comparator |
+| 20261216T161901 | RED | MUSK | 16265.13 | labelled | -29.36 |  |  |  | None | no eligible comparator |
 | 20261216T164901 | RED | DOOMSDAY | 45191.49 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T164901 | RED | NEX Ai | 23752.46 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T171900 | RED | LOOK80 | 15820.83 | pending | None |  |  |  | None | no eligible comparator |
