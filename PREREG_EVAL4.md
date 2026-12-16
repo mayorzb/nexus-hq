@@ -111,7 +111,7 @@ labelled exploratory. Decision fixed now: if the -80% arm's scan-weighted mean d
 (-10.93), the stop question is closed. Note: the protocol rug rule scores any LOW <= 10% of entry as -100, so the -90%
 stop coincides with the rug rule. Variants: +2. Running total 29.
 
-## eval-5 addendum 5 (16 Dec 2026, ~00:45 UTC), registered BEFORE the budget change ships
+## eval-5 addendum 5 (16 Dec 2026, ~00:13 UTC; git time of merge 7e73b3d is authoritative), registered BEFORE the budget change ships
 Secondary arm (Tier A/B) only. Primary arm aged_first and the section-5 verdict arithmetic are untouched.
 DEEP_CHECKS_PER_RUN is in RULE_KEYS; rules_version changes with this commit and the new hash is recorded below.
 Owner brief of 16 Dec 00:04 (Front B phase 2) with the 00:08 fixes. Written after the Front B phase 1 results were
