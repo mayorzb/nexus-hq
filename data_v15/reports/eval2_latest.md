@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 858 |
-| sightings | 75865 |
-| liquid sightings | 43683 |
+| eval-2 scans | 859 |
+| sightings | 75999 |
+| liquid sightings | 43776 |
 | first liquid sightings = unique tokens with an outcome row | 3545 |
 |   young | 2263 |
 |   mature | 1181 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1748/2263, no_valid_entry 72/2263, pending 6/2263, unknown 299/2263, unreliable 138/2263
+- young: labelled 1749/2263, no_valid_entry 73/2263, pending 4/2263, unknown 299/2263, unreliable 138/2263
 - mature: labelled 1104/1181, pending 1/1181, unknown 75/1181, unreliable 1/1181
-- no valid entry: young 72/2263, mature 0/1181
+- no valid entry: young 73/2263, mature 0/1181
 
 ## Effect (after costs; unit = scan)
 
@@ -2417,8 +2417,8 @@
 | 20261216T021834 | NEUTRAL | Freefall | 18857.27 | labelled | -35.61 | ULTIMA | 30946.13 | labelled | -33.07 |  |
 | 20261216T024833 | NEUTRAL | MIMI | 15258.11 | labelled | -51.75 |  |  |  | None | no eligible comparator |
 | 20261216T034832 | NEUTRAL | MIMI | 25944.40 | labelled | -32.63 |  |  |  | None | no eligible comparator |
-| 20261216T041831 | NEUTRAL | NEURALINK | 33115.09 | pending | None |  |  |  | None | no eligible comparator |
-| 20261216T041831 | NEUTRAL | OTTER | 27095.53 | pending | None |  |  |  | None | no eligible comparator |
+| 20261216T041831 | NEUTRAL | NEURALINK | 33115.09 | labelled | -33.61 |  |  |  | None | no eligible comparator |
+| 20261216T041831 | NEUTRAL | OTTER | 27095.53 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261216T044831 | NEUTRAL | COMEBACK | 23271.56 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T044831 | NEUTRAL | Achi | 21579.16 | pending | None |  |  |  | None | no eligible comparator |
 | 20261216T051830 | NEUTRAL | www | 26404.59 | pending | None | UNCLEMILO | 42273.16 | pending | None |  |
