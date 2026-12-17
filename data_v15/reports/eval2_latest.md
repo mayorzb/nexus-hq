@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 907 |
-| sightings | 82606 |
-| liquid sightings | 48452 |
-| first liquid sightings = unique tokens with an outcome row | 3626 |
-|   young | 2329 |
+| eval-2 scans | 908 |
+| sightings | 82749 |
+| liquid sightings | 48551 |
+| first liquid sightings = unique tokens with an outcome row | 3629 |
+|   young | 2332 |
 |   mature | 1194 |
 |   other | 103 |
 | young with a comparator (cap 2) | 337 |
-| young without a comparator | 1992 |
+| young without a comparator | 1995 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 122 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1803/2329, no_valid_entry 75/2329, pending 4/2329, unknown 304/2329, unreliable 143/2329
+- young: labelled 1804/2332, no_valid_entry 75/2332, pending 6/2332, unknown 304/2332, unreliable 143/2332
 - mature: labelled 1115/1194, pending 2/1194, unknown 76/1194, unreliable 1/1194
-- no valid entry: young 75/2329, mature 0/1194
+- no valid entry: young 75/2332, mature 0/1194
 
 ## Effect (after costs; unit = scan)
 
@@ -2489,5 +2489,8 @@
 | 20261217T032227 | NEUTRAL | POICHONK | 17397.33 | labelled | 36.66 |  |  |  | None | no eligible comparator |
 | 20261217T042226 | NEUTRAL | Achimas | 36863.63 | labelled | 37.26 |  |  |  | None | no eligible comparator |
 | 20261217T042226 | NEUTRAL | $BLZY | 19639.86 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T045226 | NEUTRAL | WIRE | 24133.33 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T045226 | NEUTRAL | WIRE | 24133.33 | labelled | 36.97 |  |  |  | None | no eligible comparator |
 | 20261217T052226 | NEUTRAL | ASSTRA | 34983.42 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T062312 | NEUTRAL | Rajini | 79320.66 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T062312 | NEUTRAL | TOYS | 46172.49 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T062312 | NEUTRAL | LEANR | 16623.20 | pending | None |  |  |  | None | no eligible comparator |
