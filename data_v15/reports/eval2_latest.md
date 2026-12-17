@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 936 |
-| sightings | 86551 |
-| liquid sightings | 51322 |
-| first liquid sightings = unique tokens with an outcome row | 3685 |
-|   young | 2382 |
+| eval-2 scans | 937 |
+| sightings | 86689 |
+| liquid sightings | 51419 |
+| first liquid sightings = unique tokens with an outcome row | 3687 |
+|   young | 2384 |
 |   mature | 1199 |
 |   other | 104 |
 | young with a comparator (cap 2) | 342 |
-| young without a comparator | 2040 |
+| young without a comparator | 2042 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 122 |
 | complete pairs (both 60m outcomes labelled) | 211 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1837/2382, no_valid_entry 76/2382, pending 10/2382, unknown 312/2382, unreliable 147/2382
+- young: labelled 1837/2384, no_valid_entry 76/2384, pending 12/2384, unknown 312/2384, unreliable 147/2384
 - mature: labelled 1122/1199, unknown 76/1199, unreliable 1/1199
-- no valid entry: young 76/2382, mature 0/1199
+- no valid entry: young 76/2384, mature 0/1199
 
 ## Effect (after costs; unit = scan)
 
@@ -2546,3 +2546,5 @@
 | 20261217T203047 | GREEN | AssCoin | 24706.54 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T203047 | GREEN | TOYS | 18697.00 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T203047 | GREEN | XMAS | 17052.73 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T210047 | GREEN | AgenX | 21950.37 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T210047 | GREEN | CHRISTMASS | 20947.82 | pending | None |  |  |  | None | no eligible comparator |
