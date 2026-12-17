@@ -87,6 +87,20 @@ class TestFetch(Base):
         self.assertEqual(rows, [])
         self.assertEqual(s["already_final"], 1)
 
+    def test_volume_kept_and_fields_named(self):                       # 17 Dec 2026: volume archived from now on
+        c24.run(self.data, now=NOW, get=fake_gt())
+        d = json.loads(gzip.decompress(open(os.path.join(self.root, "candles24", "202611", "S1.json.gz"), "rb").read()))
+        self.assertEqual(d["fields"], ["ts", "o", "h", "l", "c", "v_usd"])
+        self.assertTrue(all(len(c) == 6 and c[5] == 5.0 for c in d["candles"]))
+
+    def test_rows_without_volume_still_archived(self):
+        def no_vol(url):
+            r = fake_gt()(url)
+            r["data"]["attributes"]["ohlcv_list"] = [x[:5] for x in r["data"]["attributes"]["ohlcv_list"]]
+            return r
+        cs, _ = c24.fetch_window("P1", T0.timestamp(), no_vol)
+        self.assertTrue(cs and all(len(c) == 5 for c in cs))
+
     def test_partial_and_empty(self):
         c24.run(self.data, now=NOW, get=fake_gt(last_min=300))
         self.assertEqual(self.manifest()[0]["status"], "partial")
