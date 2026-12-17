@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 902 |
-| sightings | 81882 |
-| liquid sightings | 47956 |
-| first liquid sightings = unique tokens with an outcome row | 3619 |
+| eval-2 scans | 903 |
+| sightings | 82022 |
+| liquid sightings | 48051 |
+| first liquid sightings = unique tokens with an outcome row | 3620 |
 |   young | 2325 |
-|   mature | 1191 |
+|   mature | 1192 |
 |   other | 103 |
 | young with a comparator (cap 2) | 337 |
 | young without a comparator | 1988 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1794/2325, no_valid_entry 74/2325, pending 10/2325, unknown 304/2325, unreliable 143/2325
-- mature: labelled 1114/1191, unknown 76/1191, unreliable 1/1191
-- no valid entry: young 74/2325, mature 0/1191
+- young: labelled 1795/2325, no_valid_entry 74/2325, pending 9/2325, unknown 304/2325, unreliable 143/2325
+- mature: labelled 1114/1192, pending 1/1192, unknown 76/1192, unreliable 1/1192
+- no valid entry: young 74/2325, mature 0/1192
 
 ## Effect (after costs; unit = scan)
 
@@ -2477,7 +2477,7 @@
 | 20261217T012107 | NEUTRAL | PQC | 18065.04 | labelled | -41.1 |  |  |  | None | no eligible comparator |
 | 20261217T015106 | NEUTRAL | BI | 32503.89 | labelled | -28.02 |  |  |  | None | no eligible comparator |
 | 20261217T015106 | NEUTRAL | FAKE | 23184.20 | labelled | 36.94 |  |  |  | None | no eligible comparator |
-| 20261217T022105 | NEUTRAL | AgenC | 16934.54 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T022105 | NEUTRAL | AgenC | 16934.54 | labelled | 36.63 |  |  |  | None | no eligible comparator |
 | 20261217T025105 | NEUTRAL | Favela | 23872.04 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T025105 | NEUTRAL | LOUD | 23270.40 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T025105 | NEUTRAL | SOLCOIN | 20101.58 | pending | None |  |  |  | None | no eligible comparator |
