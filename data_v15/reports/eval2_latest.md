@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 900 |
-| sightings | 81600 |
-| liquid sightings | 47752 |
-| first liquid sightings = unique tokens with an outcome row | 3610 |
-|   young | 2316 |
+| eval-2 scans | 901 |
+| sightings | 81745 |
+| liquid sightings | 47857 |
+| first liquid sightings = unique tokens with an outcome row | 3615 |
+|   young | 2321 |
 |   mature | 1191 |
 |   other | 103 |
 | young with a comparator (cap 2) | 337 |
-| young without a comparator | 1979 |
+| young without a comparator | 1984 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 122 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1790/2316, no_valid_entry 74/2316, pending 6/2316, unknown 303/2316, unreliable 143/2316
+- young: labelled 1792/2321, no_valid_entry 74/2321, pending 9/2321, unknown 303/2321, unreliable 143/2321
 - mature: labelled 1114/1191, unknown 76/1191, unreliable 1/1191
-- no valid entry: young 74/2316, mature 0/1191
+- no valid entry: young 74/2321, mature 0/1191
 
 ## Effect (after costs; unit = scan)
 
@@ -2473,8 +2473,13 @@
 | 20261217T002108 | NEUTRAL | whale | 16739.49 | labelled | 36.61 |  |  |  | None | no eligible comparator |
 | 20261217T005108 | NEUTRAL | AgenTWO | 36399.35 | labelled | -29.0 |  |  |  | None | no eligible comparator |
 | 20261217T012107 | NEUTRAL | XRPL | 72758471.76 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T012107 | NEUTRAL | Anthropug | 25365.41 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T012107 | NEUTRAL | PQC | 18065.04 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T012107 | NEUTRAL | Anthropug | 25365.41 | labelled | 37.01 |  |  |  | None | no eligible comparator |
+| 20261217T012107 | NEUTRAL | PQC | 18065.04 | labelled | -41.1 |  |  |  | None | no eligible comparator |
 | 20261217T015106 | NEUTRAL | BI | 32503.89 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T015106 | NEUTRAL | FAKE | 23184.20 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T022105 | NEUTRAL | AgenC | 16934.54 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T025105 | NEUTRAL | Favela | 23872.04 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T025105 | NEUTRAL | LOUD | 23270.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T025105 | NEUTRAL | SOLCOIN | 20101.58 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T025105 | NEUTRAL | ORDINANCE | 19081.95 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T025105 | NEUTRAL | SLOTH | 17551.17 | pending | None |  |  |  | None | no eligible comparator |
