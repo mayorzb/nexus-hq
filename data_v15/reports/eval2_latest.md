@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 927 |
-| sightings | 85358 |
-| liquid sightings | 50455 |
-| first liquid sightings = unique tokens with an outcome row | 3664 |
-|   young | 2363 |
-|   mature | 1197 |
+| eval-2 scans | 928 |
+| sightings | 85486 |
+| liquid sightings | 50551 |
+| first liquid sightings = unique tokens with an outcome row | 3668 |
+|   young | 2366 |
+|   mature | 1198 |
 |   other | 104 |
-| young with a comparator (cap 2) | 339 |
-| young without a comparator | 2024 |
+| young with a comparator (cap 2) | 341 |
+| young without a comparator | 2025 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 122 |
+|   pairs: young or mature outcome not yet usable | 124 |
 | complete pairs (both 60m outcomes labelled) | 208 |
 | scans contributing a complete pair | 137 |
 
 ## 60m outcome status by group
 
-- young: labelled 1826/2363, no_valid_entry 76/2363, pending 4/2363, unknown 310/2363, unreliable 147/2363
-- mature: labelled 1120/1197, unknown 76/1197, unreliable 1/1197
-- no valid entry: young 76/2363, mature 0/1197
+- young: labelled 1826/2366, no_valid_entry 76/2366, pending 6/2366, unknown 311/2366, unreliable 147/2366
+- mature: labelled 1120/1198, pending 1/1198, unknown 76/1198, unreliable 1/1198
+- no valid entry: young 76/2366, mature 0/1198
 
 ## Effect (after costs; unit = scan)
 
@@ -158,6 +158,7 @@
 - 20261216T131904-CJUrENDA: TETSUO (20261216T131904), AGGIE (20261216T131904)
 - 20261216T202015-F6DxCAvk: ASSTRA (20261216T202015), PocketBrok (20261216T202015)
 - 20261217T095355-38g8dcuz: ZERODAY (20261217T095355), Meme (20261217T095355)
+- 20261217T162852-3oVKsxNz: George (20261217T162852), XMASPEPE (20261217T162852)
 
 ## Every pair
 
@@ -2517,7 +2518,7 @@
 | 20261217T105354 | GREEN | Mercrob | 79239.87 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261217T105354 | GREEN | Binu | 16225.77 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261217T112353 | GREEN | DOPPIO | 18627.01 | labelled | 36.73 |  |  |  | None | no eligible comparator |
-| 20261217T112353 | GREEN | PANDA | 15561.61 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T112353 | GREEN | PANDA | 15561.61 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261217T122457 | GREEN | PISS | 19752.76 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261217T122457 | GREEN | 咩咩 | 19599.74 | labelled | 36.78 |  |  |  | None | no eligible comparator |
 | 20261217T125456 | GREEN | STP | 16783.32 | labelled | -34.5 |  |  |  | None | no eligible comparator |
@@ -2526,3 +2527,6 @@
 | 20261217T145855 | GREEN | USQR | 1260502.04 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T152854 | GREEN | DNAOCTO | 89533.06 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T152854 | GREEN | 404 | 20843.75 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T162852 | GREEN | George | 29089.46 | pending | None | Popcat | 16256.26 | pending | None |  |
+| 20261217T162852 | GREEN | XMASPEPE | 23271.01 | pending | None | Popcat | 16256.26 | pending | None |  |
+| 20261217T162852 | GREEN | George | 21149.19 | pending | None |  |  |  | None | comparators used twice |
