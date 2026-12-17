@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 913 |
-| sightings | 83446 |
-| liquid sightings | 49058 |
-| first liquid sightings = unique tokens with an outcome row | 3643 |
-|   young | 2345 |
+| eval-2 scans | 914 |
+| sightings | 83580 |
+| liquid sightings | 49156 |
+| first liquid sightings = unique tokens with an outcome row | 3644 |
+|   young | 2346 |
 |   mature | 1194 |
 |   other | 104 |
 | young with a comparator (cap 2) | 337 |
-| young without a comparator | 2008 |
+| young without a comparator | 2009 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 122 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1810/2345, no_valid_entry 75/2345, pending 11/2345, unknown 305/2345, unreliable 144/2345
+- young: labelled 1812/2346, no_valid_entry 75/2346, pending 9/2346, unknown 305/2346, unreliable 145/2346
 - mature: labelled 1117/1194, unknown 76/1194, unreliable 1/1194
-- no valid entry: young 75/2345, mature 0/1194
+- no valid entry: young 75/2346, mature 0/1194
 
 ## Effect (after costs; unit = scan)
 
@@ -2497,9 +2497,9 @@
 | 20261217T065311 | NEUTRAL | Xmas | 23924.22 | labelled | 36.97 |  |  |  | None | no eligible comparator |
 | 20261217T065311 | NEUTRAL | SAT | 19458.06 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261217T065311 | NEUTRAL | PIXEL | 16132.90 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261217T072311 | NEUTRAL | RHBT | 80181.91 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T075311 | NEUTRAL | 1nu | 17200.91 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T075311 | NEUTRAL | WEE | 16720.37 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T072311 | NEUTRAL | RHBT | 80181.91 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261217T075311 | NEUTRAL | 1nu | 17200.91 | labelled | -32.64 |  |  |  | None | no eligible comparator |
+| 20261217T075311 | NEUTRAL | WEE | 16720.37 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261217T082310 | NEUTRAL | COPIUM | 33488.53 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T082310 | NEUTRAL | SPCX | 24076.09 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T082310 | NEUTRAL | AI | 18405.64 | pending | None |  |  |  | None | no eligible comparator |
@@ -2507,3 +2507,4 @@
 | 20261217T085309 | NEUTRAL | USMS | 24880.33 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T085309 | NEUTRAL | PS2FEEL | 21670.28 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T085309 | NEUTRAL | SI | 19549.23 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T092356 | GREEN | AI | 27883.16 | pending | None |  |  |  | None | no eligible comparator |
