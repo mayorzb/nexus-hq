@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 933 |
-| sightings | 86155 |
-| liquid sightings | 51045 |
+| eval-2 scans | 934 |
+| sightings | 86292 |
+| liquid sightings | 51143 |
 | first liquid sightings = unique tokens with an outcome row | 3678 |
 |   young | 2375 |
 |   mature | 1199 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1832/2375, no_valid_entry 76/2375, pending 8/2375, unknown 312/2375, unreliable 147/2375
+- young: labelled 1833/2375, no_valid_entry 76/2375, pending 7/2375, unknown 312/2375, unreliable 147/2375
 - mature: labelled 1121/1199, pending 1/1199, unknown 76/1199, unreliable 1/1199
 - no valid entry: young 76/2375, mature 0/1199
 
@@ -2533,7 +2533,7 @@
 | 20261217T165948 | GREEN | DOGE | 47571.94 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T172948 | GREEN | GIFTY | 23716.07 | labelled | -28.39 |  |  |  | None | no eligible comparator |
 | 20261217T172948 | GREEN | SATOSHI | 16834.64 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T175947 | GREEN | BITCAT | 25874.36 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T175947 | GREEN | BITCAT | 25874.36 | labelled | -15.3 |  |  |  | None | no eligible comparator |
 | 20261217T175947 | GREEN | ETCH | 18167.96 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T182946 | GREEN | PUMPERS | 27747.53 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T185945 | GREEN | E404 | 24863.85 | pending | None | SI | 45985.94 | pending | None |  |

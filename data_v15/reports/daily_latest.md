@@ -1,18 +1,18 @@
-DAILY HEALTH 2026-12-17 19:06 UTC (review-1.4) - overall: ALERT
+DAILY HEALTH 2026-12-17 19:37 UTC (review-1.4) - overall: ALERT
 
 | Check | Value | Status |
 | --- | --- | --- |
-| Scan coverage (hours with a scan, last 24h) | 24/24 (100%) | OK |
+| Scan coverage (hours with a scan, last 24h) | 25/24 (104%) | OK |
 | Longest gap between scans | 34 min | OK |
 | Shortest gap between scans (last 24h) | 30 min (at 19:20 UTC) | ALERT |
 | Scans tagged with a data-only or missing code commit | 0 of 48 | OK |
 | Scans with errors | 0 of 48 | OK |
 | Tokens seen / liquid (median per scan) | 137 / 99 | OK |
-| Deep-checked coins left UNVERIFIED | 70 of 248 (28%) | OK |
-| Safety canary (deep checks run when no coin reached them) | 16 checked, 3 unverified, 0 on-chain errors | OK |
-| Gate-passers skipped by check budget | 3540 of 3788 | WARN |
+| Deep-checked coins left UNVERIFIED | 73 of 254 (29%) | OK |
+| Safety canary (deep checks run when no coin reached them) | 14 checked, 3 unverified, 0 on-chain errors | OK |
+| Gate-passers skipped by check budget | 3626 of 3881 | WARN |
 | Paper candidates (last 24h) | 56 | INFO |
-| Labels finished / unknown or unreliable (last 24h) | 454 / 101 | ALERT |
+| Labels finished / unknown or unreliable (last 24h) | 461 / 102 | ALERT |
 | Labels overdue (> 6h past due) | 0 | OK |
 | Rules versions in use | 1.5.3-ae6803 (48) | OK |
 
