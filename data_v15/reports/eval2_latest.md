@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 932 |
-| sightings | 86020 |
-| liquid sightings | 50946 |
-| first liquid sightings = unique tokens with an outcome row | 3674 |
-|   young | 2372 |
-|   mature | 1198 |
+| eval-2 scans | 933 |
+| sightings | 86155 |
+| liquid sightings | 51045 |
+| first liquid sightings = unique tokens with an outcome row | 3678 |
+|   young | 2375 |
+|   mature | 1199 |
 |   other | 104 |
-| young with a comparator (cap 2) | 341 |
-| young without a comparator | 2031 |
+| young with a comparator (cap 2) | 342 |
+| young without a comparator | 2033 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 122 |
+|   pairs: young or mature outcome not yet usable | 123 |
 | complete pairs (both 60m outcomes labelled) | 210 |
 | scans contributing a complete pair | 138 |
 
 ## 60m outcome status by group
 
-- young: labelled 1831/2372, no_valid_entry 76/2372, pending 6/2372, unknown 312/2372, unreliable 147/2372
-- mature: labelled 1121/1198, unknown 76/1198, unreliable 1/1198
-- no valid entry: young 76/2372, mature 0/1198
+- young: labelled 1832/2375, no_valid_entry 76/2375, pending 8/2375, unknown 312/2375, unreliable 147/2375
+- mature: labelled 1121/1199, pending 1/1199, unknown 76/1199, unreliable 1/1199
+- no valid entry: young 76/2375, mature 0/1199
 
 ## Effect (after costs; unit = scan)
 
@@ -2531,8 +2531,11 @@
 | 20261217T162852 | GREEN | XMASPEPE | 23271.01 | labelled | -100.0 | Popcat | 16256.26 | labelled | -30.54 |  |
 | 20261217T162852 | GREEN | George | 21149.19 | labelled | 36.86 |  |  |  | None | comparators used twice |
 | 20261217T165948 | GREEN | DOGE | 47571.94 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T172948 | GREEN | GIFTY | 23716.07 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T172948 | GREEN | GIFTY | 23716.07 | labelled | -28.39 |  |  |  | None | no eligible comparator |
 | 20261217T172948 | GREEN | SATOSHI | 16834.64 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T175947 | GREEN | BITCAT | 25874.36 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T175947 | GREEN | ETCH | 18167.96 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T182946 | GREEN | PUMPERS | 27747.53 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T185945 | GREEN | E404 | 24863.85 | pending | None | SI | 45985.94 | pending | None |  |
+| 20261217T185945 | GREEN | SI-02 | 22541.30 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T185945 | GREEN | AssCoin | 18521.57 | pending | None |  |  |  | None | no eligible comparator |
