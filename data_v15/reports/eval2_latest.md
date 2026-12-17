@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 918 |
-| sightings | 84135 |
-| liquid sightings | 49568 |
-| first liquid sightings = unique tokens with an outcome row | 3654 |
+| eval-2 scans | 919 |
+| sightings | 84276 |
+| liquid sightings | 49671 |
+| first liquid sightings = unique tokens with an outcome row | 3656 |
 |   young | 2355 |
-|   mature | 1195 |
+|   mature | 1197 |
 |   other | 104 |
 | young with a comparator (cap 2) | 339 |
 | young without a comparator | 2016 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1820/2355, no_valid_entry 75/2355, pending 7/2355, unknown 307/2355, unreliable 146/2355
-- mature: labelled 1118/1195, unknown 76/1195, unreliable 1/1195
-- no valid entry: young 75/2355, mature 0/1195
+- young: labelled 1821/2355, no_valid_entry 75/2355, pending 6/2355, unknown 307/2355, unreliable 146/2355
+- mature: labelled 1118/1197, pending 2/1197, unknown 76/1197, unreliable 1/1197
+- no valid entry: young 75/2355, mature 0/1197
 
 ## Effect (after costs; unit = scan)
 
@@ -2513,7 +2513,7 @@
 | 20261217T095355 | GREEN | Meme | 23964.98 | labelled | 36.97 | ORDOK | 20415.43 | labelled | -8.54 |  |
 | 20261217T095355 | GREEN | YIELD | 22244.08 | labelled | 36.9 |  |  |  | None | comparators used twice |
 | 20261217T095355 | GREEN | ZERODAY | 16081.52 | labelled | -31.03 |  |  |  | None | comparators used twice |
-| 20261217T102354 | GREEN | GTFS | 43241.28 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T102354 | GREEN | GTFS | 43241.28 | labelled | 37.34 |  |  |  | None | no eligible comparator |
 | 20261217T105354 | GREEN | Mercrob | 79239.87 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T105354 | GREEN | Binu | 16225.77 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T112353 | GREEN | DOPPIO | 18627.01 | pending | None |  |  |  | None | no eligible comparator |
