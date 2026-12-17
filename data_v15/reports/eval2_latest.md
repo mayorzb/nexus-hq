@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 929 |
-| sightings | 85616 |
-| liquid sightings | 50646 |
-| first liquid sightings = unique tokens with an outcome row | 3669 |
-|   young | 2367 |
+| eval-2 scans | 930 |
+| sightings | 85750 |
+| liquid sightings | 50746 |
+| first liquid sightings = unique tokens with an outcome row | 3671 |
+|   young | 2369 |
 |   mature | 1198 |
 |   other | 104 |
 | young with a comparator (cap 2) | 341 |
-| young without a comparator | 2026 |
+| young without a comparator | 2028 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 124 |
 | complete pairs (both 60m outcomes labelled) | 208 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1828/2367, no_valid_entry 76/2367, pending 4/2367, unknown 312/2367, unreliable 147/2367
+- young: labelled 1828/2369, no_valid_entry 76/2369, pending 6/2369, unknown 312/2369, unreliable 147/2369
 - mature: labelled 1120/1198, pending 1/1198, unknown 76/1198, unreliable 1/1198
-- no valid entry: young 76/2367, mature 0/1198
+- no valid entry: young 76/2369, mature 0/1198
 
 ## Effect (after costs; unit = scan)
 
@@ -2531,3 +2531,5 @@
 | 20261217T162852 | GREEN | XMASPEPE | 23271.01 | pending | None | Popcat | 16256.26 | pending | None |  |
 | 20261217T162852 | GREEN | George | 21149.19 | pending | None |  |  |  | None | comparators used twice |
 | 20261217T165948 | GREEN | DOGE | 47571.94 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T172948 | GREEN | GIFTY | 23716.07 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T172948 | GREEN | SATOSHI | 16834.64 | pending | None |  |  |  | None | no eligible comparator |
