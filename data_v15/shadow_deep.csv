@@ -602,3 +602,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261216T232009-7nMmCqmt,WATCH,0,0,,,young,1.304,28.692,,young_explore
 20261216T235008-7nMmCqmt,REJECT,4,0,sell test: selling $50 loses 21% (impact or hidden tax); already 63% below its 48h peak (spike-then-bleed pattern); only 29 wallets made the last 300 trades (a few wallets dominate); selling $50 loses 21%,,young,1.303,28.318,,young_explore
 20261216T235008-CWxtrJCp,WATCH,0,0,,,young,1.316,28.625,,young_explore
+20261217T002108-76e82AeE,WATCH,0,0,,,young,1.533,28.482,,young_explore
+20261217T002108-H3suh4Yh,REJECT,1,0,already 81% below its 48h peak (spike-then-bleed pattern),,young,1.484,28.484,,young_explore
