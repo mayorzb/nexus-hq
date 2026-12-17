@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 938 |
-| sightings | 86826 |
-| liquid sightings | 51521 |
-| first liquid sightings = unique tokens with an outcome row | 3691 |
-|   young | 2385 |
+| eval-2 scans | 939 |
+| sightings | 86955 |
+| liquid sightings | 51614 |
+| first liquid sightings = unique tokens with an outcome row | 3692 |
+|   young | 2386 |
 |   mature | 1200 |
 |   other | 106 |
 | young with a comparator (cap 2) | 343 |
-| young without a comparator | 2042 |
+| young without a comparator | 2043 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 123 |
 | complete pairs (both 60m outcomes labelled) | 211 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1839/2385, no_valid_entry 76/2385, pending 11/2385, unknown 312/2385, unreliable 147/2385
+- young: labelled 1842/2386, no_valid_entry 76/2386, pending 8/2386, unknown 312/2386, unreliable 148/2386
 - mature: labelled 1122/1200, pending 1/1200, unknown 76/1200, unreliable 1/1200
-- no valid entry: young 76/2385, mature 0/1200
+- no valid entry: young 76/2386, mature 0/1200
 
 ## Effect (after costs; unit = scan)
 
@@ -2542,10 +2542,11 @@
 | 20261217T200048 | GREEN | DOOM | 50595.09 | labelled | -11.45 |  |  |  | None | no eligible comparator |
 | 20261217T200048 | GREEN | AssCoin | 22057.36 | labelled | 36.9 |  |  |  | None | no eligible comparator |
 | 20261217T200048 | GREEN | NEMOCHONK | 16084.41 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T203047 | GREEN | Volvault | 75913.99 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T203047 | GREEN | AssCoin | 24706.54 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T203047 | GREEN | TOYS | 18697.00 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T203047 | GREEN | XMAS | 17052.73 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T203047 | GREEN | Volvault | 75913.99 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261217T203047 | GREEN | AssCoin | 24706.54 | labelled | 36.99 |  |  |  | None | no eligible comparator |
+| 20261217T203047 | GREEN | TOYS | 18697.00 | labelled | -41.47 |  |  |  | None | no eligible comparator |
+| 20261217T203047 | GREEN | XMAS | 17052.73 | labelled | 36.63 |  |  |  | None | no eligible comparator |
 | 20261217T210047 | GREEN | AgenX | 21950.37 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T210047 | GREEN | CHRISTMASS | 20947.82 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T213047 | GREEN | TINFOIL | 28140.58 | pending | None | FAKE | 24967.60 | pending | None |  |
+| 20261217T220046 | GREEN | MDX | 32733.43 | pending | None |  |  |  | None | no eligible comparator |
