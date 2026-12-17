@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 930 |
-| sightings | 85750 |
-| liquid sightings | 50746 |
-| first liquid sightings = unique tokens with an outcome row | 3671 |
-|   young | 2369 |
+| eval-2 scans | 931 |
+| sightings | 85883 |
+| liquid sightings | 50844 |
+| first liquid sightings = unique tokens with an outcome row | 3673 |
+|   young | 2371 |
 |   mature | 1198 |
 |   other | 104 |
 | young with a comparator (cap 2) | 341 |
-| young without a comparator | 2028 |
+| young without a comparator | 2030 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 124 |
-| complete pairs (both 60m outcomes labelled) | 208 |
-| scans contributing a complete pair | 137 |
+|   pairs: young or mature outcome not yet usable | 122 |
+| complete pairs (both 60m outcomes labelled) | 210 |
+| scans contributing a complete pair | 138 |
 
 ## 60m outcome status by group
 
-- young: labelled 1828/2369, no_valid_entry 76/2369, pending 6/2369, unknown 312/2369, unreliable 147/2369
-- mature: labelled 1120/1198, pending 1/1198, unknown 76/1198, unreliable 1/1198
-- no valid entry: young 76/2369, mature 0/1198
+- young: labelled 1831/2371, no_valid_entry 76/2371, pending 5/2371, unknown 312/2371, unreliable 147/2371
+- mature: labelled 1121/1198, unknown 76/1198, unreliable 1/1198
+- no valid entry: young 76/2371, mature 0/1198
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.91 points, 95% interval (-37.9, -20.06); scans with young worse 97/137
-- Pairs with young worse: 149/208 (71.6%); pair mean -26.71, median -26.87
-- Big loss (<= -20%): young 146/208, mature 51/208
+- Scan-level mean difference (young - mature): -28.94 points, 95% interval (-37.93, -20.46); scans with young worse 98/138
+- Pairs with young worse: 150/210 (71.4%); pair mean -26.78, median -26.87
+- Big loss (<= -20%): young 148/210, mature 53/210
 
 ## Comparator reuse (cap 2)
 
@@ -2527,9 +2527,11 @@
 | 20261217T145855 | GREEN | USQR | 1260502.04 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261217T152854 | GREEN | DNAOCTO | 89533.06 | labelled | 37.58 |  |  |  | None | no eligible comparator |
 | 20261217T152854 | GREEN | 404 | 20843.75 | labelled | -39.69 |  |  |  | None | no eligible comparator |
-| 20261217T162852 | GREEN | George | 29089.46 | pending | None | Popcat | 16256.26 | pending | None |  |
-| 20261217T162852 | GREEN | XMASPEPE | 23271.01 | pending | None | Popcat | 16256.26 | pending | None |  |
-| 20261217T162852 | GREEN | George | 21149.19 | pending | None |  |  |  | None | comparators used twice |
+| 20261217T162852 | GREEN | George | 29089.46 | labelled | -28.93 | Popcat | 16256.26 | labelled | -30.54 |  |
+| 20261217T162852 | GREEN | XMASPEPE | 23271.01 | labelled | -100.0 | Popcat | 16256.26 | labelled | -30.54 |  |
+| 20261217T162852 | GREEN | George | 21149.19 | labelled | 36.86 |  |  |  | None | comparators used twice |
 | 20261217T165948 | GREEN | DOGE | 47571.94 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T172948 | GREEN | GIFTY | 23716.07 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T172948 | GREEN | SATOSHI | 16834.64 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T175947 | GREEN | BITCAT | 25874.36 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T175947 | GREEN | ETCH | 18167.96 | pending | None |  |  |  | None | no eligible comparator |
