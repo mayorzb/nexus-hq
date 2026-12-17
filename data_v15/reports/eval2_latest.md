@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 901 |
-| sightings | 81745 |
-| liquid sightings | 47857 |
-| first liquid sightings = unique tokens with an outcome row | 3615 |
-|   young | 2321 |
+| eval-2 scans | 902 |
+| sightings | 81882 |
+| liquid sightings | 47956 |
+| first liquid sightings = unique tokens with an outcome row | 3619 |
+|   young | 2325 |
 |   mature | 1191 |
 |   other | 103 |
 | young with a comparator (cap 2) | 337 |
-| young without a comparator | 1984 |
+| young without a comparator | 1988 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 122 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1792/2321, no_valid_entry 74/2321, pending 9/2321, unknown 303/2321, unreliable 143/2321
+- young: labelled 1794/2325, no_valid_entry 74/2325, pending 10/2325, unknown 304/2325, unreliable 143/2325
 - mature: labelled 1114/1191, unknown 76/1191, unreliable 1/1191
-- no valid entry: young 74/2321, mature 0/1191
+- no valid entry: young 74/2325, mature 0/1191
 
 ## Effect (after costs; unit = scan)
 
@@ -2472,14 +2472,18 @@
 | 20261217T002108 | NEUTRAL | GIN | 17081.06 | labelled | -31.88 |  |  |  | None | no eligible comparator |
 | 20261217T002108 | NEUTRAL | whale | 16739.49 | labelled | 36.61 |  |  |  | None | no eligible comparator |
 | 20261217T005108 | NEUTRAL | AgenTWO | 36399.35 | labelled | -29.0 |  |  |  | None | no eligible comparator |
-| 20261217T012107 | NEUTRAL | XRPL | 72758471.76 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T012107 | NEUTRAL | XRPL | 72758471.76 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261217T012107 | NEUTRAL | Anthropug | 25365.41 | labelled | 37.01 |  |  |  | None | no eligible comparator |
 | 20261217T012107 | NEUTRAL | PQC | 18065.04 | labelled | -41.1 |  |  |  | None | no eligible comparator |
-| 20261217T015106 | NEUTRAL | BI | 32503.89 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T015106 | NEUTRAL | FAKE | 23184.20 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T015106 | NEUTRAL | BI | 32503.89 | labelled | -28.02 |  |  |  | None | no eligible comparator |
+| 20261217T015106 | NEUTRAL | FAKE | 23184.20 | labelled | 36.94 |  |  |  | None | no eligible comparator |
 | 20261217T022105 | NEUTRAL | AgenC | 16934.54 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T025105 | NEUTRAL | Favela | 23872.04 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T025105 | NEUTRAL | LOUD | 23270.40 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T025105 | NEUTRAL | SOLCOIN | 20101.58 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T025105 | NEUTRAL | ORDINANCE | 19081.95 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T025105 | NEUTRAL | SLOTH | 17551.17 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T032227 | NEUTRAL | SNOW | 32285.93 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T032227 | NEUTRAL | donley | 25404.26 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T032227 | NEUTRAL | MEME | 19395.91 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T032227 | NEUTRAL | POICHONK | 17397.33 | pending | None |  |  |  | None | no eligible comparator |
