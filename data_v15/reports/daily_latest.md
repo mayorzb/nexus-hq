@@ -1,19 +1,19 @@
-DAILY HEALTH 2026-12-17 06:29 UTC (review-1.4) - overall: ALERT
+DAILY HEALTH 2026-12-17 06:59 UTC (review-1.4) - overall: ALERT
 
 | Check | Value | Status |
 | --- | --- | --- |
-| Scan coverage (hours with a scan, last 24h) | 25/24 (104%) | OK |
+| Scan coverage (hours with a scan, last 24h) | 24/24 (100%) | OK |
 | Longest gap between scans | 31 min | OK |
 | Shortest gap between scans (last 24h) | 30 min (at 06:49 UTC) | ALERT |
 | Scans tagged with a data-only or missing code commit | 0 of 48 | OK |
 | Scans with errors | 0 of 48 | OK |
 | Tokens seen / liquid (median per scan) | 138 / 98 | OK |
-| Deep-checked coins left UNVERIFIED | 41 of 165 (25%) | OK |
+| Deep-checked coins left UNVERIFIED | 42 of 165 (25%) | OK |
 | Safety canary (deep checks run when no coin reached them) | 44 checked, 4 unverified, 0 on-chain errors | OK |
-| Gate-passers skipped by check budget | 2269 of 2434 | WARN |
-| Paper candidates (last 24h) | 40 | INFO |
-| Labels finished / unknown or unreliable (last 24h) | 389 / 76 | ALERT |
+| Gate-passers skipped by check budget | 2271 of 2436 | WARN |
+| Paper candidates (last 24h) | 39 | INFO |
+| Labels finished / unknown or unreliable (last 24h) | 390 / 76 | ALERT |
 | Labels overdue (> 6h past due) | 0 | OK |
 | Rules versions in use | 1.5.3-ae6803 (48) | OK |
 
-Candidates: Achi (06:49), ULTIMA (06:49), ULTIMA (07:19), ULTIMA (07:49), Punch (08:19), ULTIMA (08:19), Achi (08:19), Achi (08:49), ULTIMA (08:49), Achi (09:19), ULTIMA (09:19), Punch (09:49), Achi (09:49), ULTIMA (09:49), Achi (10:19), ULTIMA (10:19), Punch (11:19), Achi (11:19), Punch (11:49), Achi (11:49), PENGUIN (11:49), PENGUIN (12:19), Punch (23:20), PENGUIN (23:20), NOAH (23:20), NOAH (23:50), NOAH (00:21), NOAH (00:51), NOAH (01:51), NOAH (02:21), NOAH (02:51), NOAH (03:22), NOAH (03:52), Memeland (03:52), NOAH (04:22), NOAH (04:52), NOAH (05:52), PENGUIN (05:52), LOOT (05:52), NOAH (06:23)
+Candidates: ULTIMA (07:19), ULTIMA (07:49), Punch (08:19), ULTIMA (08:19), Achi (08:19), Achi (08:49), ULTIMA (08:49), Achi (09:19), ULTIMA (09:19), Punch (09:49), Achi (09:49), ULTIMA (09:49), Achi (10:19), ULTIMA (10:19), Punch (11:19), Achi (11:19), Punch (11:49), Achi (11:49), PENGUIN (11:49), PENGUIN (12:19), Punch (23:20), PENGUIN (23:20), NOAH (23:20), NOAH (23:50), NOAH (00:21), NOAH (00:51), NOAH (01:51), NOAH (02:21), NOAH (02:51), NOAH (03:22), NOAH (03:52), Memeland (03:52), NOAH (04:22), NOAH (04:52), NOAH (05:52), PENGUIN (05:52), LOOT (05:52), NOAH (06:23), NOAH (06:53)
