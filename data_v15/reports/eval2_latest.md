@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 906 |
-| sightings | 82461 |
-| liquid sightings | 48354 |
-| first liquid sightings = unique tokens with an outcome row | 3625 |
+| eval-2 scans | 907 |
+| sightings | 82606 |
+| liquid sightings | 48452 |
+| first liquid sightings = unique tokens with an outcome row | 3626 |
 |   young | 2329 |
-|   mature | 1193 |
+|   mature | 1194 |
 |   other | 103 |
 | young with a comparator (cap 2) | 337 |
 | young without a comparator | 1992 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1802/2329, no_valid_entry 75/2329, pending 5/2329, unknown 304/2329, unreliable 143/2329
-- mature: labelled 1115/1193, pending 1/1193, unknown 76/1193, unreliable 1/1193
-- no valid entry: young 75/2329, mature 0/1193
+- young: labelled 1803/2329, no_valid_entry 75/2329, pending 4/2329, unknown 304/2329, unreliable 143/2329
+- mature: labelled 1115/1194, pending 2/1194, unknown 76/1194, unreliable 1/1194
+- no valid entry: young 75/2329, mature 0/1194
 
 ## Effect (after costs; unit = scan)
 
@@ -2487,7 +2487,7 @@
 | 20261217T032227 | NEUTRAL | donley | 25404.26 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261217T032227 | NEUTRAL | MEME | 19395.91 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261217T032227 | NEUTRAL | POICHONK | 17397.33 | labelled | 36.66 |  |  |  | None | no eligible comparator |
-| 20261217T042226 | NEUTRAL | Achimas | 36863.63 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T042226 | NEUTRAL | Achimas | 36863.63 | labelled | 37.26 |  |  |  | None | no eligible comparator |
 | 20261217T042226 | NEUTRAL | $BLZY | 19639.86 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T045226 | NEUTRAL | WIRE | 24133.33 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T052226 | NEUTRAL | ASSTRA | 34983.42 | pending | None |  |  |  | None | no eligible comparator |
