@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 926 |
-| sightings | 85227 |
-| liquid sightings | 50364 |
+| eval-2 scans | 927 |
+| sightings | 85358 |
+| liquid sightings | 50455 |
 | first liquid sightings = unique tokens with an outcome row | 3664 |
 |   young | 2363 |
 |   mature | 1197 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1825/2363, no_valid_entry 76/2363, pending 6/2363, unknown 309/2363, unreliable 147/2363
+- young: labelled 1826/2363, no_valid_entry 76/2363, pending 4/2363, unknown 310/2363, unreliable 147/2363
 - mature: labelled 1120/1197, unknown 76/1197, unreliable 1/1197
 - no valid entry: young 76/2363, mature 0/1197
 
@@ -2515,14 +2515,14 @@
 | 20261217T095355 | GREEN | ZERODAY | 16081.52 | labelled | -31.03 |  |  |  | None | comparators used twice |
 | 20261217T102354 | GREEN | GTFS | 43241.28 | labelled | 37.34 |  |  |  | None | no eligible comparator |
 | 20261217T105354 | GREEN | Mercrob | 79239.87 | no_valid_entry | None |  |  |  | None | no eligible comparator |
-| 20261217T105354 | GREEN | Binu | 16225.77 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T105354 | GREEN | Binu | 16225.77 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261217T112353 | GREEN | DOPPIO | 18627.01 | labelled | 36.73 |  |  |  | None | no eligible comparator |
 | 20261217T112353 | GREEN | PANDA | 15561.61 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T122457 | GREEN | PISS | 19752.76 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261217T122457 | GREEN | 咩咩 | 19599.74 | labelled | 36.78 |  |  |  | None | no eligible comparator |
 | 20261217T125456 | GREEN | STP | 16783.32 | labelled | -34.5 |  |  |  | None | no eligible comparator |
 | 20261217T132456 | GREEN | CLAUDIA | 24123.14 | labelled | 36.97 |  |  |  | None | no eligible comparator |
-| 20261217T142855 | GREEN | Paul | 22496.76 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T142855 | GREEN | Paul | 22496.76 | labelled | 36.91 |  |  |  | None | no eligible comparator |
 | 20261217T145855 | GREEN | USQR | 1260502.04 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T152854 | GREEN | DNAOCTO | 89533.06 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T152854 | GREEN | 404 | 20843.75 | pending | None |  |  |  | None | no eligible comparator |

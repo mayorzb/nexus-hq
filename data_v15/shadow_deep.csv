@@ -656,3 +656,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261217T145855-CzDBgKAF,REJECT,2,1,sell test failed: no sell route (NO_ROUTES_FOUND) (possible honeypot); RugCheck danger flags: Low Liquidity,holder concentration unreadable,young,1.847,28.276,owner program unreadable for 1 of 20 owners,young_explore
 20261217T152854-7YjM5AED,REJECT,1,1,RugCheck danger flags: Low Liquidity,holder concentration unreadable,young,1.278,28.728,owner program unreadable for 2 of 20 owners,young_explore
 20261217T152854-E57MmsbQ,REJECT,4,0,"top-10 wallets own 92% of supply (pools, curves and burns excluded); sell test: selling $50 loses 100% (impact or hidden tax); RugCheck danger flags: Low Liquidity; selling $50 loses 100%",,young,1.774,29.324,,young_explore
+20261217T155853-7YjM5AED,REJECT,1,1,already 60% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable,young,1.279,28.725,owner program unreadable for 3 of 20 owners,young_explore
+20261217T155853-Eh8mKtLT,REJECT,1,0,RugCheck danger flags: Low Liquidity,,young,1.836,28.189,,young_explore
