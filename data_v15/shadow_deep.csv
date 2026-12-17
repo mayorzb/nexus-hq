@@ -644,3 +644,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261217T102354-JCwU6tRg,REJECT,2,0,sell test: selling $50 loses 16% (impact or hidden tax); selling $50 loses 16%,,young,1.306,28.632,,young_explore
 20261217T105354-5oyBbwGk,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,2.827,27.173,owner program unreadable for 1 of 20 owners,young_explore
 20261217T105354-JCwU6tRg,REJECT,1,0,one wallet drives 36% of recent volume,,young,1.463,28.534,,young_explore
+20261217T112353-Fj3SkS7y,REJECT,2,0,"top-10 wallets own 73% of supply (pools, curves and burns excluded); RugCheck danger flags: Low Liquidity",,young,1.29,28.739,,young_explore
+20261217T112353-JCwU6tRg,WATCH,0,0,,,young,1.296,28.624,,young_explore

@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 917 |
-| sightings | 83996 |
-| liquid sightings | 49466 |
-| first liquid sightings = unique tokens with an outcome row | 3652 |
-|   young | 2353 |
+| eval-2 scans | 918 |
+| sightings | 84135 |
+| liquid sightings | 49568 |
+| first liquid sightings = unique tokens with an outcome row | 3654 |
+|   young | 2355 |
 |   mature | 1195 |
 |   other | 104 |
 | young with a comparator (cap 2) | 339 |
-| young without a comparator | 2014 |
+| young without a comparator | 2016 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 124 |
-| complete pairs (both 60m outcomes labelled) | 206 |
-| scans contributing a complete pair | 136 |
+|   pairs: young or mature outcome not yet usable | 122 |
+| complete pairs (both 60m outcomes labelled) | 208 |
+| scans contributing a complete pair | 137 |
 
 ## 60m outcome status by group
 
-- young: labelled 1816/2353, no_valid_entry 75/2353, pending 9/2353, unknown 307/2353, unreliable 146/2353
-- mature: labelled 1117/1195, pending 1/1195, unknown 76/1195, unreliable 1/1195
-- no valid entry: young 75/2353, mature 0/1195
+- young: labelled 1820/2355, no_valid_entry 75/2355, pending 7/2355, unknown 307/2355, unreliable 146/2355
+- mature: labelled 1118/1195, unknown 76/1195, unreliable 1/1195
+- no valid entry: young 75/2355, mature 0/1195
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.95 points, 95% interval (-37.99, -20.29); scans with young worse 96/136
-- Pairs with young worse: 148/206 (71.8%); pair mean -26.75, median -26.87
-- Big loss (<= -20%): young 145/206, mature 51/206
+- Scan-level mean difference (young - mature): -28.91 points, 95% interval (-37.9, -20.06); scans with young worse 97/137
+- Pairs with young worse: 149/208 (71.6%); pair mean -26.71, median -26.87
+- Big loss (<= -20%): young 146/208, mature 51/208
 
 ## Comparator reuse (cap 2)
 
@@ -2509,10 +2509,12 @@
 | 20261217T085309 | NEUTRAL | PS2FEEL | 21670.28 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261217T085309 | NEUTRAL | SI | 19549.23 | labelled | 36.78 |  |  |  | None | no eligible comparator |
 | 20261217T092356 | GREEN | AI | 27883.16 | labelled | -29.95 |  |  |  | None | no eligible comparator |
-| 20261217T095355 | GREEN | ZERODAY | 24652.24 | pending | None | ORDOK | 20415.43 | pending | None |  |
-| 20261217T095355 | GREEN | Meme | 23964.98 | pending | None | ORDOK | 20415.43 | pending | None |  |
-| 20261217T095355 | GREEN | YIELD | 22244.08 | pending | None |  |  |  | None | comparators used twice |
-| 20261217T095355 | GREEN | ZERODAY | 16081.52 | pending | None |  |  |  | None | comparators used twice |
+| 20261217T095355 | GREEN | ZERODAY | 24652.24 | labelled | -100.0 | ORDOK | 20415.43 | labelled | -8.54 |  |
+| 20261217T095355 | GREEN | Meme | 23964.98 | labelled | 36.97 | ORDOK | 20415.43 | labelled | -8.54 |  |
+| 20261217T095355 | GREEN | YIELD | 22244.08 | labelled | 36.9 |  |  |  | None | comparators used twice |
+| 20261217T095355 | GREEN | ZERODAY | 16081.52 | labelled | -31.03 |  |  |  | None | comparators used twice |
 | 20261217T102354 | GREEN | GTFS | 43241.28 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T105354 | GREEN | Mercrob | 79239.87 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T105354 | GREEN | Binu | 16225.77 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T112353 | GREEN | DOPPIO | 18627.01 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T112353 | GREEN | PANDA | 15561.61 | pending | None |  |  |  | None | no eligible comparator |
