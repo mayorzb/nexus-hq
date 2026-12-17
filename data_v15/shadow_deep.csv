@@ -650,3 +650,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261217T122457-6vk4Vqf2,REJECT,2,0,"top-10 wallets own 72% of supply (pools, curves and burns excluded); RugCheck danger flags: Low Liquidity",,young,1.527,28.435,,young_explore
 20261217T125456-FGPRtec9,REJECT,2,0,"top-10 wallets own 86% of supply (pools, curves and burns excluded); RugCheck danger flags: Low Liquidity",,young,1.486,27.502,,young_explore
 20261217T132456-8F5pf5wB,REJECT,1,0,RugCheck danger flags: Low Liquidity,,young,1.494,28.377,,young_explore
+20261217T142855-5MbEWgwN,REJECT,1,0,RugCheck danger flags: Low Liquidity,,young,1.77,28.291,,young_explore
+20261217T142855-ComwLigx,REJECT,1,0,RugCheck danger flags: Low Liquidity,,young,1.774,28.243,,young_explore
