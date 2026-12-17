@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 898 |
-| sightings | 81327 |
-| liquid sightings | 47553 |
-| first liquid sightings = unique tokens with an outcome row | 3607 |
-|   young | 2313 |
+| eval-2 scans | 899 |
+| sightings | 81464 |
+| liquid sightings | 47652 |
+| first liquid sightings = unique tokens with an outcome row | 3609 |
+|   young | 2315 |
 |   mature | 1191 |
 |   other | 103 |
 | young with a comparator (cap 2) | 337 |
-| young without a comparator | 1976 |
+| young without a comparator | 1978 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 122 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1787/2313, no_valid_entry 74/2313, pending 6/2313, unknown 303/2313, unreliable 143/2313
+- young: labelled 1789/2315, no_valid_entry 74/2315, pending 6/2315, unknown 303/2315, unreliable 143/2315
 - mature: labelled 1114/1191, unknown 76/1191, unreliable 1/1191
-- no valid entry: young 74/2313, mature 0/1191
+- no valid entry: young 74/2315, mature 0/1191
 
 ## Effect (after costs; unit = scan)
 
@@ -2469,9 +2469,11 @@
 | 20261216T225010 | RED | REVV | 16943.58 | labelled | -31.22 |  |  |  | None | no eligible comparator |
 | 20261216T235008 | NEUTRAL | stonks | 22662.66 | labelled | -38.18 |  |  |  | None | no eligible comparator |
 | 20261216T235008 | NEUTRAL | SHIBU | 18681.56 | labelled | 36.74 |  |  |  | None | no eligible comparator |
-| 20261217T002108 | NEUTRAL | GIN | 17081.06 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T002108 | NEUTRAL | whale | 16739.49 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T002108 | NEUTRAL | GIN | 17081.06 | labelled | -31.88 |  |  |  | None | no eligible comparator |
+| 20261217T002108 | NEUTRAL | whale | 16739.49 | labelled | 36.61 |  |  |  | None | no eligible comparator |
 | 20261217T005108 | NEUTRAL | AgenTWO | 36399.35 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T012107 | NEUTRAL | XRPL | 72758471.76 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T012107 | NEUTRAL | Anthropug | 25365.41 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T012107 | NEUTRAL | PQC | 18065.04 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T015106 | NEUTRAL | BI | 32503.89 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T015106 | NEUTRAL | FAKE | 23184.20 | pending | None |  |  |  | None | no eligible comparator |
