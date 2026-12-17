@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 941 |
-| sightings | 87235 |
-| liquid sightings | 51811 |
-| first liquid sightings = unique tokens with an outcome row | 3694 |
-|   young | 2388 |
-|   mature | 1200 |
-|   other | 106 |
+| eval-2 scans | 942 |
+| sightings | 87372 |
+| liquid sightings | 51910 |
+| first liquid sightings = unique tokens with an outcome row | 3701 |
+|   young | 2393 |
+|   mature | 1201 |
+|   other | 107 |
 | young with a comparator (cap 2) | 343 |
-| young without a comparator | 2045 |
+| young without a comparator | 2050 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 123 |
 | complete pairs (both 60m outcomes labelled) | 211 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1845/2388, no_valid_entry 76/2388, pending 5/2388, unknown 314/2388, unreliable 148/2388
-- mature: labelled 1122/1200, pending 1/1200, unknown 76/1200, unreliable 1/1200
-- no valid entry: young 76/2388, mature 0/1200
+- young: labelled 1846/2393, no_valid_entry 76/2393, pending 8/2393, unknown 315/2393, unreliable 148/2393
+- mature: labelled 1122/1201, pending 1/1201, unknown 77/1201, unreliable 1/1201
+- no valid entry: young 76/2393, mature 0/1201
 
 ## Effect (after costs; unit = scan)
 
@@ -2534,7 +2534,7 @@
 | 20261217T172948 | GREEN | GIFTY | 23716.07 | labelled | -28.39 |  |  |  | None | no eligible comparator |
 | 20261217T172948 | GREEN | SATOSHI | 16834.64 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261217T175947 | GREEN | BITCAT | 25874.36 | labelled | -15.3 |  |  |  | None | no eligible comparator |
-| 20261217T175947 | GREEN | ETCH | 18167.96 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T175947 | GREEN | ETCH | 18167.96 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261217T182946 | GREEN | PUMPERS | 27747.53 | labelled | 37.08 |  |  |  | None | no eligible comparator |
 | 20261217T185945 | GREEN | E404 | 24863.85 | labelled | -32.98 | SI | 45985.94 | labelled | -13.22 |  |
 | 20261217T185945 | GREEN | SI-02 | 22541.30 | labelled | -31.69 |  |  |  | None | no eligible comparator |
@@ -2548,7 +2548,12 @@
 | 20261217T203047 | GREEN | XMAS | 17052.73 | labelled | 36.63 |  |  |  | None | no eligible comparator |
 | 20261217T210047 | GREEN | AgenX | 21950.37 | labelled | -29.01 |  |  |  | None | no eligible comparator |
 | 20261217T210047 | GREEN | CHRISTMASS | 20947.82 | labelled | -30.22 |  |  |  | None | no eligible comparator |
-| 20261217T213047 | GREEN | TINFOIL | 28140.58 | labelled | -2.48 | FAKE | 24967.60 | pending | None |  |
-| 20261217T220046 | GREEN | MDX | 32733.43 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T213047 | GREEN | TINFOIL | 28140.58 | labelled | -2.48 | FAKE | 24967.60 | unknown | None |  |
+| 20261217T220046 | GREEN | MDX | 32733.43 | labelled | 37.19 |  |  |  | None | no eligible comparator |
 | 20261217T223045 | GREEN | LOOP | 35534.05 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T230144 | GREEN | katakana | 19012.12 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T233144 | GREEN | edge | 22030.42 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T233144 | GREEN | edge | 22028.72 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T233144 | GREEN | BITCAT | 19936.37 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T233144 | GREEN | $DRAANA | 19096.30 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T233144 | GREEN | CLAUDIA | 15666.29 | pending | None |  |  |  | None | no eligible comparator |
