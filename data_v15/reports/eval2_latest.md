@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 909 |
-| sightings | 82889 |
-| liquid sightings | 48651 |
-| first liquid sightings = unique tokens with an outcome row | 3632 |
-|   young | 2335 |
+| eval-2 scans | 910 |
+| sightings | 83025 |
+| liquid sightings | 48747 |
+| first liquid sightings = unique tokens with an outcome row | 3634 |
+|   young | 2336 |
 |   mature | 1194 |
-|   other | 103 |
+|   other | 104 |
 | young with a comparator (cap 2) | 337 |
-| young without a comparator | 1998 |
+| young without a comparator | 1999 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 122 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1805/2335, no_valid_entry 75/2335, pending 8/2335, unknown 304/2335, unreliable 143/2335
-- mature: labelled 1116/1194, pending 1/1194, unknown 76/1194, unreliable 1/1194
-- no valid entry: young 75/2335, mature 0/1194
+- young: labelled 1805/2336, no_valid_entry 75/2336, pending 9/2336, unknown 304/2336, unreliable 143/2336
+- mature: labelled 1117/1194, unknown 76/1194, unreliable 1/1194
+- no valid entry: young 75/2336, mature 0/1194
 
 ## Effect (after costs; unit = scan)
 
@@ -2497,3 +2497,4 @@
 | 20261217T065311 | NEUTRAL | Xmas | 23924.22 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T065311 | NEUTRAL | SAT | 19458.06 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T065311 | NEUTRAL | PIXEL | 16132.90 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T072311 | NEUTRAL | RHBT | 80181.91 | pending | None |  |  |  | None | no eligible comparator |
