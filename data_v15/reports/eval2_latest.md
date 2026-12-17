@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 921 |
-| sightings | 84544 |
-| liquid sightings | 49869 |
-| first liquid sightings = unique tokens with an outcome row | 3659 |
-|   young | 2358 |
+| eval-2 scans | 922 |
+| sightings | 84681 |
+| liquid sightings | 49970 |
+| first liquid sightings = unique tokens with an outcome row | 3660 |
+|   young | 2359 |
 |   mature | 1197 |
 |   other | 104 |
 | young with a comparator (cap 2) | 339 |
-| young without a comparator | 2019 |
+| young without a comparator | 2020 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 122 |
 | complete pairs (both 60m outcomes labelled) | 208 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1822/2358, no_valid_entry 76/2358, pending 6/2358, unknown 308/2358, unreliable 146/2358
-- mature: labelled 1118/1197, pending 2/1197, unknown 76/1197, unreliable 1/1197
-- no valid entry: young 76/2358, mature 0/1197
+- young: labelled 1822/2359, no_valid_entry 76/2359, pending 7/2359, unknown 308/2359, unreliable 146/2359
+- mature: labelled 1120/1197, unknown 76/1197, unreliable 1/1197
+- no valid entry: young 76/2359, mature 0/1197
 
 ## Effect (after costs; unit = scan)
 
@@ -2521,3 +2521,4 @@
 | 20261217T122457 | GREEN | PISS | 19752.76 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T122457 | GREEN | 咩咩 | 19599.74 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T125456 | GREEN | STP | 16783.32 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T132456 | GREEN | CLAUDIA | 24123.14 | pending | None |  |  |  | None | no eligible comparator |
