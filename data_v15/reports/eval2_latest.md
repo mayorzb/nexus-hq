@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 916 |
-| sightings | 83855 |
-| liquid sightings | 49362 |
-| first liquid sightings = unique tokens with an outcome row | 3650 |
-|   young | 2351 |
+| eval-2 scans | 917 |
+| sightings | 83996 |
+| liquid sightings | 49466 |
+| first liquid sightings = unique tokens with an outcome row | 3652 |
+|   young | 2353 |
 |   mature | 1195 |
 |   other | 104 |
 | young with a comparator (cap 2) | 339 |
-| young without a comparator | 2012 |
+| young without a comparator | 2014 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 124 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1815/2351, no_valid_entry 75/2351, pending 9/2351, unknown 306/2351, unreliable 146/2351
+- young: labelled 1816/2353, no_valid_entry 75/2353, pending 9/2353, unknown 307/2353, unreliable 146/2353
 - mature: labelled 1117/1195, pending 1/1195, unknown 76/1195, unreliable 1/1195
-- no valid entry: young 75/2351, mature 0/1195
+- no valid entry: young 75/2353, mature 0/1195
 
 ## Effect (after costs; unit = scan)
 
@@ -2506,11 +2506,13 @@
 | 20261217T082310 | NEUTRAL | AI | 18405.64 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261217T082310 | NEUTRAL | GNB | 18128.38 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T085309 | NEUTRAL | USMS | 24880.33 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T085309 | NEUTRAL | PS2FEEL | 21670.28 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T085309 | NEUTRAL | PS2FEEL | 21670.28 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261217T085309 | NEUTRAL | SI | 19549.23 | labelled | 36.78 |  |  |  | None | no eligible comparator |
-| 20261217T092356 | GREEN | AI | 27883.16 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T092356 | GREEN | AI | 27883.16 | labelled | -29.95 |  |  |  | None | no eligible comparator |
 | 20261217T095355 | GREEN | ZERODAY | 24652.24 | pending | None | ORDOK | 20415.43 | pending | None |  |
 | 20261217T095355 | GREEN | Meme | 23964.98 | pending | None | ORDOK | 20415.43 | pending | None |  |
 | 20261217T095355 | GREEN | YIELD | 22244.08 | pending | None |  |  |  | None | comparators used twice |
 | 20261217T095355 | GREEN | ZERODAY | 16081.52 | pending | None |  |  |  | None | comparators used twice |
 | 20261217T102354 | GREEN | GTFS | 43241.28 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T105354 | GREEN | Mercrob | 79239.87 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T105354 | GREEN | Binu | 16225.77 | pending | None |  |  |  | None | no eligible comparator |
