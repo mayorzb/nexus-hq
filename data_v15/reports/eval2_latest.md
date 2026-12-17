@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 903 |
-| sightings | 82022 |
-| liquid sightings | 48051 |
-| first liquid sightings = unique tokens with an outcome row | 3620 |
-|   young | 2325 |
+| eval-2 scans | 904 |
+| sightings | 82168 |
+| liquid sightings | 48153 |
+| first liquid sightings = unique tokens with an outcome row | 3622 |
+|   young | 2327 |
 |   mature | 1192 |
 |   other | 103 |
 | young with a comparator (cap 2) | 337 |
-| young without a comparator | 1988 |
+| young without a comparator | 1990 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 122 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1795/2325, no_valid_entry 74/2325, pending 9/2325, unknown 304/2325, unreliable 143/2325
+- young: labelled 1799/2327, no_valid_entry 74/2327, pending 7/2327, unknown 304/2327, unreliable 143/2327
 - mature: labelled 1114/1192, pending 1/1192, unknown 76/1192, unreliable 1/1192
-- no valid entry: young 74/2325, mature 0/1192
+- no valid entry: young 74/2327, mature 0/1192
 
 ## Effect (after costs; unit = scan)
 
@@ -2478,12 +2478,14 @@
 | 20261217T015106 | NEUTRAL | BI | 32503.89 | labelled | -28.02 |  |  |  | None | no eligible comparator |
 | 20261217T015106 | NEUTRAL | FAKE | 23184.20 | labelled | 36.94 |  |  |  | None | no eligible comparator |
 | 20261217T022105 | NEUTRAL | AgenC | 16934.54 | labelled | 36.63 |  |  |  | None | no eligible comparator |
-| 20261217T025105 | NEUTRAL | Favela | 23872.04 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T025105 | NEUTRAL | LOUD | 23270.40 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T025105 | NEUTRAL | SOLCOIN | 20101.58 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T025105 | NEUTRAL | ORDINANCE | 19081.95 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T025105 | NEUTRAL | Favela | 23872.04 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261217T025105 | NEUTRAL | LOUD | 23270.40 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261217T025105 | NEUTRAL | SOLCOIN | 20101.58 | labelled | -48.87 |  |  |  | None | no eligible comparator |
+| 20261217T025105 | NEUTRAL | ORDINANCE | 19081.95 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261217T025105 | NEUTRAL | SLOTH | 17551.17 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T032227 | NEUTRAL | SNOW | 32285.93 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T032227 | NEUTRAL | donley | 25404.26 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T032227 | NEUTRAL | MEME | 19395.91 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T032227 | NEUTRAL | POICHONK | 17397.33 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T042226 | NEUTRAL | Achimas | 36863.63 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T042226 | NEUTRAL | $BLZY | 19639.86 | pending | None |  |  |  | None | no eligible comparator |
