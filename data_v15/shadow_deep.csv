@@ -640,3 +640,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261217T092356-JCwU6tRg,WATCH,0,0,,,young,1.284,28.698,,young_explore
 20261217T095355-5oyBbwGk,REJECT,1,0,one wallet drives 51% of recent volume,,young,1.294,28.715,,young_explore
 20261217T095355-JCwU6tRg,WATCH,0,0,,,young,1.322,27.591,,young_explore
+20261217T102354-5oyBbwGk,REJECT,1,0,one wallet drives 37% of recent volume,,young,2.898,27.105,,young_explore
+20261217T102354-JCwU6tRg,REJECT,2,0,sell test: selling $50 loses 16% (impact or hidden tax); selling $50 loses 16%,,young,1.306,28.632,,young_explore
