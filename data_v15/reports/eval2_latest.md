@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 905 |
-| sightings | 82315 |
-| liquid sightings | 48255 |
-| first liquid sightings = unique tokens with an outcome row | 3623 |
-|   young | 2328 |
-|   mature | 1192 |
+| eval-2 scans | 906 |
+| sightings | 82461 |
+| liquid sightings | 48354 |
+| first liquid sightings = unique tokens with an outcome row | 3625 |
+|   young | 2329 |
+|   mature | 1193 |
 |   other | 103 |
 | young with a comparator (cap 2) | 337 |
-| young without a comparator | 1991 |
+| young without a comparator | 1992 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 122 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1802/2328, no_valid_entry 75/2328, pending 4/2328, unknown 304/2328, unreliable 143/2328
-- mature: labelled 1114/1192, pending 1/1192, unknown 76/1192, unreliable 1/1192
-- no valid entry: young 75/2328, mature 0/1192
+- young: labelled 1802/2329, no_valid_entry 75/2329, pending 5/2329, unknown 304/2329, unreliable 143/2329
+- mature: labelled 1115/1193, pending 1/1193, unknown 76/1193, unreliable 1/1193
+- no valid entry: young 75/2329, mature 0/1193
 
 ## Effect (after costs; unit = scan)
 
@@ -2490,3 +2490,4 @@
 | 20261217T042226 | NEUTRAL | Achimas | 36863.63 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T042226 | NEUTRAL | $BLZY | 19639.86 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T045226 | NEUTRAL | WIRE | 24133.33 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T052226 | NEUTRAL | ASSTRA | 34983.42 | pending | None |  |  |  | None | no eligible comparator |
