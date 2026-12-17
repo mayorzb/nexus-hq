@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 912 |
-| sightings | 83304 |
-| liquid sightings | 48954 |
-| first liquid sightings = unique tokens with an outcome row | 3640 |
-|   young | 2342 |
+| eval-2 scans | 913 |
+| sightings | 83446 |
+| liquid sightings | 49058 |
+| first liquid sightings = unique tokens with an outcome row | 3643 |
+|   young | 2345 |
 |   mature | 1194 |
 |   other | 104 |
 | young with a comparator (cap 2) | 337 |
-| young without a comparator | 2005 |
+| young without a comparator | 2008 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 122 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1810/2342, no_valid_entry 75/2342, pending 8/2342, unknown 305/2342, unreliable 144/2342
+- young: labelled 1810/2345, no_valid_entry 75/2345, pending 11/2345, unknown 305/2345, unreliable 144/2345
 - mature: labelled 1117/1194, unknown 76/1194, unreliable 1/1194
-- no valid entry: young 75/2342, mature 0/1194
+- no valid entry: young 75/2345, mature 0/1194
 
 ## Effect (after costs; unit = scan)
 
@@ -2504,3 +2504,6 @@
 | 20261217T082310 | NEUTRAL | SPCX | 24076.09 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T082310 | NEUTRAL | AI | 18405.64 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T082310 | NEUTRAL | GNB | 18128.38 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T085309 | NEUTRAL | USMS | 24880.33 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T085309 | NEUTRAL | PS2FEEL | 21670.28 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T085309 | NEUTRAL | SI | 19549.23 | pending | None |  |  |  | None | no eligible comparator |

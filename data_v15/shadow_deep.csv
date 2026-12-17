@@ -634,3 +634,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261217T075311-Gw4Np728,REJECT,1,0,RugCheck danger flags: Single holder ownership,,young,1.57,28.416,,young_explore
 20261217T082310-6LxWUBKU,REJECT,5,0,"top-10 wallets own 97% of supply (pools, curves and burns excluded); sell test: selling $50 loses 100% (impact or hidden tax); RugCheck danger flags: Low Liquidity; already 91% below its 48h peak (spike-then-bleed pattern); selling $50 loses 100%",,young,1.549,28.458,,young_explore
 20261217T082310-Gw4Np728,REJECT,1,0,RugCheck danger flags: Single holder ownership,,young,1.579,28.421,,young_explore
+20261217T085309-5oyBbwGk,REJECT,1,0,"top-10 wallets own 39% of supply (pools, curves and burns excluded)",,young,1.452,28.552,,young_explore
+20261217T085309-DMmZBKxJ,REJECT,6,0,"top-10 wallets own 55% of supply (pools, curves and burns excluded); sell test failed: no sell route (NO_ROUTES_FOUND) (possible honeypot); RugCheck danger flags: Creator history of rugged tokens, Single holder ownership; deployer has a rug / bad-history flag on RugCheck; only 7 wallets made the las",,young,1.551,28.431,,young_explore
