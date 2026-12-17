@@ -646,3 +646,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261217T105354-JCwU6tRg,REJECT,1,0,one wallet drives 36% of recent volume,,young,1.463,28.534,,young_explore
 20261217T112353-Fj3SkS7y,REJECT,2,0,"top-10 wallets own 73% of supply (pools, curves and burns excluded); RugCheck danger flags: Low Liquidity",,young,1.29,28.739,,young_explore
 20261217T112353-JCwU6tRg,WATCH,0,0,,,young,1.296,28.624,,young_explore
+20261217T122457-3ihEcHoh,REJECT,2,0,RugCheck danger flags: Low Liquidity; 62% of recent trades are the same size (bot fingerprint),,young,1.487,28.504,,young_explore
+20261217T122457-6vk4Vqf2,REJECT,2,0,"top-10 wallets own 72% of supply (pools, curves and burns excluded); RugCheck danger flags: Low Liquidity",,young,1.527,28.435,,young_explore
