@@ -678,3 +678,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261217T203047-AfBoqdfR,REJECT,1,0,RugCheck danger flags: Low Liquidity,,young,1.273,28.737,,young_explore
 20261217T210047-6CTVRy1p,REJECT,1,0,RugCheck danger flags: Low Liquidity,,young,1.27,28.724,,young_explore
 20261217T210047-AfBoqdfR,REJECT,1,1,RugCheck danger flags: Low Liquidity,holder concentration unreadable,young,1.271,28.731,owner program unreadable for 19 of 20 owners,young_explore
+20261217T213047-6CTVRy1p,REJECT,3,0,sell test: selling $50 loses 21% (impact or hidden tax); RugCheck danger flags: Low Liquidity; selling $50 loses 21%,,young,1.279,27.595,,young_explore
+20261217T213047-DtdhEpRo,REJECT,1,0,RugCheck danger flags: Low Liquidity,,young,1.272,28.724,,young_explore
