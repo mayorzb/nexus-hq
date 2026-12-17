@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 939 |
-| sightings | 86955 |
-| liquid sightings | 51614 |
-| first liquid sightings = unique tokens with an outcome row | 3692 |
-|   young | 2386 |
+| eval-2 scans | 940 |
+| sightings | 87098 |
+| liquid sightings | 51718 |
+| first liquid sightings = unique tokens with an outcome row | 3693 |
+|   young | 2387 |
 |   mature | 1200 |
 |   other | 106 |
 | young with a comparator (cap 2) | 343 |
-| young without a comparator | 2043 |
+| young without a comparator | 2044 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 123 |
 | complete pairs (both 60m outcomes labelled) | 211 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1842/2386, no_valid_entry 76/2386, pending 8/2386, unknown 312/2386, unreliable 148/2386
+- young: labelled 1844/2387, no_valid_entry 76/2387, pending 6/2387, unknown 313/2387, unreliable 148/2387
 - mature: labelled 1122/1200, pending 1/1200, unknown 76/1200, unreliable 1/1200
-- no valid entry: young 76/2386, mature 0/1200
+- no valid entry: young 76/2387, mature 0/1200
 
 ## Effect (after costs; unit = scan)
 
@@ -2530,7 +2530,7 @@
 | 20261217T162852 | GREEN | George | 29089.46 | labelled | -28.93 | Popcat | 16256.26 | labelled | -30.54 |  |
 | 20261217T162852 | GREEN | XMASPEPE | 23271.01 | labelled | -100.0 | Popcat | 16256.26 | labelled | -30.54 |  |
 | 20261217T162852 | GREEN | George | 21149.19 | labelled | 36.86 |  |  |  | None | comparators used twice |
-| 20261217T165948 | GREEN | DOGE | 47571.94 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T165948 | GREEN | DOGE | 47571.94 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261217T172948 | GREEN | GIFTY | 23716.07 | labelled | -28.39 |  |  |  | None | no eligible comparator |
 | 20261217T172948 | GREEN | SATOSHI | 16834.64 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T175947 | GREEN | BITCAT | 25874.36 | labelled | -15.3 |  |  |  | None | no eligible comparator |
@@ -2546,7 +2546,8 @@
 | 20261217T203047 | GREEN | AssCoin | 24706.54 | labelled | 36.99 |  |  |  | None | no eligible comparator |
 | 20261217T203047 | GREEN | TOYS | 18697.00 | labelled | -41.47 |  |  |  | None | no eligible comparator |
 | 20261217T203047 | GREEN | XMAS | 17052.73 | labelled | 36.63 |  |  |  | None | no eligible comparator |
-| 20261217T210047 | GREEN | AgenX | 21950.37 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T210047 | GREEN | CHRISTMASS | 20947.82 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T210047 | GREEN | AgenX | 21950.37 | labelled | -29.01 |  |  |  | None | no eligible comparator |
+| 20261217T210047 | GREEN | CHRISTMASS | 20947.82 | labelled | -30.22 |  |  |  | None | no eligible comparator |
 | 20261217T213047 | GREEN | TINFOIL | 28140.58 | pending | None | FAKE | 24967.60 | pending | None |  |
 | 20261217T220046 | GREEN | MDX | 32733.43 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T223045 | GREEN | LOOP | 35534.05 | pending | None |  |  |  | None | no eligible comparator |
