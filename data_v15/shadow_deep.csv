@@ -606,3 +606,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261217T002108-H3suh4Yh,REJECT,1,0,already 81% below its 48h peak (spike-then-bleed pattern),,young,1.484,28.484,,young_explore
 20261217T005108-76e82AeE,WATCH,0,0,,,young,1.504,28.373,,young_explore
 20261217T005108-7cwo7Loe,REJECT,2,0,sell test: selling $50 loses 16% (impact or hidden tax); selling $50 loses 16%,,young,1.473,28.586,,young_explore
+20261217T012107-76e82AeE,WATCH,0,0,,,young,1.671,28.261,,young_explore
+20261217T012107-7cwo7Loe,WATCH,0,0,,,young,1.475,28.591,,young_explore
