@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 934 |
-| sightings | 86292 |
-| liquid sightings | 51143 |
-| first liquid sightings = unique tokens with an outcome row | 3678 |
-|   young | 2375 |
+| eval-2 scans | 935 |
+| sightings | 86415 |
+| liquid sightings | 51225 |
+| first liquid sightings = unique tokens with an outcome row | 3681 |
+|   young | 2378 |
 |   mature | 1199 |
 |   other | 104 |
 | young with a comparator (cap 2) | 342 |
-| young without a comparator | 2033 |
+| young without a comparator | 2036 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 123 |
 | complete pairs (both 60m outcomes labelled) | 210 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1833/2375, no_valid_entry 76/2375, pending 7/2375, unknown 312/2375, unreliable 147/2375
+- young: labelled 1834/2378, no_valid_entry 76/2378, pending 9/2378, unknown 312/2378, unreliable 147/2378
 - mature: labelled 1121/1199, pending 1/1199, unknown 76/1199, unreliable 1/1199
-- no valid entry: young 76/2375, mature 0/1199
+- no valid entry: young 76/2378, mature 0/1199
 
 ## Effect (after costs; unit = scan)
 
@@ -2535,7 +2535,10 @@
 | 20261217T172948 | GREEN | SATOSHI | 16834.64 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T175947 | GREEN | BITCAT | 25874.36 | labelled | -15.3 |  |  |  | None | no eligible comparator |
 | 20261217T175947 | GREEN | ETCH | 18167.96 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T182946 | GREEN | PUMPERS | 27747.53 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T182946 | GREEN | PUMPERS | 27747.53 | labelled | 37.08 |  |  |  | None | no eligible comparator |
 | 20261217T185945 | GREEN | E404 | 24863.85 | pending | None | SI | 45985.94 | pending | None |  |
 | 20261217T185945 | GREEN | SI-02 | 22541.30 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T185945 | GREEN | AssCoin | 18521.57 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T200048 | GREEN | DOOM | 50595.09 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T200048 | GREEN | AssCoin | 22057.36 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T200048 | GREEN | NEMOCHONK | 16084.41 | pending | None |  |  |  | None | no eligible comparator |
