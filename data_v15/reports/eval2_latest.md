@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 914 |
-| sightings | 83580 |
-| liquid sightings | 49156 |
-| first liquid sightings = unique tokens with an outcome row | 3644 |
-|   young | 2346 |
-|   mature | 1194 |
+| eval-2 scans | 915 |
+| sightings | 83715 |
+| liquid sightings | 49261 |
+| first liquid sightings = unique tokens with an outcome row | 3649 |
+|   young | 2350 |
+|   mature | 1195 |
 |   other | 104 |
-| young with a comparator (cap 2) | 337 |
-| young without a comparator | 2009 |
+| young with a comparator (cap 2) | 339 |
+| young without a comparator | 2011 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 122 |
+|   pairs: young or mature outcome not yet usable | 124 |
 | complete pairs (both 60m outcomes labelled) | 206 |
 | scans contributing a complete pair | 136 |
 
 ## 60m outcome status by group
 
-- young: labelled 1812/2346, no_valid_entry 75/2346, pending 9/2346, unknown 305/2346, unreliable 145/2346
-- mature: labelled 1117/1194, unknown 76/1194, unreliable 1/1194
-- no valid entry: young 75/2346, mature 0/1194
+- young: labelled 1813/2350, no_valid_entry 75/2350, pending 10/2350, unknown 306/2350, unreliable 146/2350
+- mature: labelled 1117/1195, pending 1/1195, unknown 76/1195, unreliable 1/1195
+- no valid entry: young 75/2350, mature 0/1195
 
 ## Effect (after costs; unit = scan)
 
@@ -157,6 +157,7 @@
 - 20261216T051830-jE95BeKU: www (20261216T051830), ESLINT (20261216T051830)
 - 20261216T131904-CJUrENDA: TETSUO (20261216T131904), AGGIE (20261216T131904)
 - 20261216T202015-F6DxCAvk: ASSTRA (20261216T202015), PocketBrok (20261216T202015)
+- 20261217T095355-38g8dcuz: ZERODAY (20261217T095355), Meme (20261217T095355)
 
 ## Every pair
 
@@ -2488,7 +2489,7 @@
 | 20261217T032227 | NEUTRAL | MEME | 19395.91 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261217T032227 | NEUTRAL | POICHONK | 17397.33 | labelled | 36.66 |  |  |  | None | no eligible comparator |
 | 20261217T042226 | NEUTRAL | Achimas | 36863.63 | labelled | 37.26 |  |  |  | None | no eligible comparator |
-| 20261217T042226 | NEUTRAL | $BLZY | 19639.86 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T042226 | NEUTRAL | $BLZY | 19639.86 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261217T045226 | NEUTRAL | WIRE | 24133.33 | labelled | 36.97 |  |  |  | None | no eligible comparator |
 | 20261217T052226 | NEUTRAL | ASSTRA | 34983.42 | labelled | 37.23 |  |  |  | None | no eligible comparator |
 | 20261217T062312 | NEUTRAL | Rajini | 79320.66 | labelled | -100.0 |  |  |  | None | no eligible comparator |
@@ -2500,11 +2501,15 @@
 | 20261217T072311 | NEUTRAL | RHBT | 80181.91 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261217T075311 | NEUTRAL | 1nu | 17200.91 | labelled | -32.64 |  |  |  | None | no eligible comparator |
 | 20261217T075311 | NEUTRAL | WEE | 16720.37 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261217T082310 | NEUTRAL | COPIUM | 33488.53 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T082310 | NEUTRAL | COPIUM | 33488.53 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261217T082310 | NEUTRAL | SPCX | 24076.09 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T082310 | NEUTRAL | AI | 18405.64 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T082310 | NEUTRAL | AI | 18405.64 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261217T082310 | NEUTRAL | GNB | 18128.38 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T085309 | NEUTRAL | USMS | 24880.33 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T085309 | NEUTRAL | PS2FEEL | 21670.28 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T085309 | NEUTRAL | SI | 19549.23 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T092356 | GREEN | AI | 27883.16 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T095355 | GREEN | ZERODAY | 24652.24 | pending | None | ORDOK | 20415.43 | pending | None |  |
+| 20261217T095355 | GREEN | Meme | 23964.98 | pending | None | ORDOK | 20415.43 | pending | None |  |
+| 20261217T095355 | GREEN | YIELD | 22244.08 | pending | None |  |  |  | None | comparators used twice |
+| 20261217T095355 | GREEN | ZERODAY | 16081.52 | pending | None |  |  |  | None | comparators used twice |
