@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 922 |
-| sightings | 84681 |
-| liquid sightings | 49970 |
+| eval-2 scans | 923 |
+| sightings | 84827 |
+| liquid sightings | 50076 |
 | first liquid sightings = unique tokens with an outcome row | 3660 |
 |   young | 2359 |
 |   mature | 1197 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1822/2359, no_valid_entry 76/2359, pending 7/2359, unknown 308/2359, unreliable 146/2359
+- young: labelled 1823/2359, no_valid_entry 76/2359, pending 4/2359, unknown 309/2359, unreliable 147/2359
 - mature: labelled 1120/1197, unknown 76/1197, unreliable 1/1197
 - no valid entry: young 76/2359, mature 0/1197
 
@@ -2504,7 +2504,7 @@
 | 20261217T082310 | NEUTRAL | COPIUM | 33488.53 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261217T082310 | NEUTRAL | SPCX | 24076.09 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261217T082310 | NEUTRAL | AI | 18405.64 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261217T082310 | NEUTRAL | GNB | 18128.38 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T082310 | NEUTRAL | GNB | 18128.38 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261217T085309 | NEUTRAL | USMS | 24880.33 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261217T085309 | NEUTRAL | PS2FEEL | 21670.28 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261217T085309 | NEUTRAL | SI | 19549.23 | labelled | 36.78 |  |  |  | None | no eligible comparator |
@@ -2518,7 +2518,7 @@
 | 20261217T105354 | GREEN | Binu | 16225.77 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T112353 | GREEN | DOPPIO | 18627.01 | labelled | 36.73 |  |  |  | None | no eligible comparator |
 | 20261217T112353 | GREEN | PANDA | 15561.61 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T122457 | GREEN | PISS | 19752.76 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T122457 | GREEN | 咩咩 | 19599.74 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T122457 | GREEN | PISS | 19752.76 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261217T122457 | GREEN | 咩咩 | 19599.74 | labelled | 36.78 |  |  |  | None | no eligible comparator |
 | 20261217T125456 | GREEN | STP | 16783.32 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T132456 | GREEN | CLAUDIA | 24123.14 | pending | None |  |  |  | None | no eligible comparator |
