@@ -610,3 +610,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261217T012107-7cwo7Loe,WATCH,0,0,,,young,1.475,28.591,,young_explore
 20261217T015106-4ABYVsSb,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.48,28.54,owner program unreadable for 1 of 20 owners,young_explore
 20261217T015106-7cwo7Loe,WATCH,0,0,,,young,1.446,28.048,,young_explore
+20261217T022105-6mF1RVnB,WATCH,0,0,,,young,1.454,28.523,,young_explore
+20261217T022105-EcuqMJ3d,REJECT,3,0,RugCheck danger flags: Creator history of rugged tokens; deployer has a rug / bad-history flag on RugCheck; one wallet drives 44% of recent volume,,young,1.61,28.339,,young_explore
