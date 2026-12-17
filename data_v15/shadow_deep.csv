@@ -674,3 +674,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261217T192944-44oR3fN9,REJECT,1,1,RugCheck danger flags: Low Liquidity,holder concentration unreadable,young,1.726,29.393,owner program unreadable for 5 of 20 owners,young_explore
 20261217T200048-5tfzX8sj,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.273,33.864,owner program unreadable for 1 of 20 owners,young_explore
 20261217T200048-AfBoqdfR,REJECT,1,0,RugCheck danger flags: Low Liquidity,,young,1.27,28.73,,young_explore
+20261217T203047-6CTVRy1p,REJECT,1,0,RugCheck danger flags: Low Liquidity,,young,1.273,28.707,,young_explore
+20261217T203047-AfBoqdfR,REJECT,1,0,RugCheck danger flags: Low Liquidity,,young,1.273,28.737,,young_explore

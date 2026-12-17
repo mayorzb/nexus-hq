@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 935 |
-| sightings | 86415 |
-| liquid sightings | 51225 |
-| first liquid sightings = unique tokens with an outcome row | 3681 |
-|   young | 2378 |
+| eval-2 scans | 936 |
+| sightings | 86551 |
+| liquid sightings | 51322 |
+| first liquid sightings = unique tokens with an outcome row | 3685 |
+|   young | 2382 |
 |   mature | 1199 |
 |   other | 104 |
 | young with a comparator (cap 2) | 342 |
-| young without a comparator | 2036 |
+| young without a comparator | 2040 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 123 |
-| complete pairs (both 60m outcomes labelled) | 210 |
-| scans contributing a complete pair | 138 |
+|   pairs: young or mature outcome not yet usable | 122 |
+| complete pairs (both 60m outcomes labelled) | 211 |
+| scans contributing a complete pair | 139 |
 
 ## 60m outcome status by group
 
-- young: labelled 1834/2378, no_valid_entry 76/2378, pending 9/2378, unknown 312/2378, unreliable 147/2378
-- mature: labelled 1121/1199, pending 1/1199, unknown 76/1199, unreliable 1/1199
-- no valid entry: young 76/2378, mature 0/1199
+- young: labelled 1837/2382, no_valid_entry 76/2382, pending 10/2382, unknown 312/2382, unreliable 147/2382
+- mature: labelled 1122/1199, unknown 76/1199, unreliable 1/1199
+- no valid entry: young 76/2382, mature 0/1199
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.94 points, 95% interval (-37.93, -20.46); scans with young worse 98/138
-- Pairs with young worse: 150/210 (71.4%); pair mean -26.78, median -26.87
-- Big loss (<= -20%): young 148/210, mature 53/210
+- Scan-level mean difference (young - mature): -28.88 points, 95% interval (-37.59, -20.07); scans with young worse 99/139
+- Pairs with young worse: 151/211 (71.6%); pair mean -26.75, median -26.8
+- Big loss (<= -20%): young 149/211, mature 53/211
 
 ## Comparator reuse (cap 2)
 
@@ -2536,9 +2536,13 @@
 | 20261217T175947 | GREEN | BITCAT | 25874.36 | labelled | -15.3 |  |  |  | None | no eligible comparator |
 | 20261217T175947 | GREEN | ETCH | 18167.96 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T182946 | GREEN | PUMPERS | 27747.53 | labelled | 37.08 |  |  |  | None | no eligible comparator |
-| 20261217T185945 | GREEN | E404 | 24863.85 | pending | None | SI | 45985.94 | pending | None |  |
-| 20261217T185945 | GREEN | SI-02 | 22541.30 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T185945 | GREEN | AssCoin | 18521.57 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T185945 | GREEN | E404 | 24863.85 | labelled | -32.98 | SI | 45985.94 | labelled | -13.22 |  |
+| 20261217T185945 | GREEN | SI-02 | 22541.30 | labelled | -31.69 |  |  |  | None | no eligible comparator |
+| 20261217T185945 | GREEN | AssCoin | 18521.57 | labelled | -56.8 |  |  |  | None | no eligible comparator |
 | 20261217T200048 | GREEN | DOOM | 50595.09 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T200048 | GREEN | AssCoin | 22057.36 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T200048 | GREEN | NEMOCHONK | 16084.41 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T203047 | GREEN | Volvault | 75913.99 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T203047 | GREEN | AssCoin | 24706.54 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T203047 | GREEN | TOYS | 18697.00 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T203047 | GREEN | XMAS | 17052.73 | pending | None |  |  |  | None | no eligible comparator |
