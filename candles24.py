@@ -93,7 +93,8 @@ def paced(getter, pace_s=PACE_S, sleep=time.sleep, retries=RETRIES):
 
 
 def fetch_window(pool, t0, get):
-    """-> (candles sorted by ts, pages). Candles = [ts, o, h, l, c] within [t0 - PRE, t0 + WINDOW_END]."""
+    """-> (candles sorted by ts, pages). Candles = [ts, o, h, l, c, v] within [t0 - PRE, t0 + WINDOW_END]; v = volume in
+       USD as GeckoTerminal reports it (from 17 Dec 2026; earlier blobs are write-once and hold [ts, o, h, l, c])."""
     lo, hi = int(t0 - PRE_MIN * 60), int(t0 + WINDOW_END_MIN * 60)
     before, got, pages = hi, {}, 0
     while pages < MAX_PAGES:
@@ -106,7 +107,7 @@ def fetch_window(pool, t0, get):
         for r in rows:
             ts = int(r[0])
             if lo <= ts <= hi:
-                got[ts] = [ts] + [float(x) for x in r[1:5]]
+                got[ts] = [ts] + [float(x) for x in r[1:6]]   # o, h, l, c (+ volume USD when GeckoTerminal sends it)
         if not rows:
             break
         oldest = min(int(r[0]) for r in rows)
@@ -241,7 +242,7 @@ def run(data, now=None, max_n=40, only=None, get=None, dry_run=False):
         end = t0.timestamp() + WINDOW_END_MIN * 60
         status = "ok" if cs[-1][0] >= end - END_TOL_MIN * 60 else "partial"
         data_b = blob({"sighting_id": sid, "pool": pool, "t0": iso(t0), "window_min": [-PRE_MIN, WINDOW_END_MIN],
-                       "candles": cs})
+                       "fields": ["ts", "o", "h", "l", "c", "v_usd"][:len(cs[0]) if cs else 6], "candles": cs})
         rel = os.path.join(t0.strftime("%Y%m"), f"{sid}.json.gz")
         try:
             write_once(os.path.join(root, rel), data_b)
