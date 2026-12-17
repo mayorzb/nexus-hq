@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 928 |
-| sightings | 85486 |
-| liquid sightings | 50551 |
-| first liquid sightings = unique tokens with an outcome row | 3668 |
-|   young | 2366 |
+| eval-2 scans | 929 |
+| sightings | 85616 |
+| liquid sightings | 50646 |
+| first liquid sightings = unique tokens with an outcome row | 3669 |
+|   young | 2367 |
 |   mature | 1198 |
 |   other | 104 |
 | young with a comparator (cap 2) | 341 |
-| young without a comparator | 2025 |
+| young without a comparator | 2026 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 124 |
 | complete pairs (both 60m outcomes labelled) | 208 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1826/2366, no_valid_entry 76/2366, pending 6/2366, unknown 311/2366, unreliable 147/2366
+- young: labelled 1828/2367, no_valid_entry 76/2367, pending 4/2367, unknown 312/2367, unreliable 147/2367
 - mature: labelled 1120/1198, pending 1/1198, unknown 76/1198, unreliable 1/1198
-- no valid entry: young 76/2366, mature 0/1198
+- no valid entry: young 76/2367, mature 0/1198
 
 ## Effect (after costs; unit = scan)
 
@@ -2524,9 +2524,10 @@
 | 20261217T125456 | GREEN | STP | 16783.32 | labelled | -34.5 |  |  |  | None | no eligible comparator |
 | 20261217T132456 | GREEN | CLAUDIA | 24123.14 | labelled | 36.97 |  |  |  | None | no eligible comparator |
 | 20261217T142855 | GREEN | Paul | 22496.76 | labelled | 36.91 |  |  |  | None | no eligible comparator |
-| 20261217T145855 | GREEN | USQR | 1260502.04 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T152854 | GREEN | DNAOCTO | 89533.06 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T152854 | GREEN | 404 | 20843.75 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T145855 | GREEN | USQR | 1260502.04 | unknown | None |  |  |  | None | no eligible comparator |
+| 20261217T152854 | GREEN | DNAOCTO | 89533.06 | labelled | 37.58 |  |  |  | None | no eligible comparator |
+| 20261217T152854 | GREEN | 404 | 20843.75 | labelled | -39.69 |  |  |  | None | no eligible comparator |
 | 20261217T162852 | GREEN | George | 29089.46 | pending | None | Popcat | 16256.26 | pending | None |  |
 | 20261217T162852 | GREEN | XMASPEPE | 23271.01 | pending | None | Popcat | 16256.26 | pending | None |  |
 | 20261217T162852 | GREEN | George | 21149.19 | pending | None |  |  |  | None | comparators used twice |
+| 20261217T165948 | GREEN | DOGE | 47571.94 | pending | None |  |  |  | None | no eligible comparator |
