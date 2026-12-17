@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 911 |
-| sightings | 83165 |
-| liquid sightings | 48851 |
-| first liquid sightings = unique tokens with an outcome row | 3636 |
-|   young | 2338 |
+| eval-2 scans | 912 |
+| sightings | 83304 |
+| liquid sightings | 48954 |
+| first liquid sightings = unique tokens with an outcome row | 3640 |
+|   young | 2342 |
 |   mature | 1194 |
 |   other | 104 |
 | young with a comparator (cap 2) | 337 |
-| young without a comparator | 2001 |
+| young without a comparator | 2005 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 122 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1808/2338, no_valid_entry 75/2338, pending 7/2338, unknown 305/2338, unreliable 143/2338
+- young: labelled 1810/2342, no_valid_entry 75/2342, pending 8/2342, unknown 305/2342, unreliable 144/2342
 - mature: labelled 1117/1194, unknown 76/1194, unreliable 1/1194
-- no valid entry: young 75/2338, mature 0/1194
+- no valid entry: young 75/2342, mature 0/1194
 
 ## Effect (after costs; unit = scan)
 
@@ -2494,9 +2494,13 @@
 | 20261217T062312 | NEUTRAL | Rajini | 79320.66 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261217T062312 | NEUTRAL | TOYS | 46172.49 | labelled | -30.06 |  |  |  | None | no eligible comparator |
 | 20261217T062312 | NEUTRAL | LEANR | 16623.20 | labelled | -14.66 |  |  |  | None | no eligible comparator |
-| 20261217T065311 | NEUTRAL | Xmas | 23924.22 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T065311 | NEUTRAL | SAT | 19458.06 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T065311 | NEUTRAL | PIXEL | 16132.90 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T065311 | NEUTRAL | Xmas | 23924.22 | labelled | 36.97 |  |  |  | None | no eligible comparator |
+| 20261217T065311 | NEUTRAL | SAT | 19458.06 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261217T065311 | NEUTRAL | PIXEL | 16132.90 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261217T072311 | NEUTRAL | RHBT | 80181.91 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T075311 | NEUTRAL | 1nu | 17200.91 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T075311 | NEUTRAL | WEE | 16720.37 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T082310 | NEUTRAL | COPIUM | 33488.53 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T082310 | NEUTRAL | SPCX | 24076.09 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T082310 | NEUTRAL | AI | 18405.64 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T082310 | NEUTRAL | GNB | 18128.38 | pending | None |  |  |  | None | no eligible comparator |

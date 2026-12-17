@@ -632,3 +632,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261217T072311-Bwc3TUsq,REJECT,1,0,RugCheck danger flags: Large Amount of LP Unlocked,,young,1.478,27.925,,young_explore
 20261217T075311-GNLJSf6M,REJECT,3,1,sell test: selling $50 loses 28% (impact or hidden tax); already 61% below its 48h peak (spike-then-bleed pattern); selling $50 loses 28%,holder concentration unreadable,young,1.482,28.844,owner program unreadable for 1 of 20 owners,young_explore
 20261217T075311-Gw4Np728,REJECT,1,0,RugCheck danger flags: Single holder ownership,,young,1.57,28.416,,young_explore
+20261217T082310-6LxWUBKU,REJECT,5,0,"top-10 wallets own 97% of supply (pools, curves and burns excluded); sell test: selling $50 loses 100% (impact or hidden tax); RugCheck danger flags: Low Liquidity; already 91% below its 48h peak (spike-then-bleed pattern); selling $50 loses 100%",,young,1.549,28.458,,young_explore
+20261217T082310-Gw4Np728,REJECT,1,0,RugCheck danger flags: Single holder ownership,,young,1.579,28.421,,young_explore
