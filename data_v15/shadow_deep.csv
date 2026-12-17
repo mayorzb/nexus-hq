@@ -630,3 +630,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261217T065311-6S6AbGFk,REJECT,2,0,RugCheck danger flags: Large Amount of LP Unlocked; 71% of recent trades are the same size (bot fingerprint),,young,1.51,27.729,,young_explore
 20261217T072311-5MPnKr1e,REJECT,1,1,already 63% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable,young,1.551,29.043,owner program unreadable for 1 of 20 owners,young_explore
 20261217T072311-Bwc3TUsq,REJECT,1,0,RugCheck danger flags: Large Amount of LP Unlocked,,young,1.478,27.925,,young_explore
+20261217T075311-GNLJSf6M,REJECT,3,1,sell test: selling $50 loses 28% (impact or hidden tax); already 61% below its 48h peak (spike-then-bleed pattern); selling $50 loses 28%,holder concentration unreadable,young,1.482,28.844,owner program unreadable for 1 of 20 owners,young_explore
+20261217T075311-Gw4Np728,REJECT,1,0,RugCheck danger flags: Single holder ownership,,young,1.57,28.416,,young_explore

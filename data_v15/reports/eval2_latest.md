@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 910 |
-| sightings | 83025 |
-| liquid sightings | 48747 |
-| first liquid sightings = unique tokens with an outcome row | 3634 |
-|   young | 2336 |
+| eval-2 scans | 911 |
+| sightings | 83165 |
+| liquid sightings | 48851 |
+| first liquid sightings = unique tokens with an outcome row | 3636 |
+|   young | 2338 |
 |   mature | 1194 |
 |   other | 104 |
 | young with a comparator (cap 2) | 337 |
-| young without a comparator | 1999 |
+| young without a comparator | 2001 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 122 |
 | complete pairs (both 60m outcomes labelled) | 206 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1805/2336, no_valid_entry 75/2336, pending 9/2336, unknown 304/2336, unreliable 143/2336
+- young: labelled 1808/2338, no_valid_entry 75/2338, pending 7/2338, unknown 305/2338, unreliable 143/2338
 - mature: labelled 1117/1194, unknown 76/1194, unreliable 1/1194
-- no valid entry: young 75/2336, mature 0/1194
+- no valid entry: young 75/2338, mature 0/1194
 
 ## Effect (after costs; unit = scan)
 
@@ -2482,7 +2482,7 @@
 | 20261217T025105 | NEUTRAL | LOUD | 23270.40 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261217T025105 | NEUTRAL | SOLCOIN | 20101.58 | labelled | -48.87 |  |  |  | None | no eligible comparator |
 | 20261217T025105 | NEUTRAL | ORDINANCE | 19081.95 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261217T025105 | NEUTRAL | SLOTH | 17551.17 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T025105 | NEUTRAL | SLOTH | 17551.17 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261217T032227 | NEUTRAL | SNOW | 32285.93 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261217T032227 | NEUTRAL | donley | 25404.26 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261217T032227 | NEUTRAL | MEME | 19395.91 | no_valid_entry | None |  |  |  | None | no eligible comparator |
@@ -2491,10 +2491,12 @@
 | 20261217T042226 | NEUTRAL | $BLZY | 19639.86 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T045226 | NEUTRAL | WIRE | 24133.33 | labelled | 36.97 |  |  |  | None | no eligible comparator |
 | 20261217T052226 | NEUTRAL | ASSTRA | 34983.42 | labelled | 37.23 |  |  |  | None | no eligible comparator |
-| 20261217T062312 | NEUTRAL | Rajini | 79320.66 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T062312 | NEUTRAL | TOYS | 46172.49 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T062312 | NEUTRAL | LEANR | 16623.20 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T062312 | NEUTRAL | Rajini | 79320.66 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261217T062312 | NEUTRAL | TOYS | 46172.49 | labelled | -30.06 |  |  |  | None | no eligible comparator |
+| 20261217T062312 | NEUTRAL | LEANR | 16623.20 | labelled | -14.66 |  |  |  | None | no eligible comparator |
 | 20261217T065311 | NEUTRAL | Xmas | 23924.22 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T065311 | NEUTRAL | SAT | 19458.06 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T065311 | NEUTRAL | PIXEL | 16132.90 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T072311 | NEUTRAL | RHBT | 80181.91 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T075311 | NEUTRAL | 1nu | 17200.91 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T075311 | NEUTRAL | WEE | 16720.37 | pending | None |  |  |  | None | no eligible comparator |
