@@ -752,3 +752,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T130530-Dz9mQ9Nz,REJECT,1,1,one wallet drives 36% of recent volume,holder concentration unreadable,old,2.4,27.625,owner program unreadable for 3 of 20 owners,regime
 20261218T130530-EWiVNxCq,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.639,28.312,owner program unreadable for 1 of 20 owners,regime
 20261218T130530-NV2RYH95,WATCH,0,0,,,old,2.023,28.008,,regime
+20261218T133529-2j5SaS7x,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.737,28.272,owner program unreadable for 3 of 17 owners,regime
+20261218T133529-3mpLFcLx,WATCH,0,0,,,young,1.595,27.458,,young_explore
+20261218T133529-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.74,28.313,owner program unreadable for 1 of 20 owners,regime
+20261218T133529-6d9fD5Sx,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.588,27.762,owner program unreadable for 3 of 20 owners,regime
+20261218T133529-DEW9dSN6,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,2.431,28.236,owner program unreadable for 2 of 20 owners,regime
+20261218T133529-Dz9mQ9Nz,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,2.345,27.641,owner program unreadable for 3 of 20 owners,regime
+20261218T133529-EWiVNxCq,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.583,26.909,owner program unreadable for 1 of 20 owners,regime
+20261218T133529-NV2RYH95,WATCH,0,0,,,old,1.972,29.537,,regime
