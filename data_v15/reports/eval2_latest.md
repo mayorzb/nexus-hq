@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 955 |
-| sightings | 89181 |
-| liquid sightings | 53174 |
-| first liquid sightings = unique tokens with an outcome row | 3727 |
-|   young | 2415 |
-|   mature | 1204 |
+| eval-2 scans | 956 |
+| sightings | 89322 |
+| liquid sightings | 53275 |
+| first liquid sightings = unique tokens with an outcome row | 3729 |
+|   young | 2416 |
+|   mature | 1205 |
 |   other | 108 |
-| young with a comparator (cap 2) | 345 |
+| young with a comparator (cap 2) | 346 |
 | young without a comparator | 2070 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 123 |
+|   pairs: young or mature outcome not yet usable | 124 |
 | complete pairs (both 60m outcomes labelled) | 213 |
 | scans contributing a complete pair | 141 |
 
 ## 60m outcome status by group
 
-- young: labelled 1865/2415, no_valid_entry 76/2415, pending 6/2415, unknown 318/2415, unreliable 150/2415
-- mature: labelled 1125/1204, pending 1/1204, unknown 77/1204, unreliable 1/1204
-- no valid entry: young 76/2415, mature 0/1204
+- young: labelled 1867/2416, no_valid_entry 76/2416, pending 3/2416, unknown 320/2416, unreliable 150/2416
+- mature: labelled 1125/1205, pending 2/1205, unknown 77/1205, unreliable 1/1205
+- no valid entry: young 76/2416, mature 0/1205
 
 ## Effect (after costs; unit = scan)
 
@@ -2562,8 +2562,8 @@
 | 20261218T000144 | GREEN | AYO3 | 15301.49 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261218T003144 | GREEN | Ollie | 35011.99 | labelled | -29.18 |  |  |  | None | no eligible comparator |
 | 20261218T010143 | GREEN | SPCHOL | 44627.98 | labelled | -80.33 |  |  |  | None | no eligible comparator |
-| 20261218T010143 | GREEN | TACO | 19206.85 | pending | None |  |  |  | None | no eligible comparator |
-| 20261218T010143 | GREEN | inucentCA | 15641.62 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T010143 | GREEN | TACO | 19206.85 | unknown | None |  |  |  | None | no eligible comparator |
+| 20261218T010143 | GREEN | inucentCA | 15641.62 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261218T013143 | GREEN | KESTREL | 33724.12 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261218T013143 | GREEN | CHADMAS | 24033.56 | labelled | -40.21 |  |  |  | None | no eligible comparator |
 | 20261218T013143 | GREEN | e/opt | 15332.13 | labelled | -38.55 |  |  |  | None | no eligible comparator |
@@ -2575,7 +2575,8 @@
 | 20261218T040247 | NEUTRAL | ARUNIKA | 22127.08 | labelled | -31.53 |  |  |  | None | no eligible comparator |
 | 20261218T043246 | NEUTRAL | 英伟达 | 23580.69 | labelled | 36.96 |  |  |  | None | no eligible comparator |
 | 20261218T043246 | NEUTRAL | Edgemine | 23505.52 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261218T050342 | NEUTRAL | ZEROCOIN | 15934.80 | pending | None |  |  |  | None | no eligible comparator |
-| 20261218T050342 | NEUTRAL | Zerocoin | 15408.87 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T050342 | NEUTRAL | ZEROCOIN | 15934.80 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261218T050342 | NEUTRAL | Zerocoin | 15408.87 | labelled | -30.17 |  |  |  | None | no eligible comparator |
 | 20261218T053342 | NEUTRAL | LZY DUR | 16582.64 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T060341 | NEUTRAL | NETWORK | 15847.52 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T063341 | NEUTRAL | e/opt | 19538.16 | pending | None | ARUNIKA | 36828.57 | pending | None |  |
