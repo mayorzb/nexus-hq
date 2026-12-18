@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 981 |
-| sightings | 92765 |
-| liquid sightings | 55692 |
-| first liquid sightings = unique tokens with an outcome row | 3764 |
-|   young | 2445 |
+| eval-2 scans | 982 |
+| sightings | 92897 |
+| liquid sightings | 55790 |
+| first liquid sightings = unique tokens with an outcome row | 3766 |
+|   young | 2447 |
 |   mature | 1210 |
 |   other | 109 |
 | young with a comparator (cap 2) | 350 |
-| young without a comparator | 2095 |
+| young without a comparator | 2097 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 125 |
 | complete pairs (both 60m outcomes labelled) | 216 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1888/2445, no_valid_entry 76/2445, pending 7/2445, unknown 323/2445, unreliable 151/2445
+- young: labelled 1891/2447, no_valid_entry 76/2447, pending 5/2447, unknown 324/2447, unreliable 151/2447
 - mature: labelled 1131/1210, unknown 78/1210, unreliable 1/1210
-- no valid entry: young 76/2445, mature 0/1210
+- no valid entry: young 76/2447, mature 0/1210
 
 ## Effect (after costs; unit = scan)
 
@@ -2595,7 +2595,7 @@
 | 20261218T123531 | RED | GRINCH | 17797.66 | labelled | 36.68 |  |  |  | None | no eligible comparator |
 | 20261218T130530 | RED | HALO | 22155.78 | labelled | -36.08 |  |  |  | None | no eligible comparator |
 | 20261218T133529 | RED | BALL | 19603.94 | labelled | 36.78 |  |  |  | None | no eligible comparator |
-| 20261218T140618 | RED | gitworth | 16169.79 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T140618 | RED | gitworth | 16169.79 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261218T150617 | RED | LIPREADER | 16784.96 | labelled | -34.27 |  |  |  | None | no eligible comparator |
 | 20261218T153616 | NEUTRAL | RTM | 16715.01 | labelled | -34.74 |  |  |  | None | no eligible comparator |
 | 20261218T160615 | NEUTRAL | MULTIPOOL | 21056.90 | labelled | -48.12 |  |  |  | None | no eligible comparator |
@@ -2604,9 +2604,11 @@
 | 20261218T163615 | NEUTRAL | CHEPE | 16563.12 | labelled | -30.74 |  |  |  | None | no eligible comparator |
 | 20261218T170719 | NEUTRAL | OFF | 16635.83 | labelled | -41.07 |  |  |  | None | no eligible comparator |
 | 20261218T173718 | NEUTRAL | LUIGI | 15168.79 | labelled | -29.68 |  |  |  | None | no eligible comparator |
-| 20261218T180717 | NEUTRAL | SI | 39149.02 | pending | None |  |  |  | None | no eligible comparator |
-| 20261218T180717 | NEUTRAL | 2SAKURAS | 24925.20 | pending | None |  |  |  | None | no eligible comparator |
-| 20261218T180717 | NEUTRAL | WALTER | 17428.90 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T180717 | NEUTRAL | SI | 39149.02 | labelled | 37.29 |  |  |  | None | no eligible comparator |
+| 20261218T180717 | NEUTRAL | 2SAKURAS | 24925.20 | labelled | 37.0 |  |  |  | None | no eligible comparator |
+| 20261218T180717 | NEUTRAL | WALTER | 17428.90 | labelled | 36.66 |  |  |  | None | no eligible comparator |
 | 20261218T190715 | NEUTRAL | WALTER | 46562.42 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T190715 | NEUTRAL | FOLIO | 22503.02 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T190715 | NEUTRAL | vibe | 18346.17 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T193714 | NEUTRAL | UP | 21607.04 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T193714 | NEUTRAL | CLANKER | 15085.14 | pending | None |  |  |  | None | no eligible comparator |
