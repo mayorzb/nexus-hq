@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 982 |
-| sightings | 92897 |
-| liquid sightings | 55790 |
-| first liquid sightings = unique tokens with an outcome row | 3766 |
-|   young | 2447 |
+| eval-2 scans | 983 |
+| sightings | 93026 |
+| liquid sightings | 55883 |
+| first liquid sightings = unique tokens with an outcome row | 3769 |
+|   young | 2450 |
 |   mature | 1210 |
 |   other | 109 |
 | young with a comparator (cap 2) | 350 |
-| young without a comparator | 2097 |
+| young without a comparator | 2100 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 125 |
 | complete pairs (both 60m outcomes labelled) | 216 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1891/2447, no_valid_entry 76/2447, pending 5/2447, unknown 324/2447, unreliable 151/2447
+- young: labelled 1891/2450, no_valid_entry 76/2450, pending 8/2450, unknown 324/2450, unreliable 151/2450
 - mature: labelled 1131/1210, unknown 78/1210, unreliable 1/1210
-- no valid entry: young 76/2447, mature 0/1210
+- no valid entry: young 76/2450, mature 0/1210
 
 ## Effect (after costs; unit = scan)
 
@@ -2612,3 +2612,6 @@
 | 20261218T190715 | NEUTRAL | vibe | 18346.17 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T193714 | NEUTRAL | UP | 21607.04 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T193714 | NEUTRAL | CLANKER | 15085.14 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T200832 | NEUTRAL | vibe | 63454.07 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T200832 | NEUTRAL | Retail | 22394.16 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T200832 | NEUTRAL | 20267 | 16946.28 | pending | None |  |  |  | None | no eligible comparator |

@@ -794,3 +794,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T190715-Huz7Gpt3,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.689,28.814,owner program unreadable for 1 of 20 owners,young_explore
 20261218T193714-6RmDL8Xb,WATCH,0,0,,,young,1.541,28.407,,young_explore
 20261218T193714-Huz7Gpt3,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.647,27.94,owner program unreadable for 1 of 20 owners,young_explore
+20261218T200832-A3HidKag,WATCH,0,0,,,young,1.558,28.488,,young_explore
+20261218T200832-Huz7Gpt3,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.718,28.207,owner program unreadable for 1 of 20 owners,young_explore
