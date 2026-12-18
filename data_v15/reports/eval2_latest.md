@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 944 |
-| sightings | 87650 |
-| liquid sightings | 52104 |
-| first liquid sightings = unique tokens with an outcome row | 3706 |
-|   young | 2397 |
+| eval-2 scans | 945 |
+| sightings | 87776 |
+| liquid sightings | 52193 |
+| first liquid sightings = unique tokens with an outcome row | 3709 |
+|   young | 2400 |
 |   mature | 1201 |
 |   other | 108 |
 | young with a comparator (cap 2) | 343 |
-| young without a comparator | 2054 |
+| young without a comparator | 2057 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 123 |
 | complete pairs (both 60m outcomes labelled) | 211 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1848/2397, no_valid_entry 76/2397, pending 10/2397, unknown 315/2397, unreliable 148/2397
-- mature: labelled 1122/1201, pending 1/1201, unknown 77/1201, unreliable 1/1201
-- no valid entry: young 76/2397, mature 0/1201
+- young: labelled 1851/2400, no_valid_entry 76/2400, pending 9/2400, unknown 315/2400, unreliable 149/2400
+- mature: labelled 1123/1201, unknown 77/1201, unreliable 1/1201
+- no valid entry: young 76/2400, mature 0/1201
 
 ## Effect (after costs; unit = scan)
 
@@ -2552,12 +2552,15 @@
 | 20261217T220046 | GREEN | MDX | 32733.43 | labelled | 37.19 |  |  |  | None | no eligible comparator |
 | 20261217T223045 | GREEN | LOOP | 35534.05 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261217T230144 | GREEN | katakana | 19012.12 | labelled | -38.34 |  |  |  | None | no eligible comparator |
-| 20261217T233144 | GREEN | edge | 22030.42 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T233144 | GREEN | edge | 22028.72 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T233144 | GREEN | BITCAT | 19936.37 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T233144 | GREEN | edge | 22030.42 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261217T233144 | GREEN | edge | 22028.72 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261217T233144 | GREEN | BITCAT | 19936.37 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261217T233144 | GREEN | $DRAANA | 19096.30 | pending | None |  |  |  | None | no eligible comparator |
-| 20261217T233144 | GREEN | CLAUDIA | 15666.29 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T233144 | GREEN | CLAUDIA | 15666.29 | labelled | 36.53 |  |  |  | None | no eligible comparator |
 | 20261218T000144 | GREEN | Worgl | 20303.48 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T000144 | GREEN | Groksia | 18041.35 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T000144 | GREEN | AYO3 | 15301.49 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T003144 | GREEN | Ollie | 35011.99 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T010143 | GREEN | SPCHOL | 44627.98 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T010143 | GREEN | TACO | 19206.85 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T010143 | GREEN | inucentCA | 15641.62 | pending | None |  |  |  | None | no eligible comparator |

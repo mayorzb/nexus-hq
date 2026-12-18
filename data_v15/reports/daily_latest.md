@@ -1,4 +1,4 @@
-DAILY HEALTH 2026-12-18 00:40 UTC (review-1.4) - overall: ALERT
+DAILY HEALTH 2026-12-18 01:11 UTC (review-1.4) - overall: ALERT
 
 | Check | Value | Status |
 | --- | --- | --- |
@@ -8,12 +8,12 @@ DAILY HEALTH 2026-12-18 00:40 UTC (review-1.4) - overall: ALERT
 | Scans tagged with a data-only or missing code commit | 0 of 48 | OK |
 | Scans with errors | 0 of 48 | OK |
 | Tokens seen / liquid (median per scan) | 137 / 99 | OK |
-| Deep-checked coins left UNVERIFIED | 88 of 296 (30%) | OK |
+| Deep-checked coins left UNVERIFIED | 87 of 296 (29%) | OK |
 | Safety canary (deep checks run when no coin reached them) | 0 checked, 0 unverified, 0 on-chain errors | INFO |
-| Gate-passers skipped by check budget | 4211 of 4508 | WARN |
+| Gate-passers skipped by check budget | 4202 of 4499 | WARN |
 | Paper candidates (last 24h) | 61 | INFO |
-| Labels finished / unknown or unreliable (last 24h) | 484 / 120 | ALERT |
+| Labels finished / unknown or unreliable (last 24h) | 488 / 123 | ALERT |
 | Labels overdue (> 6h past due) | 0 | OK |
 | Rules versions in use | 1.5.3-ae6803 (48) | OK |
 
-Candidates: NOAH (00:51), NOAH (01:51), NOAH (02:21), NOAH (02:51), NOAH (03:22), NOAH (03:52), Memeland (03:52), NOAH (04:22), NOAH (04:52), NOAH (05:52), PENGUIN (05:52), LOOT (05:52), NOAH (06:23), NOAH (06:53), NOAH (07:23), NOAH (07:53), NOAH (08:23), NOAH (08:53), NOAH (09:23), ORDOK (09:53), NOAH (09:53), ORDOK (10:23), NOAH (10:23), ORDOK (10:53), NOAH (10:53), ORDOK (11:23), NOAH (11:23), ON1 (11:53), AI (11:53), NOAH (11:53), Punch (11:53), PENGUIN (11:53), ON1 (12:24), NOAH (12:24), ON1 (12:54), NOAH (12:54), PENGUIN (12:54), NOAH (13:24), PENGUIN (13:24), NOAH (13:58), PENGUIN (13:58), NOAH (14:28), NOAH (14:58), NOAH (15:28), NOAH (15:58), NOAH (16:28), NOAH (16:59), NOAH (17:29), NOAH (17:59), NOAH (18:29), Punch (18:59), Punch (20:00), Punch (20:30), FAKE (21:30), Punch (21:30), Punch (22:00), Punch (22:30), Punch (23:01), Punch (23:31), Punch (00:01), Punch (00:31)
+Candidates: NOAH (01:51), NOAH (02:21), NOAH (02:51), NOAH (03:22), NOAH (03:52), Memeland (03:52), NOAH (04:22), NOAH (04:52), NOAH (05:52), PENGUIN (05:52), LOOT (05:52), NOAH (06:23), NOAH (06:53), NOAH (07:23), NOAH (07:53), NOAH (08:23), NOAH (08:53), NOAH (09:23), ORDOK (09:53), NOAH (09:53), ORDOK (10:23), NOAH (10:23), ORDOK (10:53), NOAH (10:53), ORDOK (11:23), NOAH (11:23), ON1 (11:53), AI (11:53), NOAH (11:53), Punch (11:53), PENGUIN (11:53), ON1 (12:24), NOAH (12:24), ON1 (12:54), NOAH (12:54), PENGUIN (12:54), NOAH (13:24), PENGUIN (13:24), NOAH (13:58), PENGUIN (13:58), NOAH (14:28), NOAH (14:58), NOAH (15:28), NOAH (15:58), NOAH (16:28), NOAH (16:59), NOAH (17:29), NOAH (17:59), NOAH (18:29), Punch (18:59), Punch (20:00), Punch (20:30), FAKE (21:30), Punch (21:30), Punch (22:00), Punch (22:30), Punch (23:01), Punch (23:31), Punch (00:01), Punch (00:31), Punch (01:01)
