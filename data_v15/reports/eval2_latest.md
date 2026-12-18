@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 953 |
-| sightings | 88905 |
-| liquid sightings | 52977 |
-| first liquid sightings = unique tokens with an outcome row | 3724 |
-|   young | 2413 |
+| eval-2 scans | 954 |
+| sightings | 89044 |
+| liquid sightings | 53076 |
+| first liquid sightings = unique tokens with an outcome row | 3725 |
+|   young | 2414 |
 |   mature | 1203 |
 |   other | 108 |
 | young with a comparator (cap 2) | 345 |
-| young without a comparator | 2068 |
+| young without a comparator | 2069 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 123 |
 | complete pairs (both 60m outcomes labelled) | 213 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1863/2413, no_valid_entry 76/2413, pending 8/2413, unknown 317/2413, unreliable 149/2413
+- young: labelled 1864/2414, no_valid_entry 76/2414, pending 7/2414, unknown 318/2414, unreliable 149/2414
 - mature: labelled 1125/1203, unknown 77/1203, unreliable 1/1203
-- no valid entry: young 76/2413, mature 0/1203
+- no valid entry: young 76/2414, mature 0/1203
 
 ## Effect (after costs; unit = scan)
 
@@ -2559,7 +2559,7 @@
 | 20261217T233144 | GREEN | CLAUDIA | 15666.29 | labelled | 36.53 |  |  |  | None | no eligible comparator |
 | 20261218T000144 | GREEN | Worgl | 20303.48 | labelled | -40.04 |  |  |  | None | no eligible comparator |
 | 20261218T000144 | GREEN | Groksia | 18041.35 | labelled | -36.41 |  |  |  | None | no eligible comparator |
-| 20261218T000144 | GREEN | AYO3 | 15301.49 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T000144 | GREEN | AYO3 | 15301.49 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261218T003144 | GREEN | Ollie | 35011.99 | labelled | -29.18 |  |  |  | None | no eligible comparator |
 | 20261218T010143 | GREEN | SPCHOL | 44627.98 | labelled | -80.33 |  |  |  | None | no eligible comparator |
 | 20261218T010143 | GREEN | TACO | 19206.85 | pending | None |  |  |  | None | no eligible comparator |
@@ -2572,8 +2572,9 @@
 | 20261218T030248 | NEUTRAL | Santadia | 25914.65 | labelled | -31.79 | 404 | 24474.45 | labelled | -30.78 |  |
 | 20261218T033247 | NEUTRAL | DOOMSDAY | 52646.58 | labelled | -27.87 | SAKURA | 80530.24 | labelled | -35.5 |  |
 | 20261218T033247 | NEUTRAL | SINGULARITY | 19178.78 | labelled | -28.99 |  |  |  | None | no eligible comparator |
-| 20261218T040247 | NEUTRAL | ARUNIKA | 22127.08 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T040247 | NEUTRAL | ARUNIKA | 22127.08 | labelled | -31.53 |  |  |  | None | no eligible comparator |
 | 20261218T043246 | NEUTRAL | 英伟达 | 23580.69 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T043246 | NEUTRAL | Edgemine | 23505.52 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T050342 | NEUTRAL | ZEROCOIN | 15934.80 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T050342 | NEUTRAL | Zerocoin | 15408.87 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T053342 | NEUTRAL | LZY DUR | 16582.64 | pending | None |  |  |  | None | no eligible comparator |
