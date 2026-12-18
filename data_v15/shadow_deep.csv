@@ -704,3 +704,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T030248-4JEX9Js1,REJECT,1,0,RugCheck danger flags: Low Liquidity,,young,1.416,28.581,,young_explore
 20261218T033247-2WqJ35eJ,REJECT,1,0,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership",,young,1.442,27.918,,young_explore
 20261218T033247-4JEX9Js1,REJECT,2,0,RugCheck danger flags: Low Liquidity; one wallet drives 49% of recent volume,,young,1.456,28.536,,young_explore
+20261218T040247-2WqJ35eJ,WATCH,0,0,,,young,1.456,28.551,,young_explore
+20261218T040247-4JEX9Js1,REJECT,3,0,sell test: selling $50 loses 23% (impact or hidden tax); RugCheck danger flags: Low Liquidity; selling $50 loses 23%,,young,1.426,28.57,,young_explore

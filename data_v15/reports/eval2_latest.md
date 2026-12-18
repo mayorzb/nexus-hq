@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 950 |
-| sightings | 88478 |
-| liquid sightings | 52675 |
-| first liquid sightings = unique tokens with an outcome row | 3719 |
-|   young | 2408 |
+| eval-2 scans | 951 |
+| sightings | 88618 |
+| liquid sightings | 52774 |
+| first liquid sightings = unique tokens with an outcome row | 3720 |
+|   young | 2409 |
 |   mature | 1203 |
 |   other | 108 |
 | young with a comparator (cap 2) | 345 |
-| young without a comparator | 2063 |
+| young without a comparator | 2064 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 125 |
 | complete pairs (both 60m outcomes labelled) | 211 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1859/2408, no_valid_entry 76/2408, pending 8/2408, unknown 316/2408, unreliable 149/2408
+- young: labelled 1860/2409, no_valid_entry 76/2409, pending 8/2409, unknown 316/2409, unreliable 149/2409
 - mature: labelled 1123/1203, pending 2/1203, unknown 77/1203, unreliable 1/1203
-- no valid entry: young 76/2408, mature 0/1203
+- no valid entry: young 76/2409, mature 0/1203
 
 ## Effect (after costs; unit = scan)
 
@@ -2568,7 +2568,8 @@
 | 20261218T013143 | GREEN | CHADMAS | 24033.56 | labelled | -40.21 |  |  |  | None | no eligible comparator |
 | 20261218T013143 | GREEN | e/opt | 15332.13 | labelled | -38.55 |  |  |  | None | no eligible comparator |
 | 20261218T020249 | GREEN | BTC | 21104.72 | labelled | -32.77 |  |  |  | None | no eligible comparator |
-| 20261218T023248 | NEUTRAL | ABTC | 25777.92 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T023248 | NEUTRAL | ABTC | 25777.92 | labelled | -39.05 |  |  |  | None | no eligible comparator |
 | 20261218T030248 | NEUTRAL | Santadia | 25914.65 | pending | None | 404 | 24474.45 | pending | None |  |
 | 20261218T033247 | NEUTRAL | DOOMSDAY | 52646.58 | pending | None | SAKURA | 80530.24 | pending | None |  |
 | 20261218T033247 | NEUTRAL | SINGULARITY | 19178.78 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T040247 | NEUTRAL | ARUNIKA | 22127.08 | pending | None |  |  |  | None | no eligible comparator |
