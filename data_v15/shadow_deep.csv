@@ -788,3 +788,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T173718-HrrPMWPW,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.664,28.403,owner program unreadable for 3 of 20 owners,young_explore
 20261218T180717-38mmcwTe,REJECT,1,0,"top-10 wallets own 43% of supply (pools, curves and burns excluded)",,young,1.504,29.054,,young_explore
 20261218T180717-7NUo73wk,WATCH,0,0,,,young,1.483,29.263,,young_explore
+20261218T183716-38mmcwTe,REJECT,1,0,"top-10 wallets own 42% of supply (pools, curves and burns excluded)",,young,1.484,28.716,,young_explore
+20261218T183716-HrrPMWPW,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.654,26.735,owner program unreadable for 2 of 20 owners,young_explore

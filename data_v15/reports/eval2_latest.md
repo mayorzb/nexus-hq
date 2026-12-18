@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 979 |
-| sightings | 92497 |
-| liquid sightings | 55504 |
+| eval-2 scans | 980 |
+| sightings | 92631 |
+| liquid sightings | 55593 |
 | first liquid sightings = unique tokens with an outcome row | 3761 |
 |   young | 2442 |
 |   mature | 1210 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1886/2442, no_valid_entry 76/2442, pending 6/2442, unknown 323/2442, unreliable 151/2442
+- young: labelled 1887/2442, no_valid_entry 76/2442, pending 5/2442, unknown 323/2442, unreliable 151/2442
 - mature: labelled 1131/1210, unknown 78/1210, unreliable 1/1210
 - no valid entry: young 76/2442, mature 0/1210
 
@@ -2602,7 +2602,7 @@
 | 20261218T160615 | NEUTRAL | CHEPE | 20577.14 | labelled | 36.83 |  |  |  | None | no eligible comparator |
 | 20261218T163615 | NEUTRAL | GLYF | 19995.56 | labelled | -54.56 |  |  |  | None | no eligible comparator |
 | 20261218T163615 | NEUTRAL | CHEPE | 16563.12 | labelled | -30.74 |  |  |  | None | no eligible comparator |
-| 20261218T170719 | NEUTRAL | OFF | 16635.83 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T170719 | NEUTRAL | OFF | 16635.83 | labelled | -41.07 |  |  |  | None | no eligible comparator |
 | 20261218T173718 | NEUTRAL | LUIGI | 15168.79 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T180717 | NEUTRAL | SI | 39149.02 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T180717 | NEUTRAL | 2SAKURAS | 24925.20 | pending | None |  |  |  | None | no eligible comparator |
