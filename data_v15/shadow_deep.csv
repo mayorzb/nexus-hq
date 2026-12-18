@@ -802,3 +802,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T210830-iXvfZqbU,WATCH,0,0,,,young,1.573,29.615,,young_explore
 20261218T213829-2kt3KXz3,WATCH,0,0,,,young,1.545,28.426,,young_explore
 20261218T213829-EVYrvi8a,REJECT,1,0,one wallet drives 36% of recent volume,,young,1.552,28.951,,young_explore
+20261218T220829-8J1rJYZN,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.716,28.2,owner program unreadable for 4 of 20 owners,young_explore
+20261218T220829-Dzsv2RBK,WATCH,0,0,,,young,1.548,58.48,,young_explore

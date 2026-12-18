@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 986 |
-| sightings | 93443 |
-| liquid sightings | 56181 |
-| first liquid sightings = unique tokens with an outcome row | 3776 |
-|   young | 2457 |
-|   mature | 1210 |
-|   other | 109 |
-| young with a comparator (cap 2) | 350 |
+| eval-2 scans | 987 |
+| sightings | 93586 |
+| liquid sightings | 56281 |
+| first liquid sightings = unique tokens with an outcome row | 3779 |
+|   young | 2458 |
+|   mature | 1211 |
+|   other | 110 |
+| young with a comparator (cap 2) | 351 |
 | young without a comparator | 2107 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 125 |
+|   pairs: young or mature outcome not yet usable | 126 |
 | complete pairs (both 60m outcomes labelled) | 216 |
 | scans contributing a complete pair | 143 |
 
 ## 60m outcome status by group
 
-- young: labelled 1897/2457, no_valid_entry 77/2457, pending 7/2457, unknown 325/2457, unreliable 151/2457
-- mature: labelled 1131/1210, unknown 78/1210, unreliable 1/1210
-- no valid entry: young 77/2457, mature 0/1210
+- young: labelled 1900/2458, no_valid_entry 77/2458, pending 5/2458, unknown 325/2458, unreliable 151/2458
+- mature: labelled 1131/1211, pending 1/1211, unknown 78/1211, unreliable 1/1211
+- no valid entry: young 77/2458, mature 0/1211
 
 ## Effect (after costs; unit = scan)
 
@@ -2615,10 +2615,11 @@
 | 20261218T200832 | NEUTRAL | vibe | 63454.07 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261218T200832 | NEUTRAL | Retail | 22394.16 | labelled | -48.48 |  |  |  | None | no eligible comparator |
 | 20261218T200832 | NEUTRAL | 20267 | 16946.28 | labelled | -32.27 |  |  |  | None | no eligible comparator |
-| 20261218T203831 | NEUTRAL | PQCA | 61557.91 | pending | None |  |  |  | None | no eligible comparator |
-| 20261218T203831 | NEUTRAL | WALTER | 35698.18 | pending | None |  |  |  | None | no eligible comparator |
-| 20261218T203831 | NEUTRAL | HIGHER | 20257.68 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T203831 | NEUTRAL | PQCA | 61557.91 | labelled | 3.86 |  |  |  | None | no eligible comparator |
+| 20261218T203831 | NEUTRAL | WALTER | 35698.18 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261218T203831 | NEUTRAL | HIGHER | 20257.68 | labelled | -31.33 |  |  |  | None | no eligible comparator |
 | 20261218T210830 | NEUTRAL | CLANKER | 86648.26 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T210830 | NEUTRAL | BAWK | 24092.90 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T213829 | NEUTRAL | Luigi | 20118.09 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T213829 | NEUTRAL | pixel | 20040.36 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T220829 | NEUTRAL | TRD | 16334.09 | pending | None |  豆豆 | 18436.25 | pending | None |  |
