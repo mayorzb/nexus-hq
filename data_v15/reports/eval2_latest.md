@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 966 |
-| sightings | 90718 |
-| liquid sightings | 54248 |
-| first liquid sightings = unique tokens with an outcome row | 3740 |
-|   young | 2423 |
-|   mature | 1208 |
+| eval-2 scans | 967 |
+| sightings | 90848 |
+| liquid sightings | 54341 |
+| first liquid sightings = unique tokens with an outcome row | 3745 |
+|   young | 2427 |
+|   mature | 1209 |
 |   other | 109 |
-| young with a comparator (cap 2) | 348 |
-| young without a comparator | 2075 |
+| young with a comparator (cap 2) | 350 |
+| young without a comparator | 2077 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 125 |
+|   pairs: young or mature outcome not yet usable | 127 |
 | complete pairs (both 60m outcomes labelled) | 214 |
 | scans contributing a complete pair | 142 |
 
 ## 60m outcome status by group
 
-- young: labelled 1871/2423, no_valid_entry 76/2423, pending 4/2423, unknown 321/2423, unreliable 151/2423
-- mature: labelled 1129/1208, unknown 78/1208, unreliable 1/1208
-- no valid entry: young 76/2423, mature 0/1208
+- young: labelled 1871/2427, no_valid_entry 76/2427, pending 8/2427, unknown 321/2427, unreliable 151/2427
+- mature: labelled 1129/1209, pending 1/1209, unknown 78/1209, unreliable 1/1209
+- no valid entry: young 76/2427, mature 0/1209
 
 ## Effect (after costs; unit = scan)
 
@@ -159,6 +159,7 @@
 - 20261216T202015-F6DxCAvk: ASSTRA (20261216T202015), PocketBrok (20261216T202015)
 - 20261217T095355-38g8dcuz: ZERODAY (20261217T095355), Meme (20261217T095355)
 - 20261217T162852-3oVKsxNz: George (20261217T162852), XMASPEPE (20261217T162852)
+- 20261218T120532-HvLwpXgH: Nvcrown (20261218T120532), Candle (20261218T120532)
 
 ## Every pair
 
@@ -2587,3 +2588,7 @@
 | 20261218T100434 | NEUTRAL | 绵绵羊 | 22916.50 | unreliable | None | BCAT | 17183.88 | labelled | -12.7 |  |
 | 20261218T113533 | NEUTRAL | CLIMBOAT | 76359.48 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T113533 | NEUTRAL | PEERSWAP | 18035.31 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T120532 | NEUTRAL | Nvcrown | 76227.87 | pending | None | EARTH | 40501.80 | pending | None |  |
+| 20261218T120532 | NEUTRAL | Candle | 23234.77 | pending | None | EARTH | 40501.80 | pending | None |  |
+| 20261218T120532 | NEUTRAL | Candle | 17641.27 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T120532 | NEUTRAL | GNGCTF | 15355.22 | pending | None |  |  |  | None | no eligible comparator |
