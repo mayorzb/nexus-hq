@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 967 |
-| sightings | 90848 |
-| liquid sightings | 54341 |
-| first liquid sightings = unique tokens with an outcome row | 3745 |
-|   young | 2427 |
+| eval-2 scans | 968 |
+| sightings | 90981 |
+| liquid sightings | 54436 |
+| first liquid sightings = unique tokens with an outcome row | 3746 |
+|   young | 2428 |
 |   mature | 1209 |
 |   other | 109 |
 | young with a comparator (cap 2) | 350 |
-| young without a comparator | 2077 |
+| young without a comparator | 2078 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 127 |
 | complete pairs (both 60m outcomes labelled) | 214 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1871/2427, no_valid_entry 76/2427, pending 8/2427, unknown 321/2427, unreliable 151/2427
+- young: labelled 1871/2428, no_valid_entry 76/2428, pending 8/2428, unknown 322/2428, unreliable 151/2428
 - mature: labelled 1129/1209, pending 1/1209, unknown 78/1209, unreliable 1/1209
-- no valid entry: young 76/2427, mature 0/1209
+- no valid entry: young 76/2428, mature 0/1209
 
 ## Effect (after costs; unit = scan)
 
@@ -2582,7 +2582,7 @@
 | 20261218T060341 | NEUTRAL | NETWORK | 15847.52 | labelled | -29.81 |  |  |  | None | no eligible comparator |
 | 20261218T063341 | NEUTRAL | e/opt | 19538.16 | labelled | 36.78 | ARUNIKA | 36828.57 | labelled | -36.77 |  |
 | 20261218T070340 | NEUTRAL | SOMETHING | 16107.14 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261218T070340 | NEUTRAL | Ah-Dai | 15937.61 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T070340 | NEUTRAL | Ah-Dai | 15937.61 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261218T090434 | NEUTRAL | FLONK | 21265.14 | pending | None | e/opt | 41682.31 | labelled | -2.34 |  |
 | 20261218T093434 | NEUTRAL | EDGEBALL | 15939.40 | labelled | -85.56 |  |  |  | None | no eligible comparator |
 | 20261218T100434 | NEUTRAL | 绵绵羊 | 22916.50 | unreliable | None | BCAT | 17183.88 | labelled | -12.7 |  |
@@ -2592,3 +2592,4 @@
 | 20261218T120532 | NEUTRAL | Candle | 23234.77 | pending | None | EARTH | 40501.80 | pending | None |  |
 | 20261218T120532 | NEUTRAL | Candle | 17641.27 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T120532 | NEUTRAL | GNGCTF | 15355.22 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T123531 | RED | GRINCH | 17797.66 | pending | None |  |  |  | None | no eligible comparator |

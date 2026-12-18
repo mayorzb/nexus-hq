@@ -736,3 +736,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T113533-DcduqNoX,REJECT,1,0,RugCheck danger flags: Large Amount of LP Unlocked,,young,1.513,28.449,,young_explore
 20261218T120532-2RyufpHp,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.6,28.403,owner program unreadable for 1 of 20 owners,young_explore
 20261218T120532-8Y7zzZdf,REJECT,1,0,RugCheck danger flags: Large Amount of LP Unlocked,,young,1.477,28.52,,young_explore
+20261218T123531-2qEHjDLD,REJECT,1,0,"top-10 wallets own 64% of supply (pools, curves and burns excluded)",,old,2.354,28.318,,regime
+20261218T123531-5yC9BM8K,REJECT,1,1,already 69% below its 48h peak (spike-then-bleed pattern),holder concentration unreadable,old,1.713,28.341,owner program unreadable for 1 of 20 owners,regime
+20261218T123531-6d9fD5Sx,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.591,28.328,owner program unreadable for 3 of 20 owners,regime
+20261218T123531-DEW9dSN6,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,2.385,27.642,owner program unreadable for 2 of 20 owners,regime
+20261218T123531-DwcBDuh9,REJECT,3,0,"top-10 wallets own 87% of supply (pools, curves and burns excluded); RugCheck danger flags: Large Amount of LP Unlocked; 54% of recent trades are the same size (bot fingerprint)",,young,1.505,21.926,,young_explore
+20261218T123531-Dz9mQ9Nz,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,2.368,27.625,owner program unreadable for 3 of 20 owners,regime
+20261218T123531-EWiVNxCq,REJECT,1,1,41% of recent trades are the same size (bot fingerprint),holder concentration unreadable,old,1.582,28.402,owner program unreadable for 1 of 20 owners,regime
+20261218T123531-NV2RYH95,WATCH,0,0,,,old,2.105,27.241,,regime
