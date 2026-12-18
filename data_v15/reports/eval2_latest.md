@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 980 |
-| sightings | 92631 |
-| liquid sightings | 55593 |
-| first liquid sightings = unique tokens with an outcome row | 3761 |
-|   young | 2442 |
+| eval-2 scans | 981 |
+| sightings | 92765 |
+| liquid sightings | 55692 |
+| first liquid sightings = unique tokens with an outcome row | 3764 |
+|   young | 2445 |
 |   mature | 1210 |
 |   other | 109 |
 | young with a comparator (cap 2) | 350 |
-| young without a comparator | 2092 |
+| young without a comparator | 2095 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 125 |
 | complete pairs (both 60m outcomes labelled) | 216 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1887/2442, no_valid_entry 76/2442, pending 5/2442, unknown 323/2442, unreliable 151/2442
+- young: labelled 1888/2445, no_valid_entry 76/2445, pending 7/2445, unknown 323/2445, unreliable 151/2445
 - mature: labelled 1131/1210, unknown 78/1210, unreliable 1/1210
-- no valid entry: young 76/2442, mature 0/1210
+- no valid entry: young 76/2445, mature 0/1210
 
 ## Effect (after costs; unit = scan)
 
@@ -2603,7 +2603,10 @@
 | 20261218T163615 | NEUTRAL | GLYF | 19995.56 | labelled | -54.56 |  |  |  | None | no eligible comparator |
 | 20261218T163615 | NEUTRAL | CHEPE | 16563.12 | labelled | -30.74 |  |  |  | None | no eligible comparator |
 | 20261218T170719 | NEUTRAL | OFF | 16635.83 | labelled | -41.07 |  |  |  | None | no eligible comparator |
-| 20261218T173718 | NEUTRAL | LUIGI | 15168.79 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T173718 | NEUTRAL | LUIGI | 15168.79 | labelled | -29.68 |  |  |  | None | no eligible comparator |
 | 20261218T180717 | NEUTRAL | SI | 39149.02 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T180717 | NEUTRAL | 2SAKURAS | 24925.20 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T180717 | NEUTRAL | WALTER | 17428.90 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T190715 | NEUTRAL | WALTER | 46562.42 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T190715 | NEUTRAL | FOLIO | 22503.02 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T190715 | NEUTRAL | vibe | 18346.17 | pending | None |  |  |  | None | no eligible comparator |
