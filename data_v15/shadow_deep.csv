@@ -806,3 +806,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T220829-Dzsv2RBK,WATCH,0,0,,,young,1.548,58.48,,young_explore
 20261218T223828-8J1rJYZN,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.718,42.399,owner program unreadable for 4 of 20 owners,young_explore
 20261218T223828-Dzsv2RBK,REJECT,2,0,sell test: selling $50 loses 26% (impact or hidden tax); selling $50 loses 26%,,young,1.575,43.49,,young_explore
+20261218T230943-8J1rJYZN,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,2.149,27.859,owner program unreadable for 4 of 20 owners,young_explore
+20261218T230943-Dzsv2RBK,REJECT,2,0,RugCheck danger flags: Creator history of rugged tokens; deployer has a rug / bad-history flag on RugCheck,,young,2.173,27.803,,young_explore

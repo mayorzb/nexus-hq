@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 988 |
-| sightings | 93718 |
-| liquid sightings | 56373 |
-| first liquid sightings = unique tokens with an outcome row | 3780 |
-|   young | 2459 |
+| eval-2 scans | 989 |
+| sightings | 93846 |
+| liquid sightings | 56459 |
+| first liquid sightings = unique tokens with an outcome row | 3781 |
+|   young | 2460 |
 |   mature | 1211 |
 |   other | 110 |
 | young with a comparator (cap 2) | 351 |
-| young without a comparator | 2108 |
+| young without a comparator | 2109 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 126 |
 | complete pairs (both 60m outcomes labelled) | 216 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1901/2459, no_valid_entry 77/2459, pending 5/2459, unknown 325/2459, unreliable 151/2459
+- young: labelled 1902/2460, no_valid_entry 78/2460, pending 4/2460, unknown 325/2460, unreliable 151/2460
 - mature: labelled 1131/1211, pending 1/1211, unknown 78/1211, unreliable 1/1211
-- no valid entry: young 77/2459, mature 0/1211
+- no valid entry: young 78/2460, mature 0/1211
 
 ## Effect (after costs; unit = scan)
 
@@ -2620,7 +2620,8 @@
 | 20261218T203831 | NEUTRAL | HIGHER | 20257.68 | labelled | -31.33 |  |  |  | None | no eligible comparator |
 | 20261218T210830 | NEUTRAL | CLANKER | 86648.26 | labelled | -44.24 |  |  |  | None | no eligible comparator |
 | 20261218T210830 | NEUTRAL | BAWK | 24092.90 | pending | None |  |  |  | None | no eligible comparator |
-| 20261218T213829 | NEUTRAL | Luigi | 20118.09 | pending | None |  |  |  | None | no eligible comparator |
-| 20261218T213829 | NEUTRAL | pixel | 20040.36 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T213829 | NEUTRAL | Luigi | 20118.09 | labelled | 36.81 |  |  |  | None | no eligible comparator |
+| 20261218T213829 | NEUTRAL | pixel | 20040.36 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261218T220829 | NEUTRAL | TRD | 16334.09 | pending | None |  豆豆 | 18436.25 | pending | None |  |
 | 20261218T223828 | NEUTRAL | ATTENTION | 17708.78 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T230943 | NEUTRAL | AGI | 21896.92 | pending | None |  |  |  | None | no eligible comparator |
