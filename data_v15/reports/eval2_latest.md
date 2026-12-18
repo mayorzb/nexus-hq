@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 971 |
-| sightings | 91396 |
-| liquid sightings | 54731 |
+| eval-2 scans | 972 |
+| sightings | 91525 |
+| liquid sightings | 54823 |
 | first liquid sightings = unique tokens with an outcome row | 3750 |
 |   young | 2431 |
 |   mature | 1210 |
@@ -22,8 +22,8 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1878/2431, no_valid_entry 76/2431, pending 4/2431, unknown 322/2431, unreliable 151/2431
-- mature: labelled 1130/1210, pending 1/1210, unknown 78/1210, unreliable 1/1210
+- young: labelled 1879/2431, no_valid_entry 76/2431, pending 2/2431, unknown 323/2431, unreliable 151/2431
+- mature: labelled 1131/1210, unknown 78/1210, unreliable 1/1210
 - no valid entry: young 76/2431, mature 0/1210
 
 ## Effect (after costs; unit = scan)
@@ -2583,7 +2583,7 @@
 | 20261218T063341 | NEUTRAL | e/opt | 19538.16 | labelled | 36.78 | ARUNIKA | 36828.57 | labelled | -36.77 |  |
 | 20261218T070340 | NEUTRAL | SOMETHING | 16107.14 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261218T070340 | NEUTRAL | Ah-Dai | 15937.61 | unknown | None |  |  |  | None | no eligible comparator |
-| 20261218T090434 | NEUTRAL | FLONK | 21265.14 | pending | None | e/opt | 41682.31 | labelled | -2.34 |  |
+| 20261218T090434 | NEUTRAL | FLONK | 21265.14 | unknown | None | e/opt | 41682.31 | labelled | -2.34 |  |
 | 20261218T093434 | NEUTRAL | EDGEBALL | 15939.40 | labelled | -85.56 |  |  |  | None | no eligible comparator |
 | 20261218T100434 | NEUTRAL | 绵绵羊 | 22916.50 | unreliable | None | BCAT | 17183.88 | labelled | -12.7 |  |
 | 20261218T113533 | NEUTRAL | CLIMBOAT | 76359.48 | labelled | -100.0 |  |  |  | None | no eligible comparator |
@@ -2593,6 +2593,6 @@
 | 20261218T120532 | NEUTRAL | Candle | 17641.27 | labelled | 36.67 |  |  |  | None | no eligible comparator |
 | 20261218T120532 | NEUTRAL | GNGCTF | 15355.22 | labelled | -79.95 |  |  |  | None | no eligible comparator |
 | 20261218T123531 | RED | GRINCH | 17797.66 | labelled | 36.68 |  |  |  | None | no eligible comparator |
-| 20261218T130530 | RED | HALO | 22155.78 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T130530 | RED | HALO | 22155.78 | labelled | -36.08 |  |  |  | None | no eligible comparator |
 | 20261218T133529 | RED | BALL | 19603.94 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T140618 | RED | gitworth | 16169.79 | pending | None |  |  |  | None | no eligible comparator |
