@@ -769,3 +769,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T140618-EWiVNxCq,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.543,28.453,owner program unreadable for 1 of 20 owners,regime
 20261218T140618-NV2RYH95,WATCH,0,0,,,old,1.839,28.161,,regime
 20261218T143617-DAgjw1fW,WATCH,0,0,,,young,1.521,28.481,,young_explore
+20261218T150617-2j5SaS7x,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.911,28.101,owner program unreadable for 3 of 17 owners,regime
+20261218T150617-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.171,28.832,"{'code': -32600, 'message': 'Request deprioritized due to number of accounts requested. Slow down requests or add filter",regime
+20261218T150617-6d9fD5Sx,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.508,28.488,owner program unreadable for 3 of 20 owners,regime
+20261218T150617-Dx29CyJ3,WATCH,0,0,,,young,1.474,27.65,,young_explore
+20261218T150617-Dz9mQ9Nz,REJECT,2,1,only 41 wallets made the last 300 trades (a few wallets dominate); one wallet drives 35% of recent volume,holder concentration unreadable,old,2.254,27.748,owner program unreadable for 3 of 20 owners,regime
+20261218T150617-EWiVNxCq,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,2.067,26.707,owner program unreadable for 2 of 20 owners,regime
+20261218T150617-NV2RYH95,WATCH,0,0,,,old,1.88,29.352,,regime
+20261218T150617-zHthVwuP,REJECT,2,1,"sell test failed: no sell route (NO_ROUTES_FOUND) (possible honeypot); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, Low Liquidity",holder concentration unreadable,young,1.404,28.579,owner program unreadable for 1 of 17 owners,young_explore
