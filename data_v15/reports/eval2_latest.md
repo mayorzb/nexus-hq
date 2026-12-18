@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 945 |
-| sightings | 87776 |
-| liquid sightings | 52193 |
-| first liquid sightings = unique tokens with an outcome row | 3709 |
-|   young | 2400 |
+| eval-2 scans | 946 |
+| sightings | 87912 |
+| liquid sightings | 52289 |
+| first liquid sightings = unique tokens with an outcome row | 3712 |
+|   young | 2403 |
 |   mature | 1201 |
 |   other | 108 |
 | young with a comparator (cap 2) | 343 |
-| young without a comparator | 2057 |
+| young without a comparator | 2060 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 123 |
 | complete pairs (both 60m outcomes labelled) | 211 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1851/2400, no_valid_entry 76/2400, pending 9/2400, unknown 315/2400, unreliable 149/2400
+- young: labelled 1853/2403, no_valid_entry 76/2403, pending 9/2403, unknown 316/2403, unreliable 149/2403
 - mature: labelled 1123/1201, unknown 77/1201, unreliable 1/1201
-- no valid entry: young 76/2400, mature 0/1201
+- no valid entry: young 76/2403, mature 0/1201
 
 ## Effect (after costs; unit = scan)
 
@@ -2541,7 +2541,7 @@
 | 20261217T185945 | GREEN | AssCoin | 18521.57 | labelled | -56.8 |  |  |  | None | no eligible comparator |
 | 20261217T200048 | GREEN | DOOM | 50595.09 | labelled | -11.45 |  |  |  | None | no eligible comparator |
 | 20261217T200048 | GREEN | AssCoin | 22057.36 | labelled | 36.9 |  |  |  | None | no eligible comparator |
-| 20261217T200048 | GREEN | NEMOCHONK | 16084.41 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T200048 | GREEN | NEMOCHONK | 16084.41 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261217T203047 | GREEN | Volvault | 75913.99 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261217T203047 | GREEN | AssCoin | 24706.54 | labelled | 36.99 |  |  |  | None | no eligible comparator |
 | 20261217T203047 | GREEN | TOYS | 18697.00 | labelled | -41.47 |  |  |  | None | no eligible comparator |
@@ -2557,10 +2557,13 @@
 | 20261217T233144 | GREEN | BITCAT | 19936.37 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261217T233144 | GREEN | $DRAANA | 19096.30 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T233144 | GREEN | CLAUDIA | 15666.29 | labelled | 36.53 |  |  |  | None | no eligible comparator |
-| 20261218T000144 | GREEN | Worgl | 20303.48 | pending | None |  |  |  | None | no eligible comparator |
-| 20261218T000144 | GREEN | Groksia | 18041.35 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T000144 | GREEN | Worgl | 20303.48 | labelled | -40.04 |  |  |  | None | no eligible comparator |
+| 20261218T000144 | GREEN | Groksia | 18041.35 | labelled | -36.41 |  |  |  | None | no eligible comparator |
 | 20261218T000144 | GREEN | AYO3 | 15301.49 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T003144 | GREEN | Ollie | 35011.99 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T010143 | GREEN | SPCHOL | 44627.98 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T010143 | GREEN | TACO | 19206.85 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T010143 | GREEN | inucentCA | 15641.62 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T013143 | GREEN | KESTREL | 33724.12 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T013143 | GREEN | CHADMAS | 24033.56 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T013143 | GREEN | e/opt | 15332.13 | pending | None |  |  |  | None | no eligible comparator |
