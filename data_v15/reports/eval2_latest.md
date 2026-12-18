@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 973 |
-| sightings | 91657 |
-| liquid sightings | 54915 |
-| first liquid sightings = unique tokens with an outcome row | 3751 |
-|   young | 2432 |
+| eval-2 scans | 974 |
+| sightings | 91793 |
+| liquid sightings | 55008 |
+| first liquid sightings = unique tokens with an outcome row | 3752 |
+|   young | 2433 |
 |   mature | 1210 |
 |   other | 109 |
 | young with a comparator (cap 2) | 350 |
-| young without a comparator | 2082 |
+| young without a comparator | 2083 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 125 |
 | complete pairs (both 60m outcomes labelled) | 216 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1880/2432, no_valid_entry 76/2432, pending 2/2432, unknown 323/2432, unreliable 151/2432
+- young: labelled 1880/2433, no_valid_entry 76/2433, pending 3/2433, unknown 323/2433, unreliable 151/2433
 - mature: labelled 1131/1210, unknown 78/1210, unreliable 1/1210
-- no valid entry: young 76/2432, mature 0/1210
+- no valid entry: young 76/2433, mature 0/1210
 
 ## Effect (after costs; unit = scan)
 
@@ -2597,3 +2597,4 @@
 | 20261218T133529 | RED | BALL | 19603.94 | labelled | 36.78 |  |  |  | None | no eligible comparator |
 | 20261218T140618 | RED | gitworth | 16169.79 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T150617 | RED | LIPREADER | 16784.96 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T153616 | NEUTRAL | RTM | 16715.01 | pending | None |  |  |  | None | no eligible comparator |

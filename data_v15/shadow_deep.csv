@@ -777,3 +777,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T150617-EWiVNxCq,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,2.067,26.707,owner program unreadable for 2 of 20 owners,regime
 20261218T150617-NV2RYH95,WATCH,0,0,,,old,1.88,29.352,,regime
 20261218T150617-zHthVwuP,REJECT,2,1,"sell test failed: no sell route (NO_ROUTES_FOUND) (possible honeypot); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, Low Liquidity",holder concentration unreadable,young,1.404,28.579,owner program unreadable for 1 of 17 owners,young_explore
+20261218T153616-Dx29CyJ3,REJECT,2,0,sell test: selling $50 loses 19% (impact or hidden tax); selling $50 loses 19%,,young,1.43,28.57,,young_explore
+20261218T153616-QsRnKwEE,WATCH,0,0,,,young,1.553,28.445,,young_explore
