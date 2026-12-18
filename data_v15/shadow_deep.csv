@@ -715,3 +715,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T060341-5cFa6gLj,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.3,28.681,owner program unreadable for 1 of 20 owners,young_explore
 20261218T060341-ByMS9y2n,WATCH,0,0,,,young,1.289,27.769,,young_explore
 20261218T063341-2FW6N66h,REJECT,1,0,RugCheck danger flags: Low Liquidity,,young,1.318,27.591,,young_explore
+20261218T070340-2FW6N66h,REJECT,1,0,RugCheck danger flags: Low Liquidity,,young,1.384,28.588,,young_explore
+20261218T070340-Ck9GN2bV,WATCH,0,0,,,young,1.308,28.694,,young_explore

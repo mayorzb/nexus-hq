@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 956 |
-| sightings | 89322 |
-| liquid sightings | 53275 |
-| first liquid sightings = unique tokens with an outcome row | 3729 |
-|   young | 2416 |
+| eval-2 scans | 957 |
+| sightings | 89464 |
+| liquid sightings | 53377 |
+| first liquid sightings = unique tokens with an outcome row | 3731 |
+|   young | 2418 |
 |   mature | 1205 |
 |   other | 108 |
 | young with a comparator (cap 2) | 346 |
-| young without a comparator | 2070 |
+| young without a comparator | 2072 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 124 |
 | complete pairs (both 60m outcomes labelled) | 213 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1867/2416, no_valid_entry 76/2416, pending 3/2416, unknown 320/2416, unreliable 150/2416
+- young: labelled 1867/2418, no_valid_entry 76/2418, pending 5/2418, unknown 320/2418, unreliable 150/2418
 - mature: labelled 1125/1205, pending 2/1205, unknown 77/1205, unreliable 1/1205
-- no valid entry: young 76/2416, mature 0/1205
+- no valid entry: young 76/2418, mature 0/1205
 
 ## Effect (after costs; unit = scan)
 
@@ -2580,3 +2580,5 @@
 | 20261218T053342 | NEUTRAL | LZY DUR | 16582.64 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T060341 | NEUTRAL | NETWORK | 15847.52 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T063341 | NEUTRAL | e/opt | 19538.16 | pending | None | ARUNIKA | 36828.57 | pending | None |  |
+| 20261218T070340 | NEUTRAL | SOMETHING | 16107.14 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T070340 | NEUTRAL | Ah-Dai | 15937.61 | pending | None |  |  |  | None | no eligible comparator |
