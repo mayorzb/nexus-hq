@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 958 |
-| sightings | 89616 |
-| liquid sightings | 53485 |
+| eval-2 scans | 959 |
+| sightings | 89754 |
+| liquid sightings | 53583 |
 | first liquid sightings = unique tokens with an outcome row | 3732 |
 |   young | 2418 |
 |   mature | 1205 |
@@ -16,21 +16,21 @@
 | young with a comparator (cap 2) | 346 |
 | young without a comparator | 2072 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 124 |
-| complete pairs (both 60m outcomes labelled) | 213 |
-| scans contributing a complete pair | 141 |
+|   pairs: young or mature outcome not yet usable | 123 |
+| complete pairs (both 60m outcomes labelled) | 214 |
+| scans contributing a complete pair | 142 |
 
 ## 60m outcome status by group
 
-- young: labelled 1868/2418, no_valid_entry 76/2418, pending 4/2418, unknown 320/2418, unreliable 150/2418
-- mature: labelled 1125/1205, pending 2/1205, unknown 77/1205, unreliable 1/1205
+- young: labelled 1869/2418, no_valid_entry 76/2418, pending 3/2418, unknown 320/2418, unreliable 150/2418
+- mature: labelled 1126/1205, pending 1/1205, unknown 77/1205, unreliable 1/1205
 - no valid entry: young 76/2418, mature 0/1205
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.42 points, 95% interval (-36.83, -19.72); scans with young worse 100/141
-- Pairs with young worse: 152/213 (71.4%); pair mean -26.47, median -26.59
-- Big loss (<= -20%): young 151/213, mature 55/213
+- Scan-level mean difference (young - mature): -27.7 points, 95% interval (-36.36, -18.82); scans with young worse 100/142
+- Pairs with young worse: 152/214 (71.0%); pair mean -26.0, median -26.54
+- Big loss (<= -20%): young 151/214, mature 56/214
 
 ## Comparator reuse (cap 2)
 
@@ -2579,6 +2579,6 @@
 | 20261218T050342 | NEUTRAL | Zerocoin | 15408.87 | labelled | -30.17 |  |  |  | None | no eligible comparator |
 | 20261218T053342 | NEUTRAL | LZY DUR | 16582.64 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T060341 | NEUTRAL | NETWORK | 15847.52 | labelled | -29.81 |  |  |  | None | no eligible comparator |
-| 20261218T063341 | NEUTRAL | e/opt | 19538.16 | pending | None | ARUNIKA | 36828.57 | pending | None |  |
+| 20261218T063341 | NEUTRAL | e/opt | 19538.16 | labelled | 36.78 | ARUNIKA | 36828.57 | labelled | -36.77 |  |
 | 20261218T070340 | NEUTRAL | SOMETHING | 16107.14 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T070340 | NEUTRAL | Ah-Dai | 15937.61 | pending | None |  |  |  | None | no eligible comparator |

@@ -719,3 +719,4 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T070340-Ck9GN2bV,WATCH,0,0,,,young,1.308,28.694,,young_explore
 20261218T073340-2FW6N66h,REJECT,2,0,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership; one wallet drives 45% of recent volume",,young,1.303,27.966,,young_explore
 20261218T073340-745wkbSp,REJECT,1,2,RugCheck danger flags: Low Liquidity,sell quote failed (no price or decimals to size the sell test); no sell quote,young,1.804,28.319,,young_explore
+20261218T080436-2FW6N66h,REJECT,1,0,RugCheck danger flags: Top 10 holders high ownership,,young,1.467,27.739,,young_explore
