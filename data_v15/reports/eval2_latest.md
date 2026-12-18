@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 989 |
-| sightings | 93846 |
-| liquid sightings | 56459 |
-| first liquid sightings = unique tokens with an outcome row | 3781 |
-|   young | 2460 |
-|   mature | 1211 |
+| eval-2 scans | 990 |
+| sightings | 93976 |
+| liquid sightings | 56548 |
+| first liquid sightings = unique tokens with an outcome row | 3783 |
+|   young | 2461 |
+|   mature | 1212 |
 |   other | 110 |
 | young with a comparator (cap 2) | 351 |
-| young without a comparator | 2109 |
+| young without a comparator | 2110 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 126 |
-| complete pairs (both 60m outcomes labelled) | 216 |
-| scans contributing a complete pair | 143 |
+|   pairs: young or mature outcome not yet usable | 125 |
+| complete pairs (both 60m outcomes labelled) | 217 |
+| scans contributing a complete pair | 144 |
 
 ## 60m outcome status by group
 
-- young: labelled 1902/2460, no_valid_entry 78/2460, pending 4/2460, unknown 325/2460, unreliable 151/2460
-- mature: labelled 1131/1211, pending 1/1211, unknown 78/1211, unreliable 1/1211
-- no valid entry: young 78/2460, mature 0/1211
+- young: labelled 1903/2461, no_valid_entry 78/2461, pending 4/2461, unknown 325/2461, unreliable 151/2461
+- mature: labelled 1132/1212, pending 1/1212, unknown 78/1212, unreliable 1/1212
+- no valid entry: young 78/2461, mature 0/1212
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.47 points, 95% interval (-36.96, -19.86); scans with young worse 101/143
-- Pairs with young worse: 154/216 (71.3%); pair mean -27.03, median -26.7
-- Big loss (<= -20%): young 153/216, mature 56/216
+- Scan-level mean difference (young - mature): -27.73 points, 95% interval (-36.2, -18.74); scans with young worse 101/144
+- Pairs with young worse: 154/217 (71.0%); pair mean -26.55, median -26.59
+- Big loss (<= -20%): young 153/217, mature 57/217
 
 ## Comparator reuse (cap 2)
 
@@ -2622,6 +2622,7 @@
 | 20261218T210830 | NEUTRAL | BAWK | 24092.90 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T213829 | NEUTRAL | Luigi | 20118.09 | labelled | 36.81 |  |  |  | None | no eligible comparator |
 | 20261218T213829 | NEUTRAL | pixel | 20040.36 | no_valid_entry | None |  |  |  | None | no eligible comparator |
-| 20261218T220829 | NEUTRAL | TRD | 16334.09 | pending | None |  豆豆 | 18436.25 | pending | None |  |
+| 20261218T220829 | NEUTRAL | TRD | 16334.09 | labelled | 36.58 |  豆豆 | 18436.25 | labelled | -40.84 |  |
 | 20261218T223828 | NEUTRAL | ATTENTION | 17708.78 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T230943 | NEUTRAL | AGI | 21896.92 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T233943 | GREEN | SAFEMARS | 29066.96 | pending | None |  |  |  | None | no eligible comparator |
