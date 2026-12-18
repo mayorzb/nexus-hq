@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 970 |
-| sightings | 91260 |
-| liquid sightings | 54634 |
-| first liquid sightings = unique tokens with an outcome row | 3749 |
-|   young | 2430 |
+| eval-2 scans | 971 |
+| sightings | 91396 |
+| liquid sightings | 54731 |
+| first liquid sightings = unique tokens with an outcome row | 3750 |
+|   young | 2431 |
 |   mature | 1210 |
 |   other | 109 |
 | young with a comparator (cap 2) | 350 |
-| young without a comparator | 2080 |
+| young without a comparator | 2081 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 127 |
-| complete pairs (both 60m outcomes labelled) | 214 |
-| scans contributing a complete pair | 142 |
+|   pairs: young or mature outcome not yet usable | 125 |
+| complete pairs (both 60m outcomes labelled) | 216 |
+| scans contributing a complete pair | 143 |
 
 ## 60m outcome status by group
 
-- young: labelled 1875/2430, no_valid_entry 76/2430, pending 6/2430, unknown 322/2430, unreliable 151/2430
+- young: labelled 1878/2431, no_valid_entry 76/2431, pending 4/2431, unknown 322/2431, unreliable 151/2431
 - mature: labelled 1130/1210, pending 1/1210, unknown 78/1210, unreliable 1/1210
-- no valid entry: young 76/2430, mature 0/1210
+- no valid entry: young 76/2431, mature 0/1210
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -27.7 points, 95% interval (-36.36, -18.82); scans with young worse 100/142
-- Pairs with young worse: 152/214 (71.0%); pair mean -26.0, median -26.54
-- Big loss (<= -20%): young 151/214, mature 56/214
+- Scan-level mean difference (young - mature): -28.47 points, 95% interval (-36.96, -19.86); scans with young worse 101/143
+- Pairs with young worse: 154/216 (71.3%); pair mean -27.03, median -26.7
+- Big loss (<= -20%): young 153/216, mature 56/216
 
 ## Comparator reuse (cap 2)
 
@@ -2588,10 +2588,11 @@
 | 20261218T100434 | NEUTRAL | 绵绵羊 | 22916.50 | unreliable | None | BCAT | 17183.88 | labelled | -12.7 |  |
 | 20261218T113533 | NEUTRAL | CLIMBOAT | 76359.48 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261218T113533 | NEUTRAL | PEERSWAP | 18035.31 | labelled | -34.94 |  |  |  | None | no eligible comparator |
-| 20261218T120532 | NEUTRAL | Nvcrown | 76227.87 | pending | None | EARTH | 40501.80 | labelled | 37.31 |  |
-| 20261218T120532 | NEUTRAL | Candle | 23234.77 | pending | None | EARTH | 40501.80 | labelled | 37.31 |  |
+| 20261218T120532 | NEUTRAL | Nvcrown | 76227.87 | labelled | -100.0 | EARTH | 40501.80 | labelled | 37.31 |  |
+| 20261218T120532 | NEUTRAL | Candle | 23234.77 | labelled | -100.0 | EARTH | 40501.80 | labelled | 37.31 |  |
 | 20261218T120532 | NEUTRAL | Candle | 17641.27 | labelled | 36.67 |  |  |  | None | no eligible comparator |
 | 20261218T120532 | NEUTRAL | GNGCTF | 15355.22 | labelled | -79.95 |  |  |  | None | no eligible comparator |
-| 20261218T123531 | RED | GRINCH | 17797.66 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T123531 | RED | GRINCH | 17797.66 | labelled | 36.68 |  |  |  | None | no eligible comparator |
 | 20261218T130530 | RED | HALO | 22155.78 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T133529 | RED | BALL | 19603.94 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T140618 | RED | gitworth | 16169.79 | pending | None |  |  |  | None | no eligible comparator |

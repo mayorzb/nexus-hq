@@ -760,3 +760,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T133529-Dz9mQ9Nz,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,2.345,27.641,owner program unreadable for 3 of 20 owners,regime
 20261218T133529-EWiVNxCq,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.583,26.909,owner program unreadable for 1 of 20 owners,regime
 20261218T133529-NV2RYH95,WATCH,0,0,,,old,1.972,29.537,,regime
+20261218T140618-3mpLFcLx,WATCH,0,0,,,young,1.533,22.079,,young_explore
+20261218T140618-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.657,28.337,owner program unreadable for 1 of 20 owners,regime
+20261218T140618-6d9fD5Sx,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.564,28.446,owner program unreadable for 3 of 20 owners,regime
+20261218T140618-DAgjw1fW,WATCH,0,0,,,young,1.41,28.588,,young_explore
+20261218T140618-DEW9dSN6,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,2.256,27.745,owner program unreadable for 2 of 20 owners,regime
+20261218T140618-Dz9mQ9Nz,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,2.193,27.818,owner program unreadable for 3 of 20 owners,regime
+20261218T140618-EWiVNxCq,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.543,28.453,owner program unreadable for 1 of 20 owners,regime
+20261218T140618-NV2RYH95,WATCH,0,0,,,old,1.839,28.161,,regime
