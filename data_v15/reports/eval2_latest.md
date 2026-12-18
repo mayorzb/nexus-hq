@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 965 |
-| sightings | 90587 |
-| liquid sightings | 54155 |
-| first liquid sightings = unique tokens with an outcome row | 3738 |
-|   young | 2421 |
+| eval-2 scans | 966 |
+| sightings | 90718 |
+| liquid sightings | 54248 |
+| first liquid sightings = unique tokens with an outcome row | 3740 |
+|   young | 2423 |
 |   mature | 1208 |
 |   other | 109 |
 | young with a comparator (cap 2) | 348 |
-| young without a comparator | 2073 |
+| young without a comparator | 2075 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 125 |
 | complete pairs (both 60m outcomes labelled) | 214 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1871/2421, no_valid_entry 76/2421, pending 3/2421, unknown 321/2421, unreliable 150/2421
-- mature: labelled 1128/1208, pending 2/1208, unknown 77/1208, unreliable 1/1208
-- no valid entry: young 76/2421, mature 0/1208
+- young: labelled 1871/2423, no_valid_entry 76/2423, pending 4/2423, unknown 321/2423, unreliable 151/2423
+- mature: labelled 1129/1208, unknown 78/1208, unreliable 1/1208
+- no valid entry: young 76/2423, mature 0/1208
 
 ## Effect (after costs; unit = scan)
 
@@ -2584,4 +2584,6 @@
 | 20261218T070340 | NEUTRAL | Ah-Dai | 15937.61 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T090434 | NEUTRAL | FLONK | 21265.14 | pending | None | e/opt | 41682.31 | labelled | -2.34 |  |
 | 20261218T093434 | NEUTRAL | EDGEBALL | 15939.40 | labelled | -85.56 |  |  |  | None | no eligible comparator |
-| 20261218T100434 | NEUTRAL | 绵绵羊 | 22916.50 | pending | None | BCAT | 17183.88 | pending | None |  |
+| 20261218T100434 | NEUTRAL | 绵绵羊 | 22916.50 | unreliable | None | BCAT | 17183.88 | labelled | -12.7 |  |
+| 20261218T113533 | NEUTRAL | CLIMBOAT | 76359.48 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T113533 | NEUTRAL | PEERSWAP | 18035.31 | pending | None |  |  |  | None | no eligible comparator |

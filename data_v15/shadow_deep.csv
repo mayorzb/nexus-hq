@@ -732,3 +732,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T103434-Dz9mQ9Nz,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,2.175,27.817,owner program unreadable for 3 of 20 owners,regime
 20261218T103434-EWiVNxCq,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.539,28.473,owner program unreadable for 1 of 20 owners,regime
 20261218T103434-NV2RYH95,WATCH,0,0,,,old,3.297,20.118,,regime
+20261218T113533-2RyufpHp,WATCH,0,0,,,young,1.603,27.411,,young_explore
+20261218T113533-DcduqNoX,REJECT,1,0,RugCheck danger flags: Large Amount of LP Unlocked,,young,1.513,28.449,,young_explore
