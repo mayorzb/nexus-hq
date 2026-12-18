@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 952 |
-| sightings | 88761 |
-| liquid sightings | 52876 |
-| first liquid sightings = unique tokens with an outcome row | 3722 |
-|   young | 2411 |
+| eval-2 scans | 953 |
+| sightings | 88905 |
+| liquid sightings | 52977 |
+| first liquid sightings = unique tokens with an outcome row | 3724 |
+|   young | 2413 |
 |   mature | 1203 |
 |   other | 108 |
 | young with a comparator (cap 2) | 345 |
-| young without a comparator | 2066 |
+| young without a comparator | 2068 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 124 |
-| complete pairs (both 60m outcomes labelled) | 212 |
-| scans contributing a complete pair | 140 |
+|   pairs: young or mature outcome not yet usable | 123 |
+| complete pairs (both 60m outcomes labelled) | 213 |
+| scans contributing a complete pair | 141 |
 
 ## 60m outcome status by group
 
-- young: labelled 1861/2411, no_valid_entry 76/2411, pending 9/2411, unknown 316/2411, unreliable 149/2411
-- mature: labelled 1124/1203, pending 1/1203, unknown 77/1203, unreliable 1/1203
-- no valid entry: young 76/2411, mature 0/1203
+- young: labelled 1863/2413, no_valid_entry 76/2413, pending 8/2413, unknown 317/2413, unreliable 149/2413
+- mature: labelled 1125/1203, unknown 77/1203, unreliable 1/1203
+- no valid entry: young 76/2413, mature 0/1203
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.68 points, 95% interval (-37.31, -20.2); scans with young worse 100/140
-- Pairs with young worse: 152/212 (71.7%); pair mean -26.63, median -26.7
-- Big loss (<= -20%): young 150/212, mature 54/212
+- Scan-level mean difference (young - mature): -28.42 points, 95% interval (-36.83, -19.72); scans with young worse 100/141
+- Pairs with young worse: 152/213 (71.4%); pair mean -26.47, median -26.59
+- Big loss (<= -20%): young 151/213, mature 55/213
 
 ## Comparator reuse (cap 2)
 
@@ -2555,7 +2555,7 @@
 | 20261217T233144 | GREEN | edge | 22030.42 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261217T233144 | GREEN | edge | 22028.72 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261217T233144 | GREEN | BITCAT | 19936.37 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261217T233144 | GREEN | $DRAANA | 19096.30 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T233144 | GREEN | $DRAANA | 19096.30 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261217T233144 | GREEN | CLAUDIA | 15666.29 | labelled | 36.53 |  |  |  | None | no eligible comparator |
 | 20261218T000144 | GREEN | Worgl | 20303.48 | labelled | -40.04 |  |  |  | None | no eligible comparator |
 | 20261218T000144 | GREEN | Groksia | 18041.35 | labelled | -36.41 |  |  |  | None | no eligible comparator |
@@ -2570,8 +2570,10 @@
 | 20261218T020249 | GREEN | BTC | 21104.72 | labelled | -32.77 |  |  |  | None | no eligible comparator |
 | 20261218T023248 | NEUTRAL | ABTC | 25777.92 | labelled | -39.05 |  |  |  | None | no eligible comparator |
 | 20261218T030248 | NEUTRAL | Santadia | 25914.65 | labelled | -31.79 | 404 | 24474.45 | labelled | -30.78 |  |
-| 20261218T033247 | NEUTRAL | DOOMSDAY | 52646.58 | pending | None | SAKURA | 80530.24 | pending | None |  |
-| 20261218T033247 | NEUTRAL | SINGULARITY | 19178.78 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T033247 | NEUTRAL | DOOMSDAY | 52646.58 | labelled | -27.87 | SAKURA | 80530.24 | labelled | -35.5 |  |
+| 20261218T033247 | NEUTRAL | SINGULARITY | 19178.78 | labelled | -28.99 |  |  |  | None | no eligible comparator |
 | 20261218T040247 | NEUTRAL | ARUNIKA | 22127.08 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T043246 | NEUTRAL | 英伟达 | 23580.69 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T043246 | NEUTRAL | Edgemine | 23505.52 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T050342 | NEUTRAL | ZEROCOIN | 15934.80 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T050342 | NEUTRAL | Zerocoin | 15408.87 | pending | None |  |  |  | None | no eligible comparator |
