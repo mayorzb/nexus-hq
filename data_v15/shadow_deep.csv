@@ -798,3 +798,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T200832-Huz7Gpt3,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.718,28.207,owner program unreadable for 1 of 20 owners,young_explore
 20261218T203831-2kt3KXz3,WATCH,0,0,,,young,1.556,28.486,,young_explore
 20261218T203831-iXvfZqbU,REJECT,3,0,sell test: selling $50 loses 22% (impact or hidden tax); one wallet drives 46% of recent volume; selling $50 loses 22%,,young,1.55,28.426,,young_explore
+20261218T210830-2kt3KXz3,WATCH,0,0,,,young,1.541,27.291,,young_explore
+20261218T210830-iXvfZqbU,WATCH,0,0,,,young,1.573,29.615,,young_explore
