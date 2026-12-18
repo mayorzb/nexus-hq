@@ -744,3 +744,11 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T123531-Dz9mQ9Nz,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,2.368,27.625,owner program unreadable for 3 of 20 owners,regime
 20261218T123531-EWiVNxCq,REJECT,1,1,41% of recent trades are the same size (bot fingerprint),holder concentration unreadable,old,1.582,28.402,owner program unreadable for 1 of 20 owners,regime
 20261218T123531-NV2RYH95,WATCH,0,0,,,old,2.105,27.241,,regime
+20261218T130530-2qEHjDLD,REJECT,1,0,"top-10 wallets own 64% of supply (pools, curves and burns excluded)",,old,2.17,27.89,,regime
+20261218T130530-5yC9BM8K,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.728,28.194,owner program unreadable for 1 of 20 owners,regime
+20261218T130530-6d9fD5Sx,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.586,27.718,owner program unreadable for 3 of 20 owners,regime
+20261218T130530-BqnbPDaF,REJECT,2,1,sell test: selling $50 loses 20% (impact or hidden tax); selling $50 loses 20%,holder concentration unreadable,young,1.493,21.755,owner program unreadable for 3 of 20 owners,young_explore
+20261218T130530-DEW9dSN6,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,2.507,28.208,owner program unreadable for 2 of 20 owners,regime
+20261218T130530-Dz9mQ9Nz,REJECT,1,1,one wallet drives 36% of recent volume,holder concentration unreadable,old,2.4,27.625,owner program unreadable for 3 of 20 owners,regime
+20261218T130530-EWiVNxCq,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,old,1.639,28.312,owner program unreadable for 1 of 20 owners,regime
+20261218T130530-NV2RYH95,WATCH,0,0,,,old,2.023,28.008,,regime
