@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 983 |
-| sightings | 93026 |
-| liquid sightings | 55883 |
-| first liquid sightings = unique tokens with an outcome row | 3769 |
-|   young | 2450 |
+| eval-2 scans | 984 |
+| sightings | 93160 |
+| liquid sightings | 55979 |
+| first liquid sightings = unique tokens with an outcome row | 3772 |
+|   young | 2453 |
 |   mature | 1210 |
 |   other | 109 |
 | young with a comparator (cap 2) | 350 |
-| young without a comparator | 2100 |
+| young without a comparator | 2103 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 125 |
 | complete pairs (both 60m outcomes labelled) | 216 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1891/2450, no_valid_entry 76/2450, pending 8/2450, unknown 324/2450, unreliable 151/2450
+- young: labelled 1893/2453, no_valid_entry 76/2453, pending 9/2453, unknown 324/2453, unreliable 151/2453
 - mature: labelled 1131/1210, unknown 78/1210, unreliable 1/1210
-- no valid entry: young 76/2450, mature 0/1210
+- no valid entry: young 76/2453, mature 0/1210
 
 ## Effect (after costs; unit = scan)
 
@@ -2607,11 +2607,14 @@
 | 20261218T180717 | NEUTRAL | SI | 39149.02 | labelled | 37.29 |  |  |  | None | no eligible comparator |
 | 20261218T180717 | NEUTRAL | 2SAKURAS | 24925.20 | labelled | 37.0 |  |  |  | None | no eligible comparator |
 | 20261218T180717 | NEUTRAL | WALTER | 17428.90 | labelled | 36.66 |  |  |  | None | no eligible comparator |
-| 20261218T190715 | NEUTRAL | WALTER | 46562.42 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T190715 | NEUTRAL | WALTER | 46562.42 | labelled | -32.02 |  |  |  | None | no eligible comparator |
 | 20261218T190715 | NEUTRAL | FOLIO | 22503.02 | pending | None |  |  |  | None | no eligible comparator |
-| 20261218T190715 | NEUTRAL | vibe | 18346.17 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T190715 | NEUTRAL | vibe | 18346.17 | labelled | -28.44 |  |  |  | None | no eligible comparator |
 | 20261218T193714 | NEUTRAL | UP | 21607.04 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T193714 | NEUTRAL | CLANKER | 15085.14 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T200832 | NEUTRAL | vibe | 63454.07 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T200832 | NEUTRAL | Retail | 22394.16 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T200832 | NEUTRAL | 20267 | 16946.28 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T203831 | NEUTRAL | PQCA | 61557.91 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T203831 | NEUTRAL | WALTER | 35698.18 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T203831 | NEUTRAL | HIGHER | 20257.68 | pending | None |  |  |  | None | no eligible comparator |
