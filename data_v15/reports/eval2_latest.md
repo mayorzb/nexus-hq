@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 960 |
-| sightings | 89893 |
-| liquid sightings | 53679 |
-| first liquid sightings = unique tokens with an outcome row | 3733 |
-|   young | 2418 |
-|   mature | 1206 |
+| eval-2 scans | 961 |
+| sightings | 90032 |
+| liquid sightings | 53775 |
+| first liquid sightings = unique tokens with an outcome row | 3735 |
+|   young | 2419 |
+|   mature | 1207 |
 |   other | 109 |
-| young with a comparator (cap 2) | 346 |
+| young with a comparator (cap 2) | 347 |
 | young without a comparator | 2072 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 123 |
+|   pairs: young or mature outcome not yet usable | 124 |
 | complete pairs (both 60m outcomes labelled) | 214 |
 | scans contributing a complete pair | 142 |
 
 ## 60m outcome status by group
 
-- young: labelled 1869/2418, no_valid_entry 76/2418, pending 3/2418, unknown 320/2418, unreliable 150/2418
-- mature: labelled 1126/1206, pending 2/1206, unknown 77/1206, unreliable 1/1206
-- no valid entry: young 76/2418, mature 0/1206
+- young: labelled 1870/2419, no_valid_entry 76/2419, pending 3/2419, unknown 320/2419, unreliable 150/2419
+- mature: labelled 1126/1207, pending 3/1207, unknown 77/1207, unreliable 1/1207
+- no valid entry: young 76/2419, mature 0/1207
 
 ## Effect (after costs; unit = scan)
 
@@ -2580,5 +2580,6 @@
 | 20261218T053342 | NEUTRAL | LZY DUR | 16582.64 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T060341 | NEUTRAL | NETWORK | 15847.52 | labelled | -29.81 |  |  |  | None | no eligible comparator |
 | 20261218T063341 | NEUTRAL | e/opt | 19538.16 | labelled | 36.78 | ARUNIKA | 36828.57 | labelled | -36.77 |  |
-| 20261218T070340 | NEUTRAL | SOMETHING | 16107.14 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T070340 | NEUTRAL | SOMETHING | 16107.14 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261218T070340 | NEUTRAL | Ah-Dai | 15937.61 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T090434 | NEUTRAL | FLONK | 21265.14 | pending | None | e/opt | 41682.31 | pending | None |  |

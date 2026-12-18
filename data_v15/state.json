@@ -1,6 +1,7 @@
 {
  "alerted": {
   "14coJKKEShg6ZaSKggQjubtKsCjWUZBWRa2v3E5ypump": "2026-11-21T21:56:18+00:00",
+  "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": "2026-12-18T09:04:34+00:00",
   "2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump": "2026-12-08T11:09:36+00:00",
   "2va3NUJtEcPemDYg2N1RgA79rPKGTGGJKo3gTY5zpump": "2026-11-26T17:54:57+00:00",
   "38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH": "2026-12-17T09:53:55+00:00",
@@ -61,5 +62,5 @@
   "run": "50251447810"
  },
  "last_report": "2026-12-18",
- "last_scan_finished": "2026-12-18T08:34:35+00:00"
+ "last_scan_finished": "2026-12-18T09:04:34+00:00"
 }
