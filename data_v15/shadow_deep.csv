@@ -702,3 +702,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T023248-6DHFFGa2,REJECT,2,0,RugCheck danger flags: Low Liquidity; one wallet drives 38% of recent volume,,young,1.39,27.635,,young_explore
 20261218T030248-2WqJ35eJ,REJECT,1,0,RugCheck danger flags: Low Liquidity,,young,1.431,27.84,,young_explore
 20261218T030248-4JEX9Js1,REJECT,1,0,RugCheck danger flags: Low Liquidity,,young,1.416,28.581,,young_explore
+20261218T033247-2WqJ35eJ,REJECT,1,0,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership",,young,1.442,27.918,,young_explore
+20261218T033247-4JEX9Js1,REJECT,2,0,RugCheck danger flags: Low Liquidity; one wallet drives 49% of recent volume,,young,1.456,28.536,,young_explore
