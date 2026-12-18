@@ -800,3 +800,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T203831-iXvfZqbU,REJECT,3,0,sell test: selling $50 loses 22% (impact or hidden tax); one wallet drives 46% of recent volume; selling $50 loses 22%,,young,1.55,28.426,,young_explore
 20261218T210830-2kt3KXz3,WATCH,0,0,,,young,1.541,27.291,,young_explore
 20261218T210830-iXvfZqbU,WATCH,0,0,,,young,1.573,29.615,,young_explore
+20261218T213829-2kt3KXz3,WATCH,0,0,,,young,1.545,28.426,,young_explore
+20261218T213829-EVYrvi8a,REJECT,1,0,one wallet drives 36% of recent volume,,young,1.552,28.951,,young_explore

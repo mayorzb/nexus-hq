@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 985 |
-| sightings | 93297 |
-| liquid sightings | 56076 |
-| first liquid sightings = unique tokens with an outcome row | 3774 |
-|   young | 2455 |
+| eval-2 scans | 986 |
+| sightings | 93443 |
+| liquid sightings | 56181 |
+| first liquid sightings = unique tokens with an outcome row | 3776 |
+|   young | 2457 |
 |   mature | 1210 |
 |   other | 109 |
 | young with a comparator (cap 2) | 350 |
-| young without a comparator | 2105 |
+| young without a comparator | 2107 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 125 |
 | complete pairs (both 60m outcomes labelled) | 216 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1895/2455, no_valid_entry 76/2455, pending 8/2455, unknown 325/2455, unreliable 151/2455
+- young: labelled 1897/2457, no_valid_entry 77/2457, pending 7/2457, unknown 325/2457, unreliable 151/2457
 - mature: labelled 1131/1210, unknown 78/1210, unreliable 1/1210
-- no valid entry: young 76/2455, mature 0/1210
+- no valid entry: young 77/2457, mature 0/1210
 
 ## Effect (after costs; unit = scan)
 
@@ -2612,11 +2612,13 @@
 | 20261218T190715 | NEUTRAL | vibe | 18346.17 | labelled | -28.44 |  |  |  | None | no eligible comparator |
 | 20261218T193714 | NEUTRAL | UP | 21607.04 | labelled | -28.25 |  |  |  | None | no eligible comparator |
 | 20261218T193714 | NEUTRAL | CLANKER | 15085.14 | labelled | 36.48 |  |  |  | None | no eligible comparator |
-| 20261218T200832 | NEUTRAL | vibe | 63454.07 | pending | None |  |  |  | None | no eligible comparator |
-| 20261218T200832 | NEUTRAL | Retail | 22394.16 | pending | None |  |  |  | None | no eligible comparator |
-| 20261218T200832 | NEUTRAL | 20267 | 16946.28 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T200832 | NEUTRAL | vibe | 63454.07 | no_valid_entry | None |  |  |  | None | no eligible comparator |
+| 20261218T200832 | NEUTRAL | Retail | 22394.16 | labelled | -48.48 |  |  |  | None | no eligible comparator |
+| 20261218T200832 | NEUTRAL | 20267 | 16946.28 | labelled | -32.27 |  |  |  | None | no eligible comparator |
 | 20261218T203831 | NEUTRAL | PQCA | 61557.91 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T203831 | NEUTRAL | WALTER | 35698.18 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T203831 | NEUTRAL | HIGHER | 20257.68 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T210830 | NEUTRAL | CLANKER | 86648.26 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T210830 | NEUTRAL | BAWK | 24092.90 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T213829 | NEUTRAL | Luigi | 20118.09 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T213829 | NEUTRAL | pixel | 20040.36 | pending | None |  |  |  | None | no eligible comparator |
