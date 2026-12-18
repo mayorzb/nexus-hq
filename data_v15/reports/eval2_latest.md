@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 943 |
-| sightings | 87509 |
-| liquid sightings | 52006 |
-| first liquid sightings = unique tokens with an outcome row | 3704 |
-|   young | 2396 |
+| eval-2 scans | 944 |
+| sightings | 87650 |
+| liquid sightings | 52104 |
+| first liquid sightings = unique tokens with an outcome row | 3706 |
+|   young | 2397 |
 |   mature | 1201 |
-|   other | 107 |
+|   other | 108 |
 | young with a comparator (cap 2) | 343 |
-| young without a comparator | 2053 |
+| young without a comparator | 2054 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 123 |
 | complete pairs (both 60m outcomes labelled) | 211 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1847/2396, no_valid_entry 76/2396, pending 10/2396, unknown 315/2396, unreliable 148/2396
+- young: labelled 1848/2397, no_valid_entry 76/2397, pending 10/2397, unknown 315/2397, unreliable 148/2397
 - mature: labelled 1122/1201, pending 1/1201, unknown 77/1201, unreliable 1/1201
-- no valid entry: young 76/2396, mature 0/1201
+- no valid entry: young 76/2397, mature 0/1201
 
 ## Effect (after costs; unit = scan)
 
@@ -2551,7 +2551,7 @@
 | 20261217T213047 | GREEN | TINFOIL | 28140.58 | labelled | -2.48 | FAKE | 24967.60 | unknown | None |  |
 | 20261217T220046 | GREEN | MDX | 32733.43 | labelled | 37.19 |  |  |  | None | no eligible comparator |
 | 20261217T223045 | GREEN | LOOP | 35534.05 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261217T230144 | GREEN | katakana | 19012.12 | pending | None |  |  |  | None | no eligible comparator |
+| 20261217T230144 | GREEN | katakana | 19012.12 | labelled | -38.34 |  |  |  | None | no eligible comparator |
 | 20261217T233144 | GREEN | edge | 22030.42 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T233144 | GREEN | edge | 22028.72 | pending | None |  |  |  | None | no eligible comparator |
 | 20261217T233144 | GREEN | BITCAT | 19936.37 | pending | None |  |  |  | None | no eligible comparator |
@@ -2560,3 +2560,4 @@
 | 20261218T000144 | GREEN | Worgl | 20303.48 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T000144 | GREEN | Groksia | 18041.35 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T000144 | GREEN | AYO3 | 15301.49 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T003144 | GREEN | Ollie | 35011.99 | pending | None |  |  |  | None | no eligible comparator |
