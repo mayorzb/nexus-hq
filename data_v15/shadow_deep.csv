@@ -700,3 +700,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T020249-CJFoEkY1,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.4,27.66,owner program unreadable for 4 of 20 owners,young_explore
 20261218T023248-2WqJ35eJ,REJECT,3,0,sell test: selling $50 loses 16% (impact or hidden tax); RugCheck danger flags: Low Liquidity; selling $50 loses 16%,,young,1.411,28.583,,young_explore
 20261218T023248-6DHFFGa2,REJECT,2,0,RugCheck danger flags: Low Liquidity; one wallet drives 38% of recent volume,,young,1.39,27.635,,young_explore
+20261218T030248-2WqJ35eJ,REJECT,1,0,RugCheck danger flags: Low Liquidity,,young,1.431,27.84,,young_explore
+20261218T030248-4JEX9Js1,REJECT,1,0,RugCheck danger flags: Low Liquidity,,young,1.416,28.581,,young_explore
