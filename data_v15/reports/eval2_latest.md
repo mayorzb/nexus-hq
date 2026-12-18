@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 964 |
-| sightings | 90453 |
-| liquid sightings | 54066 |
+| eval-2 scans | 965 |
+| sightings | 90587 |
+| liquid sightings | 54155 |
 | first liquid sightings = unique tokens with an outcome row | 3738 |
 |   young | 2421 |
 |   mature | 1208 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1870/2421, no_valid_entry 76/2421, pending 5/2421, unknown 320/2421, unreliable 150/2421
+- young: labelled 1871/2421, no_valid_entry 76/2421, pending 3/2421, unknown 321/2421, unreliable 150/2421
 - mature: labelled 1128/1208, pending 2/1208, unknown 77/1208, unreliable 1/1208
 - no valid entry: young 76/2421, mature 0/1208
 
@@ -2577,11 +2577,11 @@
 | 20261218T043246 | NEUTRAL | Edgemine | 23505.52 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261218T050342 | NEUTRAL | ZEROCOIN | 15934.80 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261218T050342 | NEUTRAL | Zerocoin | 15408.87 | labelled | -30.17 |  |  |  | None | no eligible comparator |
-| 20261218T053342 | NEUTRAL | LZY DUR | 16582.64 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T053342 | NEUTRAL | LZY DUR | 16582.64 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261218T060341 | NEUTRAL | NETWORK | 15847.52 | labelled | -29.81 |  |  |  | None | no eligible comparator |
 | 20261218T063341 | NEUTRAL | e/opt | 19538.16 | labelled | 36.78 | ARUNIKA | 36828.57 | labelled | -36.77 |  |
 | 20261218T070340 | NEUTRAL | SOMETHING | 16107.14 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261218T070340 | NEUTRAL | Ah-Dai | 15937.61 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T090434 | NEUTRAL | FLONK | 21265.14 | pending | None | e/opt | 41682.31 | labelled | -2.34 |  |
-| 20261218T093434 | NEUTRAL | EDGEBALL | 15939.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T093434 | NEUTRAL | EDGEBALL | 15939.40 | labelled | -85.56 |  |  |  | None | no eligible comparator |
 | 20261218T100434 | NEUTRAL | 绵绵羊 | 22916.50 | pending | None | BCAT | 17183.88 | pending | None |  |
