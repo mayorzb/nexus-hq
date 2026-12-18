@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 962 |
-| sightings | 90173 |
-| liquid sightings | 53873 |
-| first liquid sightings = unique tokens with an outcome row | 3736 |
-|   young | 2420 |
-|   mature | 1207 |
+| eval-2 scans | 963 |
+| sightings | 90314 |
+| liquid sightings | 53973 |
+| first liquid sightings = unique tokens with an outcome row | 3738 |
+|   young | 2421 |
+|   mature | 1208 |
 |   other | 109 |
-| young with a comparator (cap 2) | 347 |
+| young with a comparator (cap 2) | 348 |
 | young without a comparator | 2073 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 124 |
+|   pairs: young or mature outcome not yet usable | 125 |
 | complete pairs (both 60m outcomes labelled) | 214 |
 | scans contributing a complete pair | 142 |
 
 ## 60m outcome status by group
 
-- young: labelled 1870/2420, no_valid_entry 76/2420, pending 4/2420, unknown 320/2420, unreliable 150/2420
-- mature: labelled 1126/1207, pending 3/1207, unknown 77/1207, unreliable 1/1207
-- no valid entry: young 76/2420, mature 0/1207
+- young: labelled 1870/2421, no_valid_entry 76/2421, pending 5/2421, unknown 320/2421, unreliable 150/2421
+- mature: labelled 1127/1208, pending 3/1208, unknown 77/1208, unreliable 1/1208
+- no valid entry: young 76/2421, mature 0/1208
 
 ## Effect (after costs; unit = scan)
 
@@ -2584,3 +2584,4 @@
 | 20261218T070340 | NEUTRAL | Ah-Dai | 15937.61 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T090434 | NEUTRAL | FLONK | 21265.14 | pending | None | e/opt | 41682.31 | pending | None |  |
 | 20261218T093434 | NEUTRAL | EDGEBALL | 15939.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T100434 | NEUTRAL | 绵绵羊 | 22916.50 | pending | None | BCAT | 17183.88 | pending | None |  |
