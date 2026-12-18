@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 978 |
-| sightings | 92357 |
-| liquid sightings | 55404 |
-| first liquid sightings = unique tokens with an outcome row | 3758 |
-|   young | 2439 |
+| eval-2 scans | 979 |
+| sightings | 92497 |
+| liquid sightings | 55504 |
+| first liquid sightings = unique tokens with an outcome row | 3761 |
+|   young | 2442 |
 |   mature | 1210 |
 |   other | 109 |
 | young with a comparator (cap 2) | 350 |
-| young without a comparator | 2089 |
+| young without a comparator | 2092 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 125 |
 | complete pairs (both 60m outcomes labelled) | 216 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1884/2439, no_valid_entry 76/2439, pending 5/2439, unknown 323/2439, unreliable 151/2439
+- young: labelled 1886/2442, no_valid_entry 76/2442, pending 6/2442, unknown 323/2442, unreliable 151/2442
 - mature: labelled 1131/1210, unknown 78/1210, unreliable 1/1210
-- no valid entry: young 76/2439, mature 0/1210
+- no valid entry: young 76/2442, mature 0/1210
 
 ## Effect (after costs; unit = scan)
 
@@ -2600,7 +2600,10 @@
 | 20261218T153616 | NEUTRAL | RTM | 16715.01 | labelled | -34.74 |  |  |  | None | no eligible comparator |
 | 20261218T160615 | NEUTRAL | MULTIPOOL | 21056.90 | labelled | -48.12 |  |  |  | None | no eligible comparator |
 | 20261218T160615 | NEUTRAL | CHEPE | 20577.14 | labelled | 36.83 |  |  |  | None | no eligible comparator |
-| 20261218T163615 | NEUTRAL | GLYF | 19995.56 | pending | None |  |  |  | None | no eligible comparator |
-| 20261218T163615 | NEUTRAL | CHEPE | 16563.12 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T163615 | NEUTRAL | GLYF | 19995.56 | labelled | -54.56 |  |  |  | None | no eligible comparator |
+| 20261218T163615 | NEUTRAL | CHEPE | 16563.12 | labelled | -30.74 |  |  |  | None | no eligible comparator |
 | 20261218T170719 | NEUTRAL | OFF | 16635.83 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T173718 | NEUTRAL | LUIGI | 15168.79 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T180717 | NEUTRAL | SI | 39149.02 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T180717 | NEUTRAL | 2SAKURAS | 24925.20 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T180717 | NEUTRAL | WALTER | 17428.90 | pending | None |  |  |  | None | no eligible comparator |
