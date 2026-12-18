@@ -779,3 +779,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T150617-zHthVwuP,REJECT,2,1,"sell test failed: no sell route (NO_ROUTES_FOUND) (possible honeypot); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, Low Liquidity",holder concentration unreadable,young,1.404,28.579,owner program unreadable for 1 of 17 owners,young_explore
 20261218T153616-Dx29CyJ3,REJECT,2,0,sell test: selling $50 loses 19% (impact or hidden tax); selling $50 loses 19%,,young,1.43,28.57,,young_explore
 20261218T153616-QsRnKwEE,WATCH,0,0,,,young,1.553,28.445,,young_explore
+20261218T160615-HmC6344w,REJECT,2,1,sell test: selling $50 loses 27% (impact or hidden tax); selling $50 loses 27%,holder concentration unreadable,young,1.512,27.66,owner program unreadable for 1 of 20 owners,young_explore
+20261218T160615-WQnR7njT,REJECT,3,0,"top-10 wallets own 82% of supply (pools, curves and burns excluded); RugCheck danger flags: Large Amount of LP Unlocked; 49% of recent trades are the same size (bot fingerprint)",,young,1.427,28.579,,young_explore
