@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 951 |
-| sightings | 88618 |
-| liquid sightings | 52774 |
-| first liquid sightings = unique tokens with an outcome row | 3720 |
-|   young | 2409 |
+| eval-2 scans | 952 |
+| sightings | 88761 |
+| liquid sightings | 52876 |
+| first liquid sightings = unique tokens with an outcome row | 3722 |
+|   young | 2411 |
 |   mature | 1203 |
 |   other | 108 |
 | young with a comparator (cap 2) | 345 |
-| young without a comparator | 2064 |
+| young without a comparator | 2066 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 125 |
-| complete pairs (both 60m outcomes labelled) | 211 |
-| scans contributing a complete pair | 139 |
+|   pairs: young or mature outcome not yet usable | 124 |
+| complete pairs (both 60m outcomes labelled) | 212 |
+| scans contributing a complete pair | 140 |
 
 ## 60m outcome status by group
 
-- young: labelled 1860/2409, no_valid_entry 76/2409, pending 8/2409, unknown 316/2409, unreliable 149/2409
-- mature: labelled 1123/1203, pending 2/1203, unknown 77/1203, unreliable 1/1203
-- no valid entry: young 76/2409, mature 0/1203
+- young: labelled 1861/2411, no_valid_entry 76/2411, pending 9/2411, unknown 316/2411, unreliable 149/2411
+- mature: labelled 1124/1203, pending 1/1203, unknown 77/1203, unreliable 1/1203
+- no valid entry: young 76/2411, mature 0/1203
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -28.88 points, 95% interval (-37.59, -20.07); scans with young worse 99/139
-- Pairs with young worse: 151/211 (71.6%); pair mean -26.75, median -26.8
-- Big loss (<= -20%): young 149/211, mature 53/211
+- Scan-level mean difference (young - mature): -28.68 points, 95% interval (-37.31, -20.2); scans with young worse 100/140
+- Pairs with young worse: 152/212 (71.7%); pair mean -26.63, median -26.7
+- Big loss (<= -20%): young 150/212, mature 54/212
 
 ## Comparator reuse (cap 2)
 
@@ -2569,7 +2569,9 @@
 | 20261218T013143 | GREEN | e/opt | 15332.13 | labelled | -38.55 |  |  |  | None | no eligible comparator |
 | 20261218T020249 | GREEN | BTC | 21104.72 | labelled | -32.77 |  |  |  | None | no eligible comparator |
 | 20261218T023248 | NEUTRAL | ABTC | 25777.92 | labelled | -39.05 |  |  |  | None | no eligible comparator |
-| 20261218T030248 | NEUTRAL | Santadia | 25914.65 | pending | None | 404 | 24474.45 | pending | None |  |
+| 20261218T030248 | NEUTRAL | Santadia | 25914.65 | labelled | -31.79 | 404 | 24474.45 | labelled | -30.78 |  |
 | 20261218T033247 | NEUTRAL | DOOMSDAY | 52646.58 | pending | None | SAKURA | 80530.24 | pending | None |  |
 | 20261218T033247 | NEUTRAL | SINGULARITY | 19178.78 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T040247 | NEUTRAL | ARUNIKA | 22127.08 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T043246 | NEUTRAL | 英伟达 | 23580.69 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T043246 | NEUTRAL | Edgemine | 23505.52 | pending | None |  |  |  | None | no eligible comparator |
