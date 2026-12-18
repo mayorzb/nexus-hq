@@ -688,3 +688,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261217T230144-AqiLGoAs,REJECT,1,1,RugCheck danger flags: Low Liquidity,holder concentration unreadable,young,1.469,28.403,owner program unreadable for 2 of 20 owners,young_explore
 20261217T233144-6QqBQebU,REJECT,1,0,RugCheck danger flags: Low Liquidity,,young,2.456,27.545,,young_explore
 20261217T233144-AqiLGoAs,REJECT,1,1,RugCheck danger flags: Low Liquidity,holder concentration unreadable,young,1.529,28.333,owner program unreadable for 2 of 20 owners,young_explore
+20261218T000144-AqiLGoAs,REJECT,1,1,"RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, High ownership",holder concentration unreadable,young,1.462,28.883,owner program unreadable for 2 of 20 owners,young_explore
+20261218T000144-CJFoEkY1,REJECT,1,1,RugCheck danger flags: Low Liquidity,holder concentration unreadable,young,1.454,28.172,owner program unreadable for 2 of 20 owners,young_explore
