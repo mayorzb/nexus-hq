@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 947 |
-| sightings | 88055 |
-| liquid sightings | 52386 |
-| first liquid sightings = unique tokens with an outcome row | 3713 |
-|   young | 2404 |
+| eval-2 scans | 948 |
+| sightings | 88193 |
+| liquid sightings | 52481 |
+| first liquid sightings = unique tokens with an outcome row | 3714 |
+|   young | 2405 |
 |   mature | 1201 |
 |   other | 108 |
 | young with a comparator (cap 2) | 343 |
-| young without a comparator | 2061 |
+| young without a comparator | 2062 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 123 |
 | complete pairs (both 60m outcomes labelled) | 211 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1854/2404, no_valid_entry 76/2404, pending 9/2404, unknown 316/2404, unreliable 149/2404
+- young: labelled 1855/2405, no_valid_entry 76/2405, pending 9/2405, unknown 316/2405, unreliable 149/2405
 - mature: labelled 1123/1201, unknown 77/1201, unreliable 1/1201
-- no valid entry: young 76/2404, mature 0/1201
+- no valid entry: young 76/2405, mature 0/1201
 
 ## Effect (after costs; unit = scan)
 
@@ -2561,10 +2561,11 @@
 | 20261218T000144 | GREEN | Groksia | 18041.35 | labelled | -36.41 |  |  |  | None | no eligible comparator |
 | 20261218T000144 | GREEN | AYO3 | 15301.49 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T003144 | GREEN | Ollie | 35011.99 | labelled | -29.18 |  |  |  | None | no eligible comparator |
-| 20261218T010143 | GREEN | SPCHOL | 44627.98 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T010143 | GREEN | SPCHOL | 44627.98 | labelled | -80.33 |  |  |  | None | no eligible comparator |
 | 20261218T010143 | GREEN | TACO | 19206.85 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T010143 | GREEN | inucentCA | 15641.62 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T013143 | GREEN | KESTREL | 33724.12 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T013143 | GREEN | CHADMAS | 24033.56 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T013143 | GREEN | e/opt | 15332.13 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T020249 | GREEN | BTC | 21104.72 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T023248 | NEUTRAL | ABTC | 25777.92 | pending | None |  |  |  | None | no eligible comparator |
