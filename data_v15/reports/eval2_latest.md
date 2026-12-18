@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 975 |
-| sightings | 91931 |
-| liquid sightings | 55106 |
-| first liquid sightings = unique tokens with an outcome row | 3754 |
-|   young | 2435 |
+| eval-2 scans | 976 |
+| sightings | 92070 |
+| liquid sightings | 55205 |
+| first liquid sightings = unique tokens with an outcome row | 3756 |
+|   young | 2437 |
 |   mature | 1210 |
 |   other | 109 |
 | young with a comparator (cap 2) | 350 |
-| young without a comparator | 2085 |
+| young without a comparator | 2087 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 125 |
 | complete pairs (both 60m outcomes labelled) | 216 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1880/2435, no_valid_entry 76/2435, pending 5/2435, unknown 323/2435, unreliable 151/2435
+- young: labelled 1881/2437, no_valid_entry 76/2437, pending 6/2437, unknown 323/2437, unreliable 151/2437
 - mature: labelled 1131/1210, unknown 78/1210, unreliable 1/1210
-- no valid entry: young 76/2435, mature 0/1210
+- no valid entry: young 76/2437, mature 0/1210
 
 ## Effect (after costs; unit = scan)
 
@@ -2596,7 +2596,9 @@
 | 20261218T130530 | RED | HALO | 22155.78 | labelled | -36.08 |  |  |  | None | no eligible comparator |
 | 20261218T133529 | RED | BALL | 19603.94 | labelled | 36.78 |  |  |  | None | no eligible comparator |
 | 20261218T140618 | RED | gitworth | 16169.79 | pending | None |  |  |  | None | no eligible comparator |
-| 20261218T150617 | RED | LIPREADER | 16784.96 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T150617 | RED | LIPREADER | 16784.96 | labelled | -34.27 |  |  |  | None | no eligible comparator |
 | 20261218T153616 | NEUTRAL | RTM | 16715.01 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T160615 | NEUTRAL | MULTIPOOL | 21056.90 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T160615 | NEUTRAL | CHEPE | 20577.14 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T163615 | NEUTRAL | GLYF | 19995.56 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T163615 | NEUTRAL | CHEPE | 16563.12 | pending | None |  |  |  | None | no eligible comparator |
