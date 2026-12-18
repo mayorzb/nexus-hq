@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 963 |
-| sightings | 90314 |
-| liquid sightings | 53973 |
+| eval-2 scans | 964 |
+| sightings | 90453 |
+| liquid sightings | 54066 |
 | first liquid sightings = unique tokens with an outcome row | 3738 |
 |   young | 2421 |
 |   mature | 1208 |
@@ -23,7 +23,7 @@
 ## 60m outcome status by group
 
 - young: labelled 1870/2421, no_valid_entry 76/2421, pending 5/2421, unknown 320/2421, unreliable 150/2421
-- mature: labelled 1127/1208, pending 3/1208, unknown 77/1208, unreliable 1/1208
+- mature: labelled 1128/1208, pending 2/1208, unknown 77/1208, unreliable 1/1208
 - no valid entry: young 76/2421, mature 0/1208
 
 ## Effect (after costs; unit = scan)
@@ -2582,6 +2582,6 @@
 | 20261218T063341 | NEUTRAL | e/opt | 19538.16 | labelled | 36.78 | ARUNIKA | 36828.57 | labelled | -36.77 |  |
 | 20261218T070340 | NEUTRAL | SOMETHING | 16107.14 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261218T070340 | NEUTRAL | Ah-Dai | 15937.61 | pending | None |  |  |  | None | no eligible comparator |
-| 20261218T090434 | NEUTRAL | FLONK | 21265.14 | pending | None | e/opt | 41682.31 | pending | None |  |
+| 20261218T090434 | NEUTRAL | FLONK | 21265.14 | pending | None | e/opt | 41682.31 | labelled | -2.34 |  |
 | 20261218T093434 | NEUTRAL | EDGEBALL | 15939.40 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T100434 | NEUTRAL | 绵绵羊 | 22916.50 | pending | None | BCAT | 17183.88 | pending | None |  |
