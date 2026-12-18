@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 954 |
-| sightings | 89044 |
-| liquid sightings | 53076 |
-| first liquid sightings = unique tokens with an outcome row | 3725 |
-|   young | 2414 |
-|   mature | 1203 |
+| eval-2 scans | 955 |
+| sightings | 89181 |
+| liquid sightings | 53174 |
+| first liquid sightings = unique tokens with an outcome row | 3727 |
+|   young | 2415 |
+|   mature | 1204 |
 |   other | 108 |
 | young with a comparator (cap 2) | 345 |
-| young without a comparator | 2069 |
+| young without a comparator | 2070 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 123 |
 | complete pairs (both 60m outcomes labelled) | 213 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1864/2414, no_valid_entry 76/2414, pending 7/2414, unknown 318/2414, unreliable 149/2414
-- mature: labelled 1125/1203, unknown 77/1203, unreliable 1/1203
-- no valid entry: young 76/2414, mature 0/1203
+- young: labelled 1865/2415, no_valid_entry 76/2415, pending 6/2415, unknown 318/2415, unreliable 150/2415
+- mature: labelled 1125/1204, pending 1/1204, unknown 77/1204, unreliable 1/1204
+- no valid entry: young 76/2415, mature 0/1204
 
 ## Effect (after costs; unit = scan)
 
@@ -2573,8 +2573,9 @@
 | 20261218T033247 | NEUTRAL | DOOMSDAY | 52646.58 | labelled | -27.87 | SAKURA | 80530.24 | labelled | -35.5 |  |
 | 20261218T033247 | NEUTRAL | SINGULARITY | 19178.78 | labelled | -28.99 |  |  |  | None | no eligible comparator |
 | 20261218T040247 | NEUTRAL | ARUNIKA | 22127.08 | labelled | -31.53 |  |  |  | None | no eligible comparator |
-| 20261218T043246 | NEUTRAL | 英伟达 | 23580.69 | pending | None |  |  |  | None | no eligible comparator |
-| 20261218T043246 | NEUTRAL | Edgemine | 23505.52 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T043246 | NEUTRAL | 英伟达 | 23580.69 | labelled | 36.96 |  |  |  | None | no eligible comparator |
+| 20261218T043246 | NEUTRAL | Edgemine | 23505.52 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261218T050342 | NEUTRAL | ZEROCOIN | 15934.80 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T050342 | NEUTRAL | Zerocoin | 15408.87 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T053342 | NEUTRAL | LZY DUR | 16582.64 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T060341 | NEUTRAL | NETWORK | 15847.52 | pending | None |  |  |  | None | no eligible comparator |
