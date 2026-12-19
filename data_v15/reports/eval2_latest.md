@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1022 |
-| sightings | 98330 |
-| liquid sightings | 59640 |
-| first liquid sightings = unique tokens with an outcome row | 3832 |
-|   young | 2503 |
-|   mature | 1219 |
+| eval-2 scans | 1023 |
+| sightings | 98464 |
+| liquid sightings | 59738 |
+| first liquid sightings = unique tokens with an outcome row | 3835 |
+|   young | 2505 |
+|   mature | 1220 |
 |   other | 110 |
 | young with a comparator (cap 2) | 360 |
-| young without a comparator | 2143 |
+| young without a comparator | 2145 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 131 |
 | complete pairs (both 60m outcomes labelled) | 220 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1929/2503, no_valid_entry 79/2503, pending 6/2503, unknown 331/2503, unreliable 158/2503
-- mature: labelled 1138/1219, unknown 80/1219, unreliable 1/1219
-- no valid entry: young 79/2503, mature 0/1219
+- young: labelled 1929/2505, no_valid_entry 79/2505, pending 8/2505, unknown 331/2505, unreliable 158/2505
+- mature: labelled 1138/1220, pending 1/1220, unknown 80/1220, unreliable 1/1220
+- no valid entry: young 79/2505, mature 0/1220
 
 ## Effect (after costs; unit = scan)
 
@@ -2671,3 +2671,5 @@
 | 20261219T151452 | GREEN | Xmas Frog | 27903.29 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T151452 | GREEN | TAYA | 17669.92 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T154451 | GREEN | Leoroc | 79674.23 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T161451 | GREEN | Oatmeow | 20080.78 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T161451 | GREEN | SOLCAT | 17960.93 | pending | None |  |  |  | None | no eligible comparator |
