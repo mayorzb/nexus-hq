@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1009 |
-| sightings | 96577 |
-| liquid sightings | 58355 |
-| first liquid sightings = unique tokens with an outcome row | 3812 |
-|   young | 2486 |
+| eval-2 scans | 1010 |
+| sightings | 96712 |
+| liquid sightings | 58451 |
+| first liquid sightings = unique tokens with an outcome row | 3814 |
+|   young | 2488 |
 |   mature | 1216 |
 |   other | 110 |
 | young with a comparator (cap 2) | 356 |
-| young without a comparator | 2130 |
+| young without a comparator | 2132 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 129 |
 | complete pairs (both 60m outcomes labelled) | 218 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1916/2486, no_valid_entry 79/2486, pending 5/2486, unknown 328/2486, unreliable 158/2486
+- young: labelled 1916/2488, no_valid_entry 79/2488, pending 7/2488, unknown 328/2488, unreliable 158/2488
 - mature: labelled 1136/1216, unknown 79/1216, unreliable 1/1216
-- no valid entry: young 79/2486, mature 0/1216
+- no valid entry: young 79/2488, mature 0/1216
 
 ## Effect (after costs; unit = scan)
 
@@ -2653,3 +2653,5 @@
 | 20261219T084222 | GREEN | CLAV | 20234.81 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T091221 | GREEN | Collective | 20888.95 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T091221 | GREEN | DICE | 17071.96 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T094220 | GREEN | SANTAMUS | 33606.05 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T094220 | GREEN | 懒羊羊 | 24995.00 | pending | None |  |  |  | None | no eligible comparator |
