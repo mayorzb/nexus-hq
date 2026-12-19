@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1030 |
-| sightings | 99395 |
-| liquid sightings | 60405 |
-| first liquid sightings = unique tokens with an outcome row | 3845 |
-|   young | 2512 |
+| eval-2 scans | 1031 |
+| sightings | 99530 |
+| liquid sightings | 60501 |
+| first liquid sightings = unique tokens with an outcome row | 3846 |
+|   young | 2513 |
 |   mature | 1221 |
 |   other | 112 |
 | young with a comparator (cap 2) | 361 |
-| young without a comparator | 2151 |
+| young without a comparator | 2152 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 131 |
 | complete pairs (both 60m outcomes labelled) | 221 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1938/2512, no_valid_entry 80/2512, pending 3/2512, unknown 332/2512, unreliable 159/2512
+- young: labelled 1938/2513, no_valid_entry 80/2513, pending 4/2513, unknown 332/2513, unreliable 159/2513
 - mature: labelled 1140/1221, unknown 80/1221, unreliable 1/1221
-- no valid entry: young 80/2512, mature 0/1221
+- no valid entry: young 80/2513, mature 0/1221
 
 ## Effect (after costs; unit = scan)
 
@@ -2680,3 +2680,4 @@
 | 20261219T181614 | GREEN | NR | 17474.69 | labelled | 36.66 |  |  |  | None | no eligible comparator |
 | 20261219T191612 | GREEN | INSTAR | 15494.76 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T194612 | GREEN | $SAKURA | 44739.77 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T201736 | GREEN | SixM | 25374.83 | pending | None |  |  |  | None | no eligible comparator |
