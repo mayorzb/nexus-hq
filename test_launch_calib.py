@@ -1,5 +1,5 @@
-"""launch_calib v2 against an exact simulated Pump.fun curve (no network)."""
-import csv, math, os, tempfile, unittest, urllib.error
+"""launch_calib v3 against an exact simulated Pump.fun curve (no network): measurement, eligibility, stop lock."""
+import contextlib, csv, io, math, os, tempfile, unittest, urllib.error
 
 import launch_calib as LC
 
@@ -33,8 +33,9 @@ class Curve:
         return int((self.x - LC.K_PUMP / (self.y + t)) * 1e9)
 
 
-def make_get(mints, curve, exit_codes=(), buy_fail=None):
+def make_get(mints, curve, exit_codes=(), buy_fail=None, slots=(100, 100), ref_label="Pump.fun"):
     exit_codes = list(exit_codes)
+    calls = {"n": 0}
     def get(url):
         if "new_pools" in url:
             return gt_page(mints)
@@ -43,8 +44,11 @@ def make_get(mints, curve, exit_codes=(), buy_fail=None):
         if inp == WSOL:
             if buy_fail:
                 raise urllib.error.HTTPError(url, buy_fail, "x", {}, None)
-            return {"outAmount": str(curve.buy(amt / 1e9)), "contextSlot": 100, "priceImpactPct": "0",
-                    "routePlan": [{"swapInfo": {"label": "Pump.fun"}}]}
+            calls["n"] += 1
+            is_ref = calls["n"] % 2 == 1
+            return {"outAmount": str(curve.buy(amt / 1e9)), "contextSlot": slots[0] if is_ref else slots[1],
+                    "priceImpactPct": "0",
+                    "routePlan": [{"swapInfo": {"label": ref_label if is_ref else "Pump.fun"}}]}
         if exit_codes:
             c = exit_codes.pop(0)
             if c != 200:
@@ -93,6 +97,56 @@ class V2(unittest.TestCase):
         self.assertEqual(self.run_(make_get(["M1"], Curve())), [])
         with open(os.path.join(self.d, LC.OUT)) as fh:
             self.assertEqual(len(list(csv.DictReader(fh))), 1)
+
+
+class Eligibility(V2):
+    def test_clean_row_eligible_for_all_jobs(self):
+        r = self.run_(make_get(["M1"], Curve()))[0]
+        self.assertEqual((r["jobs"], r["excluded_because"]), ("haircut;formula;exit", ""))
+        self.assertAlmostEqual(r["slippage_tax_pct"], r["actual_impact_pct"] - r["model_impact_pct"], places=3)
+        self.assertEqual(r["tax_material"], 0)
+
+    def test_slot_gap_drops_formula_only(self):
+        r = self.run_(make_get(["M1"], Curve(), slots=(100, 103)))[0]
+        self.assertEqual(r["jobs"], "haircut;exit")
+        self.assertIn("formula:slot_delta", r["excluded_because"])
+
+    def test_route_mismatch_excluded_everywhere(self):
+        r = self.run_(make_get(["M1"], Curve(), ref_label="Raydium"))[0]
+        self.assertEqual(r["jobs"], "")
+        self.assertIn("route_mismatch", r["excluded_because"])
+
+    def test_exit_failure_keeps_haircut_and_formula(self):
+        r = self.run_(make_get(["M1"], Curve(), exit_codes=[400]))[0]
+        self.assertEqual((r["status"], r["jobs"]), ("exit_uncalibrated", "haircut;formula"))
+
+    def test_negative_impact_unreliable(self):
+        r = LC.classify({"buy_tokens": 1, "ref_tokens": 1, "pair_delta_ms": 200, "route": "Pump.fun",
+                         "ref_route": "Pump.fun", "actual_impact_pct": -2.0, "slot_delta": 0, "model_impact_pct": 1})
+        self.assertEqual(r["jobs"], "")
+        self.assertIn("impact_unreliable", r["excluded_because"])
+
+    def test_verdict_locked_until_stop_then_reports(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("v", os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                                                         "scripts", "launch_calib_verdict.py"))
+        V = importlib.util.module_from_spec(spec); spec.loader.exec_module(V)
+        mints = [f"M{i}" for i in range(39)]
+        self.run_(make_get(mints, Curve()))           # MAX_PER_SCAN = 8 per call
+        while True:
+            if not self.run_(make_get(mints, Curve())):
+                break
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            V.main(["--data", self.d])
+        self.assertIn("haircut: 39 / 40 eligible  (locked)", out.getvalue())
+        self.assertNotIn("HAIRCUT (", out.getvalue())
+        self.run_(make_get(mints + ["M39"], Curve()))
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            V.main(["--data", self.d])
+        self.assertIn("STOP REACHED", out.getvalue())
+        self.assertIn("HAIRCUT (n=40)", out.getvalue())
 
 
 if __name__ == "__main__":

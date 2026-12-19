@@ -1,6 +1,22 @@
-"""Launch-minutes fill calibration, v2 (19 Dec 2026). Quotes only, no wallet, no trades. Run after each scan.
+"""Launch-minutes fill calibration, v3 (19 Dec 2026). Quotes only, no wallet, no trades. Run after each scan.
 
-    python3 launch_calib.py --data data_v15        -> appends data_v15/launch_calib_v2.csv
+    python3 launch_calib.py --data data_v15        -> appends data_v15/launch_calib_v3.csv
+
+v3 = v2 measurement + the eligibility rules below, codified BEFORE the sample counts (owner, 19 Dec 22:05). Rows in
+launch_calib_v2.csv (21:32-22:15 UTC) are EXCLUDED: they lack ref_route, so the route-match rule cannot be checked.
+
+ELIGIBILITY (computed per row, never by hand; a row failing a rule is logged and excluded from that job only):
+  haircut  (entry-haircut verdict): both entry quotes returned tokens; pair_delta_ms <= 1000; ref_route == buy_route;
+           actual_impact_pct >= -0.5 (a $50 fill better than the $1 reference means the state moved: unreliable).
+  formula  (virtual-reserve formula check, stricter): haircut-eligible AND slot_delta in {0, 1} (reserves static-ish:
+           at most one block apart) AND the route is the Pump.fun curve alone AND the model could be computed.
+  exit     (exit calibration): haircut-eligible AND the exit quote succeeded (after the one 429 retry).
+  Formula discards never remove a row from the haircut sample; jobs are tagged independently in `jobs`.
+STOPS (fixed now; no verdict is read before them; scripts/launch_calib_verdict.py refuses to print values earlier):
+  haircut 40 eligible pairs; formula 40 eligible pairs; exit 30 eligible rows. No harness change mid-sample: a change
+  starts a new file and a new count.
+SLIPPAGE-TAX SIGNAL (from the same rows, no second harness): slippage_tax_pct = actual_impact_pct - model_impact_pct;
+  tax_material = 1 when it exceeds 1.0 percentage point.
 
 v1 (data_v15/launch_calib.csv, 8 rows, 19 Dec 20:17-20:24 UTC) is EXCLUDED from calibration: its reference price was
 GeckoTerminal spot, which is stale for pools under a minute old (actual-vs-spot ranged -79% to +94%).
@@ -44,12 +60,16 @@ REF_USD, SIZE_USD = 1.0, 50.0
 PAIR_MAX_MS = 1000
 EXIT_GAP_S, RETRY_WAIT_S = 1.5, 3.0
 MAX_PER_SCAN = 8
-OUT = "launch_calib_v2.csv"
+OUT = "launch_calib_v3.csv"
+STOP_N = {"haircut": 40, "formula": 40, "exit": 30}
+NEG_IMPACT_FLOOR = -0.5           # percent; below this the pair is unreliable (state moved between the quotes)
+FORMULA_MAX_SLOT_DELTA = 1
+TAX_MATERIAL_PTS = 1.0
 COLS = ["logged_at", "pool", "mint", "pool_created_at", "age_s", "gt_spot_px_usd", "sol_usd", "reserve_usd",
         "decimals", "ref_lamports", "ref_tokens", "ref_slot", "buy_lamports", "buy_tokens", "buy_slot", "pair_delta_ms",
         "slot_delta", "ref_px_sol", "virt_sol", "virt_sol_alt", "model_impact_pct", "actual_impact_pct",
-        "jup_impact_pct_logged_only", "route", "exit_lamports_back", "exit_http", "exit_attempts", "exit_cost_pct",
-        "status", "detail"]
+        "jup_impact_pct_logged_only", "ref_route", "route", "exit_lamports_back", "exit_http", "exit_attempts",
+        "exit_cost_pct", "slippage_tax_pct", "tax_material", "jobs", "excluded_because", "status", "detail"]
 
 
 def f(v):
@@ -88,6 +108,42 @@ def model_impact(ref_px_sol, d_sol):
     """Pump.fun curve: virtual SOL x = sqrt(K * p); impact of spending d SOL = d / (x + d)."""
     x = math.sqrt(K_PUMP * ref_px_sol)
     return x, 100 * d_sol / (x + d_sol)
+
+
+def classify(row):
+    """Eligibility per job (rules in the module docstring). Pure function of the row: re-runnable on the CSV."""
+    why = []
+    ok = row.get("buy_tokens") not in ("", None) and row.get("ref_tokens") not in ("", None)
+    if not ok:
+        why.append("quote_failed")
+    d = f(row.get("pair_delta_ms"))
+    if d is None or d > PAIR_MAX_MS:
+        why.append("pair_delta")
+    if row.get("ref_route", "") != row.get("route", "") or not row.get("route"):
+        why.append("route_mismatch")
+    a = f(row.get("actual_impact_pct"))
+    if a is None or a < NEG_IMPACT_FLOOR:
+        why.append("impact_unreliable")
+    jobs = []
+    if not why:
+        jobs.append("haircut")
+        sd = f(row.get("slot_delta"))
+        fw = []
+        if sd is None or not 0 <= sd <= FORMULA_MAX_SLOT_DELTA:
+            fw.append("formula:slot_delta")
+        if row.get("route") != "Pump.fun":
+            fw.append("formula:not_curve_only")
+        if row.get("model_impact_pct") in ("", None):
+            fw.append("formula:no_model")
+        if fw:
+            why += fw
+        else:
+            jobs.append("formula")
+        if row.get("status") == "ok":
+            jobs.append("exit")
+        else:
+            why.append("exit:quote_failed")
+    return dict(row, jobs=";".join(jobs), excluded_because=";".join(why))
 
 
 def run(data, get=ft.http_json, sleep=time.sleep, clock=time.time, mono=time.monotonic):
@@ -140,14 +196,19 @@ def run(data, get=ft.http_json, sleep=time.sleep, clock=time.time, mono=time.mon
             else (None, None)
         actual = 100 * ((buy_l / buy_t) / (ref_l / ref_t) - 1)
         route = "+".join(((s.get("swapInfo") or {}).get("label") or "?") for s in qb.get("routePlan") or [])
+        ref_route = "+".join(((s.get("swapInfo") or {}).get("label") or "?") for s in qr.get("routePlan") or [])
         row.update(ref_tokens=ref_t, ref_slot=s1 if s1 is not None else "", buy_tokens=buy_t,
                    buy_slot=s2 if s2 is not None else "", pair_delta_ms=delta_ms,
                    slot_delta=(s2 - s1) if isinstance(s1, int) and isinstance(s2, int) else "",
                    ref_px_sol=f"{ref_px:.6g}", virt_sol=round(virt, 4) if virt else "",
                    model_impact_pct=round(mimp, 4) if mimp is not None else "", actual_impact_pct=round(actual, 4),
-                   jup_impact_pct_logged_only=round(100 * float(qb.get("priceImpactPct") or 0), 4), route=route[:80])
+                   jup_impact_pct_logged_only=round(100 * float(qb.get("priceImpactPct") or 0), 4), route=route[:80],
+                   ref_route=ref_route[:80])
+        if mimp is not None:
+            tax = actual - mimp
+            row.update(slippage_tax_pct=round(tax, 4), tax_material=int(tax > TAX_MATERIAL_PTS))
         if delta_ms > PAIR_MAX_MS:
-            rows.append(dict(row, status="pair_drift", detail=f"quotes {delta_ms} ms apart"))
+            rows.append(classify(dict(row, status="pair_drift", detail=f"quotes {delta_ms} ms apart")))
             continue
         status, code, attempts = "exit_uncalibrated", "", 0
         sleep(EXIT_GAP_S)
@@ -168,7 +229,7 @@ def run(data, get=ft.http_json, sleep=time.sleep, clock=time.time, mono=time.mon
             except (urllib.error.URLError, TimeoutError, ValueError, TypeError, KeyError) as e:
                 code = type(e).__name__
                 break
-        rows.append(dict(row, exit_http=code, exit_attempts=attempts, status=status))
+        rows.append(classify(dict(row, exit_http=code, exit_attempts=attempts, status=status)))
         sleep(EXIT_GAP_S)
     new = not os.path.exists(path)
     with open(path, "a", newline="") as fh:
