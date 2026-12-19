@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1036 |
-| sightings | 100202 |
-| liquid sightings | 60978 |
+| eval-2 scans | 1037 |
+| sightings | 100335 |
+| liquid sightings | 61074 |
 | first liquid sightings = unique tokens with an outcome row | 3856 |
 |   young | 2522 |
 |   mature | 1222 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1941/2522, no_valid_entry 80/2522, pending 9/2522, unknown 333/2522, unreliable 159/2522
+- young: labelled 1943/2522, no_valid_entry 80/2522, pending 6/2522, unknown 334/2522, unreliable 159/2522
 - mature: labelled 1140/1222, pending 1/1222, unknown 80/1222, unreliable 1/1222
 - no valid entry: young 80/2522, mature 0/1222
 
@@ -2676,15 +2676,15 @@
 | 20261219T171615 | GREEN | AI | 17923.34 | labelled | 36.69 | BGB | 17858.51 | labelled | -0.22 |  |
 | 20261219T174615 | GREEN | HUG | 15851.71 | labelled | -44.35 |  |  |  | None | no eligible comparator |
 | 20261219T181614 | GREEN | WAVE | 44479.96 | no_valid_entry | None |  |  |  | None | no eligible comparator |
-| 20261219T181614 | GREEN | OTTER | 25056.44 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T181614 | GREEN | OTTER | 25056.44 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261219T181614 | GREEN | NR | 17474.69 | labelled | 36.66 |  |  |  | None | no eligible comparator |
 | 20261219T191612 | GREEN | INSTAR | 15494.76 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T194612 | GREEN | $SAKURA | 44739.77 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261219T201736 | GREEN | SixM | 25374.83 | labelled | -28.8 |  |  |  | None | no eligible comparator |
 | 20261219T204735 | GREEN | MONERO | 89844.96 | labelled | -1.5 |  |  |  | None | no eligible comparator |
 | 20261219T211734 | GREEN | Pincer1 | 19123.52 | labelled | 36.76 |  |  |  | None | no eligible comparator |
-| 20261219T215032 | GREEN | SANTAPEPE | 21015.60 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T215032 | GREEN | goldcoin | 15510.11 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T215032 | GREEN | SANTAPEPE | 21015.60 | labelled | -29.06 |  |  |  | None | no eligible comparator |
+| 20261219T215032 | GREEN | goldcoin | 15510.11 | labelled | -77.7 |  |  |  | None | no eligible comparator |
 | 20261219T222312 | GREEN | WAGMI | 26714.92 | pending | None | e/opt | 26840.35 | pending | None |  |
 | 20261219T225312 | GREEN | DECLAUDE | 33755.41 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T225312 | GREEN | OSTR | 28841.60 | pending | None |  |  |  | None | no eligible comparator |
