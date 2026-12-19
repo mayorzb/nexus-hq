@@ -1,0 +1,24 @@
+{
+  "about": "Machine-readable status of registered arms. test_prereg_status.py enforces the tripwires.",
+  "entries": [
+    {
+      "id": "eval5-a5-front-b",
+      "addendum": "eval-5 addendum 5 (registered 16 Dec 2026), rejected in addendum 7",
+      "date": "2026-12-19",
+      "status": "rejected",
+      "flag": "FRONT_B",
+      "flag_required_value": false,
+      "parked_rules_hash": "1.5.3-ae6803",
+      "off_rules_hash": "1.5.3-e3cac4",
+      "parked_parameters": {"FRONT_B_SPLIT": [["young", 0.25], ["mature", 0.5], ["old", 0.25]],
+                            "FRONT_B_GOVERNOR_S": 600, "FRONT_B_API_KILL": 5, "DEEP_CHECKS_PER_RUN": 8},
+      "mechanism": "entries moved to tiny young pools (median liq ~$32k); 12/20 already +20% in prior hour (median +100%); costs 2.8-2.9 pts on thin liquidity",
+      "n": 20,
+      "caveat": "exploratory; split after the fact; 3-24h group confounded by prior-hour run-up (no-run-up subset n=8 untested)",
+      "fits": "addendum 3 chase finding",
+      "forensic_report": "data_v15/reports/front_b_forensic_2026-12-19.md",
+      "forensic_script": "scripts/front_b_forensic.py",
+      "forensic_commit": null
+    }
+  ]
+}
