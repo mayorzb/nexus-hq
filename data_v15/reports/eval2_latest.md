@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1002 |
-| sightings | 95597 |
-| liquid sightings | 57683 |
+| eval-2 scans | 1003 |
+| sightings | 95738 |
+| liquid sightings | 57783 |
 | first liquid sightings = unique tokens with an outcome row | 3802 |
 |   young | 2477 |
 |   mature | 1215 |
@@ -16,21 +16,21 @@
 | young with a comparator (cap 2) | 354 |
 | young without a comparator | 2123 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 128 |
-| complete pairs (both 60m outcomes labelled) | 217 |
-| scans contributing a complete pair | 144 |
+|   pairs: young or mature outcome not yet usable | 127 |
+| complete pairs (both 60m outcomes labelled) | 218 |
+| scans contributing a complete pair | 145 |
 
 ## 60m outcome status by group
 
-- young: labelled 1914/2477, no_valid_entry 79/2477, pending 5/2477, unknown 326/2477, unreliable 153/2477
-- mature: labelled 1134/1215, pending 2/1215, unknown 78/1215, unreliable 1/1215
+- young: labelled 1915/2477, no_valid_entry 79/2477, pending 3/2477, unknown 326/2477, unreliable 154/2477
+- mature: labelled 1135/1215, pending 1/1215, unknown 78/1215, unreliable 1/1215
 - no valid entry: young 79/2477, mature 0/1215
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -27.73 points, 95% interval (-36.2, -18.74); scans with young worse 101/144
-- Pairs with young worse: 154/217 (71.0%); pair mean -26.55, median -26.59
-- Big loss (<= -20%): young 153/217, mature 57/217
+- Scan-level mean difference (young - mature): -27.99 points, 95% interval (-36.99, -19.24); scans with young worse 102/145
+- Pairs with young worse: 155/218 (71.1%); pair mean -26.73, median -26.7
+- Big loss (<= -20%): young 154/218, mature 58/218
 
 ## Comparator reuse (cap 2)
 
@@ -2640,6 +2640,6 @@
 | 20261219T034027 | GREEN | DOG | 36305.40 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261219T034027 | GREEN | Santa | 17897.37 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T034027 | GREEN | Monktopuna | 17685.05 | labelled | -36.68 |  |  |  | None | no eligible comparator |
-| 20261219T044025 | GREEN | GRINCH | 20767.62 | pending | None | SC | 16625.42 | pending | None |  |
-| 20261219T044025 | GREEN | PINK | 16756.51 | pending | None | SC | 16625.42 | pending | None |  |
+| 20261219T044025 | GREEN | GRINCH | 20767.62 | unreliable | None | SC | 16625.42 | labelled | -34.4 |  |
+| 20261219T044025 | GREEN | PINK | 16756.51 | labelled | -100.0 | SC | 16625.42 | labelled | -34.4 |  |
 | 20261219T054136 | GREEN | LIA | 18312.98 | pending | None |  |  |  | None | no eligible comparator |
