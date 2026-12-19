@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1019 |
-| sightings | 97946 |
-| liquid sightings | 59354 |
+| eval-2 scans | 1020 |
+| sightings | 98067 |
+| liquid sightings | 59444 |
 | first liquid sightings = unique tokens with an outcome row | 3827 |
 |   young | 2498 |
 |   mature | 1219 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1928/2498, no_valid_entry 79/2498, pending 2/2498, unknown 331/2498, unreliable 158/2498
+- young: labelled 1929/2498, no_valid_entry 79/2498, pending 1/2498, unknown 331/2498, unreliable 158/2498
 - mature: labelled 1137/1219, pending 2/1219, unknown 79/1219, unreliable 1/1219
 - no valid entry: young 79/2498, mature 0/1219
 
@@ -2664,5 +2664,5 @@
 | 20261219T121334 | GREEN | INUTILITY | 24865.10 | labelled | -28.88 | SANTAMUS | 32969.82 | labelled | -31.51 |  |
 | 20261219T121334 | GREEN | ZGOAT | 17958.31 | labelled | 36.69 | SANTAMUS | 32969.82 | labelled | -31.51 |  |
 | 20261219T124333 | GREEN | SPEED | 24896.09 | labelled | 37.0 |  |  |  | None | no eligible comparator |
-| 20261219T131333 | GREEN | Merry Chri | 103521.39 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T131333 | GREEN | Merry Chri | 103521.39 | labelled | 20.02 |  |  |  | None | no eligible comparator |
 | 20261219T134332 | GREEN | LastCoin | 17302.99 | pending | None | WHOSRIGHT | 28521.13 | pending | None |  |

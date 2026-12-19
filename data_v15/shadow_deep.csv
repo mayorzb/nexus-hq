@@ -864,3 +864,4 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261219T134332-6WspiUTW,REJECT,6,0,"top-10 wallets own 50% of supply (pools, curves and burns excluded); sell test failed: no sell route (NO_ROUTES_FOUND) (possible honeypot); RugCheck danger flags: Single holder ownership; only 8 wallets made the last 156 trades (a few wallets dominate); one wallet drives 63% of recent volume; bot-li",,young,1.548,27.836,,young_explore
 20261219T141454-595qbnYg,WATCH,0,0,,,young,1.621,28.417,,young_explore
 20261219T141454-AKKd8xLK,REJECT,4,0,"top-10 wallets own 97% of supply (pools, curves and burns excluded); sell test: selling $50 loses 100% (impact or hidden tax); RugCheck danger flags: Single holder ownership, Low Liquidity; selling $50 loses 100%",,young,1.476,28.472,,young_explore
+20261219T144453-595qbnYg,REJECT,2,0,sell test: selling $50 loses 19% (impact or hidden tax); selling $50 loses 19%,,young,1.607,28.414,,young_explore
