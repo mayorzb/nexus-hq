@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1024 |
-| sightings | 98597 |
-| liquid sightings | 59835 |
-| first liquid sightings = unique tokens with an outcome row | 3835 |
-|   young | 2505 |
-|   mature | 1220 |
+| eval-2 scans | 1025 |
+| sightings | 98728 |
+| liquid sightings | 59928 |
+| first liquid sightings = unique tokens with an outcome row | 3837 |
+|   young | 2506 |
+|   mature | 1221 |
 |   other | 110 |
-| young with a comparator (cap 2) | 360 |
+| young with a comparator (cap 2) | 361 |
 | young without a comparator | 2145 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 131 |
+|   pairs: young or mature outcome not yet usable | 132 |
 | complete pairs (both 60m outcomes labelled) | 220 |
 | scans contributing a complete pair | 146 |
 
 ## 60m outcome status by group
 
-- young: labelled 1932/2505, no_valid_entry 79/2505, pending 4/2505, unknown 331/2505, unreliable 159/2505
-- mature: labelled 1138/1220, pending 1/1220, unknown 80/1220, unreliable 1/1220
-- no valid entry: young 79/2505, mature 0/1220
+- young: labelled 1933/2506, no_valid_entry 79/2506, pending 4/2506, unknown 331/2506, unreliable 159/2506
+- mature: labelled 1138/1221, pending 2/1221, unknown 80/1221, unreliable 1/1221
+- no valid entry: young 79/2506, mature 0/1221
 
 ## Effect (after costs; unit = scan)
 
@@ -2670,6 +2670,7 @@
 | 20261219T151452 | GREEN | XPAY | 67044.28 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261219T151452 | GREEN | Xmas Frog | 27903.29 | labelled | 37.09 |  |  |  | None | no eligible comparator |
 | 20261219T151452 | GREEN | TAYA | 17669.92 | labelled | 36.67 |  |  |  | None | no eligible comparator |
-| 20261219T154451 | GREEN | Leoroc | 79674.23 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T154451 | GREEN | Leoroc | 79674.23 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261219T161451 | GREEN | Oatmeow | 20080.78 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T161451 | GREEN | SOLCAT | 17960.93 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T171615 | GREEN | AI | 17923.34 | pending | None | BGB | 17858.51 | pending | None |  |
