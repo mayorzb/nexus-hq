@@ -838,3 +838,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261219T064134-BzfwBSNe,REJECT,4,1,"sell test: selling $50 loses 100% (impact or hidden tax); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, Low Liquidity; already 100% below its 48h peak (spike-then-bleed pattern); selling $50 loses 100%",holder concentration unreadable,young,1.506,28.509,owner program unreadable for 1 of 20 owners,young_explore
 20261219T071134-6gJUpPPr,WATCH,0,0,,,young,1.465,29.095,,young_explore
 20261219T071134-7fajjh4t,REJECT,5,0,sell test: selling $50 loses 36% (impact or hidden tax); RugCheck danger flags: Creator history of rugged tokens; deployer has a rug / bad-history flag on RugCheck; already 61% below its 48h peak (spike-then-bleed pattern); selling $50 loses 36%,,young,1.488,27.95,,young_explore
+20261219T074133-3otTY64N,REJECT,2,0,RugCheck danger flags: Large Amount of LP Unlocked; 63% of recent trades are the same size (bot fingerprint),,young,1.751,29.405,,young_explore
+20261219T074133-6gJUpPPr,REJECT,1,0,one wallet drives 46% of recent volume,,young,1.495,28.494,,young_explore

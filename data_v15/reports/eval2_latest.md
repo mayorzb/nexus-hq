@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1005 |
-| sightings | 96018 |
-| liquid sightings | 57976 |
-| first liquid sightings = unique tokens with an outcome row | 3806 |
-|   young | 2480 |
+| eval-2 scans | 1006 |
+| sightings | 96158 |
+| liquid sightings | 58072 |
+| first liquid sightings = unique tokens with an outcome row | 3809 |
+|   young | 2483 |
 |   mature | 1216 |
 |   other | 110 |
 | young with a comparator (cap 2) | 356 |
-| young without a comparator | 2124 |
+| young without a comparator | 2127 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 129 |
 | complete pairs (both 60m outcomes labelled) | 218 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1915/2480, no_valid_entry 79/2480, pending 4/2480, unknown 327/2480, unreliable 155/2480
+- young: labelled 1915/2483, no_valid_entry 79/2483, pending 7/2483, unknown 327/2483, unreliable 155/2483
 - mature: labelled 1136/1216, pending 1/1216, unknown 78/1216, unreliable 1/1216
-- no valid entry: young 79/2480, mature 0/1216
+- no valid entry: young 79/2483, mature 0/1216
 
 ## Effect (after costs; unit = scan)
 
@@ -2647,3 +2647,6 @@
 | 20261219T064134 | GREEN | SCLAUDE | 28085.15 | pending | None | SPDR | 38001.24 | pending | None |  |
 | 20261219T064134 | GREEN | DIH | 19357.07 | pending | None | SPDR | 38001.24 | pending | None |  |
 | 20261219T071134 | GREEN | EYEKLO | 17094.08 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T074133 | GREEN | Obscura | 24095.41 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T074133 | GREEN | CATE | 21117.88 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T074133 | GREEN | SELGLE | 15663.06 | pending | None |  |  |  | None | no eligible comparator |
