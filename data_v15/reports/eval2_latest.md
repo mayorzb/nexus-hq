@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1033 |
-| sightings | 99796 |
-| liquid sightings | 60690 |
-| first liquid sightings = unique tokens with an outcome row | 3848 |
-|   young | 2515 |
+| eval-2 scans | 1034 |
+| sightings | 99936 |
+| liquid sightings | 60792 |
+| first liquid sightings = unique tokens with an outcome row | 3850 |
+|   young | 2517 |
 |   mature | 1221 |
 |   other | 112 |
 | young with a comparator (cap 2) | 361 |
-| young without a comparator | 2154 |
+| young without a comparator | 2156 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 131 |
 | complete pairs (both 60m outcomes labelled) | 221 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1938/2515, no_valid_entry 80/2515, pending 6/2515, unknown 332/2515, unreliable 159/2515
+- young: labelled 1939/2517, no_valid_entry 80/2517, pending 7/2517, unknown 332/2517, unreliable 159/2517
 - mature: labelled 1140/1221, unknown 80/1221, unreliable 1/1221
-- no valid entry: young 80/2515, mature 0/1221
+- no valid entry: young 80/2517, mature 0/1221
 
 ## Effect (after costs; unit = scan)
 
@@ -2680,6 +2680,8 @@
 | 20261219T181614 | GREEN | NR | 17474.69 | labelled | 36.66 |  |  |  | None | no eligible comparator |
 | 20261219T191612 | GREEN | INSTAR | 15494.76 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T194612 | GREEN | $SAKURA | 44739.77 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T201736 | GREEN | SixM | 25374.83 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T201736 | GREEN | SixM | 25374.83 | labelled | -28.8 |  |  |  | None | no eligible comparator |
 | 20261219T204735 | GREEN | MONERO | 89844.96 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T211734 | GREEN | Pincer1 | 19123.52 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T215032 | GREEN | SANTAPEPE | 21015.60 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T215032 | GREEN | goldcoin | 15510.11 | pending | None |  |  |  | None | no eligible comparator |
