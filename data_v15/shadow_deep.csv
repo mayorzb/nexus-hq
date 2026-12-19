@@ -828,3 +828,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261219T034027-uPZs5UDt,WATCH,0,0,,,young,1.453,28.565,,young_explore
 20261219T041026-6BNJLKLv,REJECT,2,0,RugCheck danger flags: Creator history of rugged tokens; deployer has a rug / bad-history flag on RugCheck,,young,1.647,28.36,,young_explore
 20261219T041026-uPZs5UDt,REJECT,1,0,one wallet drives 49% of recent volume,,young,1.476,28.526,,young_explore
+20261219T044025-CujM7ZBK,WATCH,0,0,,,young,1.468,28.527,,young_explore
+20261219T044025-uPZs5UDt,WATCH,0,0,,,young,1.451,28.558,,young_explore

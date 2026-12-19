@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 999 |
-| sightings | 95192 |
-| liquid sightings | 57395 |
-| first liquid sightings = unique tokens with an outcome row | 3797 |
-|   young | 2474 |
-|   mature | 1213 |
+| eval-2 scans | 1000 |
+| sightings | 95322 |
+| liquid sightings | 57491 |
+| first liquid sightings = unique tokens with an outcome row | 3800 |
+|   young | 2476 |
+|   mature | 1214 |
 |   other | 110 |
-| young with a comparator (cap 2) | 352 |
+| young with a comparator (cap 2) | 354 |
 | young without a comparator | 2122 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 126 |
+|   pairs: young or mature outcome not yet usable | 128 |
 | complete pairs (both 60m outcomes labelled) | 217 |
 | scans contributing a complete pair | 144 |
 
 ## 60m outcome status by group
 
-- young: labelled 1912/2474, no_valid_entry 78/2474, pending 5/2474, unknown 326/2474, unreliable 153/2474
-- mature: labelled 1134/1213, unknown 78/1213, unreliable 1/1213
-- no valid entry: young 78/2474, mature 0/1213
+- young: labelled 1913/2476, no_valid_entry 78/2476, pending 6/2476, unknown 326/2476, unreliable 153/2476
+- mature: labelled 1134/1214, pending 1/1214, unknown 78/1214, unreliable 1/1214
+- no valid entry: young 78/2476, mature 0/1214
 
 ## Effect (after costs; unit = scan)
 
@@ -160,6 +160,7 @@
 - 20261217T095355-38g8dcuz: ZERODAY (20261217T095355), Meme (20261217T095355)
 - 20261217T162852-3oVKsxNz: George (20261217T162852), XMASPEPE (20261217T162852)
 - 20261218T120532-HvLwpXgH: Nvcrown (20261218T120532), Candle (20261218T120532)
+- 20261219T044025-HrZxXVY6: GRINCH (20261219T044025), PINK (20261219T044025)
 
 ## Every pair
 
@@ -2635,7 +2636,9 @@
 | 20261219T021029 | GREEN | tip | 31964.96 | labelled | 37.18 |  |  |  | None | no eligible comparator |
 | 20261219T021029 | GREEN | ai | 26691.40 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261219T024029 | GREEN | TENEO | 29265.51 | labelled | 12.72 |  |  |  | None | no eligible comparator |
-| 20261219T031028 | GREEN | CLAVICULAR | 40686.81 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T031028 | GREEN | CLAVICULAR | 40686.81 | labelled | 37.31 |  |  |  | None | no eligible comparator |
 | 20261219T034027 | GREEN | DOG | 36305.40 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T034027 | GREEN | Santa | 17897.37 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T034027 | GREEN | Monktopuna | 17685.05 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T044025 | GREEN | GRINCH | 20767.62 | pending | None | SC | 16625.42 | pending | None |  |
+| 20261219T044025 | GREEN | PINK | 16756.51 | pending | None | SC | 16625.42 | pending | None |  |
