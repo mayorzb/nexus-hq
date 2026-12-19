@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1021 |
-| sightings | 98200 |
-| liquid sightings | 59544 |
-| first liquid sightings = unique tokens with an outcome row | 3831 |
-|   young | 2502 |
+| eval-2 scans | 1022 |
+| sightings | 98330 |
+| liquid sightings | 59640 |
+| first liquid sightings = unique tokens with an outcome row | 3832 |
+|   young | 2503 |
 |   mature | 1219 |
 |   other | 110 |
 | young with a comparator (cap 2) | 360 |
-| young without a comparator | 2142 |
+| young without a comparator | 2143 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 131 |
 | complete pairs (both 60m outcomes labelled) | 220 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1929/2502, no_valid_entry 79/2502, pending 5/2502, unknown 331/2502, unreliable 158/2502
-- mature: labelled 1138/1219, pending 1/1219, unknown 79/1219, unreliable 1/1219
-- no valid entry: young 79/2502, mature 0/1219
+- young: labelled 1929/2503, no_valid_entry 79/2503, pending 6/2503, unknown 331/2503, unreliable 158/2503
+- mature: labelled 1138/1219, unknown 80/1219, unreliable 1/1219
+- no valid entry: young 79/2503, mature 0/1219
 
 ## Effect (after costs; unit = scan)
 
@@ -2657,7 +2657,7 @@
 | 20261219T094220 | GREEN | SANTAMUS | 33606.05 | labelled | -31.75 |  |  |  | None | no eligible comparator |
 | 20261219T094220 | GREEN | 懒羊羊 | 24995.00 | labelled | 37.0 |  |  |  | None | no eligible comparator |
 | 20261219T104218 | GREEN | 鲲小鹏 | 33345.80 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261219T104218 | GREEN | 鲲小鹏 | 24990.67 | labelled | -100.0 | Grotlings | 15723.64 | pending | None |  |
+| 20261219T104218 | GREEN | 鲲小鹏 | 24990.67 | labelled | -100.0 | Grotlings | 15723.64 | unknown | None |  |
 | 20261219T111336 | GREEN | WHOSRIGHT | 28299.43 | labelled | -34.46 |  |  |  | None | no eligible comparator |
 | 20261219T111336 | GREEN | WHOSRIGHT | 17278.29 | labelled | -35.75 |  |  |  | None | no eligible comparator |
 | 20261219T114335 | GREEN | Qbtc | 78133.43 | labelled | -100.0 |  |  |  | None | no eligible comparator |
@@ -2670,3 +2670,4 @@
 | 20261219T151452 | GREEN | XPAY | 67044.28 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T151452 | GREEN | Xmas Frog | 27903.29 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T151452 | GREEN | TAYA | 17669.92 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T154451 | GREEN | Leoroc | 79674.23 | pending | None |  |  |  | None | no eligible comparator |
