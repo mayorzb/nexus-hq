@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1006 |
-| sightings | 96158 |
-| liquid sightings | 58072 |
+| eval-2 scans | 1007 |
+| sightings | 96298 |
+| liquid sightings | 58166 |
 | first liquid sightings = unique tokens with an outcome row | 3809 |
 |   young | 2483 |
 |   mature | 1216 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1915/2483, no_valid_entry 79/2483, pending 7/2483, unknown 327/2483, unreliable 155/2483
+- young: labelled 1916/2483, no_valid_entry 79/2483, pending 5/2483, unknown 327/2483, unreliable 156/2483
 - mature: labelled 1136/1216, pending 1/1216, unknown 78/1216, unreliable 1/1216
 - no valid entry: young 79/2483, mature 0/1216
 
@@ -2644,8 +2644,8 @@
 | 20261219T044025 | GREEN | GRINCH | 20767.62 | unreliable | None | SC | 16625.42 | labelled | -34.4 |  |
 | 20261219T044025 | GREEN | PINK | 16756.51 | labelled | -100.0 | SC | 16625.42 | labelled | -34.4 |  |
 | 20261219T054136 | GREEN | LIA | 18312.98 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261219T064134 | GREEN | SCLAUDE | 28085.15 | pending | None | SPDR | 38001.24 | pending | None |  |
-| 20261219T064134 | GREEN | DIH | 19357.07 | pending | None | SPDR | 38001.24 | pending | None |  |
+| 20261219T064134 | GREEN | SCLAUDE | 28085.15 | labelled | -32.01 | SPDR | 38001.24 | pending | None |  |
+| 20261219T064134 | GREEN | DIH | 19357.07 | unreliable | None | SPDR | 38001.24 | pending | None |  |
 | 20261219T071134 | GREEN | EYEKLO | 17094.08 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T074133 | GREEN | Obscura | 24095.41 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T074133 | GREEN | CATE | 21117.88 | pending | None |  |  |  | None | no eligible comparator |
