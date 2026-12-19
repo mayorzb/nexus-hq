@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1010 |
-| sightings | 96712 |
-| liquid sightings | 58451 |
+| eval-2 scans | 1011 |
+| sightings | 96853 |
+| liquid sightings | 58547 |
 | first liquid sightings = unique tokens with an outcome row | 3814 |
 |   young | 2488 |
 |   mature | 1216 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1916/2488, no_valid_entry 79/2488, pending 7/2488, unknown 328/2488, unreliable 158/2488
+- young: labelled 1917/2488, no_valid_entry 79/2488, pending 5/2488, unknown 329/2488, unreliable 158/2488
 - mature: labelled 1136/1216, unknown 79/1216, unreliable 1/1216
 - no valid entry: young 79/2488, mature 0/1216
 
@@ -2647,10 +2647,10 @@
 | 20261219T064134 | GREEN | SCLAUDE | 28085.15 | labelled | -32.01 | SPDR | 38001.24 | unknown | None |  |
 | 20261219T064134 | GREEN | DIH | 19357.07 | unreliable | None | SPDR | 38001.24 | unknown | None |  |
 | 20261219T071134 | GREEN | EYEKLO | 17094.08 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261219T074133 | GREEN | Obscura | 24095.41 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T074133 | GREEN | Obscura | 24095.41 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261219T074133 | GREEN | CATE | 21117.88 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261219T074133 | GREEN | SELGLE | 15663.06 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T084222 | GREEN | CLAV | 20234.81 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T084222 | GREEN | CLAV | 20234.81 | labelled | -32.1 |  |  |  | None | no eligible comparator |
 | 20261219T091221 | GREEN | Collective | 20888.95 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T091221 | GREEN | DICE | 17071.96 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T094220 | GREEN | SANTAMUS | 33606.05 | pending | None |  |  |  | None | no eligible comparator |
