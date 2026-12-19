@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1035 |
-| sightings | 100068 |
-| liquid sightings | 60882 |
-| first liquid sightings = unique tokens with an outcome row | 3852 |
-|   young | 2518 |
+| eval-2 scans | 1036 |
+| sightings | 100202 |
+| liquid sightings | 60978 |
+| first liquid sightings = unique tokens with an outcome row | 3856 |
+|   young | 2522 |
 |   mature | 1222 |
 |   other | 112 |
 | young with a comparator (cap 2) | 362 |
-| young without a comparator | 2156 |
+| young without a comparator | 2160 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 132 |
 | complete pairs (both 60m outcomes labelled) | 221 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1940/2518, no_valid_entry 80/2518, pending 6/2518, unknown 333/2518, unreliable 159/2518
+- young: labelled 1941/2522, no_valid_entry 80/2522, pending 9/2522, unknown 333/2522, unreliable 159/2522
 - mature: labelled 1140/1222, pending 1/1222, unknown 80/1222, unreliable 1/1222
-- no valid entry: young 80/2518, mature 0/1222
+- no valid entry: young 80/2522, mature 0/1222
 
 ## Effect (after costs; unit = scan)
 
@@ -2682,7 +2682,11 @@
 | 20261219T194612 | GREEN | $SAKURA | 44739.77 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261219T201736 | GREEN | SixM | 25374.83 | labelled | -28.8 |  |  |  | None | no eligible comparator |
 | 20261219T204735 | GREEN | MONERO | 89844.96 | labelled | -1.5 |  |  |  | None | no eligible comparator |
-| 20261219T211734 | GREEN | Pincer1 | 19123.52 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T211734 | GREEN | Pincer1 | 19123.52 | labelled | 36.76 |  |  |  | None | no eligible comparator |
 | 20261219T215032 | GREEN | SANTAPEPE | 21015.60 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T215032 | GREEN | goldcoin | 15510.11 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T222312 | GREEN | WAGMI | 26714.92 | pending | None | e/opt | 26840.35 | pending | None |  |
+| 20261219T225312 | GREEN | DECLAUDE | 33755.41 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T225312 | GREEN | OSTR | 28841.60 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T225312 | GREEN | STONKMAS | 20285.10 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T225312 | GREEN | CA | 20103.75 | pending | None |  |  |  | None | no eligible comparator |
