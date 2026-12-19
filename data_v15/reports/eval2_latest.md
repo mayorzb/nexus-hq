@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1018 |
-| sightings | 97822 |
-| liquid sightings | 59261 |
+| eval-2 scans | 1019 |
+| sightings | 97946 |
+| liquid sightings | 59354 |
 | first liquid sightings = unique tokens with an outcome row | 3827 |
 |   young | 2498 |
 |   mature | 1219 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1927/2498, no_valid_entry 79/2498, pending 4/2498, unknown 330/2498, unreliable 158/2498
+- young: labelled 1928/2498, no_valid_entry 79/2498, pending 2/2498, unknown 331/2498, unreliable 158/2498
 - mature: labelled 1137/1219, pending 2/1219, unknown 79/1219, unreliable 1/1219
 - no valid entry: young 79/2498, mature 0/1219
 
@@ -2653,7 +2653,7 @@
 | 20261219T074133 | GREEN | SELGLE | 15663.06 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261219T084222 | GREEN | CLAV | 20234.81 | labelled | -32.1 |  |  |  | None | no eligible comparator |
 | 20261219T091221 | GREEN | Collective | 20888.95 | labelled | 36.85 |  |  |  | None | no eligible comparator |
-| 20261219T091221 | GREEN | DICE | 17071.96 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T091221 | GREEN | DICE | 17071.96 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261219T094220 | GREEN | SANTAMUS | 33606.05 | labelled | -31.75 |  |  |  | None | no eligible comparator |
 | 20261219T094220 | GREEN | 懒羊羊 | 24995.00 | labelled | 37.0 |  |  |  | None | no eligible comparator |
 | 20261219T104218 | GREEN | 鲲小鹏 | 33345.80 | labelled | -100.0 |  |  |  | None | no eligible comparator |
@@ -2663,6 +2663,6 @@
 | 20261219T114335 | GREEN | Qbtc | 78133.43 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261219T121334 | GREEN | INUTILITY | 24865.10 | labelled | -28.88 | SANTAMUS | 32969.82 | labelled | -31.51 |  |
 | 20261219T121334 | GREEN | ZGOAT | 17958.31 | labelled | 36.69 | SANTAMUS | 32969.82 | labelled | -31.51 |  |
-| 20261219T124333 | GREEN | SPEED | 24896.09 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T124333 | GREEN | SPEED | 24896.09 | labelled | 37.0 |  |  |  | None | no eligible comparator |
 | 20261219T131333 | GREEN | Merry Chri | 103521.39 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T134332 | GREEN | LastCoin | 17302.99 | pending | None | WHOSRIGHT | 28521.13 | pending | None |  |
