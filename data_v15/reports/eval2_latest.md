@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1025 |
-| sightings | 98728 |
-| liquid sightings | 59928 |
-| first liquid sightings = unique tokens with an outcome row | 3837 |
-|   young | 2506 |
+| eval-2 scans | 1026 |
+| sightings | 98857 |
+| liquid sightings | 60018 |
+| first liquid sightings = unique tokens with an outcome row | 3839 |
+|   young | 2507 |
 |   mature | 1221 |
-|   other | 110 |
+|   other | 111 |
 | young with a comparator (cap 2) | 361 |
-| young without a comparator | 2145 |
+| young without a comparator | 2146 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 132 |
 | complete pairs (both 60m outcomes labelled) | 220 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1933/2506, no_valid_entry 79/2506, pending 4/2506, unknown 331/2506, unreliable 159/2506
-- mature: labelled 1138/1221, pending 2/1221, unknown 80/1221, unreliable 1/1221
-- no valid entry: young 79/2506, mature 0/1221
+- young: labelled 1935/2507, no_valid_entry 79/2507, pending 3/2507, unknown 331/2507, unreliable 159/2507
+- mature: labelled 1139/1221, pending 1/1221, unknown 80/1221, unreliable 1/1221
+- no valid entry: young 79/2507, mature 0/1221
 
 ## Effect (after costs; unit = scan)
 
@@ -2671,6 +2671,7 @@
 | 20261219T151452 | GREEN | Xmas Frog | 27903.29 | labelled | 37.09 |  |  |  | None | no eligible comparator |
 | 20261219T151452 | GREEN | TAYA | 17669.92 | labelled | 36.67 |  |  |  | None | no eligible comparator |
 | 20261219T154451 | GREEN | Leoroc | 79674.23 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261219T161451 | GREEN | Oatmeow | 20080.78 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T161451 | GREEN | SOLCAT | 17960.93 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T161451 | GREEN | Oatmeow | 20080.78 | labelled | 36.81 |  |  |  | None | no eligible comparator |
+| 20261219T161451 | GREEN | SOLCAT | 17960.93 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261219T171615 | GREEN | AI | 17923.34 | pending | None | BGB | 17858.51 | pending | None |  |
+| 20261219T174615 | GREEN | HUG | 15851.71 | pending | None |  |  |  | None | no eligible comparator |
