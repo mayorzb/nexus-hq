@@ -196,3 +196,20 @@ exist in the archive.
    At the observed rate (43 such trades in about 40 days) this takes weeks. The -1.24% seen on 16 Dec is in-sample and
    is not evidence for or against this arm.
 Variants added by this addendum: 2 (BO, AS) + 1 (weekly cap) = 3. Running total 33.
+
+## eval-5 addendum 7 (19 Dec 2026, ~20:10 UTC; git time of the merge is authoritative): Front B rejected and parked
+Owner decision 19 Dec 19:58. Front B (addendum 5) is switched off: FRONT_B = False restores the pre-addendum deep-check
+order (8 slots in the standard sort, no young exploration). Its parameters (FRONT_B_SPLIT, FRONT_B_GOVERNOR_S,
+FRONT_B_API_KILL) stay in nexus_v15.py, unchanged, so the exact settings can be restored. Machine-readable record:
+PREREG_STATUS.json (entry eval5-a5-front-b); test_prereg_status.py fails if Front B is re-enabled while that entry says
+rejected, or if the live rules hash equals the parked one.
+Rules hash: parked (Front B on) 1.5.3-ae6803 -> off 1.5.3-e3cac4.
+Reason (forensic, EXPLORATORY, split after the fact; data_v15/reports/front_b_forensic_2026-12-19.md, reproducible
+with scripts/front_b_forensic.py): under Front B, 60-min candidate trades fell from net median -2.6% (n = 81) to
+-7.4% (n = 26). Mechanism: entries moved to tiny young pools (3-24h group: median liquidity about $32k, before-cost
+median -17.3%, n = 20); 12 of those 20 were already up more than 20% in the prior hour (median +100%); costs rose to
+2.8-2.9 points on thin liquidity. Fits the addendum-3 chase finding. Not an age finding: the 3-24h group is confounded
+by prior-hour run-up, and 3-24h tokens without a prior run-up (n = 8) are untested; the 3h rule gains no support.
+Front B's own pass conditions (addendum 5, item 5) still read PASS: they measure candidate count, scan time and
+unverified rate, not trade results. That gap is recorded here; the rejection is an owner decision on trade results.
+Variants added by this addendum: 0. Running total 33.
