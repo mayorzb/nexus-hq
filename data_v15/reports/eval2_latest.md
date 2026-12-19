@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1026 |
-| sightings | 98857 |
-| liquid sightings | 60018 |
-| first liquid sightings = unique tokens with an outcome row | 3839 |
-|   young | 2507 |
+| eval-2 scans | 1027 |
+| sightings | 98996 |
+| liquid sightings | 60120 |
+| first liquid sightings = unique tokens with an outcome row | 3842 |
+|   young | 2510 |
 |   mature | 1221 |
 |   other | 111 |
 | young with a comparator (cap 2) | 361 |
-| young without a comparator | 2146 |
+| young without a comparator | 2149 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 132 |
 | complete pairs (both 60m outcomes labelled) | 220 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1935/2507, no_valid_entry 79/2507, pending 3/2507, unknown 331/2507, unreliable 159/2507
+- young: labelled 1935/2510, no_valid_entry 79/2510, pending 6/2510, unknown 331/2510, unreliable 159/2510
 - mature: labelled 1139/1221, pending 1/1221, unknown 80/1221, unreliable 1/1221
-- no valid entry: young 79/2507, mature 0/1221
+- no valid entry: young 79/2510, mature 0/1221
 
 ## Effect (after costs; unit = scan)
 
@@ -2675,3 +2675,6 @@
 | 20261219T161451 | GREEN | SOLCAT | 17960.93 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261219T171615 | GREEN | AI | 17923.34 | pending | None | BGB | 17858.51 | pending | None |  |
 | 20261219T174615 | GREEN | HUG | 15851.71 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T181614 | GREEN | WAVE | 44479.96 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T181614 | GREEN | OTTER | 25056.44 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T181614 | GREEN | NR | 17474.69 | pending | None |  |  |  | None | no eligible comparator |
