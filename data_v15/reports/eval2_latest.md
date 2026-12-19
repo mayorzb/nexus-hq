@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 991 |
-| sightings | 94101 |
-| liquid sightings | 56633 |
-| first liquid sightings = unique tokens with an outcome row | 3783 |
-|   young | 2461 |
+| eval-2 scans | 992 |
+| sightings | 94239 |
+| liquid sightings | 56730 |
+| first liquid sightings = unique tokens with an outcome row | 3786 |
+|   young | 2464 |
 |   mature | 1212 |
 |   other | 110 |
 | young with a comparator (cap 2) | 351 |
-| young without a comparator | 2110 |
+| young without a comparator | 2113 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 125 |
 | complete pairs (both 60m outcomes labelled) | 217 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1904/2461, no_valid_entry 78/2461, pending 3/2461, unknown 325/2461, unreliable 151/2461
+- young: labelled 1905/2464, no_valid_entry 78/2464, pending 5/2464, unknown 325/2464, unreliable 151/2464
 - mature: labelled 1132/1212, pending 1/1212, unknown 78/1212, unreliable 1/1212
-- no valid entry: young 78/2461, mature 0/1212
+- no valid entry: young 78/2464, mature 0/1212
 
 ## Effect (after costs; unit = scan)
 
@@ -2624,5 +2624,8 @@
 | 20261218T213829 | NEUTRAL | pixel | 20040.36 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261218T220829 | NEUTRAL | TRD | 16334.09 | labelled | 36.58 |  豆豆 | 18436.25 | labelled | -40.84 |  |
 | 20261218T223828 | NEUTRAL | ATTENTION | 17708.78 | labelled | -11.54 |  |  |  | None | no eligible comparator |
-| 20261218T230943 | NEUTRAL | AGI | 21896.92 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T230943 | NEUTRAL | AGI | 21896.92 | labelled | 36.89 |  |  |  | None | no eligible comparator |
 | 20261218T233943 | GREEN | SAFEMARS | 29066.96 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T003941 | GREEN | Claude | 51603.43 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T003941 | GREEN | Jesus | 29240.88 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T003941 | GREEN | ANGELS | 27872.38 | pending | None |  |  |  | None | no eligible comparator |

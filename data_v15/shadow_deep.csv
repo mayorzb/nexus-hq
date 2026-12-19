@@ -812,3 +812,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261218T233943-Dzsv2RBK,REJECT,2,0,RugCheck danger flags: Creator history of rugged tokens; deployer has a rug / bad-history flag on RugCheck,,young,2.155,28.065,,young_explore
 20261219T000942-8eNnUZEQ,REJECT,1,1,RugCheck danger flags: Single holder ownership,holder concentration unreadable,young,1.961,28.099,owner program unreadable for 1 of 20 owners,young_explore
 20261219T000942-Dzsv2RBK,REJECT,2,0,RugCheck danger flags: Creator history of rugged tokens; deployer has a rug / bad-history flag on RugCheck,,young,2.546,27.415,,young_explore
+20261219T003941-8eNnUZEQ,REJECT,3,1,RugCheck danger flags: Single holder ownership; only 33 wallets made the last 300 trades (a few wallets dominate); 82% of recent trades are the same size (bot fingerprint),holder concentration unreadable,young,1.931,27.962,owner program unreadable for 1 of 20 owners,young_explore
+20261219T003941-Ea8EtzJa,WATCH,0,0,,,young,2.021,28.08,,young_explore
