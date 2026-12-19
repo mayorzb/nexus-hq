@@ -843,3 +843,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261219T081222-k2LzeMWW,REJECT,6,0,"top-10 wallets own 99% of supply (pools, curves and burns excluded); sell test: selling $50 loses 100% (impact or hidden tax); RugCheck danger flags: Creator history of rugged tokens, Top 10 holders high ownership, Low Liquidity; deployer has a rug / bad-history flag on RugCheck; one wallet drives 4",,young,1.332,28.624,,young_explore
 20261219T084222-EpVuoEXK,WATCH,0,0,,,young,1.353,28.725,,young_explore
 20261219T084222-g89ibGpV,REJECT,1,0,"top-10 wallets own 46% of supply (pools, curves and burns excluded)",,young,1.319,28.642,,young_explore
+20261219T091221-9V7m7kzU,REJECT,3,0,"top-10 wallets own 64% of supply (pools, curves and burns excluded); RugCheck danger flags: Large Amount of LP Unlocked; 60% of recent trades are the same size (bot fingerprint)",,young,1.321,28.678,,young_explore
+20261219T091221-g89ibGpV,WATCH,0,0,,,young,1.316,28.711,,young_explore

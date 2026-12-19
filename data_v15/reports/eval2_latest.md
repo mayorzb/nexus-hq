@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1008 |
-| sightings | 96443 |
-| liquid sightings | 58261 |
-| first liquid sightings = unique tokens with an outcome row | 3810 |
-|   young | 2484 |
+| eval-2 scans | 1009 |
+| sightings | 96577 |
+| liquid sightings | 58355 |
+| first liquid sightings = unique tokens with an outcome row | 3812 |
+|   young | 2486 |
 |   mature | 1216 |
 |   other | 110 |
 | young with a comparator (cap 2) | 356 |
-| young without a comparator | 2128 |
+| young without a comparator | 2130 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 129 |
 | complete pairs (both 60m outcomes labelled) | 218 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1916/2484, no_valid_entry 79/2484, pending 5/2484, unknown 327/2484, unreliable 157/2484
+- young: labelled 1916/2486, no_valid_entry 79/2486, pending 5/2486, unknown 328/2486, unreliable 158/2486
 - mature: labelled 1136/1216, unknown 79/1216, unreliable 1/1216
-- no valid entry: young 79/2484, mature 0/1216
+- no valid entry: young 79/2486, mature 0/1216
 
 ## Effect (after costs; unit = scan)
 
@@ -2639,7 +2639,7 @@
 | 20261219T024029 | GREEN | TENEO | 29265.51 | labelled | 12.72 |  |  |  | None | no eligible comparator |
 | 20261219T031028 | GREEN | CLAVICULAR | 40686.81 | labelled | 37.31 |  |  |  | None | no eligible comparator |
 | 20261219T034027 | GREEN | DOG | 36305.40 | no_valid_entry | None |  |  |  | None | no eligible comparator |
-| 20261219T034027 | GREEN | Santa | 17897.37 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T034027 | GREEN | Santa | 17897.37 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261219T034027 | GREEN | Monktopuna | 17685.05 | labelled | -36.68 |  |  |  | None | no eligible comparator |
 | 20261219T044025 | GREEN | GRINCH | 20767.62 | unreliable | None | SC | 16625.42 | labelled | -34.4 |  |
 | 20261219T044025 | GREEN | PINK | 16756.51 | labelled | -100.0 | SC | 16625.42 | labelled | -34.4 |  |
@@ -2648,6 +2648,8 @@
 | 20261219T064134 | GREEN | DIH | 19357.07 | unreliable | None | SPDR | 38001.24 | unknown | None |  |
 | 20261219T071134 | GREEN | EYEKLO | 17094.08 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261219T074133 | GREEN | Obscura | 24095.41 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T074133 | GREEN | CATE | 21117.88 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T074133 | GREEN | CATE | 21117.88 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261219T074133 | GREEN | SELGLE | 15663.06 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T084222 | GREEN | CLAV | 20234.81 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T091221 | GREEN | Collective | 20888.95 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T091221 | GREEN | DICE | 17071.96 | pending | None |  |  |  | None | no eligible comparator |
