@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 997 |
-| sightings | 94933 |
-| liquid sightings | 57217 |
-| first liquid sightings = unique tokens with an outcome row | 3794 |
-|   young | 2471 |
+| eval-2 scans | 998 |
+| sightings | 95063 |
+| liquid sightings | 57305 |
+| first liquid sightings = unique tokens with an outcome row | 3797 |
+|   young | 2474 |
 |   mature | 1213 |
 |   other | 110 |
 | young with a comparator (cap 2) | 352 |
-| young without a comparator | 2119 |
+| young without a comparator | 2122 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 126 |
 | complete pairs (both 60m outcomes labelled) | 217 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1910/2471, no_valid_entry 78/2471, pending 5/2471, unknown 326/2471, unreliable 152/2471
+- young: labelled 1911/2474, no_valid_entry 78/2474, pending 6/2474, unknown 326/2474, unreliable 153/2474
 - mature: labelled 1134/1213, unknown 78/1213, unreliable 1/1213
-- no valid entry: young 78/2471, mature 0/1213
+- no valid entry: young 78/2474, mature 0/1213
 
 ## Effect (after costs; unit = scan)
 
@@ -2632,7 +2632,10 @@
 | 20261219T010941 | GREEN | OKAY | 20324.40 | unreliable | None | TRD | 36617.66 | labelled | -28.18 |  |
 | 20261219T013941 | GREEN | $MORN | 61959.60 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T013941 | GREEN | CHEEKS | 15880.12 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261219T021029 | GREEN | tip | 31964.96 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T021029 | GREEN | ai | 26691.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T021029 | GREEN | tip | 31964.96 | labelled | 37.18 |  |  |  | None | no eligible comparator |
+| 20261219T021029 | GREEN | ai | 26691.40 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261219T024029 | GREEN | TENEO | 29265.51 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T031028 | GREEN | CLAVICULAR | 40686.81 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T034027 | GREEN | DOG | 36305.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T034027 | GREEN | Santa | 17897.37 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T034027 | GREEN | Monktopuna | 17685.05 | pending | None |  |  |  | None | no eligible comparator |
