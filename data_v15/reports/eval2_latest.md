@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1014 |
-| sightings | 97276 |
-| liquid sightings | 58852 |
-| first liquid sightings = unique tokens with an outcome row | 3820 |
-|   young | 2493 |
-|   mature | 1217 |
+| eval-2 scans | 1015 |
+| sightings | 97412 |
+| liquid sightings | 58956 |
+| first liquid sightings = unique tokens with an outcome row | 3823 |
+|   young | 2495 |
+|   mature | 1218 |
 |   other | 110 |
-| young with a comparator (cap 2) | 357 |
+| young with a comparator (cap 2) | 359 |
 | young without a comparator | 2136 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 130 |
+|   pairs: young or mature outcome not yet usable | 132 |
 | complete pairs (both 60m outcomes labelled) | 218 |
 | scans contributing a complete pair | 145 |
 
 ## 60m outcome status by group
 
-- young: labelled 1920/2493, no_valid_entry 79/2493, pending 7/2493, unknown 329/2493, unreliable 158/2493
-- mature: labelled 1136/1217, pending 1/1217, unknown 79/1217, unreliable 1/1217
-- no valid entry: young 79/2493, mature 0/1217
+- young: labelled 1921/2495, no_valid_entry 79/2495, pending 8/2495, unknown 329/2495, unreliable 158/2495
+- mature: labelled 1136/1218, pending 2/1218, unknown 79/1218, unreliable 1/1218
+- no valid entry: young 79/2495, mature 0/1218
 
 ## Effect (after costs; unit = scan)
 
@@ -162,6 +162,7 @@
 - 20261218T120532-HvLwpXgH: Nvcrown (20261218T120532), Candle (20261218T120532)
 - 20261219T044025-HrZxXVY6: GRINCH (20261219T044025), PINK (20261219T044025)
 - 20261219T064134-SPDRqi64: SCLAUDE (20261219T064134), DIH (20261219T064134)
+- 20261219T121334-GX7guB3H: INUTILITY (20261219T121334), ZGOAT (20261219T121334)
 
 ## Every pair
 
@@ -2655,8 +2656,10 @@
 | 20261219T091221 | GREEN | DICE | 17071.96 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T094220 | GREEN | SANTAMUS | 33606.05 | labelled | -31.75 |  |  |  | None | no eligible comparator |
 | 20261219T094220 | GREEN | 懒羊羊 | 24995.00 | labelled | 37.0 |  |  |  | None | no eligible comparator |
-| 20261219T104218 | GREEN | 鲲小鹏 | 33345.80 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T104218 | GREEN | 鲲小鹏 | 33345.80 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261219T104218 | GREEN | 鲲小鹏 | 24990.67 | pending | None | Grotlings | 15723.64 | pending | None |  |
 | 20261219T111336 | GREEN | WHOSRIGHT | 28299.43 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T111336 | GREEN | WHOSRIGHT | 17278.29 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T114335 | GREEN | Qbtc | 78133.43 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T121334 | GREEN | INUTILITY | 24865.10 | pending | None | SANTAMUS | 32969.82 | pending | None |  |
+| 20261219T121334 | GREEN | ZGOAT | 17958.31 | pending | None | SANTAMUS | 32969.82 | pending | None |  |
