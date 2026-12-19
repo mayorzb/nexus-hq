@@ -82,7 +82,12 @@ MIN_BUCKET_N = 30               # a bucket's history is shown only from this man
 PROB_VALIDATED = False          # stays False until the CEO signs off a held-out validation
 
 # ---- eval-5 addendum 5 (Front B phase 2): secondary arm (Tier A/B) only; primary arm aged_first untouched
-FRONT_B = True                  # stratified deep-check allocation; False (or state front_b_closed) = pre-addendum order
+FRONT_B = False                 # front_b_enabled. PARKED 19 Dec 2026 (eval-5 addendum 7, status rejected): False = the
+                                # pre-addendum order. The parameters below are kept unchanged so the exact settings can be
+                                # restored. Tripwire: test_prereg_status.py fails if this is True or the rules hash equals
+                                # FRONT_B_PARKED["rules_hash"] while PREREG_STATUS.json says rejected.
+FRONT_B_PARKED = {"rules_hash": "1.5.3-ae6803", "forensic_commit": "89d06ca7d1c4af3f9463bcc11ded4f28e7b82fb0",
+                  "status": "rejected", "addendum": "eval-5 addendum 7"}   # not in RULE_KEYS (record, not a rule)
 FRONT_B_SPLIT = (("young", 0.25), ("mature", 0.50), ("old", 0.25))   # young n < 30 -> forced exploration split
 FRONT_B_GOVERNOR_S = 600        # deep-check seconds in one scan above this -> B halved for the rest of the session
 FRONT_B_API_KILL = 5            # Helius + RugCheck HTTP non-200 in one session at/above this -> B=8, Front B closed

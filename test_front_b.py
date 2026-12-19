@@ -102,8 +102,11 @@ class Phase2Run(Base):
         super().setUp()
         self.env = mock.patch.dict(os.environ, {"GITHUB_RUN_ID": "run1"})
         self.env.start()
+        self.fb = mock.patch.object(nx, "FRONT_B", True)    # parked code stays tested so it can be restored exactly
+        self.fb.start()
 
     def tearDown(self):
+        self.fb.stop()
         self.env.stop()
         nx.API_NON200.clear()
         super().tearDown()
@@ -171,6 +174,19 @@ class Phase2Run(Base):
             with self.assertRaises(urllib.error.HTTPError):
                 nx._counting_urlopen("https://api.rugcheck.xyz/v1/tokens/x/report")
         self.assertEqual(nx.API_NON200, {"api.rugcheck.xyz": 1})
+
+
+class FrontBOff(Base):
+    """19 Dec 2026, addendum 7: with Front B parked the scan uses the pre-addendum order and no young exploration."""
+    def test_off_means_standard_order(self):
+        self.assertFalse(nx.FRONT_B)
+        pairs = [pair(f"old{i}", age_h=500 + i) for i in range(10)] + [pair(f"mat{i}", age_h=10) for i in range(6)] \
+            + [pair("young1", age_h=1.0), pair("young2", age_h=2.0)]
+        scan = self.run_scan(pairs)
+        self.assertEqual((scan["front_b"], scan["deep_budget"], scan["n_deep"]), ("off", 8, 8))
+        self.assertFalse(any(r["shadow_reason"] == "young_explore" for r in _rows(nx.SHADOW_DEEP)))
+        bands = [r["age_band"] for r in _rows(nx.DEEP_RESULTS)]
+        self.assertEqual(bands.count("old"), 8)                   # oldest first, as before addendum 5
 
 
 from datetime import timedelta

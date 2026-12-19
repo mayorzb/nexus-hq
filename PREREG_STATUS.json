@@ -18,7 +18,7 @@
       "fits": "addendum 3 chase finding",
       "forensic_report": "data_v15/reports/front_b_forensic_2026-12-19.md",
       "forensic_script": "scripts/front_b_forensic.py",
-      "forensic_commit": null
+      "forensic_commit": "89d06ca7d1c4af3f9463bcc11ded4f28e7b82fb0"
     }
   ]
 }

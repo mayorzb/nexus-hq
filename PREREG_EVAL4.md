@@ -197,7 +197,7 @@ exist in the archive.
    is not evidence for or against this arm.
 Variants added by this addendum: 2 (BO, AS) + 1 (weekly cap) = 3. Running total 33.
 
-## eval-5 addendum 7 (19 Dec 2026, ~20:10 UTC; git time of the merge is authoritative): Front B rejected and parked
+## eval-5 addendum 7 (19 Dec 2026, ~19:59 UTC; git time of merge 89d06ca is authoritative): Front B rejected and parked
 Owner decision 19 Dec 19:58. Front B (addendum 5) is switched off: FRONT_B = False restores the pre-addendum deep-check
 order (8 slots in the standard sort, no young exploration). Its parameters (FRONT_B_SPLIT, FRONT_B_GOVERNOR_S,
 FRONT_B_API_KILL) stay in nexus_v15.py, unchanged, so the exact settings can be restored. Machine-readable record:
