@@ -830,3 +830,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261219T041026-uPZs5UDt,REJECT,1,0,one wallet drives 49% of recent volume,,young,1.476,28.526,,young_explore
 20261219T044025-CujM7ZBK,WATCH,0,0,,,young,1.468,28.527,,young_explore
 20261219T044025-uPZs5UDt,WATCH,0,0,,,young,1.451,28.558,,young_explore
+20261219T051136-D3rnoFF6,REJECT,5,1,"sell test: selling $50 loses 100% (impact or hidden tax); RugCheck danger flags: Top 10 holders high ownership, Single holder ownership, Low Liquidity; already 100% below its 48h peak (spike-then-bleed pattern); bot-like round-tripping wallets drive 51% of volume; selling $50 loses 100%",holder concentration unreadable,young,1.443,29.783,owner program unreadable for 1 of 20 owners,young_explore
+20261219T051136-EKfyQFrU,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.609,27.887,owner program unreadable for 1 of 20 owners,young_explore

@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1000 |
-| sightings | 95322 |
-| liquid sightings | 57491 |
-| first liquid sightings = unique tokens with an outcome row | 3800 |
+| eval-2 scans | 1001 |
+| sightings | 95459 |
+| liquid sightings | 57586 |
+| first liquid sightings = unique tokens with an outcome row | 3801 |
 |   young | 2476 |
-|   mature | 1214 |
+|   mature | 1215 |
 |   other | 110 |
 | young with a comparator (cap 2) | 354 |
 | young without a comparator | 2122 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1913/2476, no_valid_entry 78/2476, pending 6/2476, unknown 326/2476, unreliable 153/2476
-- mature: labelled 1134/1214, pending 1/1214, unknown 78/1214, unreliable 1/1214
-- no valid entry: young 78/2476, mature 0/1214
+- young: labelled 1914/2476, no_valid_entry 79/2476, pending 4/2476, unknown 326/2476, unreliable 153/2476
+- mature: labelled 1134/1215, pending 2/1215, unknown 78/1215, unreliable 1/1215
+- no valid entry: young 79/2476, mature 0/1215
 
 ## Effect (after costs; unit = scan)
 
@@ -2637,8 +2637,8 @@
 | 20261219T021029 | GREEN | ai | 26691.40 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261219T024029 | GREEN | TENEO | 29265.51 | labelled | 12.72 |  |  |  | None | no eligible comparator |
 | 20261219T031028 | GREEN | CLAVICULAR | 40686.81 | labelled | 37.31 |  |  |  | None | no eligible comparator |
-| 20261219T034027 | GREEN | DOG | 36305.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T034027 | GREEN | DOG | 36305.40 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261219T034027 | GREEN | Santa | 17897.37 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T034027 | GREEN | Monktopuna | 17685.05 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T034027 | GREEN | Monktopuna | 17685.05 | labelled | -36.68 |  |  |  | None | no eligible comparator |
 | 20261219T044025 | GREEN | GRINCH | 20767.62 | pending | None | SC | 16625.42 | pending | None |  |
 | 20261219T044025 | GREEN | PINK | 16756.51 | pending | None | SC | 16625.42 | pending | None |  |
