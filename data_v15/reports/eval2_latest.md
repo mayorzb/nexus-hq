@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1001 |
-| sightings | 95459 |
-| liquid sightings | 57586 |
-| first liquid sightings = unique tokens with an outcome row | 3801 |
-|   young | 2476 |
+| eval-2 scans | 1002 |
+| sightings | 95597 |
+| liquid sightings | 57683 |
+| first liquid sightings = unique tokens with an outcome row | 3802 |
+|   young | 2477 |
 |   mature | 1215 |
 |   other | 110 |
 | young with a comparator (cap 2) | 354 |
-| young without a comparator | 2122 |
+| young without a comparator | 2123 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 128 |
 | complete pairs (both 60m outcomes labelled) | 217 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1914/2476, no_valid_entry 79/2476, pending 4/2476, unknown 326/2476, unreliable 153/2476
+- young: labelled 1914/2477, no_valid_entry 79/2477, pending 5/2477, unknown 326/2477, unreliable 153/2477
 - mature: labelled 1134/1215, pending 2/1215, unknown 78/1215, unreliable 1/1215
-- no valid entry: young 79/2476, mature 0/1215
+- no valid entry: young 79/2477, mature 0/1215
 
 ## Effect (after costs; unit = scan)
 
@@ -2642,3 +2642,4 @@
 | 20261219T034027 | GREEN | Monktopuna | 17685.05 | labelled | -36.68 |  |  |  | None | no eligible comparator |
 | 20261219T044025 | GREEN | GRINCH | 20767.62 | pending | None | SC | 16625.42 | pending | None |  |
 | 20261219T044025 | GREEN | PINK | 16756.51 | pending | None | SC | 16625.42 | pending | None |  |
+| 20261219T054136 | GREEN | LIA | 18312.98 | pending | None |  |  |  | None | no eligible comparator |
