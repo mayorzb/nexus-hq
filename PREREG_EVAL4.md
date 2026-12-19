@@ -212,4 +212,5 @@ median -17.3%, n = 20); 12 of those 20 were already up more than 20% in the prio
 by prior-hour run-up, and 3-24h tokens without a prior run-up (n = 8) are untested; the 3h rule gains no support.
 Front B's own pass conditions (addendum 5, item 5) still read PASS: they measure candidate count, scan time and
 unverified rate, not trade results. That gap is recorded here; the rejection is an owner decision on trade results.
+Shipped: code merge b407e3d (PR #26, 19 Dec 2026 ~20:01 UTC), on top of this record (merge 89d06ca, PR #25).
 Variants added by this addendum: 0. Running total 33.

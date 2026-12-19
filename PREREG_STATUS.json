@@ -10,15 +10,33 @@
       "flag_required_value": false,
       "parked_rules_hash": "1.5.3-ae6803",
       "off_rules_hash": "1.5.3-e3cac4",
-      "parked_parameters": {"FRONT_B_SPLIT": [["young", 0.25], ["mature", 0.5], ["old", 0.25]],
-                            "FRONT_B_GOVERNOR_S": 600, "FRONT_B_API_KILL": 5, "DEEP_CHECKS_PER_RUN": 8},
+      "parked_parameters": {
+        "FRONT_B_SPLIT": [
+          [
+            "young",
+            0.25
+          ],
+          [
+            "mature",
+            0.5
+          ],
+          [
+            "old",
+            0.25
+          ]
+        ],
+        "FRONT_B_GOVERNOR_S": 600,
+        "FRONT_B_API_KILL": 5,
+        "DEEP_CHECKS_PER_RUN": 8
+      },
       "mechanism": "entries moved to tiny young pools (median liq ~$32k); 12/20 already +20% in prior hour (median +100%); costs 2.8-2.9 pts on thin liquidity",
       "n": 20,
       "caveat": "exploratory; split after the fact; 3-24h group confounded by prior-hour run-up (no-run-up subset n=8 untested)",
       "fits": "addendum 3 chase finding",
       "forensic_report": "data_v15/reports/front_b_forensic_2026-12-19.md",
       "forensic_script": "scripts/front_b_forensic.py",
-      "forensic_commit": "89d06ca7d1c4af3f9463bcc11ded4f28e7b82fb0"
+      "forensic_commit": "89d06ca7d1c4af3f9463bcc11ded4f28e7b82fb0",
+      "shipped_commit": "b407e3d7494513712efcbf2c9ff23a348d3568f4"
     }
   ]
 }
