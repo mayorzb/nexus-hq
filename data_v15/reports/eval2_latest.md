@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 990 |
-| sightings | 93976 |
-| liquid sightings | 56548 |
+| eval-2 scans | 991 |
+| sightings | 94101 |
+| liquid sightings | 56633 |
 | first liquid sightings = unique tokens with an outcome row | 3783 |
 |   young | 2461 |
 |   mature | 1212 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1903/2461, no_valid_entry 78/2461, pending 4/2461, unknown 325/2461, unreliable 151/2461
+- young: labelled 1904/2461, no_valid_entry 78/2461, pending 3/2461, unknown 325/2461, unreliable 151/2461
 - mature: labelled 1132/1212, pending 1/1212, unknown 78/1212, unreliable 1/1212
 - no valid entry: young 78/2461, mature 0/1212
 
@@ -2623,6 +2623,6 @@
 | 20261218T213829 | NEUTRAL | Luigi | 20118.09 | labelled | 36.81 |  |  |  | None | no eligible comparator |
 | 20261218T213829 | NEUTRAL | pixel | 20040.36 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261218T220829 | NEUTRAL | TRD | 16334.09 | labelled | 36.58 |  豆豆 | 18436.25 | labelled | -40.84 |  |
-| 20261218T223828 | NEUTRAL | ATTENTION | 17708.78 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T223828 | NEUTRAL | ATTENTION | 17708.78 | labelled | -11.54 |  |  |  | None | no eligible comparator |
 | 20261218T230943 | NEUTRAL | AGI | 21896.92 | pending | None |  |  |  | None | no eligible comparator |
 | 20261218T233943 | GREEN | SAFEMARS | 29066.96 | pending | None |  |  |  | None | no eligible comparator |
