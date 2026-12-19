@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1003 |
-| sightings | 95738 |
-| liquid sightings | 57783 |
-| first liquid sightings = unique tokens with an outcome row | 3802 |
-|   young | 2477 |
-|   mature | 1215 |
+| eval-2 scans | 1004 |
+| sightings | 95876 |
+| liquid sightings | 57879 |
+| first liquid sightings = unique tokens with an outcome row | 3805 |
+|   young | 2479 |
+|   mature | 1216 |
 |   other | 110 |
-| young with a comparator (cap 2) | 354 |
+| young with a comparator (cap 2) | 356 |
 | young without a comparator | 2123 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 127 |
+|   pairs: young or mature outcome not yet usable | 129 |
 | complete pairs (both 60m outcomes labelled) | 218 |
 | scans contributing a complete pair | 145 |
 
 ## 60m outcome status by group
 
-- young: labelled 1915/2477, no_valid_entry 79/2477, pending 3/2477, unknown 326/2477, unreliable 154/2477
-- mature: labelled 1135/1215, pending 1/1215, unknown 78/1215, unreliable 1/1215
-- no valid entry: young 79/2477, mature 0/1215
+- young: labelled 1915/2479, no_valid_entry 79/2479, pending 5/2479, unknown 326/2479, unreliable 154/2479
+- mature: labelled 1136/1216, pending 1/1216, unknown 78/1216, unreliable 1/1216
+- no valid entry: young 79/2479, mature 0/1216
 
 ## Effect (after costs; unit = scan)
 
@@ -161,6 +161,7 @@
 - 20261217T162852-3oVKsxNz: George (20261217T162852), XMASPEPE (20261217T162852)
 - 20261218T120532-HvLwpXgH: Nvcrown (20261218T120532), Candle (20261218T120532)
 - 20261219T044025-HrZxXVY6: GRINCH (20261219T044025), PINK (20261219T044025)
+- 20261219T064134-SPDRqi64: SCLAUDE (20261219T064134), DIH (20261219T064134)
 
 ## Every pair
 
@@ -2643,3 +2644,5 @@
 | 20261219T044025 | GREEN | GRINCH | 20767.62 | unreliable | None | SC | 16625.42 | labelled | -34.4 |  |
 | 20261219T044025 | GREEN | PINK | 16756.51 | labelled | -100.0 | SC | 16625.42 | labelled | -34.4 |  |
 | 20261219T054136 | GREEN | LIA | 18312.98 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T064134 | GREEN | SCLAUDE | 28085.15 | pending | None | SPDR | 38001.24 | pending | None |  |
+| 20261219T064134 | GREEN | DIH | 19357.07 | pending | None | SPDR | 38001.24 | pending | None |  |
