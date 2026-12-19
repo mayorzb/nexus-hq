@@ -850,3 +850,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261219T101219-GX7guB3H,REJECT,1,0,one wallet drives 43% of recent volume,,young,1.322,28.649,,young_explore
 20261219T104218-8aoaoDMD,REJECT,2,0,"top-10 wallets own 93% of supply (pools, curves and burns excluded); RugCheck danger flags: Large Amount of LP Unlocked",,young,1.33,28.676,,young_explore
 20261219T104218-GX7guB3H,REJECT,1,0,one wallet drives 40% of recent volume,,young,1.352,28.646,,young_explore
+20261219T111336-DVQMnYGW,WATCH,0,0,,,young,1.705,28.313,,young_explore
+20261219T111336-GX7guB3H,WATCH,0,0,,,young,1.541,28.481,,young_explore

@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1012 |
-| sightings | 96999 |
-| liquid sightings | 58649 |
-| first liquid sightings = unique tokens with an outcome row | 3817 |
-|   young | 2490 |
+| eval-2 scans | 1013 |
+| sightings | 97137 |
+| liquid sightings | 58749 |
+| first liquid sightings = unique tokens with an outcome row | 3819 |
+|   young | 2492 |
 |   mature | 1217 |
 |   other | 110 |
 | young with a comparator (cap 2) | 357 |
-| young without a comparator | 2133 |
+| young without a comparator | 2135 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 130 |
 | complete pairs (both 60m outcomes labelled) | 218 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1918/2490, no_valid_entry 79/2490, pending 6/2490, unknown 329/2490, unreliable 158/2490
+- young: labelled 1920/2492, no_valid_entry 79/2492, pending 6/2492, unknown 329/2492, unreliable 158/2492
 - mature: labelled 1136/1217, pending 1/1217, unknown 79/1217, unreliable 1/1217
-- no valid entry: young 79/2490, mature 0/1217
+- no valid entry: young 79/2492, mature 0/1217
 
 ## Effect (after costs; unit = scan)
 
@@ -2653,7 +2653,9 @@
 | 20261219T084222 | GREEN | CLAV | 20234.81 | labelled | -32.1 |  |  |  | None | no eligible comparator |
 | 20261219T091221 | GREEN | Collective | 20888.95 | labelled | 36.85 |  |  |  | None | no eligible comparator |
 | 20261219T091221 | GREEN | DICE | 17071.96 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T094220 | GREEN | SANTAMUS | 33606.05 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T094220 | GREEN | 懒羊羊 | 24995.00 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T094220 | GREEN | SANTAMUS | 33606.05 | labelled | -31.75 |  |  |  | None | no eligible comparator |
+| 20261219T094220 | GREEN | 懒羊羊 | 24995.00 | labelled | 37.0 |  |  |  | None | no eligible comparator |
 | 20261219T104218 | GREEN | 鲲小鹏 | 33345.80 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T104218 | GREEN | 鲲小鹏 | 24990.67 | pending | None | Grotlings | 15723.64 | pending | None |  |
+| 20261219T111336 | GREEN | WHOSRIGHT | 28299.43 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T111336 | GREEN | WHOSRIGHT | 17278.29 | pending | None |  |  |  | None | no eligible comparator |
