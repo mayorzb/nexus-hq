@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1023 |
-| sightings | 98464 |
-| liquid sightings | 59738 |
+| eval-2 scans | 1024 |
+| sightings | 98597 |
+| liquid sightings | 59835 |
 | first liquid sightings = unique tokens with an outcome row | 3835 |
 |   young | 2505 |
 |   mature | 1220 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1929/2505, no_valid_entry 79/2505, pending 8/2505, unknown 331/2505, unreliable 158/2505
+- young: labelled 1932/2505, no_valid_entry 79/2505, pending 4/2505, unknown 331/2505, unreliable 159/2505
 - mature: labelled 1138/1220, pending 1/1220, unknown 80/1220, unreliable 1/1220
 - no valid entry: young 79/2505, mature 0/1220
 
@@ -2666,10 +2666,10 @@
 | 20261219T124333 | GREEN | SPEED | 24896.09 | labelled | 37.0 |  |  |  | None | no eligible comparator |
 | 20261219T131333 | GREEN | Merry Chri | 103521.39 | labelled | 20.02 |  |  |  | None | no eligible comparator |
 | 20261219T134332 | GREEN | LastCoin | 17302.99 | pending | None | WHOSRIGHT | 28521.13 | labelled | -29.5 |  |
-| 20261219T151452 | GREEN | Mearad | 85279.82 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T151452 | GREEN | XPAY | 67044.28 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T151452 | GREEN | Xmas Frog | 27903.29 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T151452 | GREEN | TAYA | 17669.92 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T151452 | GREEN | Mearad | 85279.82 | labelled | 37.57 |  |  |  | None | no eligible comparator |
+| 20261219T151452 | GREEN | XPAY | 67044.28 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261219T151452 | GREEN | Xmas Frog | 27903.29 | labelled | 37.09 |  |  |  | None | no eligible comparator |
+| 20261219T151452 | GREEN | TAYA | 17669.92 | labelled | 36.67 |  |  |  | None | no eligible comparator |
 | 20261219T154451 | GREEN | Leoroc | 79674.23 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T161451 | GREEN | Oatmeow | 20080.78 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T161451 | GREEN | SOLCAT | 17960.93 | pending | None |  |  |  | None | no eligible comparator |
