@@ -880,3 +880,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261219T184613-Cj7FYa8D,REJECT,5,0,"top-10 wallets own 98% of supply (pools, curves and burns excluded); sell test: selling $50 loses 100% (impact or hidden tax); RugCheck danger flags: Low Liquidity; already 82% below its 48h peak (spike-then-bleed pattern); selling $50 loses 100%",,young,1.335,28.814,,young_explore
 20261219T184613-J7C6VLjZ,WATCH,0,0,,,young,1.348,28.65,,young_explore
 20261219T191612-9pxxZhzP,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.314,28.654,owner program unreadable for 2 of 20 owners,young_explore
+20261219T194612-8CwPfai7,REJECT,4,1,sell test failed: no sell route (NO_ROUTES_FOUND) (possible honeypot); RugCheck danger flags: Single holder ownership; only 21 wallets made the last 261 trades (a few wallets dominate); bot-like round-tripping wallets drive 60% of volume,holder concentration unreadable,young,1.315,29.093,owner program unreadable for 1 of 12 owners,young_explore
+20261219T194612-9pxxZhzP,WATCH,0,0,,,young,1.396,29.656,,young_explore

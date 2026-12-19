@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1029 |
-| sightings | 99263 |
-| liquid sightings | 60309 |
-| first liquid sightings = unique tokens with an outcome row | 3843 |
-|   young | 2511 |
+| eval-2 scans | 1030 |
+| sightings | 99395 |
+| liquid sightings | 60405 |
+| first liquid sightings = unique tokens with an outcome row | 3845 |
+|   young | 2512 |
 |   mature | 1221 |
-|   other | 111 |
+|   other | 112 |
 | young with a comparator (cap 2) | 361 |
-| young without a comparator | 2150 |
+| young without a comparator | 2151 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 131 |
 | complete pairs (both 60m outcomes labelled) | 221 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1937/2511, no_valid_entry 79/2511, pending 4/2511, unknown 332/2511, unreliable 159/2511
+- young: labelled 1938/2512, no_valid_entry 80/2512, pending 3/2512, unknown 332/2512, unreliable 159/2512
 - mature: labelled 1140/1221, unknown 80/1221, unreliable 1/1221
-- no valid entry: young 79/2511, mature 0/1221
+- no valid entry: young 80/2512, mature 0/1221
 
 ## Effect (after costs; unit = scan)
 
@@ -2675,7 +2675,8 @@
 | 20261219T161451 | GREEN | SOLCAT | 17960.93 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261219T171615 | GREEN | AI | 17923.34 | labelled | 36.69 | BGB | 17858.51 | labelled | -0.22 |  |
 | 20261219T174615 | GREEN | HUG | 15851.71 | labelled | -44.35 |  |  |  | None | no eligible comparator |
-| 20261219T181614 | GREEN | WAVE | 44479.96 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T181614 | GREEN | WAVE | 44479.96 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261219T181614 | GREEN | OTTER | 25056.44 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T181614 | GREEN | NR | 17474.69 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T181614 | GREEN | NR | 17474.69 | labelled | 36.66 |  |  |  | None | no eligible comparator |
 | 20261219T191612 | GREEN | INSTAR | 15494.76 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T194612 | GREEN | $SAKURA | 44739.77 | pending | None |  |  |  | None | no eligible comparator |
