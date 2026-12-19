@@ -860,3 +860,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261219T124333-DVQMnYGW,WATCH,0,0,,,young,1.724,28.302,,young_explore
 20261219T131333-595qbnYg,WATCH,0,0,,,young,1.716,28.229,,young_explore
 20261219T131333-DVQMnYGW,WATCH,0,0,,,young,1.7,28.262,,young_explore
+20261219T134332-595qbnYg,WATCH,0,0,,,young,1.714,28.84,,young_explore
+20261219T134332-6WspiUTW,REJECT,6,0,"top-10 wallets own 50% of supply (pools, curves and burns excluded); sell test failed: no sell route (NO_ROUTES_FOUND) (possible honeypot); RugCheck danger flags: Single holder ownership; only 8 wallets made the last 156 trades (a few wallets dominate); one wallet drives 63% of recent volume; bot-li",,young,1.548,27.836,,young_explore
