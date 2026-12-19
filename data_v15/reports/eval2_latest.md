@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1011 |
-| sightings | 96853 |
-| liquid sightings | 58547 |
-| first liquid sightings = unique tokens with an outcome row | 3814 |
-|   young | 2488 |
-|   mature | 1216 |
+| eval-2 scans | 1012 |
+| sightings | 96999 |
+| liquid sightings | 58649 |
+| first liquid sightings = unique tokens with an outcome row | 3817 |
+|   young | 2490 |
+|   mature | 1217 |
 |   other | 110 |
-| young with a comparator (cap 2) | 356 |
-| young without a comparator | 2132 |
+| young with a comparator (cap 2) | 357 |
+| young without a comparator | 2133 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 129 |
+|   pairs: young or mature outcome not yet usable | 130 |
 | complete pairs (both 60m outcomes labelled) | 218 |
 | scans contributing a complete pair | 145 |
 
 ## 60m outcome status by group
 
-- young: labelled 1917/2488, no_valid_entry 79/2488, pending 5/2488, unknown 329/2488, unreliable 158/2488
-- mature: labelled 1136/1216, unknown 79/1216, unreliable 1/1216
-- no valid entry: young 79/2488, mature 0/1216
+- young: labelled 1918/2490, no_valid_entry 79/2490, pending 6/2490, unknown 329/2490, unreliable 158/2490
+- mature: labelled 1136/1217, pending 1/1217, unknown 79/1217, unreliable 1/1217
+- no valid entry: young 79/2490, mature 0/1217
 
 ## Effect (after costs; unit = scan)
 
@@ -2651,7 +2651,9 @@
 | 20261219T074133 | GREEN | CATE | 21117.88 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261219T074133 | GREEN | SELGLE | 15663.06 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T084222 | GREEN | CLAV | 20234.81 | labelled | -32.1 |  |  |  | None | no eligible comparator |
-| 20261219T091221 | GREEN | Collective | 20888.95 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T091221 | GREEN | Collective | 20888.95 | labelled | 36.85 |  |  |  | None | no eligible comparator |
 | 20261219T091221 | GREEN | DICE | 17071.96 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T094220 | GREEN | SANTAMUS | 33606.05 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T094220 | GREEN | 懒羊羊 | 24995.00 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T104218 | GREEN | 鲲小鹏 | 33345.80 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T104218 | GREEN | 鲲小鹏 | 24990.67 | pending | None | Grotlings | 15723.64 | pending | None |  |
