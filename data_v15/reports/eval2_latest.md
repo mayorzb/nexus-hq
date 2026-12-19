@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1004 |
-| sightings | 95876 |
-| liquid sightings | 57879 |
-| first liquid sightings = unique tokens with an outcome row | 3805 |
-|   young | 2479 |
+| eval-2 scans | 1005 |
+| sightings | 96018 |
+| liquid sightings | 57976 |
+| first liquid sightings = unique tokens with an outcome row | 3806 |
+|   young | 2480 |
 |   mature | 1216 |
 |   other | 110 |
 | young with a comparator (cap 2) | 356 |
-| young without a comparator | 2123 |
+| young without a comparator | 2124 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 129 |
 | complete pairs (both 60m outcomes labelled) | 218 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1915/2479, no_valid_entry 79/2479, pending 5/2479, unknown 326/2479, unreliable 154/2479
+- young: labelled 1915/2480, no_valid_entry 79/2480, pending 4/2480, unknown 327/2480, unreliable 155/2480
 - mature: labelled 1136/1216, pending 1/1216, unknown 78/1216, unreliable 1/1216
-- no valid entry: young 79/2479, mature 0/1216
+- no valid entry: young 79/2480, mature 0/1216
 
 ## Effect (after costs; unit = scan)
 
@@ -2632,7 +2632,7 @@
 | 20261219T003941 | GREEN | Jesus | 29240.88 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261219T003941 | GREEN | ANGELS | 27872.38 | labelled | 37.09 |  |  |  | None | no eligible comparator |
 | 20261219T010941 | GREEN | OKAY | 20324.40 | unreliable | None | TRD | 36617.66 | labelled | -28.18 |  |
-| 20261219T013941 | GREEN | $MORN | 61959.60 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T013941 | GREEN | $MORN | 61959.60 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261219T013941 | GREEN | CHEEKS | 15880.12 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261219T021029 | GREEN | tip | 31964.96 | labelled | 37.18 |  |  |  | None | no eligible comparator |
 | 20261219T021029 | GREEN | ai | 26691.40 | unreliable | None |  |  |  | None | no eligible comparator |
@@ -2643,6 +2643,7 @@
 | 20261219T034027 | GREEN | Monktopuna | 17685.05 | labelled | -36.68 |  |  |  | None | no eligible comparator |
 | 20261219T044025 | GREEN | GRINCH | 20767.62 | unreliable | None | SC | 16625.42 | labelled | -34.4 |  |
 | 20261219T044025 | GREEN | PINK | 16756.51 | labelled | -100.0 | SC | 16625.42 | labelled | -34.4 |  |
-| 20261219T054136 | GREEN | LIA | 18312.98 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T054136 | GREEN | LIA | 18312.98 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261219T064134 | GREEN | SCLAUDE | 28085.15 | pending | None | SPDR | 38001.24 | pending | None |  |
 | 20261219T064134 | GREEN | DIH | 19357.07 | pending | None | SPDR | 38001.24 | pending | None |  |
+| 20261219T071134 | GREEN | EYEKLO | 17094.08 | pending | None |  |  |  | None | no eligible comparator |
