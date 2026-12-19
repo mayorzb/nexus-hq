@@ -1,81 +1,98 @@
-"""launch_calib v1 with stubbed GeckoTerminal / DexScreener / Jupiter responses (no network)."""
-import csv, os, tempfile, unittest, urllib.error
+"""launch_calib v2 against an exact simulated Pump.fun curve (no network)."""
+import csv, math, os, tempfile, unittest, urllib.error
 
 import launch_calib as LC
 
-WSOL = LC.WSOL
+WSOL, SOL_USD, DEC = LC.WSOL, 200.0, 6
 NOW = 1_800_000_000
 
 
-def gt_page(pools):
+def gt_page(mints):
     data, inc = [], []
-    for i, (dex, mint, created) in enumerate(pools):
-        data.append({"attributes": {"address": f"POOL{i}", "pool_created_at": created, "base_token_price_usd": "0.0001",
-                                    "quote_token_price_usd": "200", "reserve_in_usd": "10000"},
-                     "relationships": {"dex": {"data": {"id": dex}},
-                                       "base_token": {"data": {"id": f"solana_{mint}"}},
+    for i, m in enumerate(mints):
+        data.append({"attributes": {"address": f"POOL{i}", "pool_created_at": "2027-01-15T07:59:30Z",
+                                    "base_token_price_usd": "0.00001", "quote_token_price_usd": str(SOL_USD),
+                                    "reserve_in_usd": "1000"},
+                     "relationships": {"dex": {"data": {"id": "pump-fun"}}, "base_token": {"data": {"id": f"solana_{m}"}},
                                        "quote_token": {"data": {"id": f"solana_{WSOL}"}}}})
-        inc.append({"type": "token", "id": f"solana_{mint}", "attributes": {"decimals": 6}})
+        inc.append({"type": "token", "id": f"solana_{m}", "attributes": {"decimals": DEC}})
     return {"data": data, "included": inc}
 
 
-def make_get(pools, no_route=(), exit_fail=(), gt_fail=False, ds=None):
+class Curve:
+    """Exact constant product on virtual reserves (30 SOL + real SOL)."""
+    def __init__(self, real_sol=5.0):
+        self.x = 30.0 + real_sol
+        self.y = LC.K_PUMP / self.x
+
+    def buy(self, sol):
+        return int((self.y - LC.K_PUMP / (self.x + sol)) * 10 ** DEC)
+
+    def sell(self, raw):
+        t = raw / 10 ** DEC
+        return int((self.x - LC.K_PUMP / (self.y + t)) * 1e9)
+
+
+def make_get(mints, curve, exit_codes=(), buy_fail=None):
+    exit_codes = list(exit_codes)
     def get(url):
         if "new_pools" in url:
-            if gt_fail:
-                raise urllib.error.URLError("down")
-            return gt_page(pools)
-        if "dexscreener" in url:
-            return ds or []
-        if "/swap/v1/quote" in url:
-            inp = url.split("inputMint=")[1].split("&")[0]
-            out = url.split("outputMint=")[1].split("&")[0]
-            if inp == WSOL and out in no_route:
-                raise urllib.error.HTTPError(url, 400, "no route", {}, None)
-            if inp == WSOL:                                  # $50 at $0.0001 spot, 2% worse -> 490,196 tokens
-                return {"outAmount": str(int(50 / 0.000102 * 1e6)), "priceImpactPct": "0.019",
-                        "routePlan": [{"swapInfo": {"label": "Pump.fun"}}]}
-            if inp in exit_fail:
-                raise urllib.error.URLError("x")
-            return {"outAmount": str(int(0.24 * 1e9))}       # $48 back at SOL $200
-        raise AssertionError(url)
+            return gt_page(mints)
+        inp = url.split("inputMint=")[1].split("&")[0]
+        amt = int(url.split("amount=")[1].split("&")[0])
+        if inp == WSOL:
+            if buy_fail:
+                raise urllib.error.HTTPError(url, buy_fail, "x", {}, None)
+            return {"outAmount": str(curve.buy(amt / 1e9)), "contextSlot": 100, "priceImpactPct": "0",
+                    "routePlan": [{"swapInfo": {"label": "Pump.fun"}}]}
+        if exit_codes:
+            c = exit_codes.pop(0)
+            if c != 200:
+                raise urllib.error.HTTPError(url, c, "x", {}, None)
+        return {"outAmount": str(curve.sell(amt)), "contextSlot": 101}
     return get
 
 
-class LaunchCalib(unittest.TestCase):
+class V2(unittest.TestCase):
     def setUp(self):
         self.d = tempfile.mkdtemp()
+        self.sleeps = []
 
-    def run_(self, get):
-        return LC.run(self.d, get=get, sleep=lambda s: None, clock=lambda: NOW)
+    def run_(self, get, mono_step=0.3):
+        t = iter([i * mono_step for i in range(1000)])
+        return LC.run(self.d, get=get, sleep=self.sleeps.append, clock=lambda: NOW, mono=lambda: next(t))
 
-    def test_ok_row_and_only_pump_fun(self):
-        rows = self.run_(make_get([("pump-fun", "M1", "2027-01-15T07:59:00Z"), ("raydium", "M2", "2027-01-15T08:00:00Z")]))
-        self.assertEqual([r["mint"] for r in rows], ["M1"])
-        r = rows[0]
+    def test_actual_impact_matches_curve_model(self):
+        r = self.run_(make_get(["M1"], Curve()))[0]
         self.assertEqual(r["status"], "ok")
-        self.assertAlmostEqual(r["actual_cost_pct"], 2.0, places=2)          # eff 0.000102 vs spot 0.0001
-        self.assertEqual((r["impact_src"], r["implied_impact_pct"]), ("gt_half_reserve", round(100 * 50 / 5050, 4)))
-        self.assertAlmostEqual(r["exit_cost_pct"], 2.08, places=2)           # $48 back on $49.02 worth at spot
+        d = (50 / SOL_USD)
+        self.assertAlmostEqual(r["virt_sol"], 35.0, delta=0.02)                 # recovered from the $1 quote alone
+        self.assertAlmostEqual(r["model_impact_pct"], 100 * d / (35 + d), delta=0.01)
+        self.assertAlmostEqual(r["actual_impact_pct"], r["model_impact_pct"], delta=0.02)   # exact curve: tax ~ 0
+        self.assertEqual(r["virt_sol_alt"], 35.0)                                 # 30 + $1000 / $200 (cross-check only)
         self.assertEqual(r["route"], "Pump.fun")
-        self.assertEqual(r["lamports_in"], int(50 / 200 * 1e9))
+        self.assertGreater(r["exit_cost_pct"], 0)
 
-    def test_ds_quote_reserve_preferred(self):
-        ds = [{"pairAddress": "POOL0", "quoteToken": {"address": WSOL}, "liquidity": {"quote": 100}}]
-        r = self.run_(make_get([("pump-fun", "M1", "2027-01-15T07:59:00Z")], ds=ds))[0]
-        self.assertEqual((r["impact_src"], r["implied_impact_pct"]), ("ds_quote", round(100 * 50 / 20050, 4)))
+    def test_pair_drift_guard(self):
+        r = self.run_(make_get(["M1"], Curve()), mono_step=1.2)[0]
+        self.assertEqual((r["status"], r["pair_delta_ms"]), ("pair_drift", 1200))
 
-    def test_no_route_exit_fail_and_dedupe(self):
-        pools = [("pump-fun", "M1", "2027-01-15T07:59:00Z"), ("pump-fun", "M2", "2027-01-15T07:58:00Z")]
-        rows = self.run_(make_get(pools, no_route={"M1"}, exit_fail={"M2"}))
-        self.assertEqual({r["mint"]: r["status"] for r in rows}, {"M1": "no_route", "M2": "ok_no_exit"})
-        self.assertEqual(self.run_(make_get(pools)), [])                     # same pools are never quoted twice
-        with open(os.path.join(self.d, "launch_calib.csv")) as fh:
-            self.assertEqual(len(list(csv.DictReader(fh))), 2)
+    def test_exit_retry_then_ok(self):
+        r = self.run_(make_get(["M1"], Curve(), exit_codes=[429, 200]))[0]
+        self.assertEqual((r["status"], r["exit_attempts"], r["exit_http"]), ("ok", 2, 200))
+        self.assertIn(LC.RETRY_WAIT_S, self.sleeps)
 
-    def test_feed_down_is_a_row_not_a_crash(self):
-        rows = self.run_(make_get([], gt_fail=True))
-        self.assertEqual(rows[0]["status"], "error")
+    def test_exit_failure_is_kept_not_dropped(self):
+        rows = self.run_(make_get(["M1", "M2"], Curve(), exit_codes=[429, 429, 400]))
+        self.assertEqual([(r["status"], r["exit_http"], r["exit_attempts"]) for r in rows],
+                         [("exit_uncalibrated", 429, 2), ("exit_uncalibrated", 400, 1)])
+        self.assertTrue(all(r["actual_impact_pct"] != "" for r in rows))   # entry measurement survives exit failure
+
+    def test_no_route_and_dedupe(self):
+        self.assertEqual(self.run_(make_get(["M1"], Curve(), buy_fail=400))[0]["status"], "no_route")
+        self.assertEqual(self.run_(make_get(["M1"], Curve())), [])
+        with open(os.path.join(self.d, LC.OUT)) as fh:
+            self.assertEqual(len(list(csv.DictReader(fh))), 1)
 
 
 if __name__ == "__main__":
