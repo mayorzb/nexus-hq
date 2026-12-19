@@ -48,6 +48,7 @@ jobs:
       SESSION_SCANS: "6"                     # eval-5: 6 scans x 30 min per session (~3h; ~8 sessions/day via the :17/:47 cron)
       NEXUS_INTERVAL_S: "1800"
       NEXUS_FILL_CMD: "python fill_log.py --data data_v15"   # eval-5 per-signal fill log (quotes only)
+      NEXUS_CALIB_CMD: "python launch_calib.py --data data_v15"   # launch-minutes quote calibration v1 (quotes only)
       NEXUS_CODE_COMMIT: ${{ github.sha }}
     steps:
       - uses: actions/checkout@v5
