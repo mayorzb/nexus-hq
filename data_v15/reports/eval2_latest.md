@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 998 |
-| sightings | 95063 |
-| liquid sightings | 57305 |
+| eval-2 scans | 999 |
+| sightings | 95192 |
+| liquid sightings | 57395 |
 | first liquid sightings = unique tokens with an outcome row | 3797 |
 |   young | 2474 |
 |   mature | 1213 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1911/2474, no_valid_entry 78/2474, pending 6/2474, unknown 326/2474, unreliable 153/2474
+- young: labelled 1912/2474, no_valid_entry 78/2474, pending 5/2474, unknown 326/2474, unreliable 153/2474
 - mature: labelled 1134/1213, unknown 78/1213, unreliable 1/1213
 - no valid entry: young 78/2474, mature 0/1213
 
@@ -2634,7 +2634,7 @@
 | 20261219T013941 | GREEN | CHEEKS | 15880.12 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261219T021029 | GREEN | tip | 31964.96 | labelled | 37.18 |  |  |  | None | no eligible comparator |
 | 20261219T021029 | GREEN | ai | 26691.40 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261219T024029 | GREEN | TENEO | 29265.51 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T024029 | GREEN | TENEO | 29265.51 | labelled | 12.72 |  |  |  | None | no eligible comparator |
 | 20261219T031028 | GREEN | CLAVICULAR | 40686.81 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T034027 | GREEN | DOG | 36305.40 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T034027 | GREEN | Santa | 17897.37 | pending | None |  |  |  | None | no eligible comparator |
