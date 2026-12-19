@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 995 |
-| sightings | 94658 |
-| liquid sightings | 57026 |
-| first liquid sightings = unique tokens with an outcome row | 3792 |
-|   young | 2469 |
+| eval-2 scans | 996 |
+| sightings | 94798 |
+| liquid sightings | 57126 |
+| first liquid sightings = unique tokens with an outcome row | 3793 |
+|   young | 2470 |
 |   mature | 1213 |
 |   other | 110 |
 | young with a comparator (cap 2) | 352 |
-| young without a comparator | 2117 |
+| young without a comparator | 2118 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 126 |
 | complete pairs (both 60m outcomes labelled) | 217 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1909/2469, no_valid_entry 78/2469, pending 6/2469, unknown 325/2469, unreliable 151/2469
-- mature: labelled 1133/1213, pending 1/1213, unknown 78/1213, unreliable 1/1213
-- no valid entry: young 78/2469, mature 0/1213
+- young: labelled 1909/2470, no_valid_entry 78/2470, pending 5/2470, unknown 326/2470, unreliable 152/2470
+- mature: labelled 1134/1213, unknown 78/1213, unreliable 1/1213
+- no valid entry: young 78/2470, mature 0/1213
 
 ## Effect (after costs; unit = scan)
 
@@ -2619,7 +2619,7 @@
 | 20261218T203831 | NEUTRAL | WALTER | 35698.18 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261218T203831 | NEUTRAL | HIGHER | 20257.68 | labelled | -31.33 |  |  |  | None | no eligible comparator |
 | 20261218T210830 | NEUTRAL | CLANKER | 86648.26 | labelled | -44.24 |  |  |  | None | no eligible comparator |
-| 20261218T210830 | NEUTRAL | BAWK | 24092.90 | pending | None |  |  |  | None | no eligible comparator |
+| 20261218T210830 | NEUTRAL | BAWK | 24092.90 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261218T213829 | NEUTRAL | Luigi | 20118.09 | labelled | 36.81 |  |  |  | None | no eligible comparator |
 | 20261218T213829 | NEUTRAL | pixel | 20040.36 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261218T220829 | NEUTRAL | TRD | 16334.09 | labelled | 36.58 |  豆豆 | 18436.25 | labelled | -40.84 |  |
@@ -2629,8 +2629,9 @@
 | 20261219T003941 | GREEN | Claude | 51603.43 | labelled | 37.41 |  |  |  | None | no eligible comparator |
 | 20261219T003941 | GREEN | Jesus | 29240.88 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261219T003941 | GREEN | ANGELS | 27872.38 | labelled | 37.09 |  |  |  | None | no eligible comparator |
-| 20261219T010941 | GREEN | OKAY | 20324.40 | pending | None | TRD | 36617.66 | pending | None |  |
+| 20261219T010941 | GREEN | OKAY | 20324.40 | unreliable | None | TRD | 36617.66 | labelled | -28.18 |  |
 | 20261219T013941 | GREEN | $MORN | 61959.60 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T013941 | GREEN | CHEEKS | 15880.12 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T021029 | GREEN | tip | 31964.96 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T021029 | GREEN | ai | 26691.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T024029 | GREEN | TENEO | 29265.51 | pending | None |  |  |  | None | no eligible comparator |
