@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1013 |
-| sightings | 97137 |
-| liquid sightings | 58749 |
-| first liquid sightings = unique tokens with an outcome row | 3819 |
-|   young | 2492 |
+| eval-2 scans | 1014 |
+| sightings | 97276 |
+| liquid sightings | 58852 |
+| first liquid sightings = unique tokens with an outcome row | 3820 |
+|   young | 2493 |
 |   mature | 1217 |
 |   other | 110 |
 | young with a comparator (cap 2) | 357 |
-| young without a comparator | 2135 |
+| young without a comparator | 2136 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 130 |
 | complete pairs (both 60m outcomes labelled) | 218 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1920/2492, no_valid_entry 79/2492, pending 6/2492, unknown 329/2492, unreliable 158/2492
+- young: labelled 1920/2493, no_valid_entry 79/2493, pending 7/2493, unknown 329/2493, unreliable 158/2493
 - mature: labelled 1136/1217, pending 1/1217, unknown 79/1217, unreliable 1/1217
-- no valid entry: young 79/2492, mature 0/1217
+- no valid entry: young 79/2493, mature 0/1217
 
 ## Effect (after costs; unit = scan)
 
@@ -2659,3 +2659,4 @@
 | 20261219T104218 | GREEN | 鲲小鹏 | 24990.67 | pending | None | Grotlings | 15723.64 | pending | None |  |
 | 20261219T111336 | GREEN | WHOSRIGHT | 28299.43 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T111336 | GREEN | WHOSRIGHT | 17278.29 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T114335 | GREEN | Qbtc | 78133.43 | pending | None |  |  |  | None | no eligible comparator |
