@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1027 |
-| sightings | 98996 |
-| liquid sightings | 60120 |
+| eval-2 scans | 1028 |
+| sightings | 99130 |
+| liquid sightings | 60217 |
 | first liquid sightings = unique tokens with an outcome row | 3842 |
 |   young | 2510 |
 |   mature | 1221 |
@@ -16,21 +16,21 @@
 | young with a comparator (cap 2) | 361 |
 | young without a comparator | 2149 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 132 |
-| complete pairs (both 60m outcomes labelled) | 220 |
-| scans contributing a complete pair | 146 |
+|   pairs: young or mature outcome not yet usable | 131 |
+| complete pairs (both 60m outcomes labelled) | 221 |
+| scans contributing a complete pair | 147 |
 
 ## 60m outcome status by group
 
-- young: labelled 1935/2510, no_valid_entry 79/2510, pending 6/2510, unknown 331/2510, unreliable 159/2510
-- mature: labelled 1139/1221, pending 1/1221, unknown 80/1221, unreliable 1/1221
+- young: labelled 1936/2510, no_valid_entry 79/2510, pending 4/2510, unknown 332/2510, unreliable 159/2510
+- mature: labelled 1140/1221, unknown 80/1221, unreliable 1/1221
 - no valid entry: young 79/2510, mature 0/1221
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -27.56 points, 95% interval (-36.34, -18.82); scans with young worse 102/146
-- Pairs with young worse: 155/220 (70.5%); pair mean -26.16, median -26.54
-- Big loss (<= -20%): young 155/220, mature 60/220
+- Scan-level mean difference (young - mature): -27.12 points, 95% interval (-35.97, -18.46); scans with young worse 102/147
+- Pairs with young worse: 155/221 (70.1%); pair mean -25.88, median -26.49
+- Big loss (<= -20%): young 155/221, mature 60/221
 
 ## Comparator reuse (cap 2)
 
@@ -2665,7 +2665,7 @@
 | 20261219T121334 | GREEN | ZGOAT | 17958.31 | labelled | 36.69 | SANTAMUS | 32969.82 | labelled | -31.51 |  |
 | 20261219T124333 | GREEN | SPEED | 24896.09 | labelled | 37.0 |  |  |  | None | no eligible comparator |
 | 20261219T131333 | GREEN | Merry Chri | 103521.39 | labelled | 20.02 |  |  |  | None | no eligible comparator |
-| 20261219T134332 | GREEN | LastCoin | 17302.99 | pending | None | WHOSRIGHT | 28521.13 | labelled | -29.5 |  |
+| 20261219T134332 | GREEN | LastCoin | 17302.99 | unknown | None | WHOSRIGHT | 28521.13 | labelled | -29.5 |  |
 | 20261219T151452 | GREEN | Mearad | 85279.82 | labelled | 37.57 |  |  |  | None | no eligible comparator |
 | 20261219T151452 | GREEN | XPAY | 67044.28 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261219T151452 | GREEN | Xmas Frog | 27903.29 | labelled | 37.09 |  |  |  | None | no eligible comparator |
@@ -2673,7 +2673,7 @@
 | 20261219T154451 | GREEN | Leoroc | 79674.23 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261219T161451 | GREEN | Oatmeow | 20080.78 | labelled | 36.81 |  |  |  | None | no eligible comparator |
 | 20261219T161451 | GREEN | SOLCAT | 17960.93 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261219T171615 | GREEN | AI | 17923.34 | pending | None | BGB | 17858.51 | pending | None |  |
+| 20261219T171615 | GREEN | AI | 17923.34 | labelled | 36.69 | BGB | 17858.51 | labelled | -0.22 |  |
 | 20261219T174615 | GREEN | HUG | 15851.71 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T181614 | GREEN | WAVE | 44479.96 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T181614 | GREEN | OTTER | 25056.44 | pending | None |  |  |  | None | no eligible comparator |

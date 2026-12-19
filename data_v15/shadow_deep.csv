@@ -877,3 +877,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261219T174615-FzNQeRf4,REJECT,3,1,sell test: selling $50 loses 56% (impact or hidden tax); already 79% below its 48h peak (spike-then-bleed pattern); selling $50 loses 56%,holder concentration unreadable,young,1.331,28.672,owner program unreadable for 1 of 20 owners,young_explore
 20261219T181614-G6nkNVy5,REJECT,4,0,sell test: selling $50 loses 99% (impact or hidden tax); RugCheck danger flags: Low Liquidity; already 99% below its 48h peak (spike-then-bleed pattern); selling $50 loses 99%,,young,1.294,28.727,,young_explore
 20261219T181614-J7C6VLjZ,WATCH,0,0,,,young,1.308,28.662,,young_explore
+20261219T184613-Cj7FYa8D,REJECT,5,0,"top-10 wallets own 98% of supply (pools, curves and burns excluded); sell test: selling $50 loses 100% (impact or hidden tax); RugCheck danger flags: Low Liquidity; already 82% below its 48h peak (spike-then-bleed pattern); selling $50 loses 100%",,young,1.335,28.814,,young_explore
+20261219T184613-J7C6VLjZ,WATCH,0,0,,,young,1.348,28.65,,young_explore
