@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 994 |
-| sightings | 94514 |
-| liquid sightings | 56926 |
-| first liquid sightings = unique tokens with an outcome row | 3790 |
-|   young | 2467 |
+| eval-2 scans | 995 |
+| sightings | 94658 |
+| liquid sightings | 57026 |
+| first liquid sightings = unique tokens with an outcome row | 3792 |
+|   young | 2469 |
 |   mature | 1213 |
 |   other | 110 |
 | young with a comparator (cap 2) | 352 |
-| young without a comparator | 2115 |
+| young without a comparator | 2117 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 126 |
 | complete pairs (both 60m outcomes labelled) | 217 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1906/2467, no_valid_entry 78/2467, pending 7/2467, unknown 325/2467, unreliable 151/2467
+- young: labelled 1909/2469, no_valid_entry 78/2469, pending 6/2469, unknown 325/2469, unreliable 151/2469
 - mature: labelled 1133/1213, pending 1/1213, unknown 78/1213, unreliable 1/1213
-- no valid entry: young 78/2467, mature 0/1213
+- no valid entry: young 78/2469, mature 0/1213
 
 ## Effect (after costs; unit = scan)
 
@@ -2626,9 +2626,11 @@
 | 20261218T223828 | NEUTRAL | ATTENTION | 17708.78 | labelled | -11.54 |  |  |  | None | no eligible comparator |
 | 20261218T230943 | NEUTRAL | AGI | 21896.92 | labelled | 36.89 |  |  |  | None | no eligible comparator |
 | 20261218T233943 | GREEN | SAFEMARS | 29066.96 | labelled | 19.35 |  |  |  | None | no eligible comparator |
-| 20261219T003941 | GREEN | Claude | 51603.43 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T003941 | GREEN | Jesus | 29240.88 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T003941 | GREEN | ANGELS | 27872.38 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T003941 | GREEN | Claude | 51603.43 | labelled | 37.41 |  |  |  | None | no eligible comparator |
+| 20261219T003941 | GREEN | Jesus | 29240.88 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261219T003941 | GREEN | ANGELS | 27872.38 | labelled | 37.09 |  |  |  | None | no eligible comparator |
 | 20261219T010941 | GREEN | OKAY | 20324.40 | pending | None | TRD | 36617.66 | pending | None |  |
 | 20261219T013941 | GREEN | $MORN | 61959.60 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T013941 | GREEN | CHEEKS | 15880.12 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T021029 | GREEN | tip | 31964.96 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T021029 | GREEN | ai | 26691.40 | pending | None |  |  |  | None | no eligible comparator |

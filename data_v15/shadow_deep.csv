@@ -818,3 +818,5 @@ sighting_id,verdict,n_fails,n_unknown,fails,unknowns,age_band,deep_a_s,deep_b_s,
 20261219T010941-ErpLqEnR,WATCH,0,0,,,young,1.973,28.918,,young_explore
 20261219T013941-DoxqufJm,REJECT,2,0,sell test: selling $50 loses 24% (impact or hidden tax); selling $50 loses 24%,,young,2.379,27.61,,young_explore
 20261219T013941-ErpLqEnR,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,2.045,27.403,owner program unreadable for 19 of 20 owners,young_explore
+20261219T021029-DoxqufJm,WATCH,0,0,,,young,1.474,27.904,,young_explore
+20261219T021029-ErpLqEnR,UNVERIFIED,0,2,,holder concentration could not be read - verify on Solscan/RugCheck by hand; holder concentration unreadable,young,1.531,27.721,owner program unreadable for 19 of 20 owners,young_explore
