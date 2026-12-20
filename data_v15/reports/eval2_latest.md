@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1075 |
-| sightings | 105598 |
-| liquid sightings | 64780 |
-| first liquid sightings = unique tokens with an outcome row | 3906 |
+| eval-2 scans | 1076 |
+| sightings | 105739 |
+| liquid sightings | 64878 |
+| first liquid sightings = unique tokens with an outcome row | 3907 |
 |   young | 2567 |
-|   mature | 1227 |
+|   mature | 1228 |
 |   other | 112 |
 | young with a comparator (cap 2) | 365 |
 | young without a comparator | 2202 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1977/2567, no_valid_entry 80/2567, pending 5/2567, unknown 341/2567, unreliable 164/2567
-- mature: labelled 1144/1227, pending 1/1227, unknown 81/1227, unreliable 1/1227
-- no valid entry: young 80/2567, mature 0/1227
+- young: labelled 1978/2567, no_valid_entry 80/2567, pending 4/2567, unknown 341/2567, unreliable 164/2567
+- mature: labelled 1144/1228, pending 2/1228, unknown 81/1228, unreliable 1/1228
+- no valid entry: young 80/2567, mature 0/1228
 
 ## Effect (after costs; unit = scan)
 
@@ -2734,5 +2734,5 @@
 | 20261220T172949 | NEUTRAL | RUNES | 19560.74 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T172949 | NEUTRAL | AIDEN | 19394.44 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T172949 | NEUTRAL | $DOGOO | 18696.99 | pending | None |  |  |  | None | no eligible comparator |
-| 20261220T172949 | NEUTRAL | R3D | 16696.91 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T172949 | NEUTRAL | R3D | 16696.91 | labelled | -33.69 |  |  |  | None | no eligible comparator |
 | 20261220T175948 | NEUTRAL | HIGHER | 31255.83 | pending | None |  |  |  | None | no eligible comparator |
