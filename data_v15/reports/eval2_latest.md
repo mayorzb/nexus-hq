@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1083 |
-| sightings | 106673 |
-| liquid sightings | 65525 |
-| first liquid sightings = unique tokens with an outcome row | 3913 |
-|   young | 2573 |
+| eval-2 scans | 1084 |
+| sightings | 106806 |
+| liquid sightings | 65617 |
+| first liquid sightings = unique tokens with an outcome row | 3915 |
+|   young | 2575 |
 |   mature | 1228 |
 |   other | 112 |
 | young with a comparator (cap 2) | 365 |
-| young without a comparator | 2208 |
+| young without a comparator | 2210 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 132 |
 | complete pairs (both 60m outcomes labelled) | 224 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1982/2573, no_valid_entry 81/2573, pending 2/2573, unknown 344/2573, unreliable 164/2573
+- young: labelled 1983/2575, no_valid_entry 81/2575, pending 3/2575, unknown 344/2575, unreliable 164/2575
 - mature: labelled 1145/1228, unknown 82/1228, unreliable 1/1228
-- no valid entry: young 81/2573, mature 0/1228
+- no valid entry: young 81/2575, mature 0/1228
 
 ## Effect (after costs; unit = scan)
 
@@ -2740,5 +2740,7 @@
 | 20261220T210101 | NEUTRAL | FLUFFYGH | 42121.77 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261220T210101 | NEUTRAL | SKYNET | 21391.69 | labelled | 36.87 |  |  |  | None | no eligible comparator |
 | 20261220T210101 | NEUTRAL | ETHCH | 20454.02 | labelled | -3.77 |  |  |  | None | no eligible comparator |
-| 20261220T213100 | NEUTRAL | AUTISM | 28951.52 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T213100 | NEUTRAL | AUTISM | 28951.52 | labelled | -30.37 |  |  |  | None | no eligible comparator |
 | 20261220T223216 | NEUTRAL | Hoppy | 19744.69 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T230216 | RED | InkLaunch | 21922.88 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T230216 | RED | GOOSE | 21654.62 | pending | None |  |  |  | None | no eligible comparator |
