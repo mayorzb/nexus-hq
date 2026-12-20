@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1073 |
-| sightings | 105318 |
-| liquid sightings | 64583 |
-| first liquid sightings = unique tokens with an outcome row | 3905 |
-|   young | 2566 |
+| eval-2 scans | 1074 |
+| sightings | 105460 |
+| liquid sightings | 64685 |
+| first liquid sightings = unique tokens with an outcome row | 3906 |
+|   young | 2567 |
 |   mature | 1227 |
 |   other | 112 |
 | young with a comparator (cap 2) | 365 |
-| young without a comparator | 2201 |
+| young without a comparator | 2202 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 133 |
-| complete pairs (both 60m outcomes labelled) | 223 |
-| scans contributing a complete pair | 149 |
+|   pairs: young or mature outcome not yet usable | 132 |
+| complete pairs (both 60m outcomes labelled) | 224 |
+| scans contributing a complete pair | 150 |
 
 ## 60m outcome status by group
 
-- young: labelled 1976/2566, no_valid_entry 80/2566, pending 5/2566, unknown 341/2566, unreliable 164/2566
-- mature: labelled 1143/1227, pending 2/1227, unknown 81/1227, unreliable 1/1227
-- no valid entry: young 80/2566, mature 0/1227
+- young: labelled 1977/2567, no_valid_entry 80/2567, pending 5/2567, unknown 341/2567, unreliable 164/2567
+- mature: labelled 1144/1227, pending 1/1227, unknown 81/1227, unreliable 1/1227
+- no valid entry: young 80/2567, mature 0/1227
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -26.39 points, 95% interval (-35.3, -17.67); scans with young worse 103/149
-- Pairs with young worse: 156/223 (70.0%); pair mean -25.4, median -26.05
-- Big loss (<= -20%): young 156/223, mature 61/223
+- Scan-level mean difference (young - mature): -25.73 points, 95% interval (-34.66, -17.13); scans with young worse 103/150
+- Pairs with young worse: 156/224 (69.6%); pair mean -24.96, median -25.95
+- Big loss (<= -20%): young 156/224, mature 62/224
 
 ## Comparator reuse (cap 2)
 
@@ -2730,8 +2730,9 @@
 | 20261220T142837 | NEUTRAL | CLDGATE | 85808.52 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261220T155835 | NEUTRAL | NEX Ai | 25678.83 | labelled | 37.02 | FASTERMP | 16481.30 | labelled | -34.35 |  |
 | 20261220T155835 | NEUTRAL | NEX Ai | 25294.67 | unreliable | None | FASTERMP | 16481.30 | labelled | -34.35 |  |
-| 20261220T162950 | NEUTRAL | SANTAMOUSE | 15820.64 | pending | None | SOLA | 15790.50 | pending | None |  |
+| 20261220T162950 | NEUTRAL | SANTAMOUSE | 15820.64 | labelled | 36.54 | SOLA | 15790.50 | labelled | -36.6 |  |
 | 20261220T172949 | NEUTRAL | RUNES | 19560.74 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T172949 | NEUTRAL | AIDEN | 19394.44 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T172949 | NEUTRAL | $DOGOO | 18696.99 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T172949 | NEUTRAL | R3D | 16696.91 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T175948 | NEUTRAL | HIGHER | 31255.83 | pending | None |  |  |  | None | no eligible comparator |
