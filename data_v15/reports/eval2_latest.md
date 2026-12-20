@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1069 |
-| sightings | 104783 |
-| liquid sightings | 64204 |
-| first liquid sightings = unique tokens with an outcome row | 3895 |
-|   young | 2559 |
-|   mature | 1224 |
+| eval-2 scans | 1070 |
+| sightings | 104919 |
+| liquid sightings | 64298 |
+| first liquid sightings = unique tokens with an outcome row | 3899 |
+|   young | 2561 |
+|   mature | 1226 |
 |   other | 112 |
-| young with a comparator (cap 2) | 362 |
+| young with a comparator (cap 2) | 364 |
 | young without a comparator | 2197 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 131 |
+|   pairs: young or mature outcome not yet usable | 133 |
 | complete pairs (both 60m outcomes labelled) | 222 |
 | scans contributing a complete pair | 148 |
 
 ## 60m outcome status by group
 
-- young: labelled 1974/2559, no_valid_entry 80/2559, pending 1/2559, unknown 341/2559, unreliable 163/2559
-- mature: labelled 1142/1224, pending 1/1224, unknown 80/1224, unreliable 1/1224
-- no valid entry: young 80/2559, mature 0/1224
+- young: labelled 1974/2561, no_valid_entry 80/2561, pending 3/2561, unknown 341/2561, unreliable 163/2561
+- mature: labelled 1142/1226, pending 3/1226, unknown 80/1226, unreliable 1/1226
+- no valid entry: young 80/2561, mature 0/1226
 
 ## Effect (after costs; unit = scan)
 
@@ -163,6 +163,7 @@
 - 20261219T044025-HrZxXVY6: GRINCH (20261219T044025), PINK (20261219T044025)
 - 20261219T064134-SPDRqi64: SCLAUDE (20261219T064134), DIH (20261219T064134)
 - 20261219T121334-GX7guB3H: INUTILITY (20261219T121334), ZGOAT (20261219T121334)
+- 20261220T155835-T9P5KPHP: NEX Ai (20261220T155835), NEX Ai (20261220T155835)
 
 ## Every pair
 
@@ -2727,3 +2728,5 @@
 | 20261220T135838 | NEUTRAL | KIN3TIQ | 20078.86 | labelled | -64.04 |  |  |  | None | no eligible comparator |
 | 20261220T135838 | NEUTRAL | KIN3TIQ | 18095.01 | labelled | 36.7 |  |  |  | None | no eligible comparator |
 | 20261220T142837 | NEUTRAL | CLDGATE | 85808.52 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T155835 | NEUTRAL | NEX Ai | 25678.83 | pending | None | FASTERMP | 16481.30 | pending | None |  |
+| 20261220T155835 | NEUTRAL | NEX Ai | 25294.67 | pending | None | FASTERMP | 16481.30 | pending | None |  |
