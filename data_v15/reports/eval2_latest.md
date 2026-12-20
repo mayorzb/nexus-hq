@@ -6,25 +6,25 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1070 |
-| sightings | 104919 |
-| liquid sightings | 64298 |
-| first liquid sightings = unique tokens with an outcome row | 3899 |
-|   young | 2561 |
-|   mature | 1226 |
+| eval-2 scans | 1071 |
+| sightings | 105053 |
+| liquid sightings | 64395 |
+| first liquid sightings = unique tokens with an outcome row | 3901 |
+|   young | 2562 |
+|   mature | 1227 |
 |   other | 112 |
-| young with a comparator (cap 2) | 364 |
+| young with a comparator (cap 2) | 365 |
 | young without a comparator | 2197 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 133 |
+|   pairs: young or mature outcome not yet usable | 134 |
 | complete pairs (both 60m outcomes labelled) | 222 |
 | scans contributing a complete pair | 148 |
 
 ## 60m outcome status by group
 
-- young: labelled 1974/2561, no_valid_entry 80/2561, pending 3/2561, unknown 341/2561, unreliable 163/2561
-- mature: labelled 1142/1226, pending 3/1226, unknown 80/1226, unreliable 1/1226
-- no valid entry: young 80/2561, mature 0/1226
+- young: labelled 1975/2562, no_valid_entry 80/2562, pending 3/2562, unknown 341/2562, unreliable 163/2562
+- mature: labelled 1142/1227, pending 4/1227, unknown 80/1227, unreliable 1/1227
+- no valid entry: young 80/2562, mature 0/1227
 
 ## Effect (after costs; unit = scan)
 
@@ -2727,6 +2727,7 @@
 | 20261220T132838 | NEUTRAL | INSTAR | 21167.40 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261220T135838 | NEUTRAL | KIN3TIQ | 20078.86 | labelled | -64.04 |  |  |  | None | no eligible comparator |
 | 20261220T135838 | NEUTRAL | KIN3TIQ | 18095.01 | labelled | 36.7 |  |  |  | None | no eligible comparator |
-| 20261220T142837 | NEUTRAL | CLDGATE | 85808.52 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T142837 | NEUTRAL | CLDGATE | 85808.52 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261220T155835 | NEUTRAL | NEX Ai | 25678.83 | pending | None | FASTERMP | 16481.30 | pending | None |  |
 | 20261220T155835 | NEUTRAL | NEX Ai | 25294.67 | pending | None | FASTERMP | 16481.30 | pending | None |  |
+| 20261220T162950 | NEUTRAL | SANTAMOUSE | 15820.64 | pending | None | SOLA | 15790.50 | pending | None |  |
