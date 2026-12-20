@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1079 |
-| sightings | 106156 |
-| liquid sightings | 65163 |
-| first liquid sightings = unique tokens with an outcome row | 3908 |
-|   young | 2568 |
+| eval-2 scans | 1080 |
+| sightings | 106274 |
+| liquid sightings | 65249 |
+| first liquid sightings = unique tokens with an outcome row | 3911 |
+|   young | 2571 |
 |   mature | 1228 |
 |   other | 112 |
 | young with a comparator (cap 2) | 365 |
-| young without a comparator | 2203 |
+| young without a comparator | 2206 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 132 |
 | complete pairs (both 60m outcomes labelled) | 224 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1979/2568, no_valid_entry 80/2568, pending 4/2568, unknown 341/2568, unreliable 164/2568
-- mature: labelled 1145/1228, pending 1/1228, unknown 81/1228, unreliable 1/1228
-- no valid entry: young 80/2568, mature 0/1228
+- young: labelled 1979/2571, no_valid_entry 80/2571, pending 7/2571, unknown 341/2571, unreliable 164/2571
+- mature: labelled 1145/1228, unknown 82/1228, unreliable 1/1228
+- no valid entry: young 80/2571, mature 0/1228
 
 ## Effect (after costs; unit = scan)
 
@@ -2737,3 +2737,6 @@
 | 20261220T172949 | NEUTRAL | R3D | 16696.91 | labelled | -33.69 |  |  |  | None | no eligible comparator |
 | 20261220T175948 | NEUTRAL | HIGHER | 31255.83 | labelled | 37.16 |  |  |  | None | no eligible comparator |
 | 20261220T200103 | NEUTRAL | FROGBOY | 22220.63 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T210101 | NEUTRAL | FLUFFYGH | 42121.77 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T210101 | NEUTRAL | SKYNET | 21391.69 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T210101 | NEUTRAL | ETHCH | 20454.02 | pending | None |  |  |  | None | no eligible comparator |
