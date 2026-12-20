@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1077 |
-| sightings | 105882 |
-| liquid sightings | 64975 |
-| first liquid sightings = unique tokens with an outcome row | 3907 |
-|   young | 2567 |
+| eval-2 scans | 1078 |
+| sightings | 106023 |
+| liquid sightings | 65072 |
+| first liquid sightings = unique tokens with an outcome row | 3908 |
+|   young | 2568 |
 |   mature | 1228 |
 |   other | 112 |
 | young with a comparator (cap 2) | 365 |
-| young without a comparator | 2202 |
+| young without a comparator | 2203 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 132 |
 | complete pairs (both 60m outcomes labelled) | 224 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1979/2567, no_valid_entry 80/2567, pending 3/2567, unknown 341/2567, unreliable 164/2567
+- young: labelled 1979/2568, no_valid_entry 80/2568, pending 4/2568, unknown 341/2568, unreliable 164/2568
 - mature: labelled 1144/1228, pending 2/1228, unknown 81/1228, unreliable 1/1228
-- no valid entry: young 80/2567, mature 0/1228
+- no valid entry: young 80/2568, mature 0/1228
 
 ## Effect (after costs; unit = scan)
 
@@ -2736,3 +2736,4 @@
 | 20261220T172949 | NEUTRAL | $DOGOO | 18696.99 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T172949 | NEUTRAL | R3D | 16696.91 | labelled | -33.69 |  |  |  | None | no eligible comparator |
 | 20261220T175948 | NEUTRAL | HIGHER | 31255.83 | labelled | 37.16 |  |  |  | None | no eligible comparator |
+| 20261220T200103 | NEUTRAL | FROGBOY | 22220.63 | pending | None |  |  |  | None | no eligible comparator |
