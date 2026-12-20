@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1080 |
-| sightings | 106274 |
-| liquid sightings | 65249 |
-| first liquid sightings = unique tokens with an outcome row | 3911 |
-|   young | 2571 |
+| eval-2 scans | 1081 |
+| sightings | 106405 |
+| liquid sightings | 65343 |
+| first liquid sightings = unique tokens with an outcome row | 3912 |
+|   young | 2572 |
 |   mature | 1228 |
 |   other | 112 |
 | young with a comparator (cap 2) | 365 |
-| young without a comparator | 2206 |
+| young without a comparator | 2207 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 132 |
 | complete pairs (both 60m outcomes labelled) | 224 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1979/2571, no_valid_entry 80/2571, pending 7/2571, unknown 341/2571, unreliable 164/2571
+- young: labelled 1980/2572, no_valid_entry 80/2572, pending 7/2572, unknown 341/2572, unreliable 164/2572
 - mature: labelled 1145/1228, unknown 82/1228, unreliable 1/1228
-- no valid entry: young 80/2571, mature 0/1228
+- no valid entry: young 80/2572, mature 0/1228
 
 ## Effect (after costs; unit = scan)
 
@@ -2736,7 +2736,8 @@
 | 20261220T172949 | NEUTRAL | $DOGOO | 18696.99 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T172949 | NEUTRAL | R3D | 16696.91 | labelled | -33.69 |  |  |  | None | no eligible comparator |
 | 20261220T175948 | NEUTRAL | HIGHER | 31255.83 | labelled | 37.16 |  |  |  | None | no eligible comparator |
-| 20261220T200103 | NEUTRAL | FROGBOY | 22220.63 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T200103 | NEUTRAL | FROGBOY | 22220.63 | labelled | 36.9 |  |  |  | None | no eligible comparator |
 | 20261220T210101 | NEUTRAL | FLUFFYGH | 42121.77 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T210101 | NEUTRAL | SKYNET | 21391.69 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T210101 | NEUTRAL | ETHCH | 20454.02 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T213100 | NEUTRAL | AUTISM | 28951.52 | pending | None |  |  |  | None | no eligible comparator |
