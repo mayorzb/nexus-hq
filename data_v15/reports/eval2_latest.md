@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1045 |
-| sightings | 101432 |
-| liquid sightings | 61882 |
-| first liquid sightings = unique tokens with an outcome row | 3872 |
-|   young | 2537 |
+| eval-2 scans | 1046 |
+| sightings | 101577 |
+| liquid sightings | 61986 |
+| first liquid sightings = unique tokens with an outcome row | 3873 |
+|   young | 2538 |
 |   mature | 1223 |
 |   other | 112 |
 | young with a comparator (cap 2) | 362 |
-| young without a comparator | 2175 |
+| young without a comparator | 2176 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 131 |
 | complete pairs (both 60m outcomes labelled) | 222 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1956/2537, no_valid_entry 80/2537, pending 6/2537, unknown 336/2537, unreliable 159/2537
+- young: labelled 1958/2538, no_valid_entry 80/2538, pending 5/2538, unknown 336/2538, unreliable 159/2538
 - mature: labelled 1142/1223, unknown 80/1223, unreliable 1/1223
-- no valid entry: young 80/2537, mature 0/1223
+- no valid entry: young 80/2538, mature 0/1223
 
 ## Effect (after costs; unit = scan)
 
@@ -2699,9 +2699,10 @@
 | 20261220T005309 | NEUTRAL | Chairo-cha | 24360.14 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261220T005309 | NEUTRAL | OS | 21808.38 | labelled | -29.49 |  |  |  | None | no eligible comparator |
 | 20261220T015430 | NEUTRAL | Claudn't | 36930.96 | labelled | -31.63 |  |  |  | None | no eligible comparator |
-| 20261220T022429 | NEUTRAL | LOLCOIN | 29919.42 | pending | None |  |  |  | None | no eligible comparator |
-| 20261220T022429 | NEUTRAL | XMAST | 24245.21 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T022429 | NEUTRAL | LOLCOIN | 29919.42 | labelled | -33.95 |  |  |  | None | no eligible comparator |
+| 20261220T022429 | NEUTRAL | XMAST | 24245.21 | labelled | 36.98 |  |  |  | None | no eligible comparator |
 | 20261220T025428 | NEUTRAL | DOGEMAS | 37036.81 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T025428 | NEUTRAL | NIKUMARU | 17132.20 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T032427 | NEUTRAL | NBMY | 30327.99 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T032427 | NEUTRAL | DOGEMAS | 15228.34 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T035427 | NEUTRAL | DOGEMAS | 32726.89 | pending | None |  |  |  | None | no eligible comparator |
