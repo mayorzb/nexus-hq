@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1060 |
-| sightings | 103551 |
-| liquid sightings | 63363 |
+| eval-2 scans | 1061 |
+| sightings | 103686 |
+| liquid sightings | 63454 |
 | first liquid sightings = unique tokens with an outcome row | 3889 |
 |   young | 2554 |
 |   mature | 1223 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1969/2554, no_valid_entry 80/2554, pending 6/2554, unknown 338/2554, unreliable 161/2554
+- young: labelled 1970/2554, no_valid_entry 80/2554, pending 5/2554, unknown 338/2554, unreliable 161/2554
 - mature: labelled 1142/1223, unknown 80/1223, unreliable 1/1223
 - no valid entry: young 80/2554, mature 0/1223
 
@@ -2719,6 +2719,6 @@
 | 20261220T082625 | NEUTRAL | DECLAUDE | 22040.80 | labelled | -37.92 |  |  |  | None | no eligible comparator |
 | 20261220T085625 | NEUTRAL | GOLEM | 36119.56 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261220T085625 | NEUTRAL | HALH | 17957.88 | pending | None |  |  |  | None | no eligible comparator |
-| 20261220T095624 | NEUTRAL | S&amp;T | 24391.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T095624 | NEUTRAL | S&amp;T | 24391.40 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261220T102726 | NEUTRAL | OG | 72287.38 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T102726 | NEUTRAL | DOGE | 26001.06 | pending | None |  |  |  | None | no eligible comparator |
