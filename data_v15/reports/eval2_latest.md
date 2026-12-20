@@ -6,31 +6,31 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1037 |
-| sightings | 100335 |
-| liquid sightings | 61074 |
-| first liquid sightings = unique tokens with an outcome row | 3856 |
-|   young | 2522 |
-|   mature | 1222 |
+| eval-2 scans | 1038 |
+| sightings | 100473 |
+| liquid sightings | 61178 |
+| first liquid sightings = unique tokens with an outcome row | 3860 |
+|   young | 2525 |
+|   mature | 1223 |
 |   other | 112 |
 | young with a comparator (cap 2) | 362 |
-| young without a comparator | 2160 |
+| young without a comparator | 2163 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
-|   pairs: young or mature outcome not yet usable | 132 |
-| complete pairs (both 60m outcomes labelled) | 221 |
-| scans contributing a complete pair | 147 |
+|   pairs: young or mature outcome not yet usable | 131 |
+| complete pairs (both 60m outcomes labelled) | 222 |
+| scans contributing a complete pair | 148 |
 
 ## 60m outcome status by group
 
-- young: labelled 1943/2522, no_valid_entry 80/2522, pending 6/2522, unknown 334/2522, unreliable 159/2522
-- mature: labelled 1140/1222, pending 1/1222, unknown 80/1222, unreliable 1/1222
-- no valid entry: young 80/2522, mature 0/1222
+- young: labelled 1944/2525, no_valid_entry 80/2525, pending 8/2525, unknown 334/2525, unreliable 159/2525
+- mature: labelled 1141/1223, pending 1/1223, unknown 80/1223, unreliable 1/1223
+- no valid entry: young 80/2525, mature 0/1223
 
 ## Effect (after costs; unit = scan)
 
-- Scan-level mean difference (young - mature): -27.12 points, 95% interval (-35.97, -18.46); scans with young worse 102/147
-- Pairs with young worse: 155/221 (70.1%); pair mean -25.88, median -26.49
-- Big loss (<= -20%): young 155/221, mature 60/221
+- Scan-level mean difference (young - mature): -27.05 points, 95% interval (-36.03, -18.54); scans with young worse 103/148
+- Pairs with young worse: 156/222 (70.3%); pair mean -25.84, median -26.27
+- Big loss (<= -20%): young 156/222, mature 60/222
 
 ## Comparator reuse (cap 2)
 
@@ -2685,8 +2685,11 @@
 | 20261219T211734 | GREEN | Pincer1 | 19123.52 | labelled | 36.76 |  |  |  | None | no eligible comparator |
 | 20261219T215032 | GREEN | SANTAPEPE | 21015.60 | labelled | -29.06 |  |  |  | None | no eligible comparator |
 | 20261219T215032 | GREEN | goldcoin | 15510.11 | labelled | -77.7 |  |  |  | None | no eligible comparator |
-| 20261219T222312 | GREEN | WAGMI | 26714.92 | pending | None | e/opt | 26840.35 | pending | None |  |
+| 20261219T222312 | GREEN | WAGMI | 26714.92 | labelled | -28.7 | e/opt | 26840.35 | labelled | -11.77 |  |
 | 20261219T225312 | GREEN | DECLAUDE | 33755.41 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T225312 | GREEN | OSTR | 28841.60 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T225312 | GREEN | STONKMAS | 20285.10 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T225312 | GREEN | CA | 20103.75 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T235311 | GREEN | SANTABALLS | 28003.24 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T235311 | GREEN | SANTANA | 22877.14 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T235311 | GREEN | BOOBILLIONS | 21295.31 | pending | None |  |  |  | None | no eligible comparator |
