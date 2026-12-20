@@ -1000,3 +1000,5 @@ scan_id,feed,status,n_mints,n_added,detail
 20261219T235311,jup_toporganic,ok,100,39,
 20261220T002310,jup_toptraded,ok,100,81,
 20261220T002310,jup_toporganic,ok,100,45,
+20261220T005309,jup_toptraded,ok,100,82,
+20261220T005309,jup_toporganic,ok,100,45,

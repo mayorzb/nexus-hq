@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1039 |
-| sightings | 100610 |
-| liquid sightings | 61284 |
-| first liquid sightings = unique tokens with an outcome row | 3862 |
-|   young | 2527 |
+| eval-2 scans | 1040 |
+| sightings | 100749 |
+| liquid sightings | 61389 |
+| first liquid sightings = unique tokens with an outcome row | 3865 |
+|   young | 2530 |
 |   mature | 1223 |
 |   other | 112 |
 | young with a comparator (cap 2) | 362 |
-| young without a comparator | 2165 |
+| young without a comparator | 2168 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 131 |
 | complete pairs (both 60m outcomes labelled) | 222 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1948/2527, no_valid_entry 80/2527, pending 5/2527, unknown 335/2527, unreliable 159/2527
+- young: labelled 1948/2530, no_valid_entry 80/2530, pending 8/2530, unknown 335/2530, unreliable 159/2530
 - mature: labelled 1141/1223, pending 1/1223, unknown 80/1223, unreliable 1/1223
-- no valid entry: young 80/2527, mature 0/1223
+- no valid entry: young 80/2530, mature 0/1223
 
 ## Effect (after costs; unit = scan)
 
@@ -2695,3 +2695,6 @@
 | 20261219T235311 | GREEN | BOOBILLIONS | 21295.31 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T002310 | GREEN | ESCAPE | 17612.24 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T002310 | GREEN | LEROY | 15964.41 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T005309 | NEUTRAL | WAVE | 114211.91 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T005309 | NEUTRAL | Chairo-cha | 24360.14 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T005309 | NEUTRAL | OS | 21808.38 | pending | None |  |  |  | None | no eligible comparator |
