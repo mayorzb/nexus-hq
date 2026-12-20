@@ -6,12 +6,12 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1068 |
-| sightings | 104654 |
-| liquid sightings | 64116 |
-| first liquid sightings = unique tokens with an outcome row | 3894 |
+| eval-2 scans | 1069 |
+| sightings | 104783 |
+| liquid sightings | 64204 |
+| first liquid sightings = unique tokens with an outcome row | 3895 |
 |   young | 2559 |
-|   mature | 1223 |
+|   mature | 1224 |
 |   other | 112 |
 | young with a comparator (cap 2) | 362 |
 | young without a comparator | 2197 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1972/2559, no_valid_entry 80/2559, pending 3/2559, unknown 341/2559, unreliable 163/2559
-- mature: labelled 1142/1223, unknown 80/1223, unreliable 1/1223
-- no valid entry: young 80/2559, mature 0/1223
+- young: labelled 1974/2559, no_valid_entry 80/2559, pending 1/2559, unknown 341/2559, unreliable 163/2559
+- mature: labelled 1142/1224, pending 1/1224, unknown 80/1224, unreliable 1/1224
+- no valid entry: young 80/2559, mature 0/1224
 
 ## Effect (after costs; unit = scan)
 
@@ -2724,6 +2724,6 @@
 | 20261220T102726 | NEUTRAL | DOGE | 26001.06 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261220T125723 | NEUTRAL | XPAY | 29522.61 | labelled | 11.68 |  |  |  | None | no eligible comparator |
 | 20261220T132838 | NEUTRAL | INSTAR | 21167.40 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261220T135838 | NEUTRAL | KIN3TIQ | 20078.86 | pending | None |  |  |  | None | no eligible comparator |
-| 20261220T135838 | NEUTRAL | KIN3TIQ | 18095.01 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T135838 | NEUTRAL | KIN3TIQ | 20078.86 | labelled | -64.04 |  |  |  | None | no eligible comparator |
+| 20261220T135838 | NEUTRAL | KIN3TIQ | 18095.01 | labelled | 36.7 |  |  |  | None | no eligible comparator |
 | 20261220T142837 | NEUTRAL | CLDGATE | 85808.52 | pending | None |  |  |  | None | no eligible comparator |
