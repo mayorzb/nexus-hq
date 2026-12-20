@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1057 |
-| sightings | 103128 |
-| liquid sightings | 63065 |
-| first liquid sightings = unique tokens with an outcome row | 3886 |
-|   young | 2551 |
+| eval-2 scans | 1058 |
+| sightings | 103265 |
+| liquid sightings | 63162 |
+| first liquid sightings = unique tokens with an outcome row | 3887 |
+|   young | 2552 |
 |   mature | 1223 |
 |   other | 112 |
 | young with a comparator (cap 2) | 362 |
-| young without a comparator | 2189 |
+| young without a comparator | 2190 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 131 |
 | complete pairs (both 60m outcomes labelled) | 222 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1967/2551, no_valid_entry 80/2551, pending 6/2551, unknown 337/2551, unreliable 161/2551
+- young: labelled 1968/2552, no_valid_entry 80/2552, pending 6/2552, unknown 337/2552, unreliable 161/2552
 - mature: labelled 1142/1223, unknown 80/1223, unreliable 1/1223
-- no valid entry: young 80/2551, mature 0/1223
+- no valid entry: young 80/2552, mature 0/1223
 
 ## Effect (after costs; unit = scan)
 
@@ -2716,6 +2716,7 @@
 | 20261220T065528 | NEUTRAL | Marhop | 78509.47 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261220T075626 | NEUTRAL | FOX | 18235.67 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T082625 | NEUTRAL | PRP | 113246.11 | pending | None |  |  |  | None | no eligible comparator |
-| 20261220T082625 | NEUTRAL | DECLAUDE | 22040.80 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T082625 | NEUTRAL | DECLAUDE | 22040.80 | labelled | -37.92 |  |  |  | None | no eligible comparator |
 | 20261220T085625 | NEUTRAL | GOLEM | 36119.56 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T085625 | NEUTRAL | HALH | 17957.88 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T095624 | NEUTRAL | S&amp;T | 24391.40 | pending | None |  |  |  | None | no eligible comparator |
