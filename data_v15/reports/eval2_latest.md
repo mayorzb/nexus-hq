@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1048 |
-| sightings | 101858 |
-| liquid sightings | 62188 |
-| first liquid sightings = unique tokens with an outcome row | 3875 |
-|   young | 2540 |
+| eval-2 scans | 1049 |
+| sightings | 101996 |
+| liquid sightings | 62285 |
+| first liquid sightings = unique tokens with an outcome row | 3878 |
+|   young | 2543 |
 |   mature | 1223 |
 |   other | 112 |
 | young with a comparator (cap 2) | 362 |
-| young without a comparator | 2178 |
+| young without a comparator | 2181 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 131 |
 | complete pairs (both 60m outcomes labelled) | 222 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1961/2540, no_valid_entry 80/2540, pending 4/2540, unknown 336/2540, unreliable 159/2540
+- young: labelled 1962/2543, no_valid_entry 80/2543, pending 6/2543, unknown 336/2543, unreliable 159/2543
 - mature: labelled 1142/1223, unknown 80/1223, unreliable 1/1223
-- no valid entry: young 80/2540, mature 0/1223
+- no valid entry: young 80/2543, mature 0/1223
 
 ## Effect (after costs; unit = scan)
 
@@ -2705,6 +2705,9 @@
 | 20261220T025428 | NEUTRAL | NIKUMARU | 17132.20 | labelled | -35.3 |  |  |  | None | no eligible comparator |
 | 20261220T032427 | NEUTRAL | NBMY | 30327.99 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T032427 | NEUTRAL | DOGEMAS | 15228.34 | labelled | -56.79 |  |  |  | None | no eligible comparator |
-| 20261220T035427 | NEUTRAL | DOGEMAS | 32726.89 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T035427 | NEUTRAL | DOGEMAS | 32726.89 | labelled | -4.56 |  |  |  | None | no eligible comparator |
 | 20261220T042531 | NEUTRAL | SOU | 17639.01 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T045531 | NEUTRAL | SOOTS | 17419.23 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T052531 | NEUTRAL | GITALERT | 81730.46 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T052531 | NEUTRAL | Marvolo | 25057.18 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T052531 | NEUTRAL | NOSAAS | 15273.49 | pending | None |  |  |  | None | no eligible comparator |
