@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1065 |
-| sightings | 104236 |
-| liquid sightings | 63826 |
-| first liquid sightings = unique tokens with an outcome row | 3891 |
-|   young | 2556 |
+| eval-2 scans | 1066 |
+| sightings | 104374 |
+| liquid sightings | 63920 |
+| first liquid sightings = unique tokens with an outcome row | 3893 |
+|   young | 2558 |
 |   mature | 1223 |
 |   other | 112 |
 | young with a comparator (cap 2) | 362 |
-| young without a comparator | 2194 |
+| young without a comparator | 2196 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 131 |
 | complete pairs (both 60m outcomes labelled) | 222 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1971/2556, no_valid_entry 80/2556, pending 3/2556, unknown 340/2556, unreliable 162/2556
+- young: labelled 1971/2558, no_valid_entry 80/2558, pending 4/2558, unknown 341/2558, unreliable 162/2558
 - mature: labelled 1142/1223, unknown 80/1223, unreliable 1/1223
-- no valid entry: young 80/2556, mature 0/1223
+- no valid entry: young 80/2558, mature 0/1223
 
 ## Effect (after costs; unit = scan)
 
@@ -2718,9 +2718,11 @@
 | 20261220T082625 | NEUTRAL | PRP | 113246.11 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261220T082625 | NEUTRAL | DECLAUDE | 22040.80 | labelled | -37.92 |  |  |  | None | no eligible comparator |
 | 20261220T085625 | NEUTRAL | GOLEM | 36119.56 | labelled | -100.0 |  |  |  | None | no eligible comparator |
-| 20261220T085625 | NEUTRAL | HALH | 17957.88 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T085625 | NEUTRAL | HALH | 17957.88 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261220T095624 | NEUTRAL | S&amp;T | 24391.40 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261220T102726 | NEUTRAL | OG | 72287.38 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261220T102726 | NEUTRAL | DOGE | 26001.06 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261220T125723 | NEUTRAL | XPAY | 29522.61 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T132838 | NEUTRAL | INSTAR | 21167.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T135838 | NEUTRAL | KIN3TIQ | 20078.86 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T135838 | NEUTRAL | KIN3TIQ | 18095.01 | pending | None |  |  |  | None | no eligible comparator |
