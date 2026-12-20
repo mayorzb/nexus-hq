@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1051 |
-| sightings | 102288 |
-| liquid sightings | 62491 |
-| first liquid sightings = unique tokens with an outcome row | 3880 |
-|   young | 2545 |
+| eval-2 scans | 1052 |
+| sightings | 102432 |
+| liquid sightings | 62589 |
+| first liquid sightings = unique tokens with an outcome row | 3881 |
+|   young | 2546 |
 |   mature | 1223 |
 |   other | 112 |
 | young with a comparator (cap 2) | 362 |
-| young without a comparator | 2183 |
+| young without a comparator | 2184 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 131 |
 | complete pairs (both 60m outcomes labelled) | 222 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1962/2545, no_valid_entry 80/2545, pending 7/2545, unknown 336/2545, unreliable 160/2545
+- young: labelled 1964/2546, no_valid_entry 80/2546, pending 5/2546, unknown 336/2546, unreliable 161/2546
 - mature: labelled 1142/1223, unknown 80/1223, unreliable 1/1223
-- no valid entry: young 80/2545, mature 0/1223
+- no valid entry: young 80/2546, mature 0/1223
 
 ## Effect (after costs; unit = scan)
 
@@ -2708,8 +2708,9 @@
 | 20261220T035427 | NEUTRAL | DOGEMAS | 32726.89 | labelled | -4.56 |  |  |  | None | no eligible comparator |
 | 20261220T042531 | NEUTRAL | SOU | 17639.01 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261220T045531 | NEUTRAL | SOOTS | 17419.23 | pending | None |  |  |  | None | no eligible comparator |
-| 20261220T052531 | NEUTRAL | GITALERT | 81730.46 | pending | None |  |  |  | None | no eligible comparator |
-| 20261220T052531 | NEUTRAL | Marvolo | 25057.18 | pending | None |  |  |  | None | no eligible comparator |
-| 20261220T052531 | NEUTRAL | NOSAAS | 15273.49 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T052531 | NEUTRAL | GITALERT | 81730.46 | unreliable | None |  |  |  | None | no eligible comparator |
+| 20261220T052531 | NEUTRAL | Marvolo | 25057.18 | labelled | -100.0 |  |  |  | None | no eligible comparator |
+| 20261220T052531 | NEUTRAL | NOSAAS | 15273.49 | labelled | -29.14 |  |  |  | None | no eligible comparator |
 | 20261220T055530 | NEUTRAL | SANTARALLY | 30839.58 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T055530 | NEUTRAL | fibonacci | 16156.71 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T065528 | NEUTRAL | Marhop | 78509.47 | pending | None |  |  |  | None | no eligible comparator |
