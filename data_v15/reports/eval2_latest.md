@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1058 |
-| sightings | 103265 |
-| liquid sightings | 63162 |
-| first liquid sightings = unique tokens with an outcome row | 3887 |
-|   young | 2552 |
+| eval-2 scans | 1059 |
+| sightings | 103406 |
+| liquid sightings | 63262 |
+| first liquid sightings = unique tokens with an outcome row | 3889 |
+|   young | 2554 |
 |   mature | 1223 |
 |   other | 112 |
 | young with a comparator (cap 2) | 362 |
-| young without a comparator | 2190 |
+| young without a comparator | 2192 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 131 |
 | complete pairs (both 60m outcomes labelled) | 222 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1968/2552, no_valid_entry 80/2552, pending 6/2552, unknown 337/2552, unreliable 161/2552
+- young: labelled 1969/2554, no_valid_entry 80/2554, pending 6/2554, unknown 338/2554, unreliable 161/2554
 - mature: labelled 1142/1223, unknown 80/1223, unreliable 1/1223
-- no valid entry: young 80/2552, mature 0/1223
+- no valid entry: young 80/2554, mature 0/1223
 
 ## Effect (after costs; unit = scan)
 
@@ -2707,7 +2707,7 @@
 | 20261220T032427 | NEUTRAL | DOGEMAS | 15228.34 | labelled | -56.79 |  |  |  | None | no eligible comparator |
 | 20261220T035427 | NEUTRAL | DOGEMAS | 32726.89 | labelled | -4.56 |  |  |  | None | no eligible comparator |
 | 20261220T042531 | NEUTRAL | SOU | 17639.01 | unreliable | None |  |  |  | None | no eligible comparator |
-| 20261220T045531 | NEUTRAL | SOOTS | 17419.23 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T045531 | NEUTRAL | SOOTS | 17419.23 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261220T052531 | NEUTRAL | GITALERT | 81730.46 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261220T052531 | NEUTRAL | Marvolo | 25057.18 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261220T052531 | NEUTRAL | NOSAAS | 15273.49 | labelled | -29.14 |  |  |  | None | no eligible comparator |
@@ -2717,6 +2717,8 @@
 | 20261220T075626 | NEUTRAL | FOX | 18235.67 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T082625 | NEUTRAL | PRP | 113246.11 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T082625 | NEUTRAL | DECLAUDE | 22040.80 | labelled | -37.92 |  |  |  | None | no eligible comparator |
-| 20261220T085625 | NEUTRAL | GOLEM | 36119.56 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T085625 | NEUTRAL | GOLEM | 36119.56 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261220T085625 | NEUTRAL | HALH | 17957.88 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T095624 | NEUTRAL | S&amp;T | 24391.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T102726 | NEUTRAL | OG | 72287.38 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T102726 | NEUTRAL | DOGE | 26001.06 | pending | None |  |  |  | None | no eligible comparator |
