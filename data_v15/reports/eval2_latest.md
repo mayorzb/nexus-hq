@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1044 |
-| sightings | 101292 |
-| liquid sightings | 61778 |
-| first liquid sightings = unique tokens with an outcome row | 3870 |
-|   young | 2535 |
+| eval-2 scans | 1045 |
+| sightings | 101432 |
+| liquid sightings | 61882 |
+| first liquid sightings = unique tokens with an outcome row | 3872 |
+|   young | 2537 |
 |   mature | 1223 |
 |   other | 112 |
 | young with a comparator (cap 2) | 362 |
-| young without a comparator | 2173 |
+| young without a comparator | 2175 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 131 |
 | complete pairs (both 60m outcomes labelled) | 222 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1955/2535, no_valid_entry 80/2535, pending 6/2535, unknown 335/2535, unreliable 159/2535
+- young: labelled 1956/2537, no_valid_entry 80/2537, pending 6/2537, unknown 336/2537, unreliable 159/2537
 - mature: labelled 1142/1223, unknown 80/1223, unreliable 1/1223
-- no valid entry: young 80/2535, mature 0/1223
+- no valid entry: young 80/2537, mature 0/1223
 
 ## Effect (after costs; unit = scan)
 
@@ -2696,10 +2696,12 @@
 | 20261220T002310 | GREEN | ESCAPE | 17612.24 | labelled | 36.67 |  |  |  | None | no eligible comparator |
 | 20261220T002310 | GREEN | LEROY | 15964.41 | labelled | -42.35 |  |  |  | None | no eligible comparator |
 | 20261220T005309 | NEUTRAL | WAVE | 114211.91 | labelled | 19.31 |  |  |  | None | no eligible comparator |
-| 20261220T005309 | NEUTRAL | Chairo-cha | 24360.14 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T005309 | NEUTRAL | Chairo-cha | 24360.14 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261220T005309 | NEUTRAL | OS | 21808.38 | labelled | -29.49 |  |  |  | None | no eligible comparator |
-| 20261220T015430 | NEUTRAL | Claudn't | 36930.96 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T015430 | NEUTRAL | Claudn't | 36930.96 | labelled | -31.63 |  |  |  | None | no eligible comparator |
 | 20261220T022429 | NEUTRAL | LOLCOIN | 29919.42 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T022429 | NEUTRAL | XMAST | 24245.21 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T025428 | NEUTRAL | DOGEMAS | 37036.81 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T025428 | NEUTRAL | NIKUMARU | 17132.20 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T032427 | NEUTRAL | NBMY | 30327.99 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T032427 | NEUTRAL | DOGEMAS | 15228.34 | pending | None |  |  |  | None | no eligible comparator |
