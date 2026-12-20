@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1054 |
-| sightings | 102707 |
-| liquid sightings | 62769 |
-| first liquid sightings = unique tokens with an outcome row | 3882 |
-|   young | 2547 |
+| eval-2 scans | 1055 |
+| sightings | 102848 |
+| liquid sightings | 62869 |
+| first liquid sightings = unique tokens with an outcome row | 3884 |
+|   young | 2549 |
 |   mature | 1223 |
 |   other | 112 |
 | young with a comparator (cap 2) | 362 |
-| young without a comparator | 2185 |
+| young without a comparator | 2187 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 131 |
 | complete pairs (both 60m outcomes labelled) | 222 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1966/2547, no_valid_entry 80/2547, pending 4/2547, unknown 336/2547, unreliable 161/2547
+- young: labelled 1966/2549, no_valid_entry 80/2549, pending 6/2549, unknown 336/2549, unreliable 161/2549
 - mature: labelled 1142/1223, unknown 80/1223, unreliable 1/1223
-- no valid entry: young 80/2547, mature 0/1223
+- no valid entry: young 80/2549, mature 0/1223
 
 ## Effect (after costs; unit = scan)
 
@@ -2715,3 +2715,5 @@
 | 20261220T055530 | NEUTRAL | fibonacci | 16156.71 | labelled | -31.36 |  |  |  | None | no eligible comparator |
 | 20261220T065528 | NEUTRAL | Marhop | 78509.47 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T075626 | NEUTRAL | FOX | 18235.67 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T082625 | NEUTRAL | PRP | 113246.11 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T082625 | NEUTRAL | DECLAUDE | 22040.80 | pending | None |  |  |  | None | no eligible comparator |
