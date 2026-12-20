@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1038 |
-| sightings | 100473 |
-| liquid sightings | 61178 |
-| first liquid sightings = unique tokens with an outcome row | 3860 |
-|   young | 2525 |
+| eval-2 scans | 1039 |
+| sightings | 100610 |
+| liquid sightings | 61284 |
+| first liquid sightings = unique tokens with an outcome row | 3862 |
+|   young | 2527 |
 |   mature | 1223 |
 |   other | 112 |
 | young with a comparator (cap 2) | 362 |
-| young without a comparator | 2163 |
+| young without a comparator | 2165 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 131 |
 | complete pairs (both 60m outcomes labelled) | 222 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1944/2525, no_valid_entry 80/2525, pending 8/2525, unknown 334/2525, unreliable 159/2525
+- young: labelled 1948/2527, no_valid_entry 80/2527, pending 5/2527, unknown 335/2527, unreliable 159/2527
 - mature: labelled 1141/1223, pending 1/1223, unknown 80/1223, unreliable 1/1223
-- no valid entry: young 80/2525, mature 0/1223
+- no valid entry: young 80/2527, mature 0/1223
 
 ## Effect (after costs; unit = scan)
 
@@ -2678,7 +2678,7 @@
 | 20261219T181614 | GREEN | WAVE | 44479.96 | no_valid_entry | None |  |  |  | None | no eligible comparator |
 | 20261219T181614 | GREEN | OTTER | 25056.44 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261219T181614 | GREEN | NR | 17474.69 | labelled | 36.66 |  |  |  | None | no eligible comparator |
-| 20261219T191612 | GREEN | INSTAR | 15494.76 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T191612 | GREEN | INSTAR | 15494.76 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261219T194612 | GREEN | $SAKURA | 44739.77 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261219T201736 | GREEN | SixM | 25374.83 | labelled | -28.8 |  |  |  | None | no eligible comparator |
 | 20261219T204735 | GREEN | MONERO | 89844.96 | labelled | -1.5 |  |  |  | None | no eligible comparator |
@@ -2686,10 +2686,12 @@
 | 20261219T215032 | GREEN | SANTAPEPE | 21015.60 | labelled | -29.06 |  |  |  | None | no eligible comparator |
 | 20261219T215032 | GREEN | goldcoin | 15510.11 | labelled | -77.7 |  |  |  | None | no eligible comparator |
 | 20261219T222312 | GREEN | WAGMI | 26714.92 | labelled | -28.7 | e/opt | 26840.35 | labelled | -11.77 |  |
-| 20261219T225312 | GREEN | DECLAUDE | 33755.41 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T225312 | GREEN | OSTR | 28841.60 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T225312 | GREEN | STONKMAS | 20285.10 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T225312 | GREEN | CA | 20103.75 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T225312 | GREEN | DECLAUDE | 33755.41 | labelled | -28.07 |  |  |  | None | no eligible comparator |
+| 20261219T225312 | GREEN | OSTR | 28841.60 | labelled | -29.49 |  |  |  | None | no eligible comparator |
+| 20261219T225312 | GREEN | STONKMAS | 20285.10 | labelled | -28.64 |  |  |  | None | no eligible comparator |
+| 20261219T225312 | GREEN | CA | 20103.75 | labelled | -41.87 |  |  |  | None | no eligible comparator |
 | 20261219T235311 | GREEN | SANTABALLS | 28003.24 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T235311 | GREEN | SANTANA | 22877.14 | pending | None |  |  |  | None | no eligible comparator |
 | 20261219T235311 | GREEN | BOOBILLIONS | 21295.31 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T002310 | GREEN | ESCAPE | 17612.24 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T002310 | GREEN | LEROY | 15964.41 | pending | None |  |  |  | None | no eligible comparator |
