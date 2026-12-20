@@ -1,4 +1,4 @@
-DAILY HEALTH 2026-12-20 23:10 UTC (review-1.4) - overall: ALERT
+DAILY HEALTH 2026-12-20 23:39 UTC (review-1.4) - overall: ALERT
 
 | Check | Value | Status |
 | --- | --- | --- |
@@ -8,12 +8,12 @@ DAILY HEALTH 2026-12-20 23:10 UTC (review-1.4) - overall: ALERT
 | Scans tagged with a data-only or missing code commit | 0 of 48 | OK |
 | Scans with errors | 0 of 48 | OK |
 | Tokens seen / liquid (median per scan) | 138 / 97 | OK |
-| Deep-checked coins left UNVERIFIED | 82 of 376 (22%) | OK |
+| Deep-checked coins left UNVERIFIED | 83 of 376 (22%) | OK |
 | Safety canary (deep checks run when no coin reached them) | 2 checked, 0 unverified, 0 on-chain errors | OK |
-| Gate-passers skipped by check budget | 3998 of 4374 | WARN |
+| Gate-passers skipped by check budget | 3991 of 4367 | WARN |
 | Paper candidates (last 24h) | 43 | INFO |
-| Labels finished / unknown or unreliable (last 24h) | 310 / 84 | ALERT |
+| Labels finished / unknown or unreliable (last 24h) | 303 / 83 | ALERT |
 | Labels overdue (> 6h past due) | 0 | OK |
 | Rules versions in use | 1.5.3-e3cac4 (48) | OK |
 
-Candidates: Punch (23:23), Punch (23:53), Punch (00:23), Punch (00:53), Punch (01:24), Punch (01:54), Punch (02:24), Punch (02:54), Punch (03:24), Punch (03:54), Punch (04:25), Punch (04:55), Punch (05:25), Punch (05:55), Punch (06:25), Punch (06:55), Punch (07:26), Punch (07:56), Punch (08:26), Punch (08:56), Punch (09:56), Punch (10:57), Punch (12:27), Punch (12:57), Punch (13:28), Punch (13:58), Punch (14:28), Punch (14:58), Punch (15:28), Punch (15:58), Punch (16:29), Punch (16:59), Punch (17:29), Punch (17:59), Punch (18:29), Punch (18:59), Punch (19:31), Punch (20:01), Punch (20:31), Punch (21:01), Punch (21:31), Punch (22:00), Punch (22:32)
+Candidates: Punch (23:53), Punch (00:23), Punch (00:53), Punch (01:24), Punch (01:54), Punch (02:24), Punch (02:54), Punch (03:24), Punch (03:54), Punch (04:25), Punch (04:55), Punch (05:25), Punch (05:55), Punch (06:25), Punch (06:55), Punch (07:26), Punch (07:56), Punch (08:26), Punch (08:56), Punch (09:56), Punch (10:57), Punch (12:27), Punch (12:57), Punch (13:28), Punch (13:58), Punch (14:28), Punch (14:58), Punch (15:28), Punch (15:58), Punch (16:29), Punch (16:59), Punch (17:29), Punch (17:59), Punch (18:29), Punch (18:59), Punch (19:31), Punch (20:01), Punch (20:31), Punch (21:01), Punch (21:31), Punch (22:00), Punch (22:32), Punch (23:32)

@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1084 |
-| sightings | 106806 |
-| liquid sightings | 65617 |
-| first liquid sightings = unique tokens with an outcome row | 3915 |
-|   young | 2575 |
+| eval-2 scans | 1085 |
+| sightings | 106932 |
+| liquid sightings | 65707 |
+| first liquid sightings = unique tokens with an outcome row | 3917 |
+|   young | 2577 |
 |   mature | 1228 |
 |   other | 112 |
 | young with a comparator (cap 2) | 365 |
-| young without a comparator | 2210 |
+| young without a comparator | 2212 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 132 |
 | complete pairs (both 60m outcomes labelled) | 224 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1983/2575, no_valid_entry 81/2575, pending 3/2575, unknown 344/2575, unreliable 164/2575
+- young: labelled 1983/2577, no_valid_entry 81/2577, pending 5/2577, unknown 344/2577, unreliable 164/2577
 - mature: labelled 1145/1228, unknown 82/1228, unreliable 1/1228
-- no valid entry: young 81/2575, mature 0/1228
+- no valid entry: young 81/2577, mature 0/1228
 
 ## Effect (after costs; unit = scan)
 
@@ -2744,3 +2744,5 @@
 | 20261220T223216 | NEUTRAL | Hoppy | 19744.69 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T230216 | RED | InkLaunch | 21922.88 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T230216 | RED | GOOSE | 21654.62 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T233216 | NEUTRAL | BANTHROPIC | 33035.74 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T233216 | NEUTRAL | SANTADOGE | 30658.10 | pending | None |  |  |  | None | no eligible comparator |
