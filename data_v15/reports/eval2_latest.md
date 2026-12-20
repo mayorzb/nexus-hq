@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1041 |
-| sightings | 100883 |
-| liquid sightings | 61483 |
-| first liquid sightings = unique tokens with an outcome row | 3865 |
-|   young | 2530 |
+| eval-2 scans | 1042 |
+| sightings | 101020 |
+| liquid sightings | 61581 |
+| first liquid sightings = unique tokens with an outcome row | 3866 |
+|   young | 2531 |
 |   mature | 1223 |
 |   other | 112 |
 | young with a comparator (cap 2) | 362 |
-| young without a comparator | 2168 |
+| young without a comparator | 2169 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 131 |
 | complete pairs (both 60m outcomes labelled) | 222 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1951/2530, no_valid_entry 80/2530, pending 5/2530, unknown 335/2530, unreliable 159/2530
+- young: labelled 1953/2531, no_valid_entry 80/2531, pending 4/2531, unknown 335/2531, unreliable 159/2531
 - mature: labelled 1142/1223, unknown 80/1223, unreliable 1/1223
-- no valid entry: young 80/2530, mature 0/1223
+- no valid entry: young 80/2531, mature 0/1223
 
 ## Effect (after costs; unit = scan)
 
@@ -2693,8 +2693,9 @@
 | 20261219T235311 | GREEN | SANTABALLS | 28003.24 | labelled | 37.09 |  |  |  | None | no eligible comparator |
 | 20261219T235311 | GREEN | SANTANA | 22877.14 | labelled | -45.09 |  |  |  | None | no eligible comparator |
 | 20261219T235311 | GREEN | BOOBILLIONS | 21295.31 | labelled | -38.61 |  |  |  | None | no eligible comparator |
-| 20261220T002310 | GREEN | ESCAPE | 17612.24 | pending | None |  |  |  | None | no eligible comparator |
-| 20261220T002310 | GREEN | LEROY | 15964.41 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T002310 | GREEN | ESCAPE | 17612.24 | labelled | 36.67 |  |  |  | None | no eligible comparator |
+| 20261220T002310 | GREEN | LEROY | 15964.41 | labelled | -42.35 |  |  |  | None | no eligible comparator |
 | 20261220T005309 | NEUTRAL | WAVE | 114211.91 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T005309 | NEUTRAL | Chairo-cha | 24360.14 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T005309 | NEUTRAL | OS | 21808.38 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T015430 | NEUTRAL | Claudn't | 36930.96 | pending | None |  |  |  | None | no eligible comparator |
