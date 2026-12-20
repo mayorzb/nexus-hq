@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1052 |
-| sightings | 102432 |
-| liquid sightings | 62589 |
+| eval-2 scans | 1053 |
+| sightings | 102569 |
+| liquid sightings | 62678 |
 | first liquid sightings = unique tokens with an outcome row | 3881 |
 |   young | 2546 |
 |   mature | 1223 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1964/2546, no_valid_entry 80/2546, pending 5/2546, unknown 336/2546, unreliable 161/2546
+- young: labelled 1966/2546, no_valid_entry 80/2546, pending 3/2546, unknown 336/2546, unreliable 161/2546
 - mature: labelled 1142/1223, unknown 80/1223, unreliable 1/1223
 - no valid entry: young 80/2546, mature 0/1223
 
@@ -2711,6 +2711,6 @@
 | 20261220T052531 | NEUTRAL | GITALERT | 81730.46 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261220T052531 | NEUTRAL | Marvolo | 25057.18 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261220T052531 | NEUTRAL | NOSAAS | 15273.49 | labelled | -29.14 |  |  |  | None | no eligible comparator |
-| 20261220T055530 | NEUTRAL | SANTARALLY | 30839.58 | pending | None |  |  |  | None | no eligible comparator |
-| 20261220T055530 | NEUTRAL | fibonacci | 16156.71 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T055530 | NEUTRAL | SANTARALLY | 30839.58 | labelled | -29.43 |  |  |  | None | no eligible comparator |
+| 20261220T055530 | NEUTRAL | fibonacci | 16156.71 | labelled | -31.36 |  |  |  | None | no eligible comparator |
 | 20261220T065528 | NEUTRAL | Marhop | 78509.47 | pending | None |  |  |  | None | no eligible comparator |
