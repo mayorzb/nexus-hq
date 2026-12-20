@@ -6,15 +6,15 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1082 |
-| sightings | 106537 |
-| liquid sightings | 65432 |
-| first liquid sightings = unique tokens with an outcome row | 3912 |
-|   young | 2572 |
+| eval-2 scans | 1083 |
+| sightings | 106673 |
+| liquid sightings | 65525 |
+| first liquid sightings = unique tokens with an outcome row | 3913 |
+|   young | 2573 |
 |   mature | 1228 |
 |   other | 112 |
 | young with a comparator (cap 2) | 365 |
-| young without a comparator | 2207 |
+| young without a comparator | 2208 |
 |   pairs: young had no valid entry (counted, not scored) | 9 |
 |   pairs: young or mature outcome not yet usable | 132 |
 | complete pairs (both 60m outcomes labelled) | 224 |
@@ -22,9 +22,9 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1980/2572, no_valid_entry 80/2572, pending 7/2572, unknown 341/2572, unreliable 164/2572
+- young: labelled 1982/2573, no_valid_entry 81/2573, pending 2/2573, unknown 344/2573, unreliable 164/2573
 - mature: labelled 1145/1228, unknown 82/1228, unreliable 1/1228
-- no valid entry: young 80/2572, mature 0/1228
+- no valid entry: young 81/2573, mature 0/1228
 
 ## Effect (after costs; unit = scan)
 
@@ -2731,13 +2731,14 @@
 | 20261220T155835 | NEUTRAL | NEX Ai | 25678.83 | labelled | 37.02 | FASTERMP | 16481.30 | labelled | -34.35 |  |
 | 20261220T155835 | NEUTRAL | NEX Ai | 25294.67 | unreliable | None | FASTERMP | 16481.30 | labelled | -34.35 |  |
 | 20261220T162950 | NEUTRAL | SANTAMOUSE | 15820.64 | labelled | 36.54 | SOLA | 15790.50 | labelled | -36.6 |  |
-| 20261220T172949 | NEUTRAL | RUNES | 19560.74 | pending | None |  |  |  | None | no eligible comparator |
-| 20261220T172949 | NEUTRAL | AIDEN | 19394.44 | pending | None |  |  |  | None | no eligible comparator |
-| 20261220T172949 | NEUTRAL | $DOGOO | 18696.99 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T172949 | NEUTRAL | RUNES | 19560.74 | unknown | None |  |  |  | None | no eligible comparator |
+| 20261220T172949 | NEUTRAL | AIDEN | 19394.44 | unknown | None |  |  |  | None | no eligible comparator |
+| 20261220T172949 | NEUTRAL | $DOGOO | 18696.99 | unknown | None |  |  |  | None | no eligible comparator |
 | 20261220T172949 | NEUTRAL | R3D | 16696.91 | labelled | -33.69 |  |  |  | None | no eligible comparator |
 | 20261220T175948 | NEUTRAL | HIGHER | 31255.83 | labelled | 37.16 |  |  |  | None | no eligible comparator |
 | 20261220T200103 | NEUTRAL | FROGBOY | 22220.63 | labelled | 36.9 |  |  |  | None | no eligible comparator |
-| 20261220T210101 | NEUTRAL | FLUFFYGH | 42121.77 | pending | None |  |  |  | None | no eligible comparator |
-| 20261220T210101 | NEUTRAL | SKYNET | 21391.69 | pending | None |  |  |  | None | no eligible comparator |
-| 20261220T210101 | NEUTRAL | ETHCH | 20454.02 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T210101 | NEUTRAL | FLUFFYGH | 42121.77 | no_valid_entry | None |  |  |  | None | no eligible comparator |
+| 20261220T210101 | NEUTRAL | SKYNET | 21391.69 | labelled | 36.87 |  |  |  | None | no eligible comparator |
+| 20261220T210101 | NEUTRAL | ETHCH | 20454.02 | labelled | -3.77 |  |  |  | None | no eligible comparator |
 | 20261220T213100 | NEUTRAL | AUTISM | 28951.52 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T223216 | NEUTRAL | Hoppy | 19744.69 | pending | None |  |  |  | None | no eligible comparator |
