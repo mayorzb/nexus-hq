@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1067 |
-| sightings | 104515 |
-| liquid sightings | 64021 |
+| eval-2 scans | 1068 |
+| sightings | 104654 |
+| liquid sightings | 64116 |
 | first liquid sightings = unique tokens with an outcome row | 3894 |
 |   young | 2559 |
 |   mature | 1223 |
@@ -22,7 +22,7 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1972/2559, no_valid_entry 80/2559, pending 4/2559, unknown 341/2559, unreliable 162/2559
+- young: labelled 1972/2559, no_valid_entry 80/2559, pending 3/2559, unknown 341/2559, unreliable 163/2559
 - mature: labelled 1142/1223, unknown 80/1223, unreliable 1/1223
 - no valid entry: young 80/2559, mature 0/1223
 
@@ -2723,7 +2723,7 @@
 | 20261220T102726 | NEUTRAL | OG | 72287.38 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261220T102726 | NEUTRAL | DOGE | 26001.06 | labelled | -100.0 |  |  |  | None | no eligible comparator |
 | 20261220T125723 | NEUTRAL | XPAY | 29522.61 | labelled | 11.68 |  |  |  | None | no eligible comparator |
-| 20261220T132838 | NEUTRAL | INSTAR | 21167.40 | pending | None |  |  |  | None | no eligible comparator |
+| 20261220T132838 | NEUTRAL | INSTAR | 21167.40 | unreliable | None |  |  |  | None | no eligible comparator |
 | 20261220T135838 | NEUTRAL | KIN3TIQ | 20078.86 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T135838 | NEUTRAL | KIN3TIQ | 18095.01 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T142837 | NEUTRAL | CLDGATE | 85808.52 | pending | None |  |  |  | None | no eligible comparator |
