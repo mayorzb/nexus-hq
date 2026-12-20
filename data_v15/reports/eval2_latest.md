@@ -6,9 +6,9 @@
 
 | stage | count |
 |---|---|
-| eval-2 scans | 1040 |
-| sightings | 100749 |
-| liquid sightings | 61389 |
+| eval-2 scans | 1041 |
+| sightings | 100883 |
+| liquid sightings | 61483 |
 | first liquid sightings = unique tokens with an outcome row | 3865 |
 |   young | 2530 |
 |   mature | 1223 |
@@ -22,8 +22,8 @@
 
 ## 60m outcome status by group
 
-- young: labelled 1948/2530, no_valid_entry 80/2530, pending 8/2530, unknown 335/2530, unreliable 159/2530
-- mature: labelled 1141/1223, pending 1/1223, unknown 80/1223, unreliable 1/1223
+- young: labelled 1951/2530, no_valid_entry 80/2530, pending 5/2530, unknown 335/2530, unreliable 159/2530
+- mature: labelled 1142/1223, unknown 80/1223, unreliable 1/1223
 - no valid entry: young 80/2530, mature 0/1223
 
 ## Effect (after costs; unit = scan)
@@ -2690,9 +2690,9 @@
 | 20261219T225312 | GREEN | OSTR | 28841.60 | labelled | -29.49 |  |  |  | None | no eligible comparator |
 | 20261219T225312 | GREEN | STONKMAS | 20285.10 | labelled | -28.64 |  |  |  | None | no eligible comparator |
 | 20261219T225312 | GREEN | CA | 20103.75 | labelled | -41.87 |  |  |  | None | no eligible comparator |
-| 20261219T235311 | GREEN | SANTABALLS | 28003.24 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T235311 | GREEN | SANTANA | 22877.14 | pending | None |  |  |  | None | no eligible comparator |
-| 20261219T235311 | GREEN | BOOBILLIONS | 21295.31 | pending | None |  |  |  | None | no eligible comparator |
+| 20261219T235311 | GREEN | SANTABALLS | 28003.24 | labelled | 37.09 |  |  |  | None | no eligible comparator |
+| 20261219T235311 | GREEN | SANTANA | 22877.14 | labelled | -45.09 |  |  |  | None | no eligible comparator |
+| 20261219T235311 | GREEN | BOOBILLIONS | 21295.31 | labelled | -38.61 |  |  |  | None | no eligible comparator |
 | 20261220T002310 | GREEN | ESCAPE | 17612.24 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T002310 | GREEN | LEROY | 15964.41 | pending | None |  |  |  | None | no eligible comparator |
 | 20261220T005309 | NEUTRAL | WAVE | 114211.91 | pending | None |  |  |  | None | no eligible comparator |
